@@ -1,0 +1,4 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+-	(summary)	vocab	other			Kana-only summary, not a row.	filled-by-us
+1	会う	explainer	spacing-fixed	to meet,to see	to meet, to see	Mechanical: comma not followed by a space.	fixed-by-us
+2	一つ	vocab	other	一つ	一つ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
