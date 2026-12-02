@@ -1,15 +1,19 @@
-# ～させられる
+# 〜させられる
 
-**Meaning:** Causative-passive (be made to).
+**Meaning:** Causative-passive — to be made to do something (against one’s will).
 
-**Formation:** Verb causative-passive form
+**Formation:** Verb causative-passive form (〜させられる / 〜せられる)
 
 **Notes:**
-- Forced to do something.
+- Combines causative and passive.
+- Expresses being forced to do something.
+- Often carries a negative or reluctant feeling.
 
 **Examples:**
-- 野菜を食べさせられました。 — I was made to eat vegetables.
+- 先生に宿題をたくさんさせられました。 — I was made to do a lot of homework by the teacher.
+- 子供の時、野菜を食べさせられました。 — When I was a child, I was made to eat vegetables.
+- 上司に残業をさせられた。 — I was forced to work overtime by my boss.
 
-**Related:** させる
+**Related:** Causative 〜させる, passive 〜られる.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
