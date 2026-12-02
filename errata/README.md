@@ -59,3 +59,7 @@ All files are UTF-8, tab-separated, with this header:
 3. Keep the row order and the row count unchanged, because the row number is the key between languages.
 4. Update or delete the line in the matching errata file. Use a new `status` such as `corrected` when you keep the line as a record.
 5. Run `python3 tools/validate_csv.py`.
+
+## Reviewer notes (Japanese polish pass)
+
+`review-notes-japanese.tsv` lists further suspected problems in the Tanos headwords, readings and English glosses that were found while reviewing every Japanese explainer. Columns: `level  section  row  headword  column  problem`. These are pointers for a human reviewer, not verified corrections; the repository still holds the published value unless an existing errata file says otherwise.
