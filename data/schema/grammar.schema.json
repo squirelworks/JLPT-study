@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/JLPT-study/schema/grammar.schema.json",
+  "$id": "https://github.com/squirelworks/JLPT-study/data/schema/grammar.schema.json",
   "title": "JLPT grammar list",
   "type": "array",
   "minItems": 1,

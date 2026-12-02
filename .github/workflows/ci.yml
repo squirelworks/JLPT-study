@@ -33,6 +33,8 @@ jobs:
         run: python tools/validate_csv.py   # data/ by default
       - name: Errata rows match the entry numbers
         run: python tools/check_errata.py
+      - name: Manifest is up to date
+        run: python tools/build_manifest.py --check
       - name: Validate grammar JSON
         run: python tools/validate_grammar.py
       - name: Reject placeholder grammar names
@@ -42,4 +44,4 @@ jobs:
       - name: Build fixture PDFs
         run: python tools/generate_pdfs.py --root tests/fixtures --output dist/fixtures --strict
       - name: Unit tests
-        run: python -m unittest tests/test_build.py
+        run: python -m unittest tests/test_build.py tests/test_manifest.py

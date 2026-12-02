@@ -6,6 +6,7 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 - `kanji_from_html.py` parses the Wayback capture of the Tanos kanji pages. It is the same table as the kanji PDF but with real row boundaries; the PDF extraction is used to check it (the two agree).
 - `build_masters.py` writes the Japanese master CSVs (`data/N#/kanji/kanji.csv`, `data/N#/vocabulary/vocabulary.csv`), or with `--lang` a language copy. Every CSV starts with a `no` column, the 1-based Tanos position of the row within its level.
 - `validate_csv.py` checks that `no` runs 1 to N in order in every file, that every language copy matches its master (row count and non-explainer columns, `no` included) and reports explainer completion.
+- `build_manifest.py` writes `data/manifest.json`, the index of levels, sections, languages (code, names, direction) and per-section, per-level entry counts and completeness; `--check` fails when the file is out of date. See `data/README.md`.
 - `check_errata.py` checks that every `row` in the errata files exists and carries the headword of that entry number.
 - `generate_pdfs.py` writes the PDFs (kanji and vocabulary tables show `no` in a narrow first column).
 
@@ -24,9 +25,10 @@ python tools/validate_csv.py
 python tools/validate_grammar.py
 python tools/check_grammar_names.py
 python tools/check_errata.py
+python tools/build_manifest.py --check
 python tools/check_disclaimer.py          # scans the whole repository
 python tools/generate_pdfs.py --root tests/fixtures --output dist/fixtures --strict
-python -m unittest tests/test_build.py
+python -m unittest tests/test_build.py tests/test_manifest.py
 ```
 
 Generated files go to `dist/` (gitignored) and are never committed.

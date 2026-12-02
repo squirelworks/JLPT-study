@@ -64,6 +64,23 @@ LANG_LABEL = {
     "mongolian": "Mongolian",
 }
 
+# Language name written in that language, for a language picker (see data/manifest.json).
+LANG_NATIVE = {
+    "japanese": "日本語",
+    "english": "English",
+    "chinese": "中文（简体）",
+    "korean": "한국어",
+    "german": "Deutsch",
+    "latin": "Latina",
+    "russian": "Русский",
+    "vietnamese": "Tiếng Việt",
+    "greek": "Ελληνικά",
+    "hindi": "हिन्दी",
+    "arabic": "العربية",
+    "kazakh": "Қазақша",
+    "mongolian": "Монгол",
+}
+
 LANG_HTML = {
     "japanese": "ja",
     "english": "en",
