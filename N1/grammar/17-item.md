@@ -1,15 +1,18 @@
 # ～なしに
 
-**Meaning:** Without.
+**Meaning:** Without; without doing.
 
-**Formation:** Noun + なしに
+**Formation:** Noun + なしに / Verb-nai + なしに
 
 **Notes:**
-- Absence of the noun.
+- Indicates doing something without another action or condition.
+- Formal.
 
 **Examples:**
-- 言葉なしに感情が伝わる。 — Feelings are conveyed without words.
+- 許可なしに入ってはいけない。 — You must not enter without permission.
+- 挨拶なしに帰った。 — He left without saying goodbye.
+- 努力なしに成功はない。 — There is no success without effort.
 
-**Related:** なくしては
+**Related:** ～なくして, ～なしでは.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

@@ -1,15 +1,18 @@
 # ～かたがた
 
-**Meaning:** On the occasion of / while.
+**Meaning:** While; at the same time; taking the opportunity to.
 
-**Formation:** Noun/動詞 + かたがた
+**Formation:** Noun + かたがた
 
 **Notes:**
-- Using an opportunity.
+- Doing one thing while also accomplishing another purpose.
+- Formal / written. Often for visits or communications.
 
 **Examples:**
-- 東京に行ったかたがた、友達に会った。 — On the occasion of going to Tokyo, I met a friend.
+- お見舞いかたがたお礼を申し上げます。 — I would like to thank you while visiting you in the hospital.
+- 挨拶かたがた近況を報告します。 — I will report on recent events while greeting you.
+- 視察かたがた意見を聞いた。 — I heard opinions while inspecting.
 
-**Related:** 
+**Related:** ～がてら, ～ついでに.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
