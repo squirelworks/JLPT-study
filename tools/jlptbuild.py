@@ -867,30 +867,37 @@ def csv_html(
     )
 
 
-def attribution_text(lang: str) -> str:
+def attribution_text(lang: str, release: bool = False) -> str:
+    """Text of ATTRIBUTION.txt in a language zip. `release` is for tools/make_release.py: no
+    cover sentence (the PDFs carry it on page 1) and no "local build" remark."""
     label = LANG_LABEL[lang]
+    intro = "" if release else f"{PDF_INTRO}\n\n"
+    closing = "" if release else "This zip is a local build output. Continuous integration does not publish a release.\n"
     return (
-        f"{PDF_INTRO}\n\n"
+        f"{intro}"
         f"JLPT-study {label} bundle\n"
         "Levels N5 to N1. Sections: ぶんぽう (grammar), かんじ (kanji), ごい (vocabulary).\n"
         "The lists are Jonathan Waller's non-cumulative Tanos.co.uk lists, used under CC BY.\n"
         "Explainers in this repository are licensed CC BY 4.0.\n"
         "Attribute Jonathan Waller / Tanos.co.uk for the lists and this repository for the explainers.\n"
-        "This zip is a local build output. Continuous integration does not publish a release.\n"
+        f"{closing}"
     )
 
 
-def build_tree(root: Path, output: Path, bundle: bool, strict: bool) -> BuildResult:
+def build_tree(
+    root: Path, output: Path, bundle: bool, strict: bool, languages: tuple[str, ...] | None = None
+) -> BuildResult:
+    """Build the PDFs (and zips) of `languages` (default: all) for every level under `root`."""
     require_cjk_font()
     result = BuildResult()
-    written: dict[str, list[tuple[str, str, Path]]] = {lang: [] for lang in LANGUAGES}
+    written: dict[str, list[tuple[str, str, Path]]] = {lang: [] for lang in (languages or LANGUAGES)}
     errata = ErrataMarks(root)
     levels = [level for level in LEVELS if (root / level).is_dir()]
     if not levels:
         result.errors.append(f"no level directories under {root}")
         return result
     for level in levels:
-        for lang in LANGUAGES:
+        for lang in languages or LANGUAGES:
             for section in ("grammar", "kanji", "vocabulary"):
                 label = f"{level}/{section}/{lang}"
                 try:

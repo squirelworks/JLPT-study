@@ -10,6 +10,7 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 - `check_errata.py` checks that every `row` in the errata files exists and carries the headword of that entry number, that categories, columns and statuses are known, that `repo_value` is what the repository holds now, and that no row is listed twice.
 - `build_errata_summary.py` writes `data/errata/summary.tsv` from the errata files; `--check` fails when the committed summary is out of date.
 - `errata_marks.py` turns the errata files into the marks (`*` `†` `‡`) that the PDF number column shows next to `no`, and checks the errata files' structure (see `data/errata/README.md`). Run it without arguments for the count of marked entries per level and section.
+- `make_release.py` builds what one release holds, for one language or all: the 15 PDFs, `JLPT-study-<Language>.zip` (PDFs and `ATTRIBUTION.txt`), `SHA256SUMS.txt` and `RELEASE-NOTES.md`, into a folder outside the repository. It checks that the data validates and that the language is complete in `data/manifest.json`, and prints the `gh release create` commands (Japanese last and `--latest`); it never creates a release. See Releases below.
 - `generate_pdfs.py` writes the PDFs (kanji and vocabulary tables show `no`, with its marks, in a narrow first column set in its own Unicode font, and a legend on the last page).
 
 ## PDF font and layout check
@@ -23,6 +24,18 @@ pdftoppm -r 80 -png -f 1 -l 1 "/tmp/pdfcheck/arabic/N5-かんじ-Arabic.pdf" /tm
 ```
 
 Look at the first, a middle and the last page of at least N5 and N1 in each section and language: no missing-glyph boxes, marks `*` `†` `‡` next to the numbers, the legend on the last page, Arabic right to left with the number column on the right, and the project notice on page 1 only.
+
+## Releases
+
+PDFs are published as GitHub Releases, one per language, after PR #2 is merged to `main`. The plan (tags `v1-<language>`, Japanese latest, steps) is in [`../docs/releases.md`](../docs/releases.md) and the notes template in [`../docs/release-notes-template.md`](../docs/release-notes-template.md).
+
+```bash
+python tools/make_release.py german --output ~/jlpt-release   # one language: <output>/german/ gets 15 PDFs, zip, SHA256SUMS.txt, RELEASE-NOTES.md
+python tools/make_release.py all --output ~/jlpt-release      # all 13, Japanese last
+(cd ~/jlpt-release/german && sha256sum -c SHA256SUMS.txt)     # verify
+```
+
+One language takes a few minutes (N1 vocabulary is the slow file). `--edition v2` changes the tag prefix; `--output` must be outside the repository.
 
 ## Data notes
 
