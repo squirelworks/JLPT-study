@@ -1,15 +1,18 @@
 # ～ごとき
 
-**Meaning:** Like / as if (classical formal).
+**Meaning:** Like; as if; such as.
 
-**Formation:** Noun/形容詞 + ごとき
+**Formation:** Noun + ごとき / Verb + がごとき
 
 **Notes:**
-- Literary comparison.
+- Classical / literary style for comparison.
+- Can carry a slightly dismissive or formal tone.
 
 **Examples:**
-- 王ごとき振る舞う。 — He behaves as if he were a king.
+- 子供ごときが口を出すな。 — Don’t interfere, you’re just a child.
+- 夢を見るがごとき出来事だった。 — It was an event like a dream.
+- 彼のごとき天才は稀だ。 — Geniuses like him are rare.
 
-**Related:** ごとし
+**Related:** ～のごとく, ～ようだ, N2 ごとし.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

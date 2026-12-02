@@ -1,15 +1,18 @@
 # ただ～のみ
 
-**Meaning:** Only / nothing but.
+**Meaning:** Only; nothing but; solely.
 
-**Formation:** ただ + Noun + のみ
+**Formation:** ただ + Noun/Verb + のみ
 
 **Notes:**
-- Exclusive limitation (formal).
+- Emphasizes exclusivity. More formal than だけ.
+- のみ is classical-style.
 
 **Examples:**
-- ただ彼のみが知っている。 — Only he knows.
+- ただ努力のみが成功への道だ。 — Only effort is the path to success.
+- ただ一人のみが残った。 — Only one person remained.
+- ただ待つのみだ。 — All we can do is wait.
 
-**Related:** だけ
+**Related:** ただ～だけ, ～のみ.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
