@@ -3,7 +3,7 @@
 
 usage: build_masters.py SRC_DIR [--explainers DIR] [--lang english]
 
-With --lang, writes the language copy N#/<section>/<lang>/<section>.csv instead
+With --lang, writes the language copy data/N#/<section>/<lang>/<section>.csv instead
 of the master: same rows and non-explainer columns, explainers from DIR.  A
 section is only written when DIR has an explainer for every row.
 
@@ -19,7 +19,7 @@ explainers.  Explainers are read from DIR/{kanji,vocab}.N#.txt, one
 """
 import csv, os, re, sys
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 KANA = re.compile(r'^[\u3041-\u309f\u30a0-\u30ffー・/ ]+$')
 # Tanos' own PDF text for this reading is corrupt ("U..[い"); the page image shows the same garbage.
 READING_FIX = {('賛成', 'Uӣ[い'): 'さんせい'}

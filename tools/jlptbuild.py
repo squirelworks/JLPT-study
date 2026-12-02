@@ -26,6 +26,10 @@ from dataclasses import dataclass, field
 from html import escape
 from pathlib import Path
 
+# The study material lives in data/; the tools default to it. Tests pass a fixture root instead.
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DATA_ROOT = REPO_ROOT / "data"
+
 LEVELS = ("N5", "N4", "N3", "N2", "N1")
 LANG_FOLDERS = (
     "english",
@@ -388,7 +392,7 @@ def check_grammar_json(root: Path) -> list[str]:
     errors: list[str] = []
     schema_candidates = [
         root / "schema" / "grammar.schema.json",
-        Path(__file__).resolve().parents[1] / "schema" / "grammar.schema.json",
+        DATA_ROOT / "schema" / "grammar.schema.json",
     ]
     schema_path = next((path for path in schema_candidates if path.is_file()), None)
     validator = None
@@ -766,7 +770,7 @@ def _print_result(result: BuildResult) -> int:
 
 def main_generate(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Generate per-language JLPT PDFs and zip bundles.")
-    parser.add_argument("--root", type=Path, default=Path("."), help="repository or fixture root")
+    parser.add_argument("--root", type=Path, default=DATA_ROOT, help="data root (default data/) or a fixture root")
     parser.add_argument("--output", type=Path, default=Path("dist"), help="gitignored build directory")
     parser.add_argument("--no-bundle", action="store_true", help="do not write one zip per language")
     parser.add_argument(
@@ -783,7 +787,7 @@ def main_validate(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Check language kanji and vocabulary CSVs against the master files."
     )
-    parser.add_argument("--root", type=Path, default=Path("."))
+    parser.add_argument("--root", type=Path, default=DATA_ROOT, help="data root (default data/)")
     parser.add_argument(
         "--strict",
         action="store_true",
@@ -806,7 +810,7 @@ def main_grammar(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Check grammar JSON against the schema and the Japanese master."
     )
-    parser.add_argument("--root", type=Path, default=Path("."))
+    parser.add_argument("--root", type=Path, default=DATA_ROOT, help="data root (default data/)")
     args = parser.parse_args(argv)
     errors = check_grammar_json(args.root)
     for error in errors:

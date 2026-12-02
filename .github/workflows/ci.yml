@@ -1,8 +1,14 @@
 name: Check
 
+# The study material is in data/ and the app in app/. The data checks below do not
+# need to run for app-only changes; the app gets its own workflow when it exists.
 on:
   pull_request:
+    paths-ignore:
+      - "app/**"
   push:
+    paths-ignore:
+      - "app/**"
 
 permissions:
   contents: read
@@ -24,7 +30,7 @@ jobs:
       - name: Python dependencies
         run: python -m pip install -r tools/requirements.txt
       - name: Validate kanji and vocabulary CSVs
-        run: python tools/validate_csv.py
+        run: python tools/validate_csv.py   # data/ by default
       - name: Errata rows match the entry numbers
         run: python tools/check_errata.py
       - name: Validate grammar JSON

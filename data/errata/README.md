@@ -1,6 +1,8 @@
 # Errata for the Tanos source data
 
-The vocabulary and kanji lists in this repository follow the Tanos JLPT resource lists as published. Where the published data contains an error, the repository keeps the published value and the error is flagged here, so that a person can find it and decide on a correction. Nothing in these files has been silently repaired. The project-wide notice about the lists not being official JLPT lists is in the top-level README and is not repeated in these files.
+Level folders such as `N5/` are relative to `data/`; the `tools/` commands are run from the repository root.
+
+The vocabulary and kanji lists in this repository follow the Tanos JLPT resource lists as published. Where the published data contains an error, the repository keeps the published value and the error is flagged here, so that a person can find it and decide on a correction. Nothing in these files has been silently repaired. The project-wide notice about the lists not being official JLPT lists is in the root README and is not repeated in these files.
 
 ## Files
 
