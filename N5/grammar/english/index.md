@@ -1,5 +1,7 @@
 # N5 Grammar Index
 
+English edition. This index links only to the English explainers in this folder.
+
 Based on the Tanos.co.uk compiled list (non-cumulative). There is no official JLPT grammar list.
 
 | # | Pattern | File |
