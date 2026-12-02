@@ -15,7 +15,7 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 
 ## PDF font and layout check
 
-The PDFs use Noto fonts only (`fonts-noto-cjk` and `fonts-noto-core`, as CI installs): Noto Sans CJK JP, SC or KR for the language's own CJK text (Japanese words and sentences are always set in the JP face, also in the Chinese and Korean PDFs), Noto Sans for Latin, Vietnamese, Cyrillic and Greek, Noto Sans Devanagari for Hindi, Noto Sans Arabic for Arabic, and Noto Sans (DejaVu Sans as fallback) for the number column and its marks. Every page has a running header with the title (not on page 1) and "page / pages" in the footer. To check a build by hand:
+The PDFs use Noto fonts only (`fonts-noto-cjk` and `fonts-noto-core`, as CI installs): Noto Sans CJK JP, SC, TC or KR for the language's own CJK text (Japanese words and sentences are always set in the JP face, also in the Chinese and Korean PDFs), Noto Sans for Latin, Vietnamese, Cyrillic and Greek, Noto Sans Devanagari for Hindi, Noto Sans Arabic for Arabic, and Noto Sans (DejaVu Sans as fallback) for the number column and its marks. Traditional Chinese uses Noto Sans CJK TC, from the same `fonts-noto-cjk` package as the other CJK faces (SIL Open Font License). The font is not bundled. Every page has a running header with the title (not on page 1) and "page / pages" in the footer. To check a build by hand:
 
 ```bash
 python tools/generate_pdfs.py --output /tmp/pdfcheck --no-bundle
@@ -31,7 +31,7 @@ PDFs are published as GitHub Releases, one per language, after PR #2 is merged t
 
 ```bash
 python tools/make_release.py german --output ~/jlpt-release   # one language: <output>/german/ gets 15 PDFs, zip, SHA256SUMS.txt, RELEASE-NOTES.md
-python tools/make_release.py all --output ~/jlpt-release      # all 13, Japanese last
+python tools/make_release.py all --output ~/jlpt-release      # all 14, Japanese last
 (cd ~/jlpt-release/german && sha256sum -c SHA256SUMS.txt)     # verify
 ```
 

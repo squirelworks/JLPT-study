@@ -2,7 +2,7 @@ There is no official JLPT list. These pages use Jonathan Waller's non-cumulative
 
 # JLPT-study
 
-Study notes for the Japanese Language Proficiency Test: grammar, kanji and vocabulary for N5 to N1, in Japanese and twelve other languages. The pattern lists are Jonathan Waller's Tanos.co.uk lists. Explainers in this repository are original study notes.
+Study notes for the Japanese Language Proficiency Test: grammar, kanji and vocabulary for N5 to N1, in Japanese and thirteen other languages. The pattern lists are Jonathan Waller's Tanos.co.uk lists. Explainers in this repository are original study notes.
 
 This is a standalone project. It does not feed SquirrelGo or squirrel-lang-data.
 

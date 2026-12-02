@@ -26,7 +26,7 @@ The Japanese master sits at the root of each section; there is no `japanese/` fo
 
 ## Languages
 
-Thirteen languages: Japanese (the master) and twelve translations, each a folder name used in every level and section.
+Fourteen languages: Japanese (the master) and thirteen translations, each a folder name used in every level and section.
 
 | Folder | Language | Direction |
 | --- | --- | --- |
@@ -43,6 +43,7 @@ Thirteen languages: Japanese (the master) and twelve translations, each a folder
 | `arabic` | Arabic | right to left |
 | `kazakh` | Kazakh (Cyrillic) | left to right |
 | `mongolian` | Mongolian (Cyrillic) | left to right |
+| `chinese-traditional` | Traditional Chinese (Taiwan) | left to right |
 
 ## Kanji and vocabulary
 
@@ -53,7 +54,7 @@ Japanese masters:
 
 `no` is the entry number: the row's position in the Tanos list for its level, from the basic entries to the advanced ones, counting from 1 in each level (N5 to N1 each restart). The order is Tanos' own and is not a ranking made here. The same entry has the same `no` in every language copy, and the errata files refer to entries by it. Grammar entries keep their ids (`n5-001`).
 
-Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/`, `russian/`, `vietnamese/`, `greek/`, `hindi/`, `arabic/`, `kazakh/` and `mongolian/` under the same section. They must keep the same row count and the same non-explainer columns (including `no`), in order. Only `explainer` changes. `tools/validate_csv.py` checks that, checks that `no` runs 1 to N, and reports empty explainers without failing on them.
+Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/`, `russian/`, `vietnamese/`, `greek/`, `hindi/`, `arabic/`, `kazakh/`, `mongolian/` and `chinese-traditional/` under the same section. They must keep the same row count and the same non-explainer columns (including `no`), in order. Only `explainer` changes. `tools/validate_csv.py` checks that, checks that `no` runs 1 to N, and reports empty explainers without failing on them.
 
 ## Manifest
 
@@ -118,7 +119,7 @@ python3 -m pip install -r tools/requirements.txt   # run from the repository roo
 python3 tools/generate_pdfs.py --output dist
 ```
 
-Noto Sans CJK JP is the default face for Japanese, Noto Sans CJK SC for Chinese and Noto Sans CJK KR for Korean. The package `fonts-noto-cjk` provides all three.
+Noto Sans CJK JP is the default face for Japanese, Noto Sans CJK SC for Simplified Chinese, Noto Sans CJK TC for Traditional Chinese (Taiwan) and Noto Sans CJK KR for Korean. The package `fonts-noto-cjk` provides all four. TC is the same Noto CJK family as SC, JP and KR (SIL Open Font License); the font is not bundled in this repository.
 
 One PDF per language, level and section. Japanese counts as a language. Filenames look like `N5-ぶんぽう-English.pdf`, `N5-かんじ-Korean.pdf` and `N5-ごい-Latin.pdf` (`ぶんぽう` grammar, `かんじ` kanji, `ごい` vocabulary). Grammar PDFs open with one cover note, then a Tanos-style table of contents taken from the Japanese master, then that language's explainers. Kanji and vocabulary PDFs have the same cover note and then rows only: number, kanji, on-yomi, kun-yomi, explainer, or number, vocab, reading, explainer. The number is the entry number `no`, in a narrow first column.
 

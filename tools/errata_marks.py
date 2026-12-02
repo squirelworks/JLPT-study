@@ -204,7 +204,7 @@ def main(argv: list[str] | None = None) -> int:
         for section in TABLE_SECTIONS:
             cells = "  ".join(f"{counts[(level, section, mark)]:>4}" for mark in MARK_ORDER[:3])
             print(f"{level:<5} {section:<12} {cells}")
-    print("(‡ is summed over the 11 translation languages)")
+    print(f"(‡ is summed over the {len(LANG_FOLDERS)} translation languages)")
     return 0
 
 

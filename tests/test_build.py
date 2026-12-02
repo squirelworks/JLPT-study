@@ -120,6 +120,7 @@ class GrammarTests(unittest.TestCase):
                 ("japanese", "丁寧"),
                 ("english", "Polite"),
                 ("chinese", "礼貌"),
+                ("chinese-traditional", "禮貌"),
                 ("korean", "정중"),
                 ("german", "Höflich"),
                 ("latin", "urbana"),
@@ -146,6 +147,12 @@ class GrammarTests(unittest.TestCase):
             self.assertIn("für", german)
             archive = output / "english.zip"
             self.assertTrue(archive.is_file())
+
+    def test_traditional_chinese_uses_the_taiwan_font(self):
+        html = html_document("標題", "<p>文</p>", "chinese-traditional")
+        self.assertIn("Noto Sans CJK TC", html)
+        self.assertIn('lang="zh-Hant-TW"', html)
+        self.assertIn('dir="ltr"', html)
 
     def test_arabic_document_is_right_to_left(self):
         arabic = html_document("عنوان", "<p>نص</p>", "arabic")
@@ -177,6 +184,7 @@ class GrammarTests(unittest.TestCase):
                         "arabic",
                         "kazakh",
                         "mongolian",
+                        "chinese-traditional",
                     ):
                         folder = root / level / section if lang is None else root / level / section / lang
                         folder.mkdir(parents=True, exist_ok=True)
@@ -257,6 +265,7 @@ def lang_label(lang: str) -> str:
         "arabic": "Arabic",
         "kazakh": "Kazakh",
         "mongolian": "Mongolian",
+        "chinese-traditional": "Traditional Chinese (Taiwan)",
     }[lang]
 
 

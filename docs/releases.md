@@ -12,7 +12,7 @@ For one language: the 15 PDFs (`N#-ぶんぽう-<Language>.pdf`, `N#-かんじ-<
 | --- | --- | --- |
 | Tag | `<edition>-<language folder>` | `v1-japanese`, `v1-english`, `v1-arabic` |
 | Title | `JLPT study: <Language> (<edition>)` | `JLPT study: Japanese (v1)` |
-| Edition | `v1` is the first publication of all 13 languages. A fix that touches every language starts the next edition (`v2`). | |
+| Edition | `v1` is the first publication of all 14 languages. A fix that touches every language starts the next edition (`v2`). | |
 | Re-release of one language | `<edition>.<n>-<language>` | `v1.1-german` |
 
 A release is per language, so one language can be corrected and re-published without touching the others. The release notes say which commit of `main` it was built from.
