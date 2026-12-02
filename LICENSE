@@ -1,12 +1,12 @@
-Creative Commons Attribution 4.0 International
+Licence and attribution
 
-This repository is licensed under the Creative Commons Attribution 4.0
-International License (CC BY 4.0).
+Source lists: Jonathan Waller, https://www.tanos.co.uk/jlpt/ . Licensed by the author under Creative Commons "BY" ("Use my data!", http://www.tanos.co.uk/jlpt/sharing/, archived: https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/ ). The author states only "BY", without a version number; 3.0 was the current version when the page was last updated in October 2011.
 
-The JLPT pattern lists are Jonathan Waller's non-cumulative lists from
-Tanos.co.uk (https://www.tanos.co.uk/jlpt/), also used under CC BY.
-Attribute Jonathan Waller / Tanos.co.uk for the lists, and this repository
-for the explainers.
+The English glosses are reproduced as published by Tanos; the source of those glosses is not stated by the author.
 
-To view a copy of this license, visit
-https://creativecommons.org/licenses/by/4.0/
+Our own additions (translations, errata, numbering, PDFs, layout) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ .
+Credit Jonathan Waller for the source lists and this project for our additions. We changed the Tanos material (converted it to CSV and JSON, added entry numbers, flagged errors in data/errata/); README.md lists what was changed.
+
+The code in tools/ has no licence of its own in this repository. It stays under the licence statement this repository already had (CC BY 4.0 for the repository as a whole); no separate code licence has been added.
+
+The full text of CC BY 4.0 is at https://creativecommons.org/licenses/by/4.0/legalcode

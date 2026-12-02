@@ -21,6 +21,7 @@ LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1']
 LANGS = [
     'english', 'chinese', 'korean', 'german', 'latin',
     'russian', 'vietnamese', 'greek', 'hindi', 'arabic', 'kazakh', 'mongolian',
+    'chinese-traditional',
 ]
 SECTIONS = {
     'kanji': ['no', 'kanji', 'on-yomi', 'kun-yomi', 'explainer'],

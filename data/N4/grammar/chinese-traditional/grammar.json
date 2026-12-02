@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "n4-001",
+    "pattern": "～し",
+    "meaning": "而且（理由 / 列舉）。",
+    "formation": "Plain form + し",
+    "notes": [
+      "補充理由，或以較柔和的方式列舉事項。"
+    ],
+    "examples": [
+      {
+        "ja": "安いし、近いし、いいです。",
+        "translation": "又便宜又近，所以很好。"
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n4-002",
+    "pattern": "そうです",
+    "meaning": "看起來 / 聽說。",
+    "formation": "Verb/adj stem + そうです (appearance) or plain + そうです (hearsay)",
+    "notes": [
+      "外觀樣態，或轉述來的資訊。"
+    ],
+    "examples": [
+      {
+        "ja": "雨が降りそうです。",
+        "translation": "看起來要下雨。"
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-003",
+    "pattern": "てみる",
+    "meaning": "試著做。",
+    "formation": "Verb (て-form) + みる",
+    "notes": [
+      "嘗試。"
+    ],
+    "examples": [
+      {
+        "ja": "この料理を作ってみます。",
+        "translation": "我試著做這道菜。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-004",
+    "pattern": "なら",
+    "meaning": "如果（條件）。",
+    "formation": "Noun / な-adj + なら",
+    "notes": [
+      "條件性的假定。"
+    ],
+    "examples": [
+      {
+        "ja": "時間があるなら行きます。",
+        "translation": "如果有時間，我就去。"
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-005",
+    "pattern": "(period)に(frequency)",
+    "meaning": "表示在一段時間內發生多少次。",
+    "formation": "Time period + に + Number + 回 / 度 / etc.",
+    "notes": [
+      "助詞 に 標記該時間段。",
+      "常用量詞：回、度等。",
+      "也可用 くらい/ほど 表示大約。"
+    ],
+    "examples": [
+      {
+        "ja": "一週間に三回ジムに行きます。",
+        "translation": "我一週去三次健身房。"
+      },
+      {
+        "ja": "一年に一度、実家に帰ります。",
+        "translation": "我一年回一次父母家。"
+      },
+      {
+        "ja": "一日に二回薬を飲みます。",
+        "translation": "我一天吃兩次藥。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-006",
+    "pattern": "～がほしい",
+    "meaning": "想要（某物）。",
+    "formation": "Noun + がほしい",
+    "notes": [
+      "說話人想要某物。"
+    ],
+    "examples": [
+      {
+        "ja": "新しいパソコンがほしいです。",
+        "translation": "我想要一臺新電腦。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-007",
+    "pattern": "～たがる",
+    "meaning": "想做（第三人稱）。",
+    "formation": "Verb (ます-stem) + たがる",
+    "notes": [
+      "他人的願望。"
+    ],
+    "examples": [
+      {
+        "ja": "弟はゲームをしたがっています。",
+        "translation": "弟弟想玩遊戲。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-008",
+    "pattern": "～かもしれない",
+    "meaning": "也許。",
+    "formation": "Plain form + かもしれない",
+    "notes": [
+      "可能性。"
+    ],
+    "examples": [
+      {
+        "ja": "雨が降るかもしれません。",
+        "translation": "也許會下雨。"
+      }
+    ],
+    "related": [
+      "n5-038"
+    ]
+  },
+  {
+    "id": "n4-009",
+    "pattern": "～たらどうですか",
+    "meaning": "做……怎麼樣？",
+    "formation": "Verb (た-form) + らどうですか",
+    "notes": [
+      "建議。"
+    ],
+    "examples": [
+      {
+        "ja": "休んだらどうですか。",
+        "translation": "休息一下怎麼樣？"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-010",
+    "pattern": "Number+も",
+    "meaning": "多達；強調數量大得令人意外。",
+    "formation": "Number (+ counter) + も",
+    "notes": [
+      "帶有“多達”或驚訝的語氣。",
+      "常用於金錢、人數、次數等。"
+    ],
+    "examples": [
+      {
+        "ja": "この本は2000円もします。",
+        "translation": "這本書要價高達2000日元。"
+      },
+      {
+        "ja": "十人も来ました。",
+        "translation": "來了多達十個人。"
+      },
+      {
+        "ja": "三時間も待ちました。",
+        "translation": "我等了長達三個小時。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-011",
+    "pattern": "しか～ない",
+    "meaning": "只有；僅僅（強調限度）。須用否定動詞。",
+    "formation": "Noun / Number + しか + Negative form",
+    "notes": [
+      "必須與否定動詞一起使用。",
+      "“只有 / 不過如此”的語氣比 だけ 更強。",
+      "しか 並非通常意義上的助詞；它替換原本應出現的助詞。"
+    ],
+    "examples": [
+      {
+        "ja": "日本語しか話せません。",
+        "translation": "我只會說日語。"
+      },
+      {
+        "ja": "お金が500円しかありません。",
+        "translation": "我只有500日元。"
+      },
+      {
+        "ja": "一人しか来ませんでした。",
+        "translation": "只來了一個人。"
+      }
+    ],
+    "related": [
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n4-012",
+    "pattern": "～ておく",
+    "meaning": "事先做好 / 保持原樣。",
+    "formation": "Verb (て-form) + おく",
+    "notes": [
+      "準備，或讓某種狀態保持下去。"
+    ],
+    "examples": [
+      {
+        "ja": "予約しておきます。",
+        "translation": "我先預約好。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-013",
+    "pattern": "～よう",
+    "meaning": "意志形（普通體）。",
+    "formation": "Verb (ます-stem) + よう",
+    "notes": [
+      "ましょう 的普通體形式。"
+    ],
+    "examples": [
+      {
+        "ja": "行こう。",
+        "translation": "走吧。（普通體）"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-014",
+    "pattern": "～おう",
+    "meaning": "意志形（五段）。",
+    "formation": "Godan verb stem + おう",
+    "notes": [
+      "五段動詞的普通體意志形。"
+    ],
+    "examples": [
+      {
+        "ja": "書こう。",
+        "translation": "寫吧。"
+      }
+    ],
+    "related": [
+      "n4-013"
+    ]
+  },
+  {
+    "id": "n4-015",
+    "pattern": "～てあげる",
+    "meaning": "為別人做（向外施惠）。",
+    "formation": "Verb (て-form) + あげる",
+    "notes": [
+      "施惠於他人。"
+    ],
+    "examples": [
+      {
+        "ja": "友達に本を買ってあげました。",
+        "translation": "我給朋友買了一本書。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-016",
+    "pattern": "～てくれる",
+    "meaning": "為我做（別人為說話人做）。",
+    "formation": "Verb (て-form) + くれる",
+    "notes": [
+      "接受他人的好意。"
+    ],
+    "examples": [
+      {
+        "ja": "友達が本を買ってくれました。",
+        "translation": "朋友給我買了一本書。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-017",
+    "pattern": "～てもらう",
+    "meaning": "接受別人為自己做。",
+    "formation": "Verb (て-form) + もらう",
+    "notes": [
+      "說話人從他人處接受該動作。"
+    ],
+    "examples": [
+      {
+        "ja": "先生に教えてもらいました。",
+        "translation": "我請老師教了我。"
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-018",
+    "pattern": "～ていただけませんか",
+    "meaning": "禮貌請求：“能否請您……？”",
+    "formation": "Verb て-form + いただけませんか",
+    "notes": [
+      "非常禮貌地請別人為自己做某事。",
+      "比 〜てください 或 〜てくれませんか 更禮貌。",
+      "常用於客服或正式場合。"
+    ],
+    "examples": [
+      {
+        "ja": "窓を開けていただけませんか。",
+        "translation": "能否請您打開窗戶？"
+      },
+      {
+        "ja": "もう一度説明していただけませんか。",
+        "translation": "能否請您再說明一次？"
+      },
+      {
+        "ja": "手伝っていただけませんか。",
+        "translation": "能否請您幫幫我？"
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-019",
+    "pattern": "～といいです",
+    "meaning": "希望……；如果……就好了。",
+    "formation": "Plain form + といいです / といい",
+    "notes": [
+      "表示希望或願望。",
+      "可用於自己或他人。",
+      "口語常只說 といいね / といいな。"
+    ],
+    "examples": [
+      {
+        "ja": "明日晴れるといいです。",
+        "translation": "希望明天放晴。"
+      },
+      {
+        "ja": "早く終わるといいね。",
+        "translation": "希望早點結束。"
+      },
+      {
+        "ja": "無事に着くといいです。",
+        "translation": "希望你平安到達。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-020",
+    "pattern": "～てすみません",
+    "meaning": "對不起（做了）……；請原諒……。",
+    "formation": "Verb て-form + すみません",
+    "notes": [
+      "為說話人造成的行為或不便道歉。",
+      "也可用於過去的行為（〜てしまってすみません）。"
+    ],
+    "examples": [
+      {
+        "ja": "遅れてすみません。",
+        "translation": "遲到了，對不起。"
+      },
+      {
+        "ja": "ご迷惑をおかけしてすみません。",
+        "translation": "給您添麻煩了，對不起。"
+      },
+      {
+        "ja": "待たせてすみません。",
+        "translation": "讓您久等了，對不起。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-021",
+    "pattern": "～そうです",
+    "meaning": "看起來（樣態）。",
+    "formation": "Verb/adj stem + そうです",
+    "notes": [
+      "視覺印象。"
+    ],
+    "examples": [
+      {
+        "ja": "おいしそうです。",
+        "translation": "看起來很好吃。"
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-022",
+    "pattern": "～させる",
+    "meaning": "使役形 — 使或讓某人做某事。",
+    "formation": "Verb causative form (Godan: せる / Ichidan & する: させる)",
+    "notes": [
+      "主語使或允許另一個人做該動作。",
+      "依語境可表示“使（強迫）”或“讓（許可）”。",
+      "被使或被允許的人用 に 或 を 標記。"
+    ],
+    "examples": [
+      {
+        "ja": "母は子供に野菜を食べさせました。",
+        "translation": "母親讓孩子吃了蔬菜。"
+      },
+      {
+        "ja": "先生は学生に発表をさせました。",
+        "translation": "老師讓學生做了報告。"
+      },
+      {
+        "ja": "子供を遊ばせます。",
+        "translation": "我讓孩子去玩。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-023",
+    "pattern": "～なさい",
+    "meaning": "較柔和的命令：“去做……”。",
+    "formation": "Verb stem + なさい",
+    "notes": [
+      "比普通體命令形更溫和的命令。",
+      "常用於父母對孩子、老師對學生，或上級對下級。",
+      "聽起來略帶老派或家長口吻。"
+    ],
+    "examples": [
+      {
+        "ja": "早く寝なさい。",
+        "translation": "早點去睡。"
+      },
+      {
+        "ja": "静かにしなさい。",
+        "translation": "安靜。"
+      },
+      {
+        "ja": "勉強しなさい。",
+        "translation": "去學習。"
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-024",
+    "pattern": "～ば/～れば",
+    "meaning": "如果（ば 條件）。",
+    "formation": "Verb ba-form",
+    "notes": [
+      "條件。"
+    ],
+    "examples": [
+      {
+        "ja": "時間があれば行きます。",
+        "translation": "如果有時間，我就去。"
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-025",
+    "pattern": "～ても",
+    "meaning": "即使。",
+    "formation": "Verb (て-form) + も",
+    "notes": [
+      "讓步。"
+    ],
+    "examples": [
+      {
+        "ja": "雨が降っても行きます。",
+        "translation": "即使下雨，我也去。"
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-026",
+    "pattern": "～たら",
+    "meaning": "如果 / 當……時。",
+    "formation": "Verb (た-form) + ら",
+    "notes": [
+      "條件或先後。"
+    ],
+    "examples": [
+      {
+        "ja": "着いたら電話してください。",
+        "translation": "到了就給我打電話。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-027",
+    "pattern": "～なくてもいい",
+    "meaning": "不必；不做也行；沒有必要。",
+    "formation": "Verb ない-form (remove い) + くてもいい / なくてもいい",
+    "notes": [
+      "表示沒有義務做某事。",
+      "委婉地允許不做某事。"
+    ],
+    "examples": [
+      {
+        "ja": "明日は学校に行かなくてもいいです。",
+        "translation": "明天你不必去學校。"
+      },
+      {
+        "ja": "無理しなくてもいいですよ。",
+        "translation": "你不必勉強自己。"
+      },
+      {
+        "ja": "急がなくてもいいです。",
+        "translation": "你不必著急。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-028",
+    "pattern": "～みたい",
+    "meaning": "好像；看起來；似乎（口語）。",
+    "formation": "Noun / Plain form + みたい (だ / です)",
+    "notes": [
+      "ようだ 的口語對應說法。",
+      "基於視覺印象或整體感覺。",
+      "也可表示“像”或“類似於”。"
+    ],
+    "examples": [
+      {
+        "ja": "彼は学生みたいです。",
+        "translation": "他看起來像個學生。"
+      },
+      {
+        "ja": "雨が降りそうみたい。",
+        "translation": "好像要下雨。"
+      },
+      {
+        "ja": "夢みたいな話です。",
+        "translation": "像做夢一樣的事。"
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-029",
+    "pattern": "～てしまう",
+    "meaning": "（1）徹底完成；（2）無意中做了 / 帶著後悔。",
+    "formation": "Verb て-form + しまう",
+    "notes": [
+      "完成：強調動作已經做完。",
+      "無意或後悔：常用於失誤，或不想做卻做了的事。",
+      "口語縮略：〜ちゃう / 〜じゃう。"
+    ],
+    "examples": [
+      {
+        "ja": "宿題を全部やってしまいました。",
+        "translation": "作業我全部做完了。"
+      },
+      {
+        "ja": "財布を落としてしまいました。",
+        "translation": "我不小心把錢包弄掉了。"
+      },
+      {
+        "ja": "食べ過ぎてしまった。",
+        "translation": "結果吃得太多了。"
+      }
+    ],
+    "related": [
+      "n4-012",
+      "n4-003"
+    ]
+  },
+  {
+    "id": "n4-030",
+    "pattern": "Dictionary form+と",
+    "meaning": "一……就 / 每當（自然或習慣性的結果）。",
+    "formation": "Dictionary form + と",
+    "notes": [
+      "用於自然規律、機器、習慣或必然結果。",
+      "結果分句通常不表示意志。",
+      "與 たら / ば / なら 不同。"
+    ],
+    "examples": [
+      {
+        "ja": "春になると桜が咲きます。",
+        "translation": "一到春天，櫻花就開。"
+      },
+      {
+        "ja": "このボタンを押すとドアが開きます。",
+        "translation": "一按這個按鈕，門就開。"
+      },
+      {
+        "ja": "夜になると寒くなります。",
+        "translation": "一到夜裡就變冷。"
+      }
+    ],
+    "related": [
+      "n4-026",
+      "n4-004"
+    ]
+  },
+  {
+    "id": "n4-031",
+    "pattern": "～ながら",
+    "meaning": "一邊做……。",
+    "formation": "Verb (ます-stem) + ながら",
+    "notes": [
+      "同時進行的動作。"
+    ],
+    "examples": [
+      {
+        "ja": "音楽を聞きながら勉強します。",
+        "translation": "我一邊聽音樂一邊學習。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-032",
+    "pattern": "～ばよかった",
+    "meaning": "要是……就好了；本該……。",
+    "formation": "Verb ば-form + よかった",
+    "notes": [
+      "對過去沒做（或做了）的事表示後悔。",
+      "也可用於形容詞和名詞（〜ければよかった / 〜ならよかった）。"
+    ],
+    "examples": [
+      {
+        "ja": "もっと勉強すればよかった。",
+        "translation": "要是多學一點就好了。"
+      },
+      {
+        "ja": "早く来ればよかった。",
+        "translation": "要是早點來就好了。"
+      },
+      {
+        "ja": "傘を持ってくればよかった。",
+        "translation": "要是帶了傘就好了。"
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-033",
+    "pattern": "～てくれてありがとう",
+    "meaning": "謝謝你（做了）……。",
+    "formation": "Verb て-form + くれてありがとう",
+    "notes": [
+      "感謝別人為說話人（或其一方）所做的事。",
+      "用 くれる，因為動作朝向說話人。"
+    ],
+    "examples": [
+      {
+        "ja": "手伝ってくれてありがとう。",
+        "translation": "謝謝你幫我。"
+      },
+      {
+        "ja": "教えてくれてありがとう。",
+        "translation": "謝謝你教我。"
+      },
+      {
+        "ja": "待ってくれてありがとう。",
+        "translation": "謝謝你等我。"
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-034",
+    "pattern": "～てよかった",
+    "meaning": "幸好……；……真是太好了。",
+    "formation": "Verb て-form + よかった",
+    "notes": [
+      "對過去的行為或事件表示欣慰或高興。",
+      "既可用於好的結果，也可用於避開了不好的事。"
+    ],
+    "examples": [
+      {
+        "ja": "日本に来てよかった。",
+        "translation": "來日本真是太好了。"
+      },
+      {
+        "ja": "早く終わってよかった。",
+        "translation": "幸好早點結束了。"
+      },
+      {
+        "ja": "傘を持ってきてよかった。",
+        "translation": "幸好帶了傘。"
+      }
+    ],
+    "related": [
+      "n4-032"
+    ]
+  },
+  {
+    "id": "n4-035",
+    "pattern": "～はずです",
+    "meaning": "應該是；理應如此；我預計……。",
+    "formation": "Plain form + はずです / はずだ",
+    "notes": [
+      "基於邏輯推斷或已有了解。",
+      "與 べき（義務）或 ようだ（樣態）不同。"
+    ],
+    "examples": [
+      {
+        "ja": "彼はもう来ているはずです。",
+        "translation": "他應該已經到了。"
+      },
+      {
+        "ja": "明日は休みのはずです。",
+        "translation": "明天應該休息。"
+      },
+      {
+        "ja": "この鍵で開くはずです。",
+        "translation": "這把鑰匙應該打得開。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-036",
+    "pattern": "～ないで",
+    "meaning": "不做……就……。",
+    "formation": "Verb (ない-form) + で",
+    "notes": [
+      "沒有做該動作。"
+    ],
+    "examples": [
+      {
+        "ja": "何も言わないで帰りました。",
+        "translation": "他什麼也沒說就回去了。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-037",
+    "pattern": "～かどうか",
+    "meaning": "是否。",
+    "formation": "Plain form + かどうか",
+    "notes": [
+      "不確定。"
+    ],
+    "examples": [
+      {
+        "ja": "行くかどうか分かりません。",
+        "translation": "我不知道去不去。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-038",
+    "pattern": "～という～",
+    "meaning": "叫做……；被稱為……；名為……的……。",
+    "formation": "Noun + という + Noun",
+    "notes": [
+      "用於給事物命名或指明。",
+      "有時也用來引出引用的內容。"
+    ],
+    "examples": [
+      {
+        "ja": "田中さんという人。",
+        "translation": "一個叫田中的人。"
+      },
+      {
+        "ja": "日本語という言語。",
+        "translation": "叫做日語的語言。"
+      },
+      {
+        "ja": "「さくら」という花。",
+        "translation": "叫做“櫻花”的花。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-039",
+    "pattern": "～やすい",
+    "meaning": "容易……。",
+    "formation": "Verb (ます-stem) + やすい",
+    "notes": [
+      "動作容易進行。"
+    ],
+    "examples": [
+      {
+        "ja": "読みやすい本です。",
+        "translation": "這是一本容易讀的書。"
+      }
+    ],
+    "related": [
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n4-040",
+    "pattern": "～にくい",
+    "meaning": "難以……。",
+    "formation": "Verb (ます-stem) + にくい",
+    "notes": [
+      "動作難以進行。"
+    ],
+    "examples": [
+      {
+        "ja": "分かりにくいです。",
+        "translation": "這很難懂。"
+      }
+    ],
+    "related": [
+      "n4-039"
+    ]
+  },
+  {
+    "id": "n4-041",
+    "pattern": "～られる",
+    "meaning": "可能 / 被動。",
+    "formation": "Verb + られる",
+    "notes": [
+      "能夠做，或被動語態。"
+    ],
+    "examples": [
+      {
+        "ja": "この漢字が読めます。",
+        "translation": "我能讀這個漢字。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-042",
+    "pattern": "～てある",
+    "meaning": "已經做好（結果存續）。",
+    "formation": "Verb (て-form) + ある",
+    "notes": [
+      "有意做出的動作，其結果仍然保持。"
+    ],
+    "examples": [
+      {
+        "ja": "窓が開けてあります。",
+        "translation": "窗戶已經被打開了。"
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n4-043",
+    "pattern": "～ているあいだに,～",
+    "meaning": "在……進行的期間；在……的時候。",
+    "formation": "Verb ている + あいだに",
+    "notes": [
+      "一個動作發生在另一個持續動作的期間。",
+      "主要動作通常在 ている 的時間內完成。"
+    ],
+    "examples": [
+      {
+        "ja": "母が料理をしているあいだに、部屋を掃除しました。",
+        "translation": "媽媽做飯的時候，我打掃了房間。"
+      },
+      {
+        "ja": "電車を待っているあいだに本を読みます。",
+        "translation": "等電車的時候我看書。"
+      },
+      {
+        "ja": "寝ているあいだに電話が来ました。",
+        "translation": "我睡覺的時候電話來了。"
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n4-044",
+    "pattern": "～く/ ～にする",
+    "meaning": "使某物變成……；決定要……。",
+    "formation": "い-adjective stem + くする / な-adjective + にする / Noun + にする",
+    "notes": [
+      "使狀態發生變化。",
+      "也用於做決定（尤其與名詞搭配）。"
+    ],
+    "examples": [
+      {
+        "ja": "部屋をきれいにします。",
+        "translation": "我要把房間弄乾淨。"
+      },
+      {
+        "ja": "部屋を広くします。",
+        "translation": "我要把房間弄大一點。"
+      },
+      {
+        "ja": "カレーにします。",
+        "translation": "我決定要咖哩。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-045",
+    "pattern": "～のようてほしい",
+    "meaning": "希望你像……那樣做；請儘量……。",
+    "formation": "Verb dictionary / ない-form + ようにしてほしい",
+    "notes": [
+      "請求對方努力以某種方式去做。",
+      "Tanos.co.uk 列出的是略為縮略的形式；標準說法是 ようにしてほしい。"
+    ],
+    "examples": [
+      {
+        "ja": "静かにするようにしてほしい。",
+        "translation": "希望你儘量保持安靜。"
+      },
+      {
+        "ja": "早く来るようにしてほしい。",
+        "translation": "希望你儘量早點來。"
+      },
+      {
+        "ja": "忘れないようにしてほしい。",
+        "translation": "希望你儘量別忘記。"
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n4-046",
+    "pattern": "のに",
+    "meaning": "儘管 / 為了。",
+    "formation": "Plain form + のに",
+    "notes": [
+      "轉折或目的。"
+    ],
+    "examples": [
+      {
+        "ja": "勉強したのに落ちました。",
+        "translation": "儘管學了，還是沒通過。"
+      }
+    ],
+    "related": [
+      "n4-025"
+    ]
+  },
+  {
+    "id": "n4-047",
+    "pattern": "～のような",
+    "meaning": "像 / 諸如。",
+    "formation": "Noun + のような",
+    "notes": [
+      "相似。"
+    ],
+    "examples": [
+      {
+        "ja": "彼のような人は珍しい。",
+        "translation": "像他那樣的人很少見。"
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-048",
+    "pattern": "～のように",
+    "meaning": "像 / 以……的方式。",
+    "formation": "Noun + のように",
+    "notes": [
+      "方式或相似（作狀語）。"
+    ],
+    "examples": [
+      {
+        "ja": "彼のように上手になりたい。",
+        "translation": "我想變得像他一樣好。"
+      }
+    ],
+    "related": [
+      "n4-047"
+    ]
+  },
+  {
+    "id": "n4-049",
+    "pattern": "～させられる",
+    "meaning": "使役被動 — 被迫做某事（違背本人意願）。",
+    "formation": "Verb causative-passive form (〜させられる / 〜せられる)",
+    "notes": [
+      "使役與被動的結合。",
+      "表示被迫做某事。",
+      "常帶有負面或不情願的感覺。"
+    ],
+    "examples": [
+      {
+        "ja": "先生に宿題をたくさんさせられました。",
+        "translation": "被老師逼著做了很多作業。"
+      },
+      {
+        "ja": "子供の時、野菜を食べさせられました。",
+        "translation": "小時候被逼著吃蔬菜。"
+      },
+      {
+        "ja": "上司に残業をさせられた。",
+        "translation": "被上司逼著加班。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-050",
+    "pattern": "～ことにする",
+    "meaning": "決定做……。",
+    "formation": "Plain form + ことにする",
+    "notes": [
+      "個人的決定。"
+    ],
+    "examples": [
+      {
+        "ja": "毎日運動することにしました。",
+        "translation": "我決定每天運動。"
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  }
+]

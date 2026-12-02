@@ -3,7 +3,7 @@
 Japanese content lives at the section root. Other languages live in
 ``english/``, ``chinese/``, ``korean/``, ``german/``, ``latin/``,
 ``russian/``, ``vietnamese/``, ``greek/``, ``hindi/``, ``arabic/``,
-``kazakh/``, and ``mongolian/``.
+``kazakh/``, ``mongolian/``, and ``chinese-traditional/``.
 Grammar is ``grammar.json``. Kanji and vocabulary are CSVs.
 """
 
@@ -14,6 +14,32 @@ from __future__ import annotations
 PDF_INTRO = (
     "There is no official JLPT list. "
     "These pages use Jonathan Waller's non-cumulative lists from Tanos.co.uk (CC BY)."
+)
+
+# Attribution and licence wording (owner-approved). Used in ATTRIBUTION.txt; the same text is in
+# LICENSE, README.md, data/README.md and docs/release-notes-template.md. PDF page 1 carries the
+# short PDF_CREDIT below, not this long form.
+SOURCE_CREDIT = (
+    "Source lists: Jonathan Waller, https://www.tanos.co.uk/jlpt/ . "
+    'Licensed by the author under Creative Commons "BY" ("Use my data!", '
+    "http://www.tanos.co.uk/jlpt/sharing/, archived: "
+    "https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/ ). "
+    'The author states only "BY", without a version number; 3.0 was the current version '
+    "when the page was last updated in October 2011."
+)
+GLOSS_NOTE = (
+    "The English glosses are reproduced as published by Tanos; "
+    "the source of those glosses is not stated by the author."
+)
+OUR_LICENCE = (
+    "Our own additions (translations, errata, numbering, PDFs, layout) are licensed under "
+    "Creative Commons Attribution 4.0 International (CC BY 4.0), "
+    "https://creativecommons.org/licenses/by/4.0/ ."
+)
+# Page 1 of each PDF only (it sits under the project notice, which is PDF_INTRO).
+PDF_CREDIT = (
+    "Source lists: Jonathan Waller, https://www.tanos.co.uk/jlpt/ , licensed by the author "
+    'under Creative Commons "BY". ' + GLOSS_NOTE + " Our additions: CC BY 4.0. Details: README."
 )
 
 import argparse
@@ -46,6 +72,7 @@ LANG_FOLDERS = (
     "arabic",
     "kazakh",
     "mongolian",
+    "chinese-traditional",
 )
 RTL_LANGS = frozenset({"arabic"})
 LANGUAGES = ("japanese",) + LANG_FOLDERS
@@ -64,6 +91,7 @@ LANG_LABEL = {
     "arabic": "Arabic",
     "kazakh": "Kazakh",
     "mongolian": "Mongolian",
+    "chinese-traditional": "Traditional Chinese (Taiwan)",
 }
 
 # Language name written in that language, for a language picker (see data/manifest.json).
@@ -81,6 +109,7 @@ LANG_NATIVE = {
     "arabic": "العربية",
     "kazakh": "Қазақша",
     "mongolian": "Монгол",
+    "chinese-traditional": "繁體中文（台灣）",
 }
 
 LANG_HTML = {
@@ -97,6 +126,7 @@ LANG_HTML = {
     "arabic": "ar",
     "kazakh": "kk",
     "mongolian": "mn",
+    "chinese-traditional": "zh-Hant-TW",
 }
 
 FONT_STACK = {
@@ -113,6 +143,8 @@ FONT_STACK = {
     "arabic": '"Noto Sans Arabic", "Noto Sans", "Noto Sans CJK JP", sans-serif',
     "kazakh": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
     "mongolian": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    # Same fonts-noto-cjk package as SC (SIL Open Font License). The font is not bundled.
+    "chinese-traditional": '"Noto Sans CJK TC", "Noto Sans CJK JP", "Noto Sans", sans-serif',
 }
 
 # The number column (digits and the marks `*` `†` `‡`) is set in this font stack for every
@@ -216,6 +248,13 @@ LEGEND = {
         "translation": "Tanos-ын англи тайлбар буруу; энэ орчуулга япон хэлний зөв утгыг баримталсан.",
         "details": "Дэлгэрэнгүй:",
     },
+    "chinese-traditional": {
+        "title": "編號欄中的符號",
+        "star": "Tanos 原始詞表中的錯誤；詳見儲存庫中的 errata 資料夾。",
+        "filled": "Tanos 中該儲存格為空或無法使用；文字由本專案補充，請核對。",
+        "translation": "Tanos 的英文釋義有誤；本譯文依據正確的日語詞義。",
+        "details": "詳情：",
+    },
 }
 
 # Japanese slug is the filename section, so one language's PDFs sort and bundle cleanly.
@@ -240,6 +279,7 @@ SECTION_TITLE = {
         "arabic": "قواعد",
         "kazakh": "Грамматика",
         "mongolian": "Дүрэм",
+        "chinese-traditional": "文法",
     },
     "kanji": {
         "japanese": "漢字",
@@ -255,6 +295,7 @@ SECTION_TITLE = {
         "arabic": "كانجي",
         "kazakh": "Кандзи",
         "mongolian": "Ханз",
+        "chinese-traditional": "漢字",
     },
     "vocabulary": {
         "japanese": "語彙",
@@ -270,6 +311,7 @@ SECTION_TITLE = {
         "arabic": "مفردات",
         "kazakh": "Лексика",
         "mongolian": "Үгийн сан",
+        "chinese-traditional": "詞彙",
     },
 }
 
@@ -287,6 +329,7 @@ TOC_HEADING = {
     "arabic": "المحتويات",
     "kazakh": "Мазмұны",
     "mongolian": "Гарчиг",
+    "chinese-traditional": "目錄",
 }
 
 # Heading of the number column in kanji and vocabulary tables (same as the grammar contents).
@@ -306,6 +349,7 @@ KANJI_HEADERS = {
     "arabic": ("كانجي", "أون", "كون", "المعنى"),
     "kazakh": ("Кандзи", "Он", "Кун", "Мағына"),
     "mongolian": ("Ханз", "Он", "Кун", "Утга"),
+    "chinese-traditional": ("漢字", "音讀", "訓讀", "釋義"),
 }
 
 VOCAB_HEADERS = {
@@ -322,6 +366,7 @@ VOCAB_HEADERS = {
     "arabic": ("الكلمة", "القراءة", "المعنى"),
     "kazakh": ("Сөз", "Оқу", "Мағына"),
     "mongolian": ("Үг", "Уншлага", "Утга"),
+    "chinese-traditional": ("詞彙", "讀音", "釋義"),
 }
 
 CSV_SPECS = {
@@ -351,6 +396,7 @@ HEADING_RE = {
     "arabic": re.compile(r"\*\*المعنى:"),
     "kazakh": re.compile(r"\*\*Мағына:"),
     "mongolian": re.compile(r"\*\*Утга:"),
+    "chinese-traditional": re.compile(r"\*\*意思[:：]"),
 }
 
 # Not a Tanos row. です is already item 01. Kept only in the English folder.
@@ -369,6 +415,7 @@ LANG_INDEX_LINKS = (
     "arabic/index.md",
     "kazakh/index.md",
     "mongolian/index.md",
+    "chinese-traditional/index.md",
 )
 
 ROW_RE = re.compile(
@@ -572,13 +619,17 @@ def require_cjk_font() -> None:
             "fontconfig (fc-list) is not installed. Install fonts-noto-cjk."
         ) from exc
     families = result.stdout
-    if REQUIRED_FONT not in families:
+    required = (REQUIRED_FONT, "Noto Sans CJK TC")
+    missing = [name for name in required if name not in families]
+    if missing:
         raise SystemExit(
             "Noto Sans CJK is required so Japanese, Chinese, and Korean render. "
             "Install it with: sudo apt-get install fonts-noto-cjk fonts-noto-core\n"
-            "The PDF uses Noto Sans CJK JP/SC/KR, Noto Sans for Latin, Vietnamese, "
+            "The PDF uses Noto Sans CJK JP/SC/TC/KR, Noto Sans for Latin, Vietnamese, "
             "Cyrillic and Greek, Noto Sans Devanagari for Hindi, and Noto Sans Arabic "
-            "for Arabic. Those faces ship in fonts-noto-cjk and fonts-noto-core."
+            "for Arabic. Traditional Chinese uses Noto Sans CJK TC. Those faces ship in "
+            "fonts-noto-cjk and fonts-noto-core (SIL Open Font License); none is bundled. "
+            f"Missing: {', '.join(missing)}."
         )
 
 
@@ -587,8 +638,10 @@ def pdf_filename(level: str, section: str, lang: str) -> str:
 
 
 def ltr(text: str) -> str:
-    """Keep Japanese patterns, readings and example sentences left to right."""
-    return f'<bdi dir="ltr">{escape(text)}</bdi>'
+    """Keep Japanese patterns, readings and example sentences left to right, and set them
+    in the Japanese font (lang="ja"), so that the Chinese and Korean PDFs do not draw
+    Japanese kanji with Chinese or Korean glyph forms."""
+    return f'<bdi dir="ltr" lang="ja">{escape(text)}</bdi>'
 
 
 def html_document(title: str, body: str, lang: str) -> str:
@@ -600,9 +653,14 @@ def html_document(title: str, body: str, lang: str) -> str:
 <meta charset="utf-8">
 <title>{escape(title)}</title>
 <style>
-@page {{ size: A4; margin: 16mm 14mm; }}
+@page {{
+  size: A4; margin: 16mm 14mm 18mm;
+  @top-center {{ content: string(doctitle); font-size: 8.5pt; color: #666; font-family: {stack}; }}
+  @bottom-center {{ content: counter(page) " / " counter(pages); direction: ltr; font-size: 8.5pt; color: #666; font-family: {NUMBER_FONT}; }}
+}}
+@page :first {{ @top-center {{ content: none; }} }}
 body {{ font-family: {stack}; font-size: 11pt; line-height: 1.45; color: #111; }}
-h1 {{ font-size: 18pt; margin: 0 0 0.4em; }}
+h1 {{ font-size: 18pt; margin: 0 0 0.4em; string-set: doctitle content(); }}
 h2 {{ font-size: 13pt; margin: 0.8em 0 0.3em; }}
 table {{ width: 100%; border-collapse: collapse; margin: 0.4em 0 0.8em; }}
 th, td {{ border: 1px solid #444; padding: 3px 6px; vertical-align: top; text-align: start; }}
@@ -632,6 +690,8 @@ th.no, td.no {{ width: 3.4em; text-align: center; white-space: nowrap; color: #4
 .tocTable a {{ color: #111; text-decoration: none; }}
 a.pgref::after {{ content: target-counter(attr(href), page); }}
 bdi[dir="ltr"] {{ unicode-bidi: isolate; }}
+bdi[lang="ja"] {{ font-family: {FONT_STACK["japanese"]}; word-break: keep-all; }}
+
 </style>
 </head>
 <body>
@@ -662,6 +722,7 @@ GRAMMAR_LABELS = {
     "arabic": ("المعنى", "التكوين", "ملاحظات", "أمثلة", "مرتبط"),
     "kazakh": ("Мағына", "Құрылымы", "Ескертпе", "Мысалдар", "Байланысты"),
     "mongolian": ("Утга", "Бүтэц", "Тэмдэглэл", "Жишээ", "Холбоотой"),
+    "chinese-traditional": ("意思", "接續", "注意", "例句", "相關"),
 }
 
 
@@ -699,6 +760,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "arabic": "النمط",
         "kazakh": "Үлгі",
         "mongolian": "Хэв",
+        "chinese-traditional": "句型",
     }[lang]
     meaning_by_id = {row["id"]: row.get("meaning", "") for row in entries}
     page_heading = {
@@ -715,6 +777,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "arabic": "الصفحة",
         "kazakh": "Бет",
         "mongolian": "Хуудас",
+        "chinese-traditional": "頁碼",
     }[lang]
     toc_rows = "\n".join(
         f"<tr><td class=\"num\">{escape(row['id'].split('-')[1])}</td>"
@@ -759,7 +822,8 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         parts.append("</article>")
         articles.append("".join(parts))
     body = (
-        f'<p class="intro">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_CREDIT)}</p>'
         f'<section class="toc"><h1>{escape(title)}</h1>'
         f"<h2>{escape(TOC_HEADING[lang])}</h2>"
         f'<table class="tocTable"><thead><tr><th class="num">#</th><th class="pat">{escape(pattern_heading)}</th>'
@@ -802,6 +866,9 @@ def table_html(
         f'<th class="no">{escape(header)}</th>' if index == 0 else f"<th>{escape(header)}</th>"
         for index, header in enumerate(headers)
     )
+    # Column widths keep the readings from breaking inside a word; the explainer takes the rest.
+    widths = {5: ("3.4em", "3.4em", "20%", "26%", ""), 4: ("3.4em", "20%", "24%", "")}.get(len(headers), ())
+    columns = "".join(f'<col style="width: {width}">' if width else "<col>" for width in widths)
     # Number, headword and reading columns stay left to right; the explainer follows the page.
     ltr_cells = len(headers) - 1
     body_rows = []
@@ -816,9 +883,10 @@ def table_html(
         )
         body_rows.append(f"<tr>{cells}</tr>")
     body = (
-        f'<p class="intro">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_CREDIT)}</p>'
         f"<h1>{escape(title)}</h1>"
-        f"<table><thead><tr>{head}</tr></thead><tbody>"
+        f"<table><colgroup>{columns}</colgroup><thead><tr>{head}</tr></thead><tbody>"
         + "".join(body_rows)
         + "</tbody></table>"
         + (legend_html(lang, legend) if legend else "")
@@ -855,30 +923,38 @@ def csv_html(
     )
 
 
-def attribution_text(lang: str) -> str:
+def attribution_text(lang: str, release: bool = False) -> str:
+    """Text of ATTRIBUTION.txt in a language zip. `release` is for tools/make_release.py: no
+    cover sentence (the PDFs carry it on page 1) and no "local build" remark."""
     label = LANG_LABEL[lang]
+    intro = "" if release else f"{PDF_INTRO}\n\n"
+    closing = "" if release else "This zip is a local build output. Continuous integration does not publish a release.\n"
     return (
-        f"{PDF_INTRO}\n\n"
+        f"{intro}"
         f"JLPT-study {label} bundle\n"
         "Levels N5 to N1. Sections: ぶんぽう (grammar), かんじ (kanji), ごい (vocabulary).\n"
-        "The lists are Jonathan Waller's non-cumulative Tanos.co.uk lists, used under CC BY.\n"
-        "Explainers in this repository are licensed CC BY 4.0.\n"
-        "Attribute Jonathan Waller / Tanos.co.uk for the lists and this repository for the explainers.\n"
-        "This zip is a local build output. Continuous integration does not publish a release.\n"
+        f"{SOURCE_CREDIT}\n"
+        f"{GLOSS_NOTE}\n"
+        f"{OUR_LICENCE}\n"
+        "Credit Jonathan Waller for the source lists and this project for our additions.\n"
+        f"{closing}"
     )
 
 
-def build_tree(root: Path, output: Path, bundle: bool, strict: bool) -> BuildResult:
+def build_tree(
+    root: Path, output: Path, bundle: bool, strict: bool, languages: tuple[str, ...] | None = None
+) -> BuildResult:
+    """Build the PDFs (and zips) of `languages` (default: all) for every level under `root`."""
     require_cjk_font()
     result = BuildResult()
-    written: dict[str, list[tuple[str, str, Path]]] = {lang: [] for lang in LANGUAGES}
+    written: dict[str, list[tuple[str, str, Path]]] = {lang: [] for lang in (languages or LANGUAGES)}
     errata = ErrataMarks(root)
     levels = [level for level in LEVELS if (root / level).is_dir()]
     if not levels:
         result.errors.append(f"no level directories under {root}")
         return result
     for level in levels:
-        for lang in LANGUAGES:
+        for lang in languages or LANGUAGES:
             for section in ("grammar", "kanji", "vocabulary"):
                 label = f"{level}/{section}/{lang}"
                 try:

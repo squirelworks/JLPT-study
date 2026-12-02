@@ -1023,6 +1023,82 @@
           }
         }
       }
+    },
+    {
+      "code": "zh-Hant-TW",
+      "folder": "chinese-traditional",
+      "name": "Traditional Chinese (Taiwan)",
+      "native_name": "繁體中文（台灣）",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
     }
   ]
 }

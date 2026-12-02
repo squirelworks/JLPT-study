@@ -2,7 +2,7 @@
 
 The native study app for the material in [`data/`](../data/README.md). It is a Kotlin and Compose Multiplatform project: a shared module, plus a thin Android app and a thin desktop app (Linux, Windows, macOS). It is not a WebView. It works offline, with no account and no network.
 
-There is no CI workflow and no release for this app. Packaging is configured and is not run from a normal build.
+This is the draft on `app-dev`. There is no CI workflow and no release for this app. Packaging is configured and is not run from a normal build.
 
 ## Layout
 
@@ -20,7 +20,7 @@ app/native/          Gradle project (Kotlin DSL)
 
 The study files stay in [`data/`](../data/README.md). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `errata/`, and `N5`–`N1` into `shared/build/generated/jlpt-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
 
-The app uses `data/manifest.json` for the languages (including right-to-left), the native names, and the entry counts. Vocabulary and kanji keep the Tanos `no`, which restarts at 1 in each level. Cumulative mode lists the chosen level first, then the easier levels, each still in Tanos order. Grammar text comes from the selected language and falls back to Japanese, then English, when a field is blank. On-yomi and kun-yomi are shown as written, including the dots and dashes. Errata marks (`*`, `†`, `‡`) can be turned off in Settings. `+` is reserved and does not appear.
+The app uses `data/manifest.json` for the languages (including right-to-left and which ones are complete), the native names, and the entry counts. Incomplete languages are not offered. Vocabulary and kanji keep the Tanos `no`, which restarts at 1 in each level. Cumulative mode lists the chosen level first, then the easier levels, each still in Tanos order. Grammar text comes from the selected language and falls back to Japanese, then English, when a field is blank. On-yomi and kun-yomi are shown as written, including the dots and dashes. Errata marks (`*`, `†`, `‡`) are shown in the kanji and vocabulary lists, with the same legend as the PDFs. `+` is reserved and does not appear. Traditional Chinese conversion notes do not get `‡`.
 
 ## Build
 

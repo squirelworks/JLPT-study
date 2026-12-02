@@ -41,9 +41,11 @@ jobs:
         run: python tools/validate_grammar.py
       - name: Reject placeholder grammar names
         run: python tools/check_grammar_names.py
+      - name: Relative Markdown links resolve
+        run: python tools/check_links.py
       - name: Disclaimer stays in the README and the PDF intro
         run: python tools/check_disclaimer.py
       - name: Build fixture PDFs
         run: python tools/generate_pdfs.py --root tests/fixtures --output dist/fixtures --strict
       - name: Unit tests
-        run: python -m unittest tests/test_build.py tests/test_manifest.py tests/test_errata_marks.py
+        run: python -m unittest tests/test_build.py tests/test_manifest.py tests/test_errata_marks.py tests/test_release.py tests/test_links.py
