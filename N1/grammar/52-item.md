@@ -1,15 +1,18 @@
 # ～だけまし
 
-**Meaning:** At least / better than nothing.
+**Meaning:** At least; better than nothing; thankful that.
 
-**Formation:** Noun/動詞 + だけまし
+**Formation:** Plain form + だけまし
 
 **Notes:**
-- Partial consolation.
+- Expresses that the situation could be worse, so one should be somewhat grateful.
+- Casual to semi-formal.
 
 **Examples:**
-- 生きているだけましだ。 — At least I'm still alive.
+- 怪我しなかっただけましだ。 — At least I wasn’t injured.
+- 雨が降らなかっただけましだ。 — At least it didn’t rain.
+- 仕事があるだけましだ。 — At least I have a job.
 
-**Related:** 
+**Related:** ～だけでも, まだまし.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
