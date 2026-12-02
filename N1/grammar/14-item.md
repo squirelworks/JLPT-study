@@ -1,15 +1,18 @@
 # ～とあれば
 
-**Meaning:** If it is the case that.
+**Meaning:** If it is for…; if the situation is…
 
-**Formation:** Plain form + とあれば
+**Formation:** Noun / Plain form + とあれば
 
 **Notes:**
-- Conditional assumption (formal).
+- Indicates willingness to do something if a certain condition or person is involved.
+- Often used with desire or necessity.
 
 **Examples:**
-- 必要とあれば助けます。 — If it is necessary, I will help.
+- 子供のためとあれば何でもする。 — If it’s for the children, I’ll do anything.
+- 必要とあれば手伝います。 — If it’s necessary, I’ll help.
+- 彼の頼みとあれば断れない。 — If it’s his request, I can’t refuse.
 
-**Related:** なら
+**Related:** ～のためなら, ～とあれば.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
