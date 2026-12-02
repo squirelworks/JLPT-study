@@ -89,3 +89,26 @@ N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	олох	to
 N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	шумбах, доогуур орох	English is truncated at undergroun; Japanese meaning is to dive or go under
 N2	vocabulary	1787	ランチ	launch,lunch	өдрийн хоол	English adds launch; Japanese meaning is lunch
 N2	vocabulary	1831	割と	relatively, comparitively	харьцангуй	English misspells comparatively; Japanese meaning is relatively
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	цуурайтах, дуу тархах	Tanos cross-reference N5116 left in the English; Japanese meaning is to resound
+N1	kanji	145	載	ride, board, get on, place, spread, 10**44	дээр нь тавих, суух, бичиж гаргах	English numeral 10**44 is unrendered markup; Japanese meaning is to place on or publish
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	хийх, үйлдэх, ашиг	English cuts off after as a re; Japanese meaning is to do or be of benefit
+N1	kanji	175	懸	suspend, hang, 10%, install, depend, consult	өлгөх, зүрхэндээ байлгах	English 10% is a garbled fragment; Japanese meaning is to hang or keep in mind
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	цоолох, эцэс хүртэл хийх	Garbled weight 8 1, 3lbs; Japanese meaning is to pierce through or carry to the end
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	улирлын оргил, арван өдөр	English cuts off inside season for specific products; Japanese meaning is the best season or a ten-day period
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	адил, цэгцтэй	English cuts off after similar variety of; Japanese meaning is alike and neatly aligned
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	хотхоны хэсэг, тоолуур, тэнцвэр	English cuts off after 4th calendar sig; Japanese meaning is a town block or a counter
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	дагах, араас нь явах, хүссэнээрээ	English cuts off inside at the mercy of the wave; Japanese meaning is to follow
+N1	kanji	543	雷	thunder, lightening bolt	аянга, аянга	Tanos spells lightning as lightening; Japanese meaning is thunder
+N1	kanji	602	仰	face-up, look up, depend, seek, respect, rever, drink, take	өөрөө өөдөө харах, хүндлэх	English rever is cut off; Japanese meaning is to look up or respect
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	гутал өмсөх, туулсан зүйл	English cuts off inside put on the feet; Japanese meaning is to put on shoes or what one has been through
+N1	kanji	674	寸	measurement, foot, 10	хуучин уртын нэгж, бага зэрэг	English 10 is a stray numeral; Japanese meaning is an old unit of length or a little
+N1	kanji	694	庄	level	тосгоны байшин, газар	English level does not fit 庄; Japanese meaning is a village house or land, used in names
+N1	kanji	696	敦	industry, kindliness	халуун, эелдэг	English industry and kindliness do not fit the Japanese explainer; meaning is warm or kind, used in names
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	хамт амьдрах байр	Tanos spells pavilion as pavillion; Japanese meaning is a building where people live together
+N1	kanji	725	溝	gutter, ditch, sewer, drain, 10**32	усны суваг	English numeral 10**32 is unrendered markup; Japanese meaning is a ditch
+N1	kanji	742	麗	lovely, companion	үзэсгэлэнтэй	English companion does not fit 麗; Japanese meaning is beautiful
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	жижиг нэгж	Garbled fractions 1, 10sen, 1, 10bu; Japanese meaning is a small unit of money or length
+N1	kanji	841	斗	Big Dipper, 10 sho (vol), sake dipper	хэмжих сав, Долоон бурхан	English mixes a volume with the dipper; Japanese meaning is a measuring vessel and the Big Dipper
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	хямд, цэвэр сэтгэл	English cuts off after peacef; Japanese meaning is cheap or pure-hearted
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	эвэр мод, сүмд хандивлагч	Tanos spells sandalwood as sandlewood; Japanese meaning is the spindle tree or a temple donor
+N1	kanji	1122	穣	good crops, prosperity, 10**28	арвин ургац, элбэг	English numeral 10**28 is unrendered markup; Japanese meaning is a good harvest or abundance
