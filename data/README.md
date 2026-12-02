@@ -70,7 +70,16 @@ Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/`, 
 
 ## Errata policy
 
-The lists are kept as Tanos published them, including quirks such as the `.` okurigana marks and `-` affix marks in the on-yomi and kun-yomi cells, which show where a reading starts and ends. Problems found in them are listed in [`errata/`](errata/README.md), one row per problem, keyed by the entry number `no`, and a person decides on each correction. The PDFs mark the entry numbers that have errata (`*`, `†`, `‡`) and explain the marks on the last page; see [`errata/README.md`](errata/README.md#marks-in-the-pdfs). Nothing there has been silently repaired. Explainer text is ours; the Tanos English glosses are not stored in the repository.
+The lists are kept as Tanos published them, including quirks such as the `.` okurigana marks and `-` affix marks in the on-yomi and kun-yomi cells, which show where a reading starts and ends. Problems found in them are listed in [`errata/`](errata/README.md), one row per problem, keyed by the entry number `no`, and a person decides on each correction. The PDFs mark the entry numbers that have errata and explain the marks on the last page (details in [`errata/README.md`](errata/README.md#marks-in-the-pdfs)):
+
+| Mark | Meaning |
+| --- | --- |
+| `*` | Error in the Tanos source list (the repository keeps the published value) |
+| `†` | Cell empty or unusable in Tanos; the text was supplied by this project, please check |
+| `‡` | The Tanos English gloss is wrong; this translation follows the correct Japanese meaning (shown only in that language's PDFs) |
+| `+` | Reserved for errors in our own translations; no data uses it yet, so it never appears |
+
+Which text is whose: the Japanese explainers and all translations are ours. The English copy of kanji and vocabulary holds the Tanos English glosses as published, with only whitespace around commas and parentheses normalised (logged in the errata); where a translation departs from a wrong Tanos gloss, the entry has a `‡` row in that language's translation notes. Nothing there has been silently repaired.
 
 ## Adding a language
 
@@ -79,10 +88,13 @@ The lists are kept as Tanos published them, including quirks such as the `.` oku
 3. Register the language in `tools/jlptbuild.py` (folder list, labels, native name, font stack, PDF headings, right-to-left set if needed) and `tools/validate_csv.py`, and add it to the fixtures and tests. Then run `python tools/build_manifest.py` and commit the updated `data/manifest.json`.
 4. Run the checks listed in [`tools/README.md`](../tools/README.md) from the repository root.
 
-## Source
+## Sources
+
+### Grammar
 
 Grammar lists compiled from the latest available Tanos.co.uk GrammarList.N*.pdf files (Wayback Machine captures from 2025–2026). A capture of the N5 grammar list is [GrammarList.N5.pdf on the Wayback Machine](https://web.archive.org/web/20250621051542/https://www.tanos.co.uk/jlpt/jlpt5/grammar/GrammarList.N5.pdf).
-## Kanji lists
+
+### Kanji
 
 The community kanji lists from Jonathan Waller's Tanos.co.uk (the lists that match the pre-2010 content and the post-2010 estimates):
 
@@ -93,22 +105,26 @@ The community kanji lists from Jonathan Waller's Tanos.co.uk (the lists that mat
 - N1: KanjiList.N1.pdf (archived)
 
 These PDFs were retrieved from the Internet Archive (Wayback Machine) captures of tanos.co.uk (original creation dates around May–June 2010). The live site was unavailable at the time of archival. They are the non-cumulative lists (N1 does not include lower levels, etc.). One capture of the N5 file is [KanjiList.N5.pdf on the Wayback Machine](https://web.archive.org/web/20101214080324/https://www.tanos.co.uk/jlpt/jlpt5/kanji/KanjiList.N5.pdf).
-## Vocabulary lists
+
+### Vocabulary
 
 The community vocabulary lists from Jonathan Waller's Tanos.co.uk:
 
-- N5: VocabList.N5.pdf (archived, ~800 words)
+- N5: VocabList.N5.pdf (archived)
 - N4: VocabList.N4.pdf (archived, non-cumulative)
 - N3: VocabList.N3.pdf (archived, non-cumulative)
 - N2: VocabList.N2.pdf (archived, non-cumulative)
-- N1: VocabList.N1.pdf (archived, non-cumulative, ~10,000 words)
+- N1: VocabList.N1.pdf (archived, non-cumulative)
 
 These PDFs were retrieved from the Internet Archive (Wayback Machine) captures of tanos.co.uk (original creation dates around 2010). The live site was unavailable at the time of archival. They are the non-cumulative lists.
 
-Source: https://www.tanos.co.uk/jlpt/ (via Wayback Machine).
+Entry counts (Japanese master, N5 to N1): grammar 286, kanji 2,211, vocabulary 8,449; per level they are in `manifest.json`.
+
+Source: https://www.tanos.co.uk/jlpt/ (via Wayback Machine). The lists are licensed by their author under Creative Commons Attribution (CC BY); see the [root README](../README.md#attribution-and-licence) for what this project changed.
+
 ## Generating the PDFs
 
-PDFs are a build product. They go to `dist/` at the repository root (gitignored) and are not committed. Continuous integration compiles and validates only; it does not publish a release.
+PDFs are a build product. They go to `dist/` at the repository root (gitignored) and are not committed. Continuous integration compiles and validates only; it does not publish a release. For release files (PDFs, zip and checksums per language) use `tools/make_release.py`, described in [`tools/README.md`](../tools/README.md#releases).
 
 The generator needs Python 3 and a CJK font so Japanese, Chinese and Korean render. Noto Sans, from `fonts-noto-core`, covers German, Latin, Vietnamese, Cyrillic and Greek, and the same package supplies Noto Sans Devanagari and Noto Sans Arabic. Arabic pages are right to left; Japanese patterns and example sentences stay left to right. On Debian or Ubuntu:
 
@@ -122,4 +138,4 @@ Noto Sans CJK JP is the default face for Japanese, Noto Sans CJK SC for Chinese 
 
 One PDF per language, level and section. Japanese counts as a language. Filenames look like `N5-ぶんぽう-English.pdf`, `N5-かんじ-Korean.pdf` and `N5-ごい-Latin.pdf` (`ぶんぽう` grammar, `かんじ` kanji, `ごい` vocabulary). Grammar PDFs open with one cover note, then a Tanos-style table of contents taken from the Japanese master, then that language's explainers. Kanji and vocabulary PDFs have the same cover note and then rows only: number, kanji, on-yomi, kun-yomi, explainer, or number, vocab, reading, explainer. The number is the entry number `no`, in a narrow first column.
 
-Files land in `dist/<language>/`. The same command also writes `dist/<language>.zip` containing that language's N5–N1 PDFs plus `ATTRIBUTION.txt`, which is the shape of a per-language release bundle. This repository does not create the release.
+Files land in `dist/<language>/`. The same command also writes `dist/<language>.zip` containing that language's N5–N1 PDFs plus `ATTRIBUTION.txt`, which is the shape of a per-language release bundle. This repository does not create the release; the plan is in [`../docs/releases.md`](../docs/releases.md).
