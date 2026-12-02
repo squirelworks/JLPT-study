@@ -5,3 +5,64 @@ N5	vocabulary	637	四日	four days, fouth day of the month	четыре дня, 
 N4	grammar	45	～のようてほしい	Request for someone to make an effort to do something in a certain way.	Просьба постараться сделать что-то определённым образом.	Tanos writes のようてほしい; standard form is ようにしてほしい
 N2	kanji	23	比	compare, race, ratio, Philipines	сравнивать, гонка, соотношение, Филиппины	Tanos spells Philippines as Philipines
 N2	kanji	222	秒	second (1, 60 minute)	секунда (1/60 минуты)	Garbled fraction 1, 60 minute read as 1/60
+N4	vocabulary	35	いじめる	to tease	издеваться	English says to tease; いじめる means to bully or torment
+N4	vocabulary	50	受付	receipt	стойка приёма	English says receipt; 受付 is the reception desk
+N4	vocabulary	123	ガス	petrol	газ	English says petrol; ガス is fuel gas, not petrol
+N4	vocabulary	132	家内	housewife	(скромно) жена	English says housewife; 家内 is one's own wife
+N4	vocabulary	266	しかる	a particular	ругать	English says a particular; しかる means to scold
+N4	vocabulary	344	ぜんぜん	not entirely (used in a negative sentence)	совсем не (в отрицательном предложении)	English says not entirely; ぜんぜん with a negative means not at all
+N4	vocabulary	368	倒れる	to break down	падать	English says to break down; 倒れる means to fall or collapse
+N4	vocabulary	436	届ける	to reach	доставлять	English says to reach; 届ける means to deliver
+N4	vocabulary	460	入院	to hospitalise	ложиться в больницу	English is transitive; 入院する means to enter hospital
+N4	vocabulary	492	林	woods,forester	роща	English includes forester; 林 is a wood or grove, not a person
+N4	vocabulary	515	ビル	building or bill	здание	English includes bill; ビル means a building
+N4	vocabulary	594	やはり/やっぱり	as I thought,absolutely	как я и думал	English includes absolutely; やはり means as expected
+N5	vocabulary	57	一日	first of the month	один день	reading いちにち means one day; first of the month is the reading ついたち
+N4	kanji	22	京	capital, 10**16	столица, 10 в 16-й степени	English gloss has unrendered markup 10**16; the numeral sense is 10 to the 16th power
+N4	kanji	45	正	correct, justice, righteous, 10**40	правильный, справедливость, праведный, 10 в 40-й степени	English gloss has unrendered markup 10**40; the numeral sense is 10 to the 40th power
+N2	kanji	54	極	poles, settlement, conclusion, end, highest rank, electric poles, very, extremely, most, highly, 10**48	полюсы, поселение, заключение, конец, высший ранг, электрические столбы, очень, крайне, наиболее, в высшей степени, 10 в 48-й степени	10**48 is unrendered power markup; the sense is 10 to the 48th
+N2	kanji	73	省	focus, government ministry, conserve	самоанализ, министерство, беречь	focus does not fit 省; the senses are self-examination, a ministry, and conserving
+N2	kanji	111	換	interchange, period, charge, change?	обмен, замена, менять	period and charge do not fit 換, and change? is an uncertain tag; the sense is to exchange
+N2	kanji	122	億	hundred million, 10**8	сто миллионов, 10 в 8-й степени	10**8 is unrendered power markup; the sense is 10 to the 8th, a hundred million
+N2	kanji	237	貯	savings, store, lay in, keep, wear mustache	сбережения, хранить, запасать, держать	wear mustache does not fit 貯; the senses are saving and storing
+N2	kanji	254	兆	portent, 10**12, trillion, sign, omen, symptoms	предзнаменование, 10 в 12-й степени, триллион, знак, знамение, симптомы	10**12 is unrendered power markup; the sense is 10 to the 12th
+N2	kanji	313	乾	drought, dry, dessicate, drink up, heaven, emperor	засуха, сухой, иссушать, выпивать до дна, небо, император	dessicate is a misspelling of desiccate
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	вон там, в той стороне	English guesses duck as a typo for あひる; the headword is used like あちら
+N2	vocabulary	269	拡張	expansion,extension,enlargement,escape (ESC)	расширение, распространение, увеличение	escape (ESC) is a control-code name, not a sense of 拡張
+N2	vocabulary	278	火口	a burner,origin of a fire	кратер, жерло вулкана	a burner and origin of a fire do not fit 火口 read かこう; it is a volcanic crater
+N2	vocabulary	319	仮名	(n) alias,pseudonym,pen name	кана, слоговая азбука	alias, pseudonym, and pen name are かめい; 仮名 read かな is kana
+N2	vocabulary	348	間隔	space,interval,SPC	пространство, промежуток	SPC is a control-code name, not a sense of 間隔
+N2	vocabulary	439	工夫	labourer,worker	выдумка, изобретательность, приём	labourer and worker are こうふ; 工夫 read くふう is a device or ingenuity
+N2	vocabulary	451	郡	country,district	уезд, район	country does not fit 郡; it is a county or district
+N2	vocabulary	536	紅葉	(1) (Japanese) maple	осенняя листва, покраснение листьев	(Japanese) maple does not fit 紅葉 read こうよう; it is autumn foliage
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	большое спасибо за ваши труды	English is cut off after your
+N2	vocabulary	563	ごちそうさま	feast	спасибо за угощение	feast is ごちそう; ごちそうさま is thanks after a meal
+N2	vocabulary	584	コレクション	(1) collection,(2) correction	(1) коллекция	correction is not a sense of コレクション
+N2	vocabulary	591	コンセント	(1) consent,(2) concentric	розетка, электрическая розетка	consent and concentric do not fit コンセント; it is an electrical outlet
+N2	vocabulary	738	重点	important point,lay stress on,colon,emphasis	важный пункт, делать упор, акцент	colon is not a sense of 重点
+N2	vocabulary	918	せめて	offense,method of attack	по крайней мере, хотя бы	offense and method of attack are 攻め; せめて means at least
+N2	vocabulary	1030	ダム	dumb	плотина	dumb does not fit ダム; it is a dam
+N2	vocabulary	1084	チョーク	chock,chalk	мел	chock does not fit チョーク; it is chalk
+N2	vocabulary	1122	努める	(1) to serve,to fill a post,to serve under,to work (for)	стараться, прилагать усилия	the gloss is copied from 務める; 努める means to strive
+N2	vocabulary	1187	問い合わせ	enquiry,ENQ	запрос, справка	ENQ is a control-code name, not a sense of 問い合わせ
+N2	vocabulary	1192	統計	scattering,a scatter,dispersion	статистика	scattering does not fit 統計; it is statistics
+N2	vocabulary	1210	尖る	to taper to a point,to become sharp,to be sour,to look displeased	сужаться к острию, становиться острым, выглядеть недовольным	to be sour does not fit 尖る
+N2	vocabulary	1267	何分	what minute?,how many minutes?	так или иначе, прошу вас, учитывая обстоятельства	what minute is the reading なんぷん; なにぶん means at any rate or please
+N2	vocabulary	1326	鈍い	dull (e.g. a knife),thickheaded,slow (opposite of fast),stupid	медленный, вялый	the gloss is copied from にぶい; のろい means slow
+N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	возвращаться, идти обратно	to repeat, to send back, and to bring back do not fit 引返す; it means to turn back
+N2	vocabulary	1505	ブラシ	brushy,brush	щётка	brushy is not a sense of ブラシ
+N2	vocabulary	1509	振り仮名	,pronunciation key	фуригана, указание чтения	the gloss starts with an empty item and is fragmentary; 振り仮名 is furigana
+N2	vocabulary	1537	隔てる	to be shut out	разделять, отделять	to be shut out is the wrong voice; 隔てる means to separate
+N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	смешивать, перемешивать	the gloss is the intransitive 交ざる; 交ぜる means to mix
+N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	находить, обнаруживать, выявлять	to be familiar does not fit 見付ける; it means to find
+N2	vocabulary	1678	目下	at present,now	подчинённый, младший	at present is the reading もっか; めした means a junior
+N2	vocabulary	1681	めちゃくちゃ	absurd,unreasonable,excessive,messed up,spoiled,wreaked	абсурдный, неразумный, чрезмерный, запутанный, испорченный, разгромленный	wreaked is a misspelling of wrecked
+N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	(1) проезжать, проходить, (2) уклоняться, прятаться, (3) нырять (в воду или под воду), уходить под землю	English is cut off at undergroun
+N2	vocabulary	1746	浴衣	bathrobe,informal summer kimono,yukata	неформальное летнее кимоно, юката	bathrobe does not fit 浴衣; it is an informal summer kimono
+N2	vocabulary	1787	ランチ	launch,lunch	обед, ланч	launch does not fit ランチ; it is lunch
+N2	vocabulary	1831	割と	relatively, comparitively	относительно, сравнительно	comparitively is a misspelling of comparatively
+N4	grammar	5	(period)に(frequency)	Common counters: 回, 度, 回 etc.	Частые счётные суффиксы: 回, 度 и т. п.	回 is listed twice; the duplicate was dropped.
+N3	grammar	7	～ないで	More formal/written than ～ないで in some contexts; common in instructions.	Разговорнее, чем ～ず; часто в указаниях.	The note compares the pattern to itself. ～ないで is the spoken form; the formal written counterpart is ～ず.
+N3	grammar	40	～になれる	Can become; get used to becoming (potential of なる).	Мочь стать (потенциальная форма なる).	になれる is the potential of なる «can become», not 慣れる «get used to».
+N3	grammar	12	～は～で有名	This street is famous for restaurants.	Этот город славится ресторанами.	街 is a town or city, not a street; the example translation was corrected to the Japanese.
+N2	grammar	51	それにしても	Similar to それにしても in casual speech.	Характерно для разговорной речи.	The note compares the pattern to itself; the intended point is that it is typical of casual speech.
