@@ -1,275 +1,280 @@
 level	section	row	headword	english	translated	reason
-N5	vocabulary	170	カレー	咖喱	咖哩	咖喱→咖哩, the Taiwan spelling No native speaker has reviewed this conversion.
-N5	vocabulary	248	コピーする	复印	影印	复印→影印, the Taiwan word for photocopying No native speaker has reviewed this conversion.
-N5	vocabulary	278	自転車	自行车	腳踏車	自行车→腳踏車, the Taiwan word for a bicycle No native speaker has reviewed this conversion.
-N5	vocabulary	352	タクシー	出租车	計程車	出租车→計程車, the Taiwan word for a taxi No native speaker has reviewed this conversion.
-N5	vocabulary	373	地下鉄	地铁	地鐵	Kept 地鐵 for 地下鉄. 捷運 names the Taiwan metro system and is not the meaning of the Japanese word No native speaker has reviewed this conversion.
-N5	vocabulary	420	時計	表；钟	錶；鐘	時計 is a watch or clock: 錶 and 鐘, not 表 and 鍾 (鍾 is the surname or 'to cherish') No native speaker has reviewed this conversion.
-N5	vocabulary	438	撮る	拍照或录像	拍照或錄影	录像→錄影, the Taiwan word for a video recording No native speaker has reviewed this conversion.
-N5	vocabulary	489	バス	公共汽车	公車	公共汽车→公車, the Taiwan word for a city bus No native speaker has reviewed this conversion.
-N5	grammar	11	と	连接名词；也可标记引用。	連接名詞；也可標記引用。	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N5	grammar	25	～のほうが～より	公交车比电车方便。	公車比電車方便。	公交车→公車, the Taiwan word for a city bus No native speaker has reviewed this conversion.
-N5	grammar	26	～のなかで～がいちばん～	一组中的最高级。	一組中的最高級。	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N4	kanji	24	通	交通；通过；大街；通勤；书信的量词	交通；通過；大街；通勤；書信的量詞	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N4	kanji	27	体	身体；物质；物体；现实；图像的量词	身體；物質；物體；現實；圖像的量詞	Rejected 圖像→影象: 圖像 is the ordinary word, and 影象 is not Taiwan usage for it No native speaker has reviewed this conversion.
-N4	kanji	99	質	物质；质量；性情	物質；品質；性情	质量→品質: these glosses are quality, and in Taiwan 質量 means mass No native speaker has reviewed this conversion.
-N4	vocabulary	145	乾く	变干	變乾	变干→變乾: 乾く is to become dry, not 幹 (to do) No native speaker has reviewed this conversion.
-N4	vocabulary	187	君	对熟悉年轻男性的后缀	對熟悉年輕男性的字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N4	vocabulary	257	触る	触摸	觸摸	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N4	vocabulary	318	スクリーン	屏幕	螢幕	屏幕→螢幕, the Taiwan word for a screen No native speaker has reviewed this conversion.
-N4	vocabulary	392	ちゃん	对熟悉女性的后缀	對熟悉女性的字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N4	vocabulary	430	通る	通过	通過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N4	vocabulary	536	文法	语法	文法	语法→文法, the Taiwan term for grammar No native speaker has reviewed this conversion.
-N4	vocabulary	624	連絡	联系	聯絡	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N4	grammar	2	そうです	外观样态，或转述来的信息。	外觀樣態，或轉述來的資訊。	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N4	grammar	44	～く/ ～にする	我决定要咖喱。	我決定要咖哩。	咖喱→咖哩, the Taiwan spelling No native speaker has reviewed this conversion.
-N4	grammar	46	のに	尽管学了，还是没通过。	儘管學了，還是沒通過。	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N3	kanji	4	連	带领；连接；党派；团伙	帶領；連接；黨派；同夥	团伙→同夥. OpenCC's one pass stops at 團伙; 伙 in 'a gang' is 夥; Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N3	kanji	21	経	佛经；经度；通过；期满；经线	佛經；經度；通過；期滿；經線	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N3	kanji	51	支	分支；支持；维持	分支；支援；維持	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N3	kanji	62	資	资产；资源；资本；资金；数据；有助于	資產；資源；資本；資金；資料；有助於	数据→資料, the Taiwan word for data No native speaker has reviewed this conversion.
-N3	kanji	77	件	事情；案件；事项；项目	事情；案件；事項；項目	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N3	kanji	87	増	增加；添加；增益；晋升	增加；添加；增益；晉升	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N3	kanji	110	格	地位；等级；身份；性格；法律或语法上的格	地位；等級；身份；性格；法律或文法上的格	语法→文法, the Taiwan term for grammar No native speaker has reviewed this conversion.
-N3	kanji	188	様	先生；方式；情况；礼貌后缀	先生；方式；情況；禮貌字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	kanji	217	号	绰号；号码；项目；标题；假名；名字；呼叫	綽號；號碼；項目；標題；假名；名字；呼叫	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N3	kanji	277	等	等等；等级（第一）；质量；相等；相似	等等；等級（第一）；品質；相等；相似	质量→品質: these glosses are quality, and in Taiwan 質量 means mass No native speaker has reviewed this conversion.
-N3	kanji	282	徒	晚辈；空虚；徒劳；无用；短暂之物；团伙；一伙；人们	晚輩；空虛；徒勞；無用；短暫之物；同夥；一夥；人們	团伙→同夥. OpenCC's one pass stops at 團伙; 伙 in 'a gang' is 夥 No native speaker has reviewed this conversion.
-N3	kanji	314	君	老兄；名字后缀	老兄；名字字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	vocabulary	5	合図	信号；暗号	訊號；暗號	信号→訊號, the Taiwan word for a signal No native speaker has reviewed this conversion.
-N3	vocabulary	50	アルバム	相册	相簿	相册→相簿, the Taiwan word No native speaker has reviewed this conversion.
-N3	vocabulary	54	案	计划；表示草案的后缀	計劃；表示草案的字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	vocabulary	57	案内	信息；指导；带领	資訊；指導；帶領	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	vocabulary	78	維持	维护；保存	維護；保存	Rejected 保存→儲存: 儲存 is to store data, and this gloss is to keep or preserve No native speaker has reviewed this conversion.
-N3	vocabulary	187	援助	援助；帮助；支持	援助；幫助；支援	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N3	vocabulary	310	型	模具；模型；风格；形状；数据类型	模具；模型；風格；形狀；資料類型	数据类型→資料類型; 型別 would be a programming type, and 資料 is the Taiwan word for data No native speaker has reviewed this conversion.
-N3	vocabulary	375	関連	关系；连接；相关性	關係；連接；相關性	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N3	vocabulary	436	共通	共性；社区	共性；社區	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community No native speaker has reviewed this conversion.
-N3	vocabulary	449	記録	记录；会议记录；文件	記錄；會議記錄；文件	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents No native speaker has reviewed this conversion.
-N3	vocabulary	509	計画	计划；项目；日程；方案；程序	計劃；項目；日程；方案；程序	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans; Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure No native speaker has reviewed this conversion.
-N3	vocabulary	591	コード	代码；电线；和弦	代碼；電線；和絃	Rejected 代碼→程式碼: 程式碼 is source code, and this gloss is a code in general No native speaker has reviewed this conversion.
-N3	vocabulary	623	コピー	（1）（照片）复印件；（2）书封上的简介	（1）（照片）影印件；（2）書封上的簡介	复印→影印, the Taiwan word for a photocopy No native speaker has reviewed this conversion.
-N3	vocabulary	643	サービス	（1）服务；支持系统；（2）免费的商品或服务	（1）服務；支援系統；（2）免費的商品或服務	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N3	vocabulary	690	賛成	赞成；同意；支持；好感	贊成；同意；支援；好感	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N3	vocabulary	728	質	质量；本性（人）	品質；本性（人）	质量→品質: these glosses are quality, and in Taiwan 質量 means mass No native speaker has reviewed this conversion.
-N3	vocabulary	732	実行	实践；表演；执行（如程序）；实现	實踐；表演；執行（如程序）；實現	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure No native speaker has reviewed this conversion.
-N3	vocabulary	838	情報	信息；（军事）情报	資訊；（軍事）情報	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	vocabulary	859	書類	文件；公文	文件；公文	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents No native speaker has reviewed this conversion.
-N3	vocabulary	868	信号	交通灯；信号；旗语	交通燈；訊號；旗語	信号→訊號, the Taiwan word for a signal No native speaker has reviewed this conversion.
-N3	vocabulary	1043	対象	对象；对象（崇拜、研究等）；主体（征税等）	對象；對象（崇拜、研究等）；主體（徵稅等）	Rejected 對象→物件: 物件 is a thing or a programming object, and this gloss is a target or partner No native speaker has reviewed this conversion.
-N3	vocabulary	1105	便り	消息；音信；信息；通信；信	訊息；音信；資訊；通信；信	消息→訊息, the Taiwan word for a message or news; 信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	vocabulary	1122	チーズ	奶酪	乳酪	奶酪→乳酪, the Taiwan word for cheese No native speaker has reviewed this conversion.
-N3	vocabulary	1133	知識	知识；信息	知識；資訊	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	vocabulary	1161	通過	通过；经过	通過；經過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N3	vocabulary	1164	通じる	通向；导致；通信；理解	通向；導致；通信；理解	Rejected 通信→通訊: 通訊 is telecommunications, and this gloss is to get through or correspond No native speaker has reviewed this conversion.
-N3	vocabulary	1165	通信	通信；通讯；消息；信号	通信；通訊；訊息；訊號	消息→訊息, the Taiwan word for a message or news; 信号→訊號, the Taiwan word for a signal No native speaker has reviewed this conversion.
-N3	vocabulary	1174	付ける	附上；连接；添加；附加	附上；連接；添加；附加	Rejected 連接→連線: 連線 means going online, and this gloss is to connect; Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N3	vocabulary	1180	繋ぐ	系；系紧；连接；转接（电话）	系；繫緊；連接；轉接（電話）	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N3	vocabulary	1199	停留所	公共汽车或电车站	公車或電車站	公共汽车→公車, the Taiwan word for a city bus No native speaker has reviewed this conversion.
-N3	vocabulary	1247	通す	让通过；忽略；继续	讓通過；忽略；繼續	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N3	vocabulary	1249	通り過ぎる	经过；通过	經過；通過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N3	vocabulary	1302	流す	排干；漂浮；流（血、泪）；巡游（如出租车）	排乾；漂浮；流（血、淚）；巡遊（如計程車）	出租车→計程車, the Taiwan word for a taxi; 排干→排乾: this is draining dry, not 幹 (to do) No native speaker has reviewed this conversion.
-N3	vocabulary	1447	針	针；指针（如时钟）	針；指針（如時鐘）	Rejected 指針→指標: a clock hand is 指針; 指標 is an index or a programming pointer No native speaker has reviewed this conversion.
-N3	vocabulary	1450	バン	小圆面包；厢式车（旅行拖车）；增值网络	小圓麵包；廂式車（旅行拖車）；增值網路	网络→網路, the Taiwan word for a network No native speaker has reviewed this conversion.
-N3	vocabulary	1476	ビデオ	视频	影片	视频→影片, the Taiwan word for a video No native speaker has reviewed this conversion.
-N3	vocabulary	1501	不	不；非；否定前缀	不；非；否定字首	前缀→字首, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	vocabulary	1502	不	不；非；否定前缀	不；非；否定字首	前缀→字首, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	vocabulary	1545	触れる	触摸；被触摸；提及一个话题；感觉；违反（法律、版权等）；察觉	觸摸；被觸摸；提及一個話題；感覺；違反（法律、版權等）；察覺	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N3	vocabulary	1572	報告	报告；信息	報告；資訊	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	vocabulary	1638	丸	圆；整（月）；完美；纯洁；船名后缀	圓；整（月）；完美；純潔；船名字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	vocabulary	1643	回り	圆周；周围；循环	圓周；周圍；循環	Rejected 循環→迴圈: 迴圈 is a programming loop, and this gloss is a cycle No native speaker has reviewed this conversion.
-N3	vocabulary	1644	万一	万一；有某种可能；如果万一；10000比1的几率	萬一；有某種可能；如果萬一；10000比1的機率	几率→機率, the Taiwan word for probability No native speaker has reviewed this conversion.
-N3	vocabulary	1649	味方	朋友；盟友；支持者	朋友；盟友；支援者	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N3	vocabulary	1673	結ぶ	系；绑；连接	系；綁；連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N3	vocabulary	1682	命令	命令；指挥；法令；指令；（软件）指令	命令；指揮；法令；指令；（軟體）指令	软件→軟體, the Taiwan word for software No native speaker has reviewed this conversion.
-N3	vocabulary	1699	文字	字母（字母表）；字符	字母（字母表）；字元	字符→字元, the Taiwan word for a character No native speaker has reviewed this conversion.
-N3	vocabulary	1700	文字	字母（字母表）；字符	字母（字母表）；字元	字符→字元, the Taiwan word for a character No native speaker has reviewed this conversion.
-N3	vocabulary	1809	列	队列；行；排	隊列；行；排	Rejected 隊列→佇列: 佇列 is a programming queue, and this gloss is a row or line No native speaker has reviewed this conversion.
-N3	grammar	1	～たばかり	与普通过去时不同，重在强调事情刚刚发生、时间很近。	與普通過去時不同，重在強調事情剛剛發生、時間很近。	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N3	grammar	8	～によって	通过；取决于；由于；根据（原因、方法或来源）。 ‖ 2. 方法、手段：インターネットによって（通过互联网） ‖ ～によると是常见的传闻或消息来源句型。 ‖ 这些数据是通过问卷调查收集的。	透過；取決於；由於；根據（原因、方法或來源）。 ‖ 2. 方法、手段：インターネットによって（透過網際網路） ‖ ～によると是常見的傳聞或訊息來源句型。 ‖ 這些資料是透過問卷調查收集的。	通过→透過, Taiwan wording for 'by means of' or 'through'; 互联网→網際網路, the Taiwan name for the Internet; 消息→訊息, the Taiwan word for a message or news; 数据→資料, the Taiwan word for data No native speaker has reviewed this conversion.
-N3	grammar	14	的	构词能力很强的后缀。许多情况下让名词像な形容词一样使用。	構詞能力很強的字尾。許多情況下讓名詞像な形容詞一樣使用。	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N3	grammar	30	～きり	见过那一次之后，就再没有联系。	見過那一次之後，就再沒有聯絡。	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N3	grammar	33	どうやら	根据有限信息作出的委婉推断。	根據有限資訊作出的委婉推斷。	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	grammar	35	さらに（更に）	补充更多信息，常有加强的作用。	補充更多資訊，常有加強的作用。	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N3	grammar	45	～によると	据；根据（信息来源）。 ‖ 用来引用消息来源（新闻、某人、数据）。	據；根據（資訊來源）。 ‖ 用來引用訊息來源（新聞、某人、資料）。	信息→資訊, the Taiwan word for information; 消息→訊息, the Taiwan word for a message or news; 数据→資料, the Taiwan word for data No native speaker has reviewed this conversion.
-N2	kanji	29	算	计算；占卜；数字；算盘；概率	計算；占卜；數字；算盤；機率	概率→機率, the Taiwan word for probability No native speaker has reviewed this conversion.
-N2	kanji	36	象	象；仿照；模仿；图像；形状；时代的征兆	象；仿照；模仿；圖像；形狀；時代的徵兆	Rejected 圖像→影象: 圖像 is the ordinary word, and 影象 is not Taiwan usage for it No native speaker has reviewed this conversion.
-N2	kanji	83	捜	搜索；寻找；定位	搜尋；尋找；定位	搜索→搜尋, the Taiwan word for search No native speaker has reviewed this conversion.
-N2	kanji	126	伸	扩展；伸展；延长；加长；增加	擴展；伸展；延長；加長；增加	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand No native speaker has reviewed this conversion.
-N2	kanji	146	承	默认；听见；听从；被告知；接受	默認；聽見；聽從；被告知；接受	Rejected 默認→預設: 預設 is a computer default, and this gloss is tacit consent No native speaker has reviewed this conversion.
-N2	kanji	176	誌	文件；记录	文件；記錄	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents No native speaker has reviewed this conversion.
-N2	kanji	179	像	雕像；图画；图像；人物；肖像	雕像；圖畫；圖像；人物；肖像	Rejected 圖像→影象: 圖像 is the ordinary word, and 影象 is not Taiwan usage for it No native speaker has reviewed this conversion.
-N2	kanji	189	触	接触；触摸；感觉；打；宣布；宣告；冲突	接觸；觸摸；感覺；打；宣佈；宣告；衝突	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N2	kanji	266	零	零；溢出；无；密码	零；溢出；無；密碼	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N2	kanji	296	干	干；烤干	乾；烤乾	The kanji gloss 干 here is the dry sense (烤干 follows it), so 乾 rather than 幹 No native speaker has reviewed this conversion.
-N2	kanji	313	乾	干旱；干；使干燥；喝光；天；皇帝	乾旱；乾；使乾燥；喝光；天；皇帝	The bare 干 between 干旱 and 使干燥 is the dry sense, so 乾 rather than 幹 No native speaker has reviewed this conversion.
-N2	vocabulary	34	あふれる	泛滥，溢出，充满	氾濫，溢出，充滿	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N2	vocabulary	74	一流	一流的，最高级的，首屈一指的，顶尖的	一流的，最高級的，首屈一指的，頂尖的	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N2	vocabulary	269	拡張	扩张，扩展，扩大，退出（ESC）	擴張，擴展，擴大，退出（ESC）	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand No native speaker has reviewed this conversion.
-N2	vocabulary	274	確率	概率	機率	概率→機率, the Taiwan word for probability No native speaker has reviewed this conversion.
-N2	vocabulary	277	可決	通过，批准，采纳（如：动议、议案），表决通过	通過，批准，採納（如：動議、議案），表決通過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N2	vocabulary	321	鐘	钟，钟声	鐘，鐘聲	钟 here is a bell: 鐘, not 鍾 No native speaker has reviewed this conversion.
-N2	vocabulary	377	記号	符号，代码	符號，代碼	Rejected 代碼→程式碼: 程式碼 is source code, and this gloss is a code in general No native speaker has reviewed this conversion.
-N2	vocabulary	405	行列	（1）队列，行列，（2）矩阵（数学）	（1）隊列，行列，（2）矩陣（數學）	Rejected 隊列→佇列: 佇列 is a programming queue, and this gloss is a row or line No native speaker has reviewed this conversion.
-N2	vocabulary	505	高級	高级，高档	高級，高檔	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N2	vocabulary	506	公共	公共，社区，公共服务，社会，共同的	公共，社區，公共服務，社會，共同的	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community No native speaker has reviewed this conversion.
-N2	vocabulary	528	高度	高度，海拔，高级的	高度，海拔，高級的	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N2	vocabulary	529	高等	高等，高级	高等，高級	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N2	vocabulary	535	項目	项目	項目	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N2	vocabulary	573	御無沙汰	久未联系，很久没写信或联络	久未聯絡，很久沒寫信或聯絡	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N2	vocabulary	574	こぼす	洒，溢出	灑，溢出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N2	vocabulary	575	こぼれる	溢出，洒出	溢出，灑出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N2	vocabulary	592	献立	菜单，节目，计划表	菜單，節目，計劃表	Rejected 菜單→選單: 選單 is a software menu, and this gloss is a menu of food or plans No native speaker has reviewed this conversion.
-N2	vocabulary	740	周辺	周边，郊外，周围，（计算机）外围设备	周邊，郊外，周圍，（計算機）外圍設備	Rejected 設備→裝置: 裝置 is one device, and 設備 is equipment (裝置 stays where the gloss already said 装置) No native speaker has reviewed this conversion.
-N2	vocabulary	749	主語	（语法）主语	（文法）主語	语法→文法, the Taiwan term for grammar No native speaker has reviewed this conversion.
-N2	vocabulary	756	循環	循环，轮转，周期	循環，輪轉，週期	Rejected 循環→迴圈: 迴圈 is a programming loop, and this gloss is a cycle No native speaker has reviewed this conversion.
-N2	vocabulary	759	順序	顺序，次序，程序	順序，次序，程序	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure No native speaker has reviewed this conversion.
-N2	vocabulary	768	上級	高级，高年级，上级	高級，高年級，上級	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N2	vocabulary	807	資料	资料，数据	資料，數據	Kept 數據 beside 資料 so the simplified pair 资料/数据 is not collapsed. Taiwan ordinarily says 資料 for data No native speaker has reviewed this conversion.
-N2	vocabulary	911	接する	接触，连接，接待，接受	接觸，連接，接待，接受	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N2	vocabulary	913	接続	（1）连接，结合，接合，链接，（2）换乘火车	（1）連接，結合，接合，連結，（2）換乘火車	链接→連結, the Taiwan word for a link; 連接 is kept where the gloss says 连接; Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N2	vocabulary	1060	チップ	小费，筹码，芯片	小費，籌碼，晶片	芯片→晶片, the Taiwan word for a chip No native speaker has reviewed this conversion.
-N2	vocabulary	1070	中性	中性（语法），中性（化学），冷漠，不育	中性（文法），中性（化學），冷漠，不育	语法→文法, the Taiwan term for grammar No native speaker has reviewed this conversion.
-N2	vocabulary	1088	直通	直通，直达联系	直通，直達聯繫	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡) No native speaker has reviewed this conversion.
-N2	vocabulary	1116	着ける	附上，连接，添加，附加	附上，連接，添加，附加	Rejected 連接→連線: 連線 means going online, and this gloss is to connect; Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N2	vocabulary	1124	繋がり	联系，关联，关系	聯繫，關聯，關係	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡) No native speaker has reviewed this conversion.
-N2	vocabulary	1126	繋げる	连接	連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N2	vocabulary	1152	テーマ	主题，项目，话题（德语 Thema）	主題，項目，話題（德語 Thema）	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N2	vocabulary	1164	手続き	手续，（法律）程序，手续	手續，（法律）程序，手續	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure No native speaker has reviewed this conversion.
-N2	vocabulary	1173	展開	展开，扩展（压缩的反义）	展開，擴展（壓縮的反義）	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand No native speaker has reviewed this conversion.
-N2	vocabulary	1262	懐かしい	令人怀念的，可亲的，想念的	令人懷念的，可親的，想念的	Kept 懷念. 唸 would mean to read aloud; 念 here is to miss or remember No native speaker has reviewed this conversion.
-N2	vocabulary	1311	農村	农村，农业社区，乡村	農村，農業社區，鄉村	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community No native speaker has reviewed this conversion.
-N2	vocabulary	1324	乗換	换乘（列车、公共汽车等）	換乘（列車、公車等）	公共汽车→公車, the Taiwan word for a city bus No native speaker has reviewed this conversion.
-N2	vocabulary	1433	ビニール	乙烯基，塑料	乙烯基，塑膠	塑料→塑膠, the Taiwan word for plastic No native speaker has reviewed this conversion.
-N2	vocabulary	1453	広げる	展开，扩展，扩大，放大	展開，擴展，擴大，放大	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand No native speaker has reviewed this conversion.
-N2	vocabulary	1471	複写	复印，副本	影印，副本	复印→影印, the Taiwan word for photocopying No native speaker has reviewed this conversion.
-N2	vocabulary	1483	無沙汰	疏于联系，久疏问候	疏於聯絡，久疏問候	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N2	vocabulary	1500	増やす	增加，添加，增大	增加，添加，增大	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N2	vocabulary	1501	殖やす	增加，添加，增大	增加，添加，增大	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N2	vocabulary	1506	プラスチック	塑料	塑膠	塑料→塑膠, the Taiwan word for plastic No native speaker has reviewed this conversion.
-N2	vocabulary	1513	プログラム	程序，节目	程式，節目	程序→程式 only here: プログラム is a program, listed beside 节目; other 程序 glosses stay a procedure No native speaker has reviewed this conversion.
-N2	vocabulary	1570	干す	晾，晒干，使干燥，排干，喝干	晾，曬乾，使乾燥，排乾，喝乾	排干→排乾: this is draining dry, not 幹 (to do) No native speaker has reviewed this conversion.
-N2	vocabulary	1579	盆	灯笼节，亡灵节，托盘	燈籠節，亡靈節，托盤	Kept 托盤 for a tray. 託 would mean to entrust No native speaker has reviewed this conversion.
-N2	vocabulary	1684	メニュー	菜单	菜單	Rejected 菜單→選單: 選單 is a software menu, and this gloss is a menu of food or plans No native speaker has reviewed this conversion.
-N2	vocabulary	1772	寄せる	集中，聚集，添加，放到一边	集中，聚集，添加，放到一邊	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N2	grammar	22	および	正式的书面连接词。	正式的書面連接詞。	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N2	grammar	23	まんいち（万一）	用于概率很低的假设，常带谨慎或预备之意。 ‖ 万一迟到了也请联系我。	用於機率很低的假設，常帶謹慎或預備之意。 ‖ 萬一遲到了也請聯絡我。	概率→機率, the Taiwan word for probability; 联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N2	grammar	43	せめて	至少希望你联系我一下。	至少希望你聯絡我一下。	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N2	grammar	49	ものの	虽然贵，质量却好。	雖然貴，品質卻好。	质量→品質: these glosses are quality, and in Taiwan 質量 means mass No native speaker has reviewed this conversion.
-N2	grammar	51	それにしても	忙我能理解，可还是一点联系都没有。	忙我能理解，可還是一點聯絡都沒有。	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N2	grammar	57	つうじて（通じて）	通过；整个……期间；经由。 ‖ 通过互联网认识的。 ‖ 通过朋友联系了他。	透過；整個……期間；經由。 ‖ 透過網際網路認識的。 ‖ 透過朋友聯絡了他。	通过→透過, Taiwan wording for 'by means of' or 'through'; 互联网→網際網路, the Taiwan name for the Internet; 联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N1	kanji	3	保	保护；保证；保持；维持；支持	保護；保證；保持；維持；支援	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	kanji	12	挙	举起；计划；项目；行为；行动	舉起；計劃；項目；行為；行動	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N1	kanji	22	井	井；井栏；城镇；社区	井；井欄；城鎮；社區	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community No native speaker has reviewed this conversion.
-N1	kanji	24	展	展开；扩展	展開；擴展	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand No native speaker has reviewed this conversion.
-N1	kanji	28	条	条款；条目；项目；条纹；条痕	條款；條目；項目；條紋；條痕	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N1	kanji	56	推	推测；推断；猜测；假定；支持	推測；推斷；猜測；假定；支援	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	kanji	80	拡	拓宽；延伸；扩展；扩大	拓寬；延伸；擴展；擴大	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand No native speaker has reviewed this conversion.
-N1	kanji	104	伊	意大利；那一个	義大利；那一個	意大利→義大利, the Taiwan name No native speaker has reviewed this conversion.
-N1	kanji	146	陣	营地；阵势；队列；位置	營地；陣勢；隊列；位置	Rejected 隊列→佇列: 佇列 is a programming queue, and this gloss is a row or line No native speaker has reviewed this conversion.
-N1	kanji	170	盤	托盘；浅碗；大盘；桶；板；唱片	托盤；淺碗；大盤；桶；板；唱片	Kept 托盤 for a tray. 託 would mean to entrust No native speaker has reviewed this conversion.
-N1	kanji	171	項	段落；颈背；条款；项目；用语	段落；頸背；條款；項目；用語	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N1	kanji	197	貢	贡品；支持；财政	貢品；支援；財政	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	kanji	241	駆	驱赶；跑；奔驰；前进；激励；推动	驅趕；跑；奔馳；前進；激勵；推動	Rejected 奔馳→賓士: 賓士 is Mercedes-Benz, and this gloss is to gallop No native speaker has reviewed this conversion.
-N1	kanji	334	詳	详细；完整；细微；准确；消息灵通	詳細；完整；細微；準確；訊息靈通	消息→訊息, the Taiwan word for a message or news No native speaker has reviewed this conversion.
-N1	kanji	335	抵	抵抗；到达；触摸	抵抗；到達；觸摸	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N1	kanji	343	網	网；网络	網；網路	网络→網路, the Taiwan word for a network No native speaker has reviewed this conversion.
-N1	kanji	374	鎖	链；镣铐；连接	鏈；鐐銬；連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	kanji	401	縁	缘分；关系；连接；边缘；边界；边缘；边缘	緣分；關係；連接；邊緣；邊界；邊緣；邊緣	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	kanji	412	剣	军刀；剑；刀刃；钟针	軍刀；劍；刀刃；鐘針	钟针 is a clock hand: 鐘針, not 鍾針 No native speaker has reviewed this conversion.
-N1	kanji	520	帳	笔记本；账簿；相册	筆記本；帳簿；相簿	相册→相簿, the Taiwan word No native speaker has reviewed this conversion.
-N1	kanji	660	盆	盆；灯节；托盘	盆；燈節；托盤	Kept 托盤 for a tray. 託 would mean to entrust No native speaker has reviewed this conversion.
-N1	kanji	682	虜	俘虏；蛮人；对敌人的低级称呼	俘虜；蠻人；對敵人的低級稱呼	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative No native speaker has reviewed this conversion.
-N1	kanji	684	鐘	钟；锣；编钟	鐘；鑼；編鐘	钟 here is a bell: 鐘, not 鍾 No native speaker has reviewed this conversion.
-N1	kanji	714	垂	下垂；悬挂；挂；没精打采	下垂；懸掛；掛；沒精打采	Kept 沒精打采, the set phrase. 採 would mean to pick No native speaker has reviewed this conversion.
-N1	kanji	779	幣	现金；坏习惯；自谦前缀；礼物；神道教布、绳、剪纸供品	現金；壞習慣；自謙字首；禮物；神道教布、繩、剪紙供品	前缀→字首, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N1	kanji	895	逓	接力；轮流；发送	接力；輪流；發送	Rejected 發送→傳送: 傳送 leans toward transmitting data, and this gloss is to send in turn No native speaker has reviewed this conversion.
-N1	kanji	1118	邑	村庄；乡村社区；右村旁（第163号）	村莊；鄉村社區；右村旁（第163號）	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community No native speaker has reviewed this conversion.
-N1	kanji	1231	濫	过度；溢出；铺开	過度；溢出；鋪開	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N1	vocabulary	75	溢れる	泛滥、溢出、充满	氾濫、溢出、充滿	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N1	vocabulary	83	網	网、网络	網、網路	网络→網路, the Taiwan word for a network No native speaker has reviewed this conversion.
-N1	vocabulary	109	合わす	合在一起、面对、联合、相对、结合、连接、加起来、混合、匹配	合在一起、面對、聯合、相對、結合、連接、加起來、混合、匹配	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	vocabulary	122	伊井	那个、意大利	那個、義大利	意大利→義大利, the Taiwan name No native speaker has reviewed this conversion.
-N1	vocabulary	158	弄る	触摸、乱动	觸摸、亂動	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N1	vocabulary	184	一部	1. 一份（如文件）、2. 一部分、部分地、一些	1. 一份（如文件）、2. 一部分、部分地、一些	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents No native speaker has reviewed this conversion.
-N1	vocabulary	192	一括	全部一起、批量、一大块、一捆、总结	全部一起、批次、一大塊、一捆、總結	批量→批次, the Taiwan word for a batch No native speaker has reviewed this conversion.
-N1	vocabulary	254	埋まる	被埋、被包围、溢出、被填满	被埋、被包圍、溢出、被填滿	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N1	vocabulary	304	英字	英文字母（字符）	英文字母（字元）	字符→字元, the Taiwan word for a character No native speaker has reviewed this conversion.
-N1	vocabulary	313	縁	机缘、命运、宿命、关系、纽带、联系、因缘	機緣、命運、宿命、關係、紐帶、聯繫、因緣	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡) No native speaker has reviewed this conversion.
-N1	vocabulary	354	お蔭	（您的）支持、帮助	（您的）支援、幫助	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	vocabulary	457	下位	低位、下属、低位（如字节）	低位、下屬、低位（如位元組）	字节→位元組, the Taiwan word for a byte No native speaker has reviewed this conversion.
-N1	vocabulary	502	格	地位、性格、格（语法）	地位、性格、格（文法）	语法→文法, the Taiwan term for grammar No native speaker has reviewed this conversion.
-N1	vocabulary	571	加入	成为成员、加入、参加、准许加入、订阅、隶属、遵守、签署	成為成員、加入、參加、准許加入、訂閱、隸屬、遵守、簽署	Kept 准許 for permission. 準 is a standard or a level No native speaker has reviewed this conversion.
-N1	vocabulary	584	加味	调味、添加风味	調味、添加風味	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N1	vocabulary	606	交わす	交换（信息）、躲避、避开、回避、转移	交換（資訊）、躲避、避開、迴避、轉移	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	vocabulary	694	企画	企划、项目	企劃、項目	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N1	vocabulary	803	局限	局限、限定在局部	侷限、限定在局部	Rejected 局部→區域性: 區域性 means regional, and this gloss is partial No native speaker has reviewed this conversion.
-N1	vocabulary	885	組み合わせる	拼合、结合、连接	拼合、結合、連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	vocabulary	980	原書	原书，原文件	原書，原文件	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents No native speaker has reviewed this conversion.
-N1	vocabulary	1069	漕ぐ	划（船），摇桨，蹬（踏板）	划（船），搖槳，蹬（踏板）	划（船）stays 划: the parentheses stopped OpenCC seeing 划船, and 劃 would mean to mark off No native speaker has reviewed this conversion.
-N1	vocabulary	1074	心得	心得，知识，信息	心得，知識，資訊	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	vocabulary	1118	零す	洒，溢出	灑，溢出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N1	vocabulary	1119	零れる	溢出，洒出	溢出，灑出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing No native speaker has reviewed this conversion.
-N1	vocabulary	1162	ご無沙汰	久未通信或联系	久未通信或聯絡	联系→聯絡, the Taiwan word for getting in touch; Rejected 通信→通訊: 通訊 is telecommunications, and this gloss is to get through or correspond No native speaker has reviewed this conversion.
-N1	vocabulary	1242	障る	妨碍，干扰，影响，有害于，对……有害	妨礙，干擾，影響，有害於，對……有害	Kept 干擾 for interference. 幹 would mean to do, and 乾 would mean dry No native speaker has reviewed this conversion.
-N1	vocabulary	1254	賛成	赞成，同意，支持，好感	贊成，同意，支援，好感	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	vocabulary	1289	仕掛ける	开始，布设（地雷），设置（陷阱），发动（战争），挑战	開始，佈設（地雷），設置（陷阱），發動（戰爭），挑戰	Rejected 設置→設定: 設定 is to configure, and this gloss is to set up or establish No native speaker has reviewed this conversion.
-N1	vocabulary	1312	支持	支持，维持	支援，維持	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	vocabulary	1316	施設	设施，机构，设备，（陆军）工兵	設施，機構，設備，（陸軍）工兵	Rejected 設備→裝置: 裝置 is one device, and 設備 is equipment (裝置 stays where the gloss already said 装置) No native speaker has reviewed this conversion.
-N1	vocabulary	1362	使命	使命，差事，信息	使命，差事，資訊	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	vocabulary	1389	修飾	装饰，修饰，点缀，润色（文章），修饰（语法）	裝飾，修飾，點綴，潤色（文章），修飾（文法）	语法→文法, the Taiwan term for grammar No native speaker has reviewed this conversion.
-N1	vocabulary	1440	消息	消息，书信，情况	訊息，書信，情況	消息→訊息, the Taiwan word for a message or news No native speaker has reviewed this conversion.
-N1	vocabulary	1447	奨励	奖励，促进，消息，致辞	獎勵，促進，訊息，致辭	消息→訊息, the Taiwan word for a message or news No native speaker has reviewed this conversion.
-N1	vocabulary	1486	審査	审查，检查，审核，调查	審查，檢查，審核，調查	Rejected 審核→稽核: 稽核 is a financial audit, and this gloss is an examination No native speaker has reviewed this conversion.
-N1	vocabulary	1575	上位	上级（等级而非班级），高阶（如字节），主机（连接设备的）	上級（等級而非班級），高階（如位元組），主機（連接設備的）	字节→位元組, the Taiwan word for a byte; Rejected 連接設備→連線裝置: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	vocabulary	1643	すんなり	顺利通过，毫无异议，苗条，纤细	順利通過，毫無異議，苗條，纖細	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through No native speaker has reviewed this conversion.
-N1	vocabulary	1688	声明	声明，宣言，公告	聲明，宣言，公告	Rejected 聲明→宣告: 宣告 is to proclaim, and this gloss is a statement No native speaker has reviewed this conversion.
-N1	vocabulary	1701	接触	接触，触摸	接觸，觸摸	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N1	vocabulary	1702	設置	设置，设立	設置，設立	Rejected 設置→設定: 設定 is to configure, and this gloss is to set up or establish No native speaker has reviewed this conversion.
-N1	vocabulary	1742	膳	（小）餐桌，托盘，饭菜	（小）餐桌，托盤，飯菜	Kept 托盤 for a tray. 託 would mean to entrust No native speaker has reviewed this conversion.
-N1	vocabulary	1762	捜索	搜索（尤指寻找失踪的人或物），调查	搜尋（尤指尋找失蹤的人或物），調查	搜索→搜尋, the Taiwan word for search No native speaker has reviewed this conversion.
-N1	vocabulary	1773	添える	添加，附上，附加，陪同，装饰，模仿，吞并	添加，附上，附加，陪同，裝飾，模仿，吞併	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add No native speaker has reviewed this conversion.
-N1	vocabulary	1906	保つ	保持，保存，持有，保留，维持，支撑，维系，持久，耐久，保持良好	保持，保存，持有，保留，維持，支撐，維繫，持久，耐久，保持良好	Rejected 保存→儲存: 儲存 is to store data, and this gloss is to keep or preserve No native speaker has reviewed this conversion.
-N1	vocabulary	1911	誰	表示人的形容词后缀	表示人的形容詞字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N1	vocabulary	2053	吐く	1. 呼出，2. 说（谎），3. 呕吐，吐出	1. 呼出，2. 說（謊），3. 嘔吐，吐出	Rejected 呼出→撥出: 撥出 is to dial a phone, and this gloss is to breathe out No native speaker has reviewed this conversion.
-N1	vocabulary	2070	伝言	口信，传闻，消息	口信，傳聞，訊息	消息→訊息, the Taiwan word for a message or news No native speaker has reviewed this conversion.
-N1	vocabulary	2092	連ねる	连接，联结，并排放在一起	連接，聯結，並排放在一起	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	vocabulary	2101	提携	合作，联手，合资，联系，联结	合作，聯手，合資，聯繫，聯結	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡) No native speaker has reviewed this conversion.
-N1	vocabulary	2121	手順	程序，步骤，规程	程序，步驟，規程	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure No native speaker has reviewed this conversion.
-N1	vocabulary	2129	手筈	安排，计划，程序	安排，計劃，程序	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure No native speaker has reviewed this conversion.
-N1	vocabulary	2169	伝達	传达（如消息），沟通，递送	傳達（如訊息），溝通，遞送	消息→訊息, the Taiwan word for a message or news No native speaker has reviewed this conversion.
-N1	vocabulary	2298	導入	引进，导入，引入	引進，導入，引入	Rejected 導入→匯入: 匯入 is a data import, and this gloss is to introduce No native speaker has reviewed this conversion.
-N1	vocabulary	2461	乗り換え	换乘（火车、公共汽车等）	換乘（火車、公車等）	公共汽车→公車, the Taiwan word for a city bus No native speaker has reviewed this conversion.
-N1	vocabulary	2483	配列	排列，数组（编程）	排列，陣列（程式設計）	数组（编程）→陣列（程式設計）: the note says this sense is programming, where Taiwan says 陣列 and 程式設計 No native speaker has reviewed this conversion.
-N1	vocabulary	2590	番目	基数词后缀	基數詞字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N1	vocabulary	2656	品質	质量，品质	品質	质量 and 品质 are both 品質 in Taiwan (質量 would be mass), so the two glosses are not doubled No native speaker has reviewed this conversion.
-N1	vocabulary	2811	報道	消息，报道	訊息，報道	消息→訊息, the Taiwan word for a message or news No native speaker has reviewed this conversion.
-N1	vocabulary	2819	保管	保管，看管，保存，寄存，存放	保管，看管，保存，寄存，存放	Rejected 保存→儲存: 儲存 is to store data, and this gloss is to keep or preserve No native speaker has reviewed this conversion.
-N1	vocabulary	2833	補助	援助，支持，帮助，辅助	援助，支援，幫助，輔助	支持→支援, the Taiwan word for support No native speaker has reviewed this conversion.
-N1	vocabulary	2853	本体	实体，真实形态，崇拜对象	實體，真實形態，崇拜對象	Rejected 對象→物件: 物件 is a thing or a programming object, and this gloss is a target or partner No native speaker has reviewed this conversion.
-N1	vocabulary	2858	本文	正文（文件的），正文（信件的）	正文（文件的），正文（信件的）	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents No native speaker has reviewed this conversion.
-N1	vocabulary	2863	妨害	干扰，妨碍，阻碍，干涉，阻塞	干擾，妨礙，阻礙，干涉，阻塞	Kept 干擾 for interference. 幹 would mean to do, and 乾 would mean dry No native speaker has reviewed this conversion.
-N1	vocabulary	2896	捲る	表示对该行为肆无忌惮的动词后缀	表示對該行為肆無忌憚的動詞字尾	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N1	vocabulary	2970	密接	相关，有联系，密切，亲密	相關，有聯繫，密切，親密	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡) No native speaker has reviewed this conversion.
-N1	vocabulary	2995	向け	面向……，以……为对象	面向……，以……為對象	Rejected 對象→物件: 物件 is a thing or a programming object, and this gloss is a target or partner No native speaker has reviewed this conversion.
-N1	vocabulary	3002	結び付き	联系，关系	聯繫，關係	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡) No native speaker has reviewed this conversion.
-N1	vocabulary	3003	結び付く	联系在一起，有关联，连接在一起	聯繫在一起，有關聯，連接在一起	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡); Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	vocabulary	3004	結び付ける	结合，连接，系上，打结固定	結合，連接，繫上，打結固定	Rejected 連接→連線: 連線 means going online, and this gloss is to connect No native speaker has reviewed this conversion.
-N1	vocabulary	3046	申し出る	向……报告，告知，建议，提交，请求，提出，主动提供信息	向……報告，告知，建議，提交，請求，提出，主動提供資訊	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	vocabulary	3052	目論見	计划，方案，项目，规划，意图，目标	計劃，方案，項目，規劃，意圖，目標	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans No native speaker has reviewed this conversion.
-N1	vocabulary	3063	持ち	1. 持有，负责，保管，主管，2. 耐用，耐久，寿命，抽签，3. 用法（后缀）	1. 持有，負責，保管，主管，2. 耐用，耐久，壽命，抽籤，3. 用法（字尾）	后缀→字尾, the Taiwan linguistic term No native speaker has reviewed this conversion.
-N1	vocabulary	3179	善し悪し	好坏，优缺点，质量，适合性	好壞，優缺點，品質，適合性	质量→品質: these glosses are quality, and in Taiwan 質量 means mass No native speaker has reviewed this conversion.
-N1	vocabulary	3221	良質	优质，上等质量	優質，上等品質	质量→品質: these glosses are quality, and in Taiwan 質量 means mass No native speaker has reviewed this conversion.
-N1	vocabulary	3289	インフォメーション	信息，咨询处	資訊，諮詢處	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	vocabulary	3300	オンライン	在线	線上	在线→線上, the Taiwan word for online No native speaker has reviewed this conversion.
-N1	vocabulary	3329	サイクル	周期，循环	週期，循環	Rejected 循環→迴圈: 迴圈 is a programming loop, and this gloss is a cycle No native speaker has reviewed this conversion.
-N1	vocabulary	3337	シナリオ	剧本，脚本，方案	劇本，腳本，方案	Rejected 腳本→指令碼: 指令碼 is a code script, and this gloss is a scenario No native speaker has reviewed this conversion.
-N1	vocabulary	3385	テレックス	电传，用户电报	電傳，用戶電報	Rejected 用戶電報→使用者電報: 用戶電報 is the name of telex No native speaker has reviewed this conversion.
-N1	vocabulary	3386	データ	数据	資料	数据→資料, the Taiwan word for data No native speaker has reviewed this conversion.
-N1	vocabulary	3394	トランジスター	晶体管	電晶體	晶体管→電晶體, the Taiwan word No native speaker has reviewed this conversion.
-N1	vocabulary	3451	メッセージ	信息，留言	資訊，留言	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	grammar	29	～とはいえ	虽说忙，联系一下总该做得到。	雖說忙，聯絡一下總該做得到。	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N1	grammar	40	～にかこつけて	他借口忙，没有联系。	他藉口忙，沒有聯絡。	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
-N1	grammar	43	～べからず	禁止触摸。	禁止觸摸。	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch No native speaker has reviewed this conversion.
-N1	grammar	54	～をふまえて	表示在考虑已有信息或条件之后再决定或行动。	表示在考慮已有資訊或條件之後再決定或行動。	信息→資訊, the Taiwan word for information No native speaker has reviewed this conversion.
-N1	grammar	64	～といえども	即使忙，联系一下总该做得到。	即使忙，聯絡一下總該做得到。	联系→聯絡, the Taiwan word for getting in touch No native speaker has reviewed this conversion.
+N5	vocabulary	170	カレー	咖喱	咖哩	咖喱→咖哩, the Taiwan spelling. No native speaker has reviewed this conversion.
+N5	vocabulary	248	コピーする	复印	影印	复印→影印, the Taiwan word for photocopying. No native speaker has reviewed this conversion.
+N5	vocabulary	278	自転車	自行车	腳踏車	自行车→腳踏車, the Taiwan word for a bicycle. No native speaker has reviewed this conversion.
+N5	vocabulary	352	タクシー	出租车	計程車	出租车→計程車, the Taiwan word for a taxi. No native speaker has reviewed this conversion.
+N5	vocabulary	373	地下鉄	地铁	地鐵	Kept 地鐵 for 地下鉄. 捷運 names the Taiwan metro system and is not the meaning of the Japanese word. No native speaker has reviewed this conversion.
+N5	vocabulary	420	時計	表；钟	錶；鐘	時計 is a watch or clock: 錶 and 鐘, not 表 and 鍾 (鍾 is the surname or 'to cherish'). No native speaker has reviewed this conversion.
+N5	vocabulary	438	撮る	拍照或录像	拍照或錄影	录像→錄影, the Taiwan word for a video recording. No native speaker has reviewed this conversion.
+N5	vocabulary	489	バス	公共汽车	公車	公共汽车→公車, the Taiwan word for a city bus. No native speaker has reviewed this conversion.
+N5	grammar	11	と	连接名词；也可标记引用。	連接名詞；也可標記引用。	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N5	grammar	25	～のほうが～より	公交车比电车方便。	公車比電車方便。	公交车→公車, the Taiwan word for a city bus. No native speaker has reviewed this conversion.
+N5	grammar	26	～のなかで～がいちばん～	一组中的最高级。	一組中的最高級。	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N4	kanji	24	通	交通；通过；大街；通勤；书信的量词	交通；通過；大街；通勤；書信的量詞	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N4	kanji	27	体	身体；物质；物体；现实；图像的量词	身體；物質；物體；現實；圖像的量詞	Rejected 圖像→影象: 圖像 is the ordinary word, and 影象 is not Taiwan usage for it. No native speaker has reviewed this conversion.
+N4	kanji	99	質	物质；质量；性情	物質；品質；性情	质量→品質: these glosses are quality, and in Taiwan 質量 means mass. No native speaker has reviewed this conversion.
+N4	vocabulary	145	乾く	变干	變乾	变干→變乾: 乾く is to become dry, not 幹 (to do). No native speaker has reviewed this conversion.
+N4	vocabulary	187	君	对熟悉年轻男性的后缀	對熟悉年輕男性的字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N4	vocabulary	257	触る	触摸	觸摸	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N4	vocabulary	318	スクリーン	屏幕	螢幕	屏幕→螢幕, the Taiwan word for a screen. No native speaker has reviewed this conversion.
+N4	vocabulary	392	ちゃん	对熟悉女性的后缀	對熟悉女性的字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N4	vocabulary	430	通る	通过	通過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N4	vocabulary	536	文法	语法	文法	语法→文法, the Taiwan term for grammar. No native speaker has reviewed this conversion.
+N4	vocabulary	624	連絡	联系	聯絡	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N4	grammar	2	そうです	外观样态，或转述来的信息。	外觀樣態，或轉述來的資訊。	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N4	grammar	44	～く/ ～にする	我决定要咖喱。	我決定要咖哩。	咖喱→咖哩, the Taiwan spelling. No native speaker has reviewed this conversion.
+N4	grammar	46	のに	尽管学了，还是没通过。	儘管學了，還是沒通過。	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N3	kanji	4	連	带领；连接；党派；团伙	帶領；連接；黨派；同夥	团伙→同夥. OpenCC's one pass stops at 團伙; 伙 in 'a gang' is 夥; Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N3	kanji	21	経	佛经；经度；通过；期满；经线	佛經；經度；通過；期滿；經線	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N3	kanji	51	支	分支；支持；维持	分支；支持；維持	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N3	kanji	62	資	资产；资源；资本；资金；数据；有助于	資產；資源；資本；資金；資料；有助於	数据→資料, the Taiwan word for data. No native speaker has reviewed this conversion.
+N3	kanji	77	件	事情；案件；事项；项目	事情；案件；事項；項目	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N3	kanji	87	増	增加；添加；增益；晋升	增加；添加；增益；晉升	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N3	kanji	110	格	地位；等级；身份；性格；法律或语法上的格	地位；等級；身份；性格；法律或文法上的格	语法→文法, the Taiwan term for grammar. No native speaker has reviewed this conversion.
+N3	kanji	188	様	先生；方式；情况；礼貌后缀	先生；方式；情況；禮貌字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	kanji	217	号	绰号；号码；项目；标题；假名；名字；呼叫	綽號；號碼；項目；標題；假名；名字；呼叫	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N3	kanji	277	等	等等；等级（第一）；质量；相等；相似	等等；等級（第一）；品質；相等；相似	质量→品質: these glosses are quality, and in Taiwan 質量 means mass. No native speaker has reviewed this conversion.
+N3	kanji	282	徒	晚辈；空虚；徒劳；无用；短暂之物；团伙；一伙；人们	晚輩；空虛；徒勞；無用；短暫之物；同夥；一夥；人們	团伙→同夥. OpenCC's one pass stops at 團伙; 伙 in 'a gang' is 夥. No native speaker has reviewed this conversion.
+N3	kanji	314	君	老兄；名字后缀	老兄；名字字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	vocabulary	5	合図	信号；暗号	訊號；暗號	信号→訊號, the Taiwan word for a signal. No native speaker has reviewed this conversion.
+N3	vocabulary	50	アルバム	相册	相簿	相册→相簿, the Taiwan word. No native speaker has reviewed this conversion.
+N3	vocabulary	54	案	计划；表示草案的后缀	計劃；表示草案的字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	vocabulary	57	案内	信息；指导；带领	資訊；指導；帶領	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	vocabulary	78	維持	维护；保存	維護；保存	Rejected 保存→儲存: 儲存 is to store data, and this gloss is to keep or preserve. No native speaker has reviewed this conversion.
+N3	vocabulary	187	援助	援助；帮助；支持	援助；幫助；支援	支持→支援, the Taiwan word for support in the sense of aid or technical support, which is the sense of this gloss. No native speaker has reviewed this conversion.
+N3	vocabulary	310	型	模具；模型；风格；形状；数据类型	模具；模型；風格；形狀；資料類型	数据类型→資料類型; 型別 would be a programming type, and 資料 is the Taiwan word for data. No native speaker has reviewed this conversion.
+N3	vocabulary	375	関連	关系；连接；相关性	關係；連接；相關性	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N3	vocabulary	436	共通	共性；社区	共性；社區	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community. No native speaker has reviewed this conversion.
+N3	vocabulary	449	記録	记录；会议记录；文件	記錄；會議記錄；文件	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents. No native speaker has reviewed this conversion.
+N3	vocabulary	509	計画	计划；项目；日程；方案；程序	計劃；項目；日程；方案；程序	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans; Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure. No native speaker has reviewed this conversion.
+N3	vocabulary	591	コード	代码；电线；和弦	代碼；電線；和絃	Rejected 代碼→程式碼: 程式碼 is source code, and this gloss is a code in general. No native speaker has reviewed this conversion.
+N3	vocabulary	623	コピー	（1）（照片）复印件；（2）书封上的简介	（1）（照片）影印件；（2）書封上的簡介	复印→影印, the Taiwan word for a photocopy. No native speaker has reviewed this conversion.
+N3	vocabulary	643	サービス	（1）服务；支持系统；（2）免费的商品或服务	（1）服務；支援系統；（2）免費的商品或服務	支持→支援, the Taiwan word for support in the sense of aid or technical support, which is the sense of this gloss. No native speaker has reviewed this conversion.
+N3	vocabulary	690	賛成	赞成；同意；支持；好感	贊成；同意；支持；好感	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N3	vocabulary	728	質	质量；本性（人）	品質；本性（人）	质量→品質: these glosses are quality, and in Taiwan 質量 means mass. No native speaker has reviewed this conversion.
+N3	vocabulary	732	実行	实践；表演；执行（如程序）；实现	實踐；表演；執行（如程序）；實現	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure. No native speaker has reviewed this conversion.
+N3	vocabulary	838	情報	信息；（军事）情报	資訊；（軍事）情報	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	vocabulary	859	書類	文件；公文	文件；公文	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents. No native speaker has reviewed this conversion.
+N3	vocabulary	868	信号	交通灯；信号；旗语	交通燈；訊號；旗語	信号→訊號, the Taiwan word for a signal. No native speaker has reviewed this conversion.
+N3	vocabulary	1043	対象	对象；对象（崇拜、研究等）；主体（征税等）	對象；對象（崇拜、研究等）；主體（徵稅等）	Rejected 對象→物件: 物件 is a thing or a programming object, and this gloss is a target or partner. No native speaker has reviewed this conversion.
+N3	vocabulary	1105	便り	消息；音信；信息；通信；信	消息；音信；資訊；通信；信	Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message; 信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	vocabulary	1122	チーズ	奶酪	乳酪	奶酪→乳酪, the Taiwan word for cheese. No native speaker has reviewed this conversion.
+N3	vocabulary	1133	知識	知识；信息	知識；資訊	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	vocabulary	1161	通過	通过；经过	通過；經過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N3	vocabulary	1164	通じる	通向；导致；通信；理解	通向；導致；通信；理解	Rejected 通信→通訊: 通訊 is telecommunications, and this gloss is to get through or correspond. No native speaker has reviewed this conversion.
+N3	vocabulary	1165	通信	通信；通讯；消息；信号	通信；通訊；消息；訊號	Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message; 信号→訊號, the Taiwan word for a signal. No native speaker has reviewed this conversion.
+N3	vocabulary	1174	付ける	附上；连接；添加；附加	附上；連接；添加；附加	Rejected 連接→連線: 連線 means going online, and this gloss is to connect; Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N3	vocabulary	1180	繋ぐ	系；系紧；连接；转接（电话）	繫；繫緊；連接；轉接（電話）	Rejected 連接→連線: 連線 means going online, and this gloss is to connect; 系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N3	vocabulary	1199	停留所	公共汽车或电车站	公車或電車站	公共汽车→公車, the Taiwan word for a city bus. No native speaker has reviewed this conversion.
+N3	vocabulary	1247	通す	让通过；忽略；继续	讓通過；忽略；繼續	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N3	vocabulary	1249	通り過ぎる	经过；通过	經過；通過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N3	vocabulary	1302	流す	排干；漂浮；流（血、泪）；巡游（如出租车）	排乾；漂浮；流（血、淚）；巡遊（如計程車）	出租车→計程車, the Taiwan word for a taxi; 排干→排乾: this is draining dry, not 幹 (to do). No native speaker has reviewed this conversion.
+N3	vocabulary	1447	針	针；指针（如时钟）	針；指針（如時鐘）	Rejected 指針→指標: a clock hand is 指針; 指標 is an index or a programming pointer. No native speaker has reviewed this conversion.
+N3	vocabulary	1450	バン	小圆面包；厢式车（旅行拖车）；增值网络	小圓麵包；廂式車（旅行拖車）；增值網路	网络→網路, the Taiwan word for a network. No native speaker has reviewed this conversion.
+N3	vocabulary	1476	ビデオ	视频	影片	视频→影片, the Taiwan word for a video. No native speaker has reviewed this conversion.
+N3	vocabulary	1501	不	不；非；否定前缀	不；非；否定字首	前缀→字首, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	vocabulary	1502	不	不；非；否定前缀	不；非；否定字首	前缀→字首, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	vocabulary	1545	触れる	触摸；被触摸；提及一个话题；感觉；违反（法律、版权等）；察觉	觸摸；被觸摸；提及一個話題；感覺；違反（法律、版權等）；察覺	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N3	vocabulary	1572	報告	报告；信息	報告；資訊	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	vocabulary	1638	丸	圆；整（月）；完美；纯洁；船名后缀	圓；整（月）；完美；純潔；船名字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	vocabulary	1643	回り	圆周；周围；循环	圓周；周圍；循環	Rejected 循環→迴圈: 迴圈 is a programming loop, and this gloss is a cycle. No native speaker has reviewed this conversion.
+N3	vocabulary	1644	万一	万一；有某种可能；如果万一；10000比1的几率	萬一；有某種可能；如果萬一；10000比1的機率	几率→機率, the Taiwan word for probability. No native speaker has reviewed this conversion.
+N3	vocabulary	1649	味方	朋友；盟友；支持者	朋友；盟友；支持者	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N3	vocabulary	1673	結ぶ	系；绑；连接	繫；綁；連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect; 系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N3	vocabulary	1682	命令	命令；指挥；法令；指令；（软件）指令	命令；指揮；法令；指令；（軟體）指令	软件→軟體, the Taiwan word for software. No native speaker has reviewed this conversion.
+N3	vocabulary	1699	文字	字母（字母表）；字符	字母（字母表）；字元	字符→字元, the Taiwan word for a character. No native speaker has reviewed this conversion.
+N3	vocabulary	1700	文字	字母（字母表）；字符	字母（字母表）；字元	字符→字元, the Taiwan word for a character. No native speaker has reviewed this conversion.
+N3	vocabulary	1809	列	队列；行；排	隊列；行；排	Rejected 隊列→佇列: 佇列 is a programming queue, and this gloss is a row or line. No native speaker has reviewed this conversion.
+N3	grammar	1	～たばかり	与普通过去时不同，重在强调事情刚刚发生、时间很近。	與普通過去時不同，重在強調事情剛剛發生、時間很近。	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N3	grammar	8	～によって	通过；取决于；由于；根据（原因、方法或来源）。 ‖ 2. 方法、手段：インターネットによって（通过互联网） ‖ ～によると是常见的传闻或消息来源句型。 ‖ 这些数据是通过问卷调查收集的。	透過；取決於；由於；根據（原因、方法或來源）。 ‖ 2. 方法、手段：インターネットによって（透過網際網路） ‖ ～によると是常見的傳聞或消息來源句型。 ‖ 這些資料是透過問卷調查收集的。	通过→透過, Taiwan wording for 'by means of' or 'through'; 互联网→網際網路, the Taiwan name for the Internet; Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message; 数据→資料, the Taiwan word for data. No native speaker has reviewed this conversion.
+N3	grammar	14	的	构词能力很强的后缀。许多情况下让名词像な形容词一样使用。	構詞能力很強的字尾。許多情況下讓名詞像な形容詞一樣使用。	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N3	grammar	30	～きり	见过那一次之后，就再没有联系。	見過那一次之後，就再沒有聯絡。	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N3	grammar	33	どうやら	根据有限信息作出的委婉推断。	根據有限資訊作出的委婉推斷。	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	grammar	35	さらに（更に）	补充更多信息，常有加强的作用。	補充更多資訊，常有加強的作用。	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N3	grammar	45	～によると	据；根据（信息来源）。 ‖ 用来引用消息来源（新闻、某人、数据）。	據；根據（資訊來源）。 ‖ 用來引用消息來源（新聞、某人、資料）。	信息→資訊, the Taiwan word for information; Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message; 数据→資料, the Taiwan word for data. No native speaker has reviewed this conversion.
+N2	kanji	29	算	计算；占卜；数字；算盘；概率	計算；占卜；數字；算盤；機率	概率→機率, the Taiwan word for probability. No native speaker has reviewed this conversion.
+N2	kanji	36	象	象；仿照；模仿；图像；形状；时代的征兆	象；仿照；模仿；圖像；形狀；時代的徵兆	Rejected 圖像→影象: 圖像 is the ordinary word, and 影象 is not Taiwan usage for it. No native speaker has reviewed this conversion.
+N2	kanji	83	捜	搜索；寻找；定位	搜尋；尋找；定位	搜索→搜尋, the Taiwan word for search. No native speaker has reviewed this conversion.
+N2	kanji	126	伸	扩展；伸展；延长；加长；增加	擴展；伸展；延長；加長；增加	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand. No native speaker has reviewed this conversion.
+N2	kanji	146	承	默认；听见；听从；被告知；接受	默認；聽見；聽從；被告知；接受	Rejected 默認→預設: 預設 is a computer default, and this gloss is tacit consent. No native speaker has reviewed this conversion.
+N2	kanji	176	誌	文件；记录	文件；記錄	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents. No native speaker has reviewed this conversion.
+N2	kanji	179	像	雕像；图画；图像；人物；肖像	雕像；圖畫；圖像；人物；肖像	Rejected 圖像→影象: 圖像 is the ordinary word, and 影象 is not Taiwan usage for it. No native speaker has reviewed this conversion.
+N2	kanji	189	触	接触；触摸；感觉；打；宣布；宣告；冲突	接觸；觸摸；感覺；打；宣佈；宣告；衝突	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N2	kanji	203	巻	卷轴；卷；书；部分；卷起；缠绕；系；线圈；书卷的量词	卷軸；卷；書；部分；捲起；纏繞；繫；線圈；書卷的量詞	系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N2	kanji	266	零	零；溢出；无；密码	零；溢出；無；密碼	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N2	kanji	296	干	干；烤干	乾；烤乾	The kanji gloss 干 here is the dry sense (烤干 follows it), so 乾 rather than 幹. No native speaker has reviewed this conversion.
+N2	kanji	313	乾	干旱；干；使干燥；喝光；天；皇帝	乾旱；乾；使乾燥；喝光；天；皇帝	The bare 干 between 干旱 and 使干燥 is the dry sense, so 乾 rather than 幹. No native speaker has reviewed this conversion.
+N2	vocabulary	34	あふれる	泛滥，溢出，充满	氾濫，溢出，充滿	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N2	vocabulary	74	一流	一流的，最高级的，首屈一指的，顶尖的	一流的，最高級的，首屈一指的，頂尖的	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N2	vocabulary	269	拡張	扩张，扩展，扩大，退出（ESC）	擴張，擴展，擴大，退出（ESC）	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand. No native speaker has reviewed this conversion.
+N2	vocabulary	274	確率	概率	機率	概率→機率, the Taiwan word for probability. No native speaker has reviewed this conversion.
+N2	vocabulary	277	可決	通过，批准，采纳（如：动议、议案），表决通过	通過，批准，採納（如：動議、議案），表決通過	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N2	vocabulary	321	鐘	钟，钟声	鐘，鐘聲	钟 here is a bell: 鐘, not 鍾. No native speaker has reviewed this conversion.
+N2	vocabulary	377	記号	符号，代码	符號，代碼	Rejected 代碼→程式碼: 程式碼 is source code, and this gloss is a code in general. No native speaker has reviewed this conversion.
+N2	vocabulary	405	行列	（1）队列，行列，（2）矩阵（数学）	（1）隊列，行列，（2）矩陣（數學）	Rejected 隊列→佇列: 佇列 is a programming queue, and this gloss is a row or line. No native speaker has reviewed this conversion.
+N2	vocabulary	505	高級	高级，高档	高級，高檔	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N2	vocabulary	506	公共	公共，社区，公共服务，社会，共同的	公共，社區，公共服務，社會，共同的	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community. No native speaker has reviewed this conversion.
+N2	vocabulary	528	高度	高度，海拔，高级的	高度，海拔，高級的	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N2	vocabulary	529	高等	高等，高级	高等，高級	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N2	vocabulary	535	項目	项目	項目	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N2	vocabulary	573	御無沙汰	久未联系，很久没写信或联络	久未聯絡，很久沒寫信或聯絡	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N2	vocabulary	574	こぼす	洒，溢出	灑，溢出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N2	vocabulary	575	こぼれる	溢出，洒出	溢出，灑出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N2	vocabulary	592	献立	菜单，节目，计划表	菜單，節目，計劃表	Rejected 菜單→選單: 選單 is a software menu, and this gloss is a menu of food or plans. No native speaker has reviewed this conversion.
+N2	vocabulary	740	周辺	周边，郊外，周围，（计算机）外围设备	周邊，郊外，周圍，（計算機）外圍設備	Rejected 設備→裝置: 裝置 is one device, and 設備 is equipment (裝置 stays where the gloss already said 装置). No native speaker has reviewed this conversion.
+N2	vocabulary	749	主語	（语法）主语	（文法）主語	语法→文法, the Taiwan term for grammar. No native speaker has reviewed this conversion.
+N2	vocabulary	756	循環	循环，轮转，周期	循環，輪轉，週期	Rejected 循環→迴圈: 迴圈 is a programming loop, and this gloss is a cycle. No native speaker has reviewed this conversion.
+N2	vocabulary	759	順序	顺序，次序，程序	順序，次序，程序	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure. No native speaker has reviewed this conversion.
+N2	vocabulary	768	上級	高级，高年级，上级	高級，高年級，上級	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N2	vocabulary	807	資料	资料，数据	資料，數據	Kept 數據 beside 資料 so the simplified pair 资料/数据 is not collapsed. Taiwan ordinarily says 資料 for data. No native speaker has reviewed this conversion.
+N2	vocabulary	911	接する	接触，连接，接待，接受	接觸，連接，接待，接受	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N2	vocabulary	913	接続	（1）连接，结合，接合，链接，（2）换乘火车	（1）連接，結合，接合，連結，（2）換乘火車	链接→連結, the Taiwan word for a link; 連接 is kept where the gloss says 连接; Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N2	vocabulary	1060	チップ	小费，筹码，芯片	小費，籌碼，晶片	芯片→晶片, the Taiwan word for a chip. No native speaker has reviewed this conversion.
+N2	vocabulary	1070	中性	中性（语法），中性（化学），冷漠，不育	中性（文法），中性（化學），冷漠，不育	语法→文法, the Taiwan term for grammar. No native speaker has reviewed this conversion.
+N2	vocabulary	1088	直通	直通，直达联系	直通，直達聯繫	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡). No native speaker has reviewed this conversion.
+N2	vocabulary	1116	着ける	附上，连接，添加，附加	附上，連接，添加，附加	Rejected 連接→連線: 連線 means going online, and this gloss is to connect; Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N2	vocabulary	1124	繋がり	联系，关联，关系	聯繫，關聯，關係	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡). No native speaker has reviewed this conversion.
+N2	vocabulary	1125	繋がる	被系在一起，与……相连，与……有关	被繫在一起，與……相連，與……有關	系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N2	vocabulary	1126	繋げる	连接	連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N2	vocabulary	1152	テーマ	主题，项目，话题（德语 Thema）	主題，項目，話題（德語 Thema）	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N2	vocabulary	1164	手続き	手续，（法律）程序，手续	手續，（法律）程序，手續	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure. No native speaker has reviewed this conversion.
+N2	vocabulary	1173	展開	展开，扩展（压缩的反义）	展開，擴展（壓縮的反義）	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand. No native speaker has reviewed this conversion.
+N2	vocabulary	1262	懐かしい	令人怀念的，可亲的，想念的	令人懷念的，可親的，想念的	Kept 懷念. 唸 would mean to read aloud; 念 here is to miss or remember. No native speaker has reviewed this conversion.
+N2	vocabulary	1311	農村	农村，农业社区，乡村	農村，農業社區，鄉村	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community. No native speaker has reviewed this conversion.
+N2	vocabulary	1324	乗換	换乘（列车、公共汽车等）	換乘（列車、公車等）	公共汽车→公車, the Taiwan word for a city bus. No native speaker has reviewed this conversion.
+N2	vocabulary	1433	ビニール	乙烯基，塑料	乙烯基，塑膠	塑料→塑膠, the Taiwan word for plastic. No native speaker has reviewed this conversion.
+N2	vocabulary	1453	広げる	展开，扩展，扩大，放大	展開，擴展，擴大，放大	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand. No native speaker has reviewed this conversion.
+N2	vocabulary	1471	複写	复印，副本	影印，副本	复印→影印, the Taiwan word for photocopying. No native speaker has reviewed this conversion.
+N2	vocabulary	1483	無沙汰	疏于联系，久疏问候	疏於聯絡，久疏問候	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N2	vocabulary	1500	増やす	增加，添加，增大	增加，添加，增大	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N2	vocabulary	1501	殖やす	增加，添加，增大	增加，添加，增大	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N2	vocabulary	1506	プラスチック	塑料	塑膠	塑料→塑膠, the Taiwan word for plastic. No native speaker has reviewed this conversion.
+N2	vocabulary	1513	プログラム	程序，节目	程式，節目	程序→程式 only here: プログラム is a program, listed beside 节目; other 程序 glosses stay a procedure. No native speaker has reviewed this conversion.
+N2	vocabulary	1570	干す	晾，晒干，使干燥，排干，喝干	晾，曬乾，使乾燥，排乾，喝乾	排干→排乾: this is draining dry, not 幹 (to do). No native speaker has reviewed this conversion.
+N2	vocabulary	1579	盆	灯笼节，亡灵节，托盘	燈籠節，亡靈節，托盤	Kept 托盤 for a tray. 託 would mean to entrust. No native speaker has reviewed this conversion.
+N2	vocabulary	1684	メニュー	菜单	菜單	Rejected 菜單→選單: 選單 is a software menu, and this gloss is a menu of food or plans. No native speaker has reviewed this conversion.
+N2	vocabulary	1772	寄せる	集中，聚集，添加，放到一边	集中，聚集，添加，放到一邊	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N2	grammar	22	および	正式的书面连接词。	正式的書面連接詞。	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N2	grammar	23	まんいち（万一）	用于概率很低的假设，常带谨慎或预备之意。 ‖ 万一迟到了也请联系我。	用於機率很低的假設，常帶謹慎或預備之意。 ‖ 萬一遲到了也請聯絡我。	概率→機率, the Taiwan word for probability; 联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N2	grammar	43	せめて	至少希望你联系我一下。	至少希望你聯絡我一下。	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N2	grammar	49	ものの	虽然贵，质量却好。	雖然貴，品質卻好。	质量→品質: these glosses are quality, and in Taiwan 質量 means mass. No native speaker has reviewed this conversion.
+N2	grammar	51	それにしても	忙我能理解，可还是一点联系都没有。	忙我能理解，可還是一點聯絡都沒有。	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N2	grammar	57	つうじて（通じて）	通过；整个……期间；经由。 ‖ 通过互联网认识的。 ‖ 通过朋友联系了他。	透過；整個……期間；經由。 ‖ 透過網際網路認識的。 ‖ 透過朋友聯絡了他。	通过→透過, Taiwan wording for 'by means of' or 'through'; 互联网→網際網路, the Taiwan name for the Internet; 联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N1	kanji	3	保	保护；保证；保持；维持；支持	保護；保證；保持；維持；支持	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N1	kanji	5	結	系；绑；契约；加入；组织；盘发；扣上	繫；綁；契約；加入；組織；盤發；扣上	系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N1	kanji	12	挙	举起；计划；项目；行为；行动	舉起；計劃；項目；行為；行動	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N1	kanji	22	井	井；井栏；城镇；社区	井；井欄；城鎮；社區	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community. No native speaker has reviewed this conversion.
+N1	kanji	24	展	展开；扩展	展開；擴展	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand. No native speaker has reviewed this conversion.
+N1	kanji	28	条	条款；条目；项目；条纹；条痕	條款；條目；項目；條紋；條痕	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N1	kanji	56	推	推测；推断；猜测；假定；支持	推測；推斷；猜測；假定；支持	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N1	kanji	80	拡	拓宽；延伸；扩展；扩大	拓寬；延伸；擴展；擴大	Rejected 擴展→擴充套件: 擴充套件 is an extension pack, and this gloss is to expand. No native speaker has reviewed this conversion.
+N1	kanji	104	伊	意大利；那一个	義大利；那一個	意大利→義大利, the Taiwan name. No native speaker has reviewed this conversion.
+N1	kanji	136	締	收紧；系；关闭；锁；扣紧	收緊；繫；關閉；鎖；扣緊	系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N1	kanji	146	陣	营地；阵势；队列；位置	營地；陣勢；隊列；位置	Rejected 隊列→佇列: 佇列 is a programming queue, and this gloss is a row or line. No native speaker has reviewed this conversion.
+N1	kanji	170	盤	托盘；浅碗；大盘；桶；板；唱片	托盤；淺碗；大盤；桶；板；唱片	Kept 托盤 for a tray. 託 would mean to entrust. No native speaker has reviewed this conversion.
+N1	kanji	171	項	段落；颈背；条款；项目；用语	段落；頸背；條款；項目；用語	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N1	kanji	197	貢	贡品；支持；财政	貢品；支持；財政	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N1	kanji	241	駆	驱赶；跑；奔驰；前进；激励；推动	驅趕；跑；奔馳；前進；激勵；推動	Rejected 奔馳→賓士: 賓士 is Mercedes-Benz, and this gloss is to gallop. No native speaker has reviewed this conversion.
+N1	kanji	334	詳	详细；完整；细微；准确；消息灵通	詳細；完整；細微；準確；消息靈通	Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message. No native speaker has reviewed this conversion.
+N1	kanji	335	抵	抵抗；到达；触摸	抵抗；到達；觸摸	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N1	kanji	343	網	网；网络	網；網路	网络→網路, the Taiwan word for a network. No native speaker has reviewed this conversion.
+N1	kanji	374	鎖	链；镣铐；连接	鏈；鐐銬；連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	kanji	401	縁	缘分；关系；连接；边缘；边界；边缘；边缘	緣分；關係；連接；邊緣；邊界；邊緣；邊緣	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	kanji	412	剣	军刀；剑；刀刃；钟针	軍刀；劍；刀刃；鐘針	钟针 is a clock hand: 鐘針, not 鍾針. No native speaker has reviewed this conversion.
+N1	kanji	520	帳	笔记本；账簿；相册	筆記本；帳簿；相簿	相册→相簿, the Taiwan word. No native speaker has reviewed this conversion.
+N1	kanji	660	盆	盆；灯节；托盘	盆；燈節；托盤	Kept 托盤 for a tray. 託 would mean to entrust. No native speaker has reviewed this conversion.
+N1	kanji	682	虜	俘虏；蛮人；对敌人的低级称呼	俘虜；蠻人；對敵人的低級稱呼	Rejected 高級/最高級→高階: 高階 is a rank or a computing level, not high-class or the superlative. No native speaker has reviewed this conversion.
+N1	kanji	684	鐘	钟；锣；编钟	鐘；鑼；編鐘	钟 here is a bell: 鐘, not 鍾. No native speaker has reviewed this conversion.
+N1	kanji	714	垂	下垂；悬挂；挂；没精打采	下垂；懸掛；掛；沒精打采	Kept 沒精打采, the set phrase. 採 would mean to pick. No native speaker has reviewed this conversion.
+N1	kanji	747	縛	捆绑；逮捕；绑；系；约束	捆綁；逮捕；綁；繫；約束	系→繫: this gloss is to tie or fasten, and 系 is only for lineage, system or department. No native speaker has reviewed this conversion.
+N1	kanji	779	幣	现金；坏习惯；自谦前缀；礼物；神道教布、绳、剪纸供品	現金；壞習慣；自謙字首；禮物；神道教布、繩、剪紙供品	前缀→字首, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N1	kanji	895	逓	接力；轮流；发送	接力；輪流；發送	Rejected 發送→傳送: 傳送 leans toward transmitting data, and this gloss is to send in turn. No native speaker has reviewed this conversion.
+N1	kanji	1118	邑	村庄；乡村社区；右村旁（第163号）	村莊；鄉村社區；右村旁（第163號）	Rejected 社區→社群: 社群 is an online community, and this gloss is a neighbourhood or community. No native speaker has reviewed this conversion.
+N1	kanji	1231	濫	过度；溢出；铺开	過度；溢出；鋪開	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N1	vocabulary	75	溢れる	泛滥、溢出、充满	氾濫、溢出、充滿	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N1	vocabulary	83	網	网、网络	網、網路	网络→網路, the Taiwan word for a network. No native speaker has reviewed this conversion.
+N1	vocabulary	109	合わす	合在一起、面对、联合、相对、结合、连接、加起来、混合、匹配	合在一起、面對、聯合、相對、結合、連接、加起來、混合、匹配	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	vocabulary	122	伊井	那个、意大利	那個、義大利	意大利→義大利, the Taiwan name. No native speaker has reviewed this conversion.
+N1	vocabulary	158	弄る	触摸、乱动	觸摸、亂動	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N1	vocabulary	184	一部	1. 一份（如文件）、2. 一部分、部分地、一些	1. 一份（如文件）、2. 一部分、部分地、一些	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents. No native speaker has reviewed this conversion.
+N1	vocabulary	192	一括	全部一起、批量、一大块、一捆、总结	全部一起、批次、一大塊、一捆、總結	批量→批次, the Taiwan word for a batch. No native speaker has reviewed this conversion.
+N1	vocabulary	254	埋まる	被埋、被包围、溢出、被填满	被埋、被包圍、溢出、被填滿	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N1	vocabulary	304	英字	英文字母（字符）	英文字母（字元）	字符→字元, the Taiwan word for a character. No native speaker has reviewed this conversion.
+N1	vocabulary	313	縁	机缘、命运、宿命、关系、纽带、联系、因缘	機緣、命運、宿命、關係、紐帶、聯繫、因緣	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡). No native speaker has reviewed this conversion.
+N1	vocabulary	354	お蔭	（您的）支持、帮助	（您的）支持、幫助	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N1	vocabulary	457	下位	低位、下属、低位（如字节）	低位、下屬、低位（如位元組）	字节→位元組, the Taiwan word for a byte. No native speaker has reviewed this conversion.
+N1	vocabulary	502	格	地位、性格、格（语法）	地位、性格、格（文法）	语法→文法, the Taiwan term for grammar. No native speaker has reviewed this conversion.
+N1	vocabulary	571	加入	成为成员、加入、参加、准许加入、订阅、隶属、遵守、签署	成為成員、加入、參加、准許加入、訂閱、隸屬、遵守、簽署	Kept 准許 for permission. 準 is a standard or a level. No native speaker has reviewed this conversion.
+N1	vocabulary	584	加味	调味、添加风味	調味、添加風味	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N1	vocabulary	606	交わす	交换（信息）、躲避、避开、回避、转移	交換（資訊）、躲避、避開、迴避、轉移	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	vocabulary	694	企画	企划、项目	企劃、項目	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N1	vocabulary	803	局限	局限、限定在局部	侷限、限定在局部	Rejected 局部→區域性: 區域性 means regional, and this gloss is partial. No native speaker has reviewed this conversion.
+N1	vocabulary	885	組み合わせる	拼合、结合、连接	拼合、結合、連接	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	vocabulary	980	原書	原书，原文件	原書，原文件	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents. No native speaker has reviewed this conversion.
+N1	vocabulary	1069	漕ぐ	划（船），摇桨，蹬（踏板）	划（船），搖槳，蹬（踏板）	划（船）stays 划: the parentheses stopped OpenCC seeing 划船, and 劃 would mean to mark off. No native speaker has reviewed this conversion.
+N1	vocabulary	1074	心得	心得，知识，信息	心得，知識，資訊	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	vocabulary	1118	零す	洒，溢出	灑，溢出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N1	vocabulary	1119	零れる	溢出，洒出	溢出，灑出	Rejected 溢出→溢位: 溢位 is arithmetic overflow, and this gloss is a liquid overflowing. No native speaker has reviewed this conversion.
+N1	vocabulary	1162	ご無沙汰	久未通信或联系	久未通信或聯絡	联系→聯絡, the Taiwan word for getting in touch; Rejected 通信→通訊: 通訊 is telecommunications, and this gloss is to get through or correspond. No native speaker has reviewed this conversion.
+N1	vocabulary	1242	障る	妨碍，干扰，影响，有害于，对……有害	妨礙，干擾，影響，有害於，對……有害	Kept 干擾 for interference. 幹 would mean to do, and 乾 would mean dry. No native speaker has reviewed this conversion.
+N1	vocabulary	1254	賛成	赞成，同意，支持，好感	贊成，同意，支持，好感	Kept 支持 (not 支援): this gloss is to back, agree with or support a person or idea, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N1	vocabulary	1289	仕掛ける	开始，布设（地雷），设置（陷阱），发动（战争），挑战	開始，佈設（地雷），設置（陷阱），發動（戰爭），挑戰	Rejected 設置→設定: 設定 is to configure, and this gloss is to set up or establish. No native speaker has reviewed this conversion.
+N1	vocabulary	1312	支持	支持，维持	支持，維持	Kept 支持 (not 支援): the headword itself means to support or back, and 支援 means aid or technical support. No native speaker has reviewed this conversion.
+N1	vocabulary	1316	施設	设施，机构，设备，（陆军）工兵	設施，機構，設備，（陸軍）工兵	Rejected 設備→裝置: 裝置 is one device, and 設備 is equipment (裝置 stays where the gloss already said 装置). No native speaker has reviewed this conversion.
+N1	vocabulary	1362	使命	使命，差事，信息	使命，差事，資訊	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	vocabulary	1389	修飾	装饰，修饰，点缀，润色（文章），修饰（语法）	裝飾，修飾，點綴，潤色（文章），修飾（文法）	语法→文法, the Taiwan term for grammar. No native speaker has reviewed this conversion.
+N1	vocabulary	1440	消息	消息，书信，情况	消息，書信，情況	Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message. No native speaker has reviewed this conversion.
+N1	vocabulary	1447	奨励	奖励，促进，消息，致辞	獎勵，促進，訊息，致辭	消息→訊息, the Taiwan word for a message, which is the sense of this gloss. No native speaker has reviewed this conversion.
+N1	vocabulary	1486	審査	审查，检查，审核，调查	審查，檢查，審核，調查	Rejected 審核→稽核: 稽核 is a financial audit, and this gloss is an examination. No native speaker has reviewed this conversion.
+N1	vocabulary	1575	上位	上级（等级而非班级），高阶（如字节），主机（连接设备的）	上級（等級而非班級），高階（如位元組），主機（連接設備的）	字节→位元組, the Taiwan word for a byte; Rejected 連接設備→連線裝置: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	vocabulary	1643	すんなり	顺利通过，毫无异议，苗条，纤细	順利通過，毫無異議，苗條，纖細	Rejected 通過→透過: 透過 is 'by means of', and this gloss is to pass or go through. No native speaker has reviewed this conversion.
+N1	vocabulary	1688	声明	声明，宣言，公告	聲明，宣言，公告	Rejected 聲明→宣告: 宣告 is to proclaim, and this gloss is a statement. No native speaker has reviewed this conversion.
+N1	vocabulary	1701	接触	接触，触摸	接觸，觸摸	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N1	vocabulary	1702	設置	设置，设立	設置，設立	Rejected 設置→設定: 設定 is to configure, and this gloss is to set up or establish. No native speaker has reviewed this conversion.
+N1	vocabulary	1742	膳	（小）餐桌，托盘，饭菜	（小）餐桌，托盤，飯菜	Kept 托盤 for a tray. 託 would mean to entrust. No native speaker has reviewed this conversion.
+N1	vocabulary	1762	捜索	搜索（尤指寻找失踪的人或物），调查	搜尋（尤指尋找失蹤的人或物），調查	搜索→搜尋, the Taiwan word for search. No native speaker has reviewed this conversion.
+N1	vocabulary	1773	添える	添加，附上，附加，陪同，装饰，模仿，吞并	添加，附上，附加，陪同，裝飾，模仿，吞併	Rejected 添加→新增: 新增 is to add a new record, and this gloss is simply to add. No native speaker has reviewed this conversion.
+N1	vocabulary	1906	保つ	保持，保存，持有，保留，维持，支撑，维系，持久，耐久，保持良好	保持，保存，持有，保留，維持，支撐，維繫，持久，耐久，保持良好	Rejected 保存→儲存: 儲存 is to store data, and this gloss is to keep or preserve. No native speaker has reviewed this conversion.
+N1	vocabulary	1911	誰	表示人的形容词后缀	表示人的形容詞字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N1	vocabulary	2053	吐く	1. 呼出，2. 说（谎），3. 呕吐，吐出	1. 呼出，2. 說（謊），3. 嘔吐，吐出	Rejected 呼出→撥出: 撥出 is to dial a phone, and this gloss is to breathe out. No native speaker has reviewed this conversion.
+N1	vocabulary	2070	伝言	口信，传闻，消息	口信，傳聞，訊息	消息→訊息, the Taiwan word for a message, which is the sense of this gloss. No native speaker has reviewed this conversion.
+N1	vocabulary	2092	連ねる	连接，联结，并排放在一起	連接，聯結，並排放在一起	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	vocabulary	2101	提携	合作，联手，合资，联系，联结	合作，聯手，合資，聯繫，聯結	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡). No native speaker has reviewed this conversion.
+N1	vocabulary	2121	手順	程序，步骤，规程	程序，步驟，規程	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure. No native speaker has reviewed this conversion.
+N1	vocabulary	2129	手筈	安排，计划，程序	安排，計劃，程序	Rejected 程序→程式: 程式 is a computer program, and this gloss is a procedure. No native speaker has reviewed this conversion.
+N1	vocabulary	2169	伝達	传达（如消息），沟通，递送	傳達（如消息），溝通，遞送	Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message. No native speaker has reviewed this conversion.
+N1	vocabulary	2298	導入	引进，导入，引入	引進，導入，引入	Rejected 導入→匯入: 匯入 is a data import, and this gloss is to introduce. No native speaker has reviewed this conversion.
+N1	vocabulary	2461	乗り換え	换乘（火车、公共汽车等）	換乘（火車、公車等）	公共汽车→公車, the Taiwan word for a city bus. No native speaker has reviewed this conversion.
+N1	vocabulary	2483	配列	排列，数组（编程）	排列，陣列（程式設計）	数组（编程）→陣列（程式設計）: the note says this sense is programming, where Taiwan says 陣列 and 程式設計. No native speaker has reviewed this conversion.
+N1	vocabulary	2590	番目	基数词后缀	基數詞字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N1	vocabulary	2656	品質	质量，品质	品質	质量 and 品质 are both 品質 in Taiwan (質量 would be mass), so the two glosses are not doubled. No native speaker has reviewed this conversion.
+N1	vocabulary	2811	報道	消息，报道	消息，報道	Kept 消息 (not 訊息): this gloss is news or tidings, and 訊息 means a message. No native speaker has reviewed this conversion.
+N1	vocabulary	2819	保管	保管，看管，保存，寄存，存放	保管，看管，保存，寄存，存放	Rejected 保存→儲存: 儲存 is to store data, and this gloss is to keep or preserve. No native speaker has reviewed this conversion.
+N1	vocabulary	2833	補助	援助，支持，帮助，辅助	援助，支援，幫助，輔助	支持→支援, the Taiwan word for support in the sense of aid or technical support, which is the sense of this gloss. No native speaker has reviewed this conversion.
+N1	vocabulary	2853	本体	实体，真实形态，崇拜对象	實體，真實形態，崇拜對象	Rejected 對象→物件: 物件 is a thing or a programming object, and this gloss is a target or partner. No native speaker has reviewed this conversion.
+N1	vocabulary	2858	本文	正文（文件的），正文（信件的）	正文（文件的），正文（信件的）	Rejected 文件→檔案: 檔案 is a computer file, and these glosses are documents. No native speaker has reviewed this conversion.
+N1	vocabulary	2863	妨害	干扰，妨碍，阻碍，干涉，阻塞	干擾，妨礙，阻礙，干涉，阻塞	Kept 干擾 for interference. 幹 would mean to do, and 乾 would mean dry. No native speaker has reviewed this conversion.
+N1	vocabulary	2896	捲る	表示对该行为肆无忌惮的动词后缀	表示對該行為肆無忌憚的動詞字尾	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N1	vocabulary	2970	密接	相关，有联系，密切，亲密	相關，有聯繫，密切，親密	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡). No native speaker has reviewed this conversion.
+N1	vocabulary	2995	向け	面向……，以……为对象	面向……，以……為對象	Rejected 對象→物件: 物件 is a thing or a programming object, and this gloss is a target or partner. No native speaker has reviewed this conversion.
+N1	vocabulary	3002	結び付き	联系，关系	聯繫，關係	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡). No native speaker has reviewed this conversion.
+N1	vocabulary	3003	結び付く	联系在一起，有关联，连接在一起	聯繫在一起，有關聯，連接在一起	Kept 聯繫: this gloss is a connection or tie, not getting in touch (聯絡); Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	vocabulary	3004	結び付ける	结合，连接，系上，打结固定	結合，連接，繫上，打結固定	Rejected 連接→連線: 連線 means going online, and this gloss is to connect. No native speaker has reviewed this conversion.
+N1	vocabulary	3046	申し出る	向……报告，告知，建议，提交，请求，提出，主动提供信息	向……報告，告知，建議，提交，請求，提出，主動提供資訊	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	vocabulary	3052	目論見	计划，方案，项目，规划，意图，目标	計劃，方案，項目，規劃，意圖，目標	Rejected 項目→專案: 專案 is a business project, and these glosses are items, headings or plans. No native speaker has reviewed this conversion.
+N1	vocabulary	3063	持ち	1. 持有，负责，保管，主管，2. 耐用，耐久，寿命，抽签，3. 用法（后缀）	1. 持有，負責，保管，主管，2. 耐用，耐久，壽命，抽籤，3. 用法（字尾）	后缀→字尾, the Taiwan linguistic term. No native speaker has reviewed this conversion.
+N1	vocabulary	3179	善し悪し	好坏，优缺点，质量，适合性	好壞，優缺點，品質，適合性	质量→品質: these glosses are quality, and in Taiwan 質量 means mass. No native speaker has reviewed this conversion.
+N1	vocabulary	3221	良質	优质，上等质量	優質，上等品質	质量→品質: these glosses are quality, and in Taiwan 質量 means mass. No native speaker has reviewed this conversion.
+N1	vocabulary	3289	インフォメーション	信息，咨询处	資訊，諮詢處	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	vocabulary	3300	オンライン	在线	線上	在线→線上, the Taiwan word for online. No native speaker has reviewed this conversion.
+N1	vocabulary	3329	サイクル	周期，循环	週期，循環	Rejected 循環→迴圈: 迴圈 is a programming loop, and this gloss is a cycle. No native speaker has reviewed this conversion.
+N1	vocabulary	3337	シナリオ	剧本，脚本，方案	劇本，腳本，方案	Rejected 腳本→指令碼: 指令碼 is a code script, and this gloss is a scenario. No native speaker has reviewed this conversion.
+N1	vocabulary	3385	テレックス	电传，用户电报	電傳，用戶電報	Rejected 用戶電報→使用者電報: 用戶電報 is the name of telex. No native speaker has reviewed this conversion.
+N1	vocabulary	3386	データ	数据	資料	数据→資料, the Taiwan word for data. No native speaker has reviewed this conversion.
+N1	vocabulary	3394	トランジスター	晶体管	電晶體	晶体管→電晶體, the Taiwan word. No native speaker has reviewed this conversion.
+N1	vocabulary	3451	メッセージ	信息，留言	資訊，留言	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	grammar	29	～とはいえ	虽说忙，联系一下总该做得到。	雖說忙，聯絡一下總該做得到。	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N1	grammar	40	～にかこつけて	他借口忙，没有联系。	他藉口忙，沒有聯絡。	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
+N1	grammar	43	～べからず	禁止触摸。	禁止觸摸。	Rejected 觸摸→觸控: 觸控 is a touch control, and this gloss is to touch. No native speaker has reviewed this conversion.
+N1	grammar	54	～をふまえて	表示在考虑已有信息或条件之后再决定或行动。	表示在考慮已有資訊或條件之後再決定或行動。	信息→資訊, the Taiwan word for information. No native speaker has reviewed this conversion.
+N1	grammar	64	～といえども	即使忙，联系一下总该做得到。	即使忙，聯絡一下總該做得到。	联系→聯絡, the Taiwan word for getting in touch. No native speaker has reviewed this conversion.
