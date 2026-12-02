@@ -1,10 +1,101 @@
 row	headword	column	category	tanos_value	repo_value	note	status
 -	(summary)	vocab	other			141 kana-only entries have an empty headword cell in the Tanos list; by project convention the vocab column repeats the reading, so these rows are not listed one by one.	filled-by-us
+12	浅い	explainer	spacing-fixed	shallow,superficial	shallow, superficial	Mechanical: comma not followed by a space: space added.	fixed-by-us
+36	以上	explainer	spacing-fixed	more than,this is all	more than, this is all	Mechanical: comma not followed by a space: space added.	fixed-by-us
+47	いらっしゃる	explainer	spacing-fixed	(respectful) to be,to come or to go	(respectful) to be, to come or to go	Mechanical: comma not followed by a space: space added.	fixed-by-us
+48	植える	explainer	spacing-fixed	to plant,to grow	to plant, to grow	Mechanical: comma not followed by a space: space added.	fixed-by-us
 82	起す	vocab	other	起す	起す	Older okurigana spelling (起す); the current spelling is 起こす.	as-published
+84	怒る	explainer	spacing-fixed	to get angry,to be angry	to get angry, to be angry	Mechanical: comma not followed by a space: space added.	fixed-by-us
 88	落る	vocab	other	落る	落る	Older okurigana spelling (落る); the current spelling is 落ちる.	as-published
+92	音	explainer	spacing-fixed	sound,note	sound, note	Mechanical: comma not followed by a space: space added.	fixed-by-us
+98	お見舞い	explainer	spacing-fixed	calling on someone who is ill,enquiry	calling on someone who is ill, enquiry	Mechanical: comma not followed by a space: space added.	fixed-by-us
+101	思う	explainer	spacing-fixed	to think,to feel	to think, to feel	Mechanical: comma not followed by a space: space added.	fixed-by-us
 123	ガス	explainer	wrong-gloss	petrol	petrol	Gloss "petrol" does not fit ガス (gas).	as-published
+134	必ず	explainer	spacing-fixed	certainly,necessarily	certainly, necessarily	Mechanical: comma not followed by a space: space added.	fixed-by-us
+136	彼女	explainer	spacing-fixed	she,girlfriend	she, girlfriend	Mechanical: comma not followed by a space: space added.	fixed-by-us
+140	噛む	explainer	spacing-fixed	to bite,to chew	to bite, to chew	Mechanical: comma not followed by a space: space added.	fixed-by-us
+143	彼	explainer	spacing-fixed	he,boyfriend	he, boyfriend	Mechanical: comma not followed by a space: space added.	fixed-by-us
+146	代わり	explainer	spacing-fixed	substitute,alternate	substitute, alternate	Mechanical: comma not followed by a space: space added.	fixed-by-us
 150	看護婦	vocab	other	看護婦	看護婦	Dated term (看護婦); the current official term is 看護師.	as-published
+152	気	explainer	spacing-fixed	spirit,mood	spirit, mood	Mechanical: comma not followed by a space: space added.	fixed-by-us
+157	技術	explainer	spacing-fixed	art,technology,skill	art, technology, skill	Mechanical: comma not followed by a space: space added.	fixed-by-us
 164	決る	vocab	other	決る	決る	Older okurigana spelling (決る); the current spelling is 決まる.	as-published
+167	気持ち	explainer	spacing-fixed	feeling,mood	feeling, mood	Mechanical: comma not followed by a space: space added.	fixed-by-us
+169	客	explainer	spacing-fixed	guest,customer	guest, customer	Mechanical: comma not followed by a space: space added.	fixed-by-us
+177	具合	explainer	spacing-fixed	condition,health	condition, health	Mechanical: comma not followed by a space: space added.	fixed-by-us
+178	空気	explainer	spacing-fixed	air,atmosphere	air, atmosphere	Mechanical: comma not followed by a space: space added.	fixed-by-us
+186	暮れる	explainer	spacing-fixed	to get dark,to come to an end	to get dark, to come to an end	Mechanical: comma not followed by a space: space added.	fixed-by-us
+191	経済	explainer	spacing-fixed	finance,economy	finance, economy	Mechanical: comma not followed by a space: space added.	fixed-by-us
+195	景色	explainer	spacing-fixed	scene,landscape	scene, landscape	Mechanical: comma not followed by a space: space added.	fixed-by-us
+200	原因	explainer	spacing-fixed	cause,source	cause, source	Mechanical: comma not followed by a space: space added.	fixed-by-us
+203	研究室	explainer	spacing-fixed	study room,laboratory	study room, laboratory	Mechanical: comma not followed by a space: space added.	fixed-by-us
+214	交通	explainer	spacing-fixed	traffic,transportation	traffic, transportation	Mechanical: comma not followed by a space: space added.	fixed-by-us
+219	心	explainer	spacing-fixed	core,heart	core, heart	Mechanical: comma not followed by a space: space added.	fixed-by-us
+222	ご存じ	explainer	spacing-fixed	knowing,acquaintance	knowing, acquaintance	Mechanical: comma not followed by a space: space added.	fixed-by-us
+225	こと	explainer	spacing-fixed	thing,matter	thing, matter	Mechanical: comma not followed by a space: space added.	fixed-by-us
+227	このあいだ	explainer	spacing-fixed	the other day,recently	the other day, recently	Mechanical: comma not followed by a space: space added.	fixed-by-us
+228	このごろ	explainer	spacing-fixed	these days,nowadays	these days, nowadays	Mechanical: comma not followed by a space: space added.	fixed-by-us
+239	今度	explainer	spacing-fixed	now,next time	now, next time	Mechanical: comma not followed by a space: space added.	fixed-by-us
+242	最近	explainer	spacing-fixed	latest,nowadays	latest, nowadays	Mechanical: comma not followed by a space: space added.	fixed-by-us
+243	最後	explainer	spacing-fixed	last,end	last, end	Mechanical: comma not followed by a space: space added.	fixed-by-us
+244	最初	explainer	spacing-fixed	beginning,first	beginning, first	Mechanical: comma not followed by a space: space added.	fixed-by-us
+245	坂	explainer	spacing-fixed	slope,hill	slope, hill	Mechanical: comma not followed by a space: space added.	fixed-by-us
+247	下る	explainer	spacing-fixed	to get down,to descend	to get down, to descend	Mechanical: comma not followed by a space: space added.	fixed-by-us
+248	盛ん	explainer	spacing-fixed	popularity,prosperous	popularity, prosperous	Mechanical: comma not followed by a space: space added.	fixed-by-us
+249	下げる	explainer	spacing-fixed	to hang,to lower,to move back	to hang, to lower, to move back	Mechanical: comma not followed by a space: space added.	fixed-by-us
+256	騒ぐ	explainer	spacing-fixed	to make noise,to be excited	to make noise, to be excited	Mechanical: comma not followed by a space: space added.	fixed-by-us
+264	試合	explainer	spacing-fixed	match,game	match, game	Mechanical: comma not followed by a space: space added.	fixed-by-us
 266	しかる	explainer	wrong-gloss	a particular	a particular	Gloss "a particular" does not fit しかる (to scold).	as-published
+273	しっかり	explainer	spacing-fixed	firmly,steadily	firmly, steadily	Mechanical: comma not followed by a space: space added.	fixed-by-us
+274	失敗	explainer	spacing-fixed	failure,mistake	failure, mistake	Mechanical: comma not followed by a space: space added.	fixed-by-us
+281	社会	explainer	spacing-fixed	society,public	society, public	Mechanical: comma not followed by a space: space added.	fixed-by-us
+283	じゃま	explainer	spacing-fixed	hindrance,intrusion	hindrance, intrusion	Mechanical: comma not followed by a space: space added.	fixed-by-us
+286	習慣	explainer	spacing-fixed	custom,manners	custom, manners	Mechanical: comma not followed by a space: space added.	fixed-by-us
+287	住所	explainer	spacing-fixed	an address,a residence	an address, a residence	Mechanical: comma not followed by a space: space added.	fixed-by-us
+299	将来	explainer	spacing-fixed	future,prospects	future, prospects	Mechanical: comma not followed by a space: space added.	fixed-by-us
+313	数学	explainer	spacing-fixed	mathematics,arithmetic	mathematics, arithmetic	Mechanical: comma not followed by a space: space added.	fixed-by-us
+322	すっと	explainer	spacing-fixed	straight,all of a sudden	straight, all of a sudden	Mechanical: comma not followed by a space: space added.	fixed-by-us
+328	滑る	explainer	spacing-fixed	to slide,to slip	to slide, to slip	Mechanical: comma not followed by a space: space added.	fixed-by-us
+329	隅	explainer	spacing-fixed	corner,nook	corner, nook	Mechanical: comma not followed by a space: space added.	fixed-by-us
+335	政治	explainer	spacing-fixed	politics,government	politics, government	Mechanical: comma not followed by a space: space added.	fixed-by-us
+349	育てる	explainer	spacing-fixed	to rear,to bring up	to rear, to bring up	Mechanical: comma not followed by a space: space added.	fixed-by-us
+357	そろそろ	explainer	spacing-fixed	gradually,soon	gradually, soon	Mechanical: comma not followed by a space: space added.	fixed-by-us
+359	そんなに	explainer	spacing-fixed	so much,like that	so much, like that	Mechanical: comma not followed by a space: space added.	fixed-by-us
+362	大事	explainer	spacing-fixed	important,valuable,serious matter	important, valuable, serious matter	Mechanical: comma not followed by a space: space added.	fixed-by-us
+365	タイプ	explainer	spacing-fixed	type,style	type, style	Mechanical: comma not followed by a space: space added.	fixed-by-us
+369	だから	explainer	spacing-fixed	so,therefore	so, therefore	Mechanical: comma not followed by a space: space added.	fixed-by-us
 381	楽む	vocab	typo	楽む	楽む	Tanos prints 楽む; the word is 楽しむ.	as-published
+390	力	explainer	spacing-fixed	strength,power	strength, power	Mechanical: comma not followed by a space: space added.	fixed-by-us
+394	中学校	explainer	spacing-fixed	junior high school,middle school	junior high school, middle school	Mechanical: comma not followed by a space: space added.	fixed-by-us
+401	漬ける	explainer	spacing-fixed	to soak,to pickle	to soak, to pickle	Mechanical: comma not followed by a space: space added.	fixed-by-us
+402	都合	explainer	spacing-fixed	circumstances,convenience	circumstances, convenience	Mechanical: comma not followed by a space: space added.	fixed-by-us
+412	テキスト	explainer	spacing-fixed	text,text book	text, text book	Mechanical: comma not followed by a space: space added.	fixed-by-us
+419	点	explainer	spacing-fixed	point,dot	point, dot	Mechanical: comma not followed by a space: space added.	fixed-by-us
+426	道具	explainer	spacing-fixed	tool,means	tool, means	Mechanical: comma not followed by a space: space added.	fixed-by-us
+431	特に	explainer	spacing-fixed	particularly,especially	particularly, especially	Mechanical: comma not followed by a space: space added.	fixed-by-us
+442	直す	explainer	spacing-fixed	to fix,to repair	to fix, to repair	Mechanical: comma not followed by a space: space added.	fixed-by-us
+443	直る	explainer	spacing-fixed	to be fixed,to be repaired	to be fixed, to be repaired	Mechanical: comma not followed by a space: space added.	fixed-by-us
+444	治る	explainer	spacing-fixed	to be cured,to heal	to be cured, to heal	Mechanical: comma not followed by a space: space added.	fixed-by-us
+447	無くなる	explainer	spacing-fixed	to disappear,to get lost	to disappear, to get lost	Mechanical: comma not followed by a space: space added.	fixed-by-us
+465	塗る	explainer	spacing-fixed	to paint,to plaster	to paint, to plaster	Mechanical: comma not followed by a space: space added.	fixed-by-us
+492	林	explainer	spacing-fixed	woods,forester	woods, forester	Mechanical: comma not followed by a space: space added.	fixed-by-us
+502	光る	explainer	spacing-fixed	to shine,to glitter	to shine, to glitter	Mechanical: comma not followed by a space: space added.	fixed-by-us
+503	引き出し	explainer	spacing-fixed	drawer,drawing out	drawer, drawing out	Mechanical: comma not followed by a space: space added.	fixed-by-us
+516	昼間	explainer	spacing-fixed	daytime,during the day	daytime, during the day	Mechanical: comma not followed by a space: space added.	fixed-by-us
+518	拾う	explainer	spacing-fixed	to pick up,to gather	to pick up, to gather	Mechanical: comma not followed by a space: space added.	fixed-by-us
+522	複雑	explainer	spacing-fixed	complexity,complication	complexity, complication	Mechanical: comma not followed by a space: space added.	fixed-by-us
+550	参る	explainer	spacing-fixed	(humble) to go,to come	(humble) to go, to come	Mechanical: comma not followed by a space: space added.	fixed-by-us
+554	または	explainer	spacing-fixed	or,otherwise	or, otherwise	Mechanical: comma not followed by a space: space added.	fixed-by-us
+577	申し上げる	explainer	spacing-fixed	(humble) to say,to tell	(humble) to say, to tell	Mechanical: comma not followed by a space: space added.	fixed-by-us
+578	申す	explainer	spacing-fixed	(humble) to be called,to say	(humble) to be called, to say	Mechanical: comma not followed by a space: space added.	fixed-by-us
+587	焼く	explainer	spacing-fixed	to bake,to grill	to bake, to grill	Mechanical: comma not followed by a space: space added.	fixed-by-us
+590	焼ける	explainer	spacing-fixed	to burn,to be roasted	to burn, to be roasted	Mechanical: comma not followed by a space: space added.	fixed-by-us
+594	やはり/やっぱり	explainer	spacing-fixed	as I thought,absolutely	as I thought, absolutely	Mechanical: comma not followed by a space: space added.	fixed-by-us
+604	揺れる	explainer	spacing-fixed	to shake,to sway	to shake, to sway	Mechanical: comma not followed by a space: space added.	fixed-by-us
+614	よろしい	explainer	spacing-fixed	(respectful) OK,all right	(respectful) OK, all right	Mechanical: comma not followed by a space: space added.	fixed-by-us
+626	沸かす	explainer	spacing-fixed	to boil,to heat	to boil, to heat	Mechanical: comma not followed by a space: space added.	fixed-by-us
+628	沸く	explainer	spacing-fixed	to boil, to grow hot,to get excited	to boil, to grow hot, to get excited	Mechanical: comma not followed by a space: space added.	fixed-by-us
+629	訳	explainer	spacing-fixed	meaning,reason	meaning, reason	Mechanical: comma not followed by a space: space added.	fixed-by-us
+631	笑う	explainer	spacing-fixed	to laugh,to smile	to laugh, to smile	Mechanical: comma not followed by a space: space added.	fixed-by-us
+632	割合	explainer	spacing-fixed	rate,ratio,percentage	rate, ratio, percentage	Mechanical: comma not followed by a space: space added.	fixed-by-us
 634	泳ぎ方	vocab	other	泳ぎ方	泳ぎ方	Entry sits at the end of the list, out of alphabetical order (as published).	as-published

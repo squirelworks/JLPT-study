@@ -22,7 +22,7 @@ LEVELS = ("N5", "N4", "N3", "N2", "N1")
 SECTIONS = {"kanji": "kanji", "vocabulary": "vocab"}
 CATEGORIES = (
     "truncated", "garbled", "wrong-gloss", "wrong-reading", "typo", "duplicate",
-    "missing-filled", "missing-empty", "page-break-artifact-fixed", "unverified-glyph", "other",
+    "missing-filled", "missing-empty", "page-break-artifact-fixed", "spacing-fixed", "unverified-glyph", "other",
 )
 # Cells an errata row may flag (review notes may name two, joined by "/").
 COLUMNS = ("vocab", "reading", "kanji", "on-yomi", "kun-yomi", "explainer")

@@ -32,7 +32,7 @@ All files are UTF-8, tab-separated, with this header:
 - **status**:
   - `as-published`: the repository holds the Tanos value unchanged.
   - `filled-by-us`: Tanos has no usable value (empty, `#NAME?`, a note in the reading cell, or an empty headword cell) and the repository holds text we supplied. For `explainer` rows the text was written by us from the headword; check it.
-  - `fixed-by-us`: a PDF line wrap split a word and we joined it. The printed word is whole.
+  - `fixed-by-us`: a mechanical repair by this project, never a change of meaning: a PDF line wrap split a word and we joined it, or whitespace around punctuation was normalised (see `spacing-fixed`). `tanos_value` is the text before the repair and `repo_value` the text now.
 
 ## Categories
 
@@ -47,6 +47,7 @@ All files are UTF-8, tab-separated, with this header:
 | `missing-filled` | Tanos prints an empty cell and we filled it (English glosses). |
 | `missing-empty` | Tanos prints an empty cell and the repository leaves it empty (on-yomi of kanji). |
 | `page-break-artifact-fixed` | A PDF line wrap split a word and we joined it. |
+| `spacing-fixed` | Whitespace in an English gloss was normalised: a space added after a comma, or a stray space inside a parenthesis removed. One row per changed cell (English copy only), so the change is not silent. No mark in the PDFs. |
 | `unverified-glyph` | The PDF prints a missing-glyph box, so the character could not be read. |
 | `other` | Anything else worth a look: dated spellings, raw dictionary tags in a gloss, bare kanji used as vocabulary, unusual readings, headwords that Tanos leaves blank. |
 
@@ -54,7 +55,8 @@ All files are UTF-8, tab-separated, with this header:
 
 - **Empty headword cell.** For kana-only words Tanos prints an empty headword cell, and the master CSV repeats the reading in the `vocab` column. N1 lists every such row (status `filled-by-us`). N2 to N5 have one summary line each.
 - **Empty on-yomi.** Many kanji, mostly names, have no on-yomi in the list. They are listed as `missing-empty`. Empty kun-yomi cells are normal for kanji and are not listed.
-- **Not listed row by row:** inconsistent capitalisation of glosses, missing spaces after commas inside glosses, and glosses that contain raw dictionary language tags (listed only where a verifier flagged the row). Long glosses that Tanos cut off are listed as `truncated`.
+- **English gloss spacing.** The N2, N3, N4 and N5 lists print many glosses with no space after a comma (`to be,to have`), the N1 list with one. The English copy now has `, ` everywhere (`spacing-fixed` rows, one per changed cell). Where an `explainer` row of another category covers the same cell, its `repo_value` shows the spaced text and `tanos_value` the published one. Nothing else in a gloss was touched: typos, truncations, trailing commas, ellipses and tags stay as published.
+- **Not listed row by row:** inconsistent capitalisation of glosses and glosses that contain raw dictionary language tags (listed only where a verifier flagged the row). Long glosses that Tanos cut off are listed as `truncated`.
 
 ## How to correct a row
 

@@ -28,6 +28,7 @@ N2	vocabulary	missing-filled	filled-by-us	38
 N2	vocabulary	other	as-published	13
 N2	vocabulary	other	filled-by-us	6
 N2	vocabulary	page-break-artifact-fixed	fixed-by-us	5
+N2	vocabulary	spacing-fixed	fixed-by-us	1136
 N2	vocabulary	truncated	as-published	1
 N2	vocabulary	typo	as-published	5
 N2	vocabulary	unverified-glyph	as-published	1
@@ -43,6 +44,7 @@ N3	vocabulary	missing-filled	filled-by-us	13
 N3	vocabulary	other	as-published	7
 N3	vocabulary	other	filled-by-us	1
 N3	vocabulary	page-break-artifact-fixed	fixed-by-us	6
+N3	vocabulary	spacing-fixed	fixed-by-us	1359
 N3	vocabulary	truncated	as-published	2
 N3	vocabulary	typo	as-published	3
 N3	vocabulary	wrong-gloss	as-published	18
@@ -54,6 +56,7 @@ N4	kanji	truncated	as-published	5
 N4	kanji	wrong-reading	as-published	2
 N4	vocabulary	other	as-published	5
 N4	vocabulary	other	filled-by-us	1
+N4	vocabulary	spacing-fixed	fixed-by-us	91
 N4	vocabulary	typo	as-published	1
 N4	vocabulary	wrong-gloss	as-published	2
 N5	kanji	duplicate	as-published	2
@@ -63,15 +66,16 @@ N5	kanji	truncated	as-published	1
 N5	vocabulary	duplicate	as-published	2
 N5	vocabulary	other	as-published	6
 N5	vocabulary	other	filled-by-us	1
+N5	vocabulary	spacing-fixed	fixed-by-us	39
 N5	vocabulary	typo	as-published	2
 N5	vocabulary	wrong-gloss	as-published	2
 N1	vocabulary	TOTAL	-	416
 N1	kanji	TOTAL	-	82
-N2	vocabulary	TOTAL	-	90
+N2	vocabulary	TOTAL	-	1226
 N2	kanji	TOTAL	-	24
-N3	vocabulary	TOTAL	-	66
+N3	vocabulary	TOTAL	-	1425
 N3	kanji	TOTAL	-	27
-N4	vocabulary	TOTAL	-	9
+N4	vocabulary	TOTAL	-	100
 N4	kanji	TOTAL	-	15
-N5	vocabulary	TOTAL	-	13
+N5	vocabulary	TOTAL	-	52
 N5	kanji	TOTAL	-	13

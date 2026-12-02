@@ -10,31 +10,31 @@ N3	kanji	169	負	defeat, negative, -, minus, bear, owe, assume a responsibility	
 N3	kanji	187	申	have the honor to, sign of the monkey, 3-5PM, ninth sign of Chinese zodiac	habere honorem, signum simiae, hora tertia ad quintam post meridiem, nonum signum zodiaci Sinici	gloss mixes unrelated items (honor, monkey sign, 3-5PM); translated faithfully, flagged for human check of "have the honor to"
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	carcer, lugere, tristis, deplorare, paenitere	"jail cell" does not fit 悲 (sad, grieve); likely a Tanos/EDICT mix-up with 牢 or a stray gloss
 N3	vocabulary	63	いえ	TODO same as いいえ?	non (idem ac いいえ?)	English gloss is a leftover TODO comment; translated intended meaning (いえ = no)
-N3	vocabulary	148	後	afterwards,since then,in the future	postea, ex eo tempore, in futurum	English gloss wrong for headword reading うしろ (behind); translated as given
-N3	vocabulary	229	おまえ	(fam) you (sing),presence (of a high personage)	(fam.) tu (sing.), praesentia (magnae personae)	second sense belongs to a different word (御前); translated as given
-N3	vocabulary	250	カード	card,curd	charta, lac coagulatum	spurious 'curd' sense (Tanos mis-gloss of カード); translated as given
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	impediri, suffocari, obstrui	English gloss wrong for headword (支える = to support; this is つかえる); translated as given
+N3	vocabulary	148	後	afterwards, since then, in the future	postea, ex eo tempore, in futurum	English gloss wrong for headword reading うしろ (behind); translated as given
+N3	vocabulary	229	おまえ	(fam) you (sing), presence (of a high personage)	(fam.) tu (sing.), praesentia (magnae personae)	second sense belongs to a different word (御前); translated as given
+N3	vocabulary	250	カード	card, curd	charta, lac coagulatum	spurious 'curd' sense (Tanos mis-gloss of カード); translated as given
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	impediri, suffocari, obstrui	English gloss wrong for headword (支える = to support; this is つかえる); translated as given
 N3	vocabulary	957	生物	raw food	cibus crudus	English gloss wrong for headword (生物 = living thing); translated as given
-N3	vocabulary	1001	そこ	bottom,sole	fundus, solea	English gloss wrong for headword (そこ = there); translated as given
+N3	vocabulary	1001	そこ	bottom, sole	fundus, solea	English gloss wrong for headword (そこ = there); translated as given
 N3	vocabulary	1009	そっと	face of the earth	facies terrae	English gloss wrong/garbled for headword (そっと = quietly, gently); translated as given
-N3	vocabulary	1056	ダイヤ	(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond	(1) tinctor, (2) diagramma, (3) horarium (viae ferratae), (4) adamas	English gloss "(1) dyer" is garbled for headword (ダイヤ = diamond/diagram/schedule, loanword); translated as given
-N3	vocabulary	1191	で	outflow,coming (going) out,graduate (of)	effluxus, exitus, absolvens (scholae)	English gloss describes 出 (で = outflow, graduate) and not the headword で (particle); translated as given
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	facultas exeundi, opportunitas (successus), momentum discessus, initium operis	English gloss describes 出番/出 (chance of going out) and is wrong for headword では (= then, well); translated as given
-N3	vocabulary	1232	どう	child,servant,foolishness	puer, servus, stultitia	English gloss wrong for headword (どう = how); translated as given
+N3	vocabulary	1056	ダイヤ	(1) dyer, (2) diagram, (3) (railway) schedule, (4) diamond	(1) tinctor, (2) diagramma, (3) horarium (viae ferratae), (4) adamas	English gloss "(1) dyer" is garbled for headword (ダイヤ = diamond/diagram/schedule, loanword); translated as given
+N3	vocabulary	1191	で	outflow, coming (going) out, graduate (of)	effluxus, exitus, absolvens (scholae)	English gloss describes 出 (で = outflow, graduate) and not the headword で (particle); translated as given
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	facultas exeundi, opportunitas (successus), momentum discessus, initium operis	English gloss describes 出番/出 (chance of going out) and is wrong for headword では (= then, well); translated as given
+N3	vocabulary	1232	どう	child, servant, foolishness	puer, servus, stultitia	English gloss wrong for headword (どう = how); translated as given
 N3	vocabulary	1235	どうか	copper coin	nummus cupreus	English gloss wrong for headword (どうか = please, somehow); translated as given
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	rectus, malitia, ordinarius, communis	English gloss does not match headword (なお = still, furthermore); translated as given
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	rectus, malitia, ordinarius, communis	English gloss does not match headword (なお = still, furthermore); translated as given
 N3	vocabulary	1347	人気	sign of life	signum vitae	English gloss describes 人気 read ひとけ; headword reading にんき means popularity; translated as given
-N3	vocabulary	1362	熱中	nuts!,enthusiasm,zeal,mania	amentia!, studium, ardor, mania	English gloss begins with "nuts!" (likely a garbled/odd Tanos entry); translated as given
-N3	vocabulary	1393	はい	wear,put on (sword)	induere, gerere (gladium)	English gloss wrong for headword (はい = yes); translated as given
-N3	vocabulary	1426	バッグ	bag,bug	saccus, cimex	English gloss "bag,bug" includes unrelated sense "bug" (likely Tanos loanword confusion); translated as given
-N3	vocabulary	1494	評判	fame,reputation,popularity,arrant	fama, existimatio, popularitas, insignis (in malum)	English gloss includes "arrant" (odd/obsolete sense); translated as given
+N3	vocabulary	1362	熱中	nuts!, enthusiasm, zeal, mania	amentia!, studium, ardor, mania	English gloss begins with "nuts!" (likely a garbled/odd Tanos entry); translated as given
+N3	vocabulary	1393	はい	wear, put on (sword)	induere, gerere (gladium)	English gloss wrong for headword (はい = yes); translated as given
+N3	vocabulary	1426	バッグ	bag, bug	saccus, cimex	English gloss "bag,bug" includes unrelated sense "bug" (likely Tanos loanword confusion); translated as given
+N3	vocabulary	1494	評判	fame, reputation, popularity, arrant	fama, existimatio, popularitas, insignis (in malum)	English gloss includes "arrant" (odd/obsolete sense); translated as given
 N3	vocabulary	1528	縁	a means, e.g. of living	via, ratio (e.g. vivendi)	English gloss wrong for headword (縁 read ふち = edge, rim); translated as given
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	tangere, tangi, de re tacta loqui, sentire, violare (legem, ius auctoris, etc.), percipere	English gloss truncated mid-word ("...to perceive,t"); translated the visible part only (remaining sense not recoverable from the English)
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	larva, spectrum, phantasma, terriculum	English gloss wrong for headword (変化 read へんか = change; goblin is へんげ); translated as given
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	tangere, tangi, de re tacta loqui, sentire, violare (legem, ius auctoris, etc.), percipere	English gloss truncated mid-word ("...to perceive,t"); translated the visible part only (remaining sense not recoverable from the English)
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	larva, spectrum, phantasma, terriculum	English gloss wrong for headword (変化 read へんか = change; goblin is へんげ); translated as given
 N3	vocabulary	1562	ペンキ	(n) paint (nl: pek)	(subst.) pigmentum (nl: pek)	English gloss contains editorial etymology note "(nl: pek)"; kept as given
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	quaerere, petere, postulare, velle, optare, indagare, persequi (voluptatem), venari (officium)	English gloss ends with a dangling comma after "to hunt (a job)," (apparently truncated list); translated the visible items only
-N3	vocabulary	1781	余裕	surplus,composure,margin,room,time,allowance,scope, rope	superfluum, tranquillitas animi, margo, spatium, tempus, concessio, ambitus, funis	English gloss ends with stray "rope" (not a sense of 余裕); translated as given
-N3	vocabulary	1788	来	,for (10 days),next (year)	,per (10 dies), proximus (annus)	English gloss starts with an empty element (",for (10 days),next (year)"), likely a damaged Tanos entry; translated as given, leading comma kept
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	quaerere, petere, postulare, velle, optare, indagare, persequi (voluptatem), venari (officium)	English gloss ends with a dangling comma after "to hunt (a job)," (apparently truncated list); translated the visible items only
+N3	vocabulary	1781	余裕	surplus, composure, margin, room, time, allowance, scope, rope	superfluum, tranquillitas animi, margo, spatium, tempus, concessio, ambitus, funis	English gloss ends with stray "rope" (not a sense of 余裕); translated as given
+N3	vocabulary	1788	来	, for (10 days), next (year)	,per (10 dies), proximus (annus)	English gloss starts with an empty element (",for (10 days),next (year)"), likely a damaged Tanos entry; translated as given, leading comma kept
 N3	vocabulary	1794	陸	six (used in legal documents)	sex (in documentis iuridicis usitatum)	English gloss gives only the legal-document numeral sense (陸 = six); the ordinary meaning of 陸 (land) is missing; translated as given
 N2	kanji	23	比	compare, race, ratio, Philipines	compare, race, ratio, Philippinae	typo in English (Philipines); translated as Philippines
 N2	kanji	111	換	interchange, period, charge, change?	permutare, tempus, onus, mutare?	English gloss contains stray question mark and unclear senses; translated as given
@@ -43,31 +43,31 @@ N2	vocabulary	16	あげる (=やる)	to do for	praestare (alicui)	English gloss 
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	anas (fortasse mendum pro あひる)	Tanos headword is a typo for あひる; translated as given, typo flag kept
 N2	vocabulary	54	安易	easy-going	facilis animi	English gloss only loosely fits 安易 (easy, casual); translated as given
 N2	vocabulary	64	生け花	(1) flower arrangement	(1) florum compositio	English contains stray numbering "(1)"; kept as given
-N2	vocabulary	75	佚	be lost,peace,hide,mistake,beautiful,in turn	perdi, pax, abscondere, error, pulcher, vicissim	English gloss is a kanji-meaning list, not a vocabulary word; translated as given
-N2	vocabulary	323	兼ねる	to hold (position),to serve,to be unable	tenere (munus), servire, non posse	English "to be unable" is the opposite sense of one common usage; translated as given
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	(v5r,vi) vicem gerere, sublevare, substitui	English contains leaked grammar tags (v5r,vi); kept as given
-N2	vocabulary	348	間隔	space,interval,SPC	spatium, intervallum, SPC	English ends with stray computing abbreviation "SPC"; kept as given
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	(v5r) decollare, occidere	English contains leaked grammar tag (v5r); kept as given
-N2	vocabulary	439	工夫	labourer,worker	operarius, opifex	English gloss is for the reading こうふ; the listed reading くふう means device/ingenuity; translated as given
-N2	vocabulary	451	郡	country,district	terra, districtus	English "country" is a loose gloss for 郡 (county/district); translated as given
+N2	vocabulary	75	佚	be lost, peace, hide, mistake, beautiful, in turn	perdi, pax, abscondere, error, pulcher, vicissim	English gloss is a kanji-meaning list, not a vocabulary word; translated as given
+N2	vocabulary	323	兼ねる	to hold (position), to serve, to be unable	tenere (munus), servire, non posse	English "to be unable" is the opposite sense of one common usage; translated as given
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	(v5r,vi) vicem gerere, sublevare, substitui	English contains leaked grammar tags (v5r,vi); kept as given
+N2	vocabulary	348	間隔	space, interval, SPC	spatium, intervallum, SPC	English ends with stray computing abbreviation "SPC"; kept as given
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	(v5r) decollare, occidere	English contains leaked grammar tag (v5r); kept as given
+N2	vocabulary	439	工夫	labourer, worker	operarius, opifex	English gloss is for the reading こうふ; the listed reading くふう means device/ingenuity; translated as given
+N2	vocabulary	451	郡	country, district	terra, districtus	English "country" is a loose gloss for 郡 (county/district); translated as given
 N2	vocabulary	521	高層	upper	superior	English gloss is thin for 高層 (high-rise, upper levels); translated as given
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	gratias plurimas pro tuo...	English is truncated mid-phrase; translated as given with ellipsis kept
 N2	vocabulary	563	ごちそうさま	feast	epulum	English gloss "feast" is wrong for ごちそうさま (thanks for the meal); translated as given
-N2	vocabulary	566	コック	(1) cook (nl:),(2) tap,spigot,faucet,cock	(1) coquus (nl:), (2) epistomium, canalis, cannula, gallus	English contains leftover language tag (nl:); kept as given
-N2	vocabulary	584	コレクション	(1) collection,(2) correction	(1) collectio, (2) correctio	English sense (2) "correction" is wrong for コレクション; translated as given
-N2	vocabulary	591	コンセント	(1) consent,(2) concentric	(1) consensus, (2) concentricus	English glosses wrong for headword (コンセント = electrical outlet); translated as given
-N2	vocabulary	629	流石	clever,adept,good,expectations,as one would expect	sagax, peritus, bonus, exspectationes, ut exspectari potest	English gloss is garbled/fragmentary ("expectations"); translated as given
-N2	vocabulary	738	重点	important point,lay stress on,colon,emphasis	punctum gravius, pondus ponere, colon, emphasis	English mixes noun and verb-phrase and an odd sense "colon"; translated as given
-N2	vocabulary	803	白髪	white or grey hair,trendy hair bleaching	capilli albi vel cani, decoloratio capillorum modae	English second sense "trendy hair bleaching" is spurious for 白髪; translated as given
-N2	vocabulary	918	せめて	offense,method of attack	oppugnatio, ratio oppugnandi	English gloss wrong for headword (せめて = at least; gloss matches 攻め); translated as given
+N2	vocabulary	566	コック	(1) cook (nl:), (2) tap, spigot, faucet, cock	(1) coquus (nl:), (2) epistomium, canalis, cannula, gallus	English contains leftover language tag (nl:); kept as given
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	(1) collectio, (2) correctio	English sense (2) "correction" is wrong for コレクション; translated as given
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	(1) consensus, (2) concentricus	English glosses wrong for headword (コンセント = electrical outlet); translated as given
+N2	vocabulary	629	流石	clever, adept, good, expectations, as one would expect	sagax, peritus, bonus, exspectationes, ut exspectari potest	English gloss is garbled/fragmentary ("expectations"); translated as given
+N2	vocabulary	738	重点	important point, lay stress on, colon, emphasis	punctum gravius, pondus ponere, colon, emphasis	English mixes noun and verb-phrase and an odd sense "colon"; translated as given
+N2	vocabulary	803	白髪	white or grey hair, trendy hair bleaching	capilli albi vel cani, decoloratio capillorum modae	English second sense "trendy hair bleaching" is spurious for 白髪; translated as given
+N2	vocabulary	918	せめて	offense, method of attack	oppugnatio, ratio oppugnandi	English gloss wrong for headword (せめて = at least; gloss matches 攻め); translated as given
 N2	vocabulary	990	大小	size	magnitudo	English gloss "size" only loosely fits 大小 (large and small, per Japanese explainer); translated as given
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	repugnantia, oppositio, antagonismus	Tanos headword is truncated (should be 対立, reading たいりつ); translated the English as given
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	repugnantia, oppositio, antagonismus	Tanos headword is truncated (should be 対立, reading たいりつ); translated the English as given
 N2	vocabulary	1030	ダム	dumb	moles (aquae cohibendae), dam	English "dumb" is wrong for ダム (dam, a reservoir barrier); translated the intended meaning "dam"
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	statistica	English gloss is wrong for 統計 (statistics); translated the intended meaning from the Japanese explainer
-N2	vocabulary	1505	ブラシ	brushy,brush	setosum, peniculus	English "brushy" is an odd machine-like artifact; translated as given
-N2	vocabulary	1509	振り仮名	,pronunciation key	clavis pronuntiationis	English gloss has a stray leading comma (empty first item; 振り仮名 = furigana, reading aid); translated "pronunciation key" only
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	familiarem esse, detegere, deprehendere	First English item "to be familiar" does not fit 見付ける (to find, discover; it belongs to 見慣れる); translated as given
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	(1) transire, permeare, (2) effugere, abscondere, (3) mergere (in aquam vel sub aquam), subterraneum ire	English is truncated mid-word ("undergroun"); translated the intended "to go underground"
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	statistica	English gloss is wrong for 統計 (statistics); translated the intended meaning from the Japanese explainer
+N2	vocabulary	1505	ブラシ	brushy, brush	setosum, peniculus	English "brushy" is an odd machine-like artifact; translated as given
+N2	vocabulary	1509	振り仮名	, pronunciation key	clavis pronuntiationis	English gloss has a stray leading comma (empty first item; 振り仮名 = furigana, reading aid); translated "pronunciation key" only
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	familiarem esse, detegere, deprehendere	First English item "to be familiar" does not fit 見付ける (to find, discover; it belongs to 見慣れる); translated as given
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) transire, permeare, (2) effugere, abscondere, (3) mergere (in aquam vel sub aquam), subterraneum ire	English is truncated mid-word ("undergroun"); translated the intended "to go underground"
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	echo, etiam N5116, sonus, resonare, tinnire, vibrare	stray cross-reference 'also N5116' kept as given; English contains a garbled note
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	facere, mutare, efficere, beneficium, salus, usui esse, pertingere ad, conari, exercere, pretium, fungi (munere), bonum, commodum, in consequentiam	English truncated mid-phrase ('as a re'); completed as 'as a result' (in consequentiam)
 N1	kanji	324	旬	decameron, 10day period, season (for specific products	decameron, periodus decem dierum, tempestas (pro certis productis)	English truncated inside parenthesis; closed as '(for specific products)'

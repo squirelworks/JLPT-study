@@ -3,12 +3,51 @@ row	headword	column	category	tanos_value	repo_value	note	status
 6	明い	vocab	typo	明い	明い	Tanos prints 明い for あかるい (the usual spelling is 明るい).	as-published
 31	あの	vocab	duplicate	あの	あの	Same headword and reading as row 30; Tanos lists the two senses as separate entries (may be intentional).	as-published
 31	あの	explainer	other	um...	um...	Gloss "um..." is the hesitation sense; row 30 has the demonstrative sense.	as-published
+40	ある	explainer	spacing-fixed	to be,to have (used for inanimate objects)	to be, to have (used for inanimate objects)	Mechanical: comma not followed by a space: space added.	fixed-by-us
+49	いくつ	explainer	spacing-fixed	how many?,how old?	how many?, how old?	Mechanical: comma not followed by a space: space added.	fixed-by-us
+77	薄い	explainer	spacing-fixed	thin,weak	thin, weak	Mechanical: comma not followed by a space: space added.	fixed-by-us
 106	伯父/叔父	vocab	other	伯父/叔父	伯父/叔父	Headword is 伯父/叔父 (uncle) while the reading おじいさん and the gloss mean grandfather.	as-published
 108	伯父/叔父	vocab	other	伯父/叔父	伯父/叔父	Same headword string as row 106 (伯父/叔父); the reading おじさん fits it, the reading of row 106 does not.	as-published
 320	せっけん	explainer	wrong-gloss	Economy	Economy	Gloss "Economy" does not fit せっけん (soap).	as-published
 349	たいへん	vocab	duplicate	たいへん	たいへん	Same headword and reading as row 348; Tanos lists the two senses as separate entries (may be intentional).	as-published
+355	たて	explainer	spacing-fixed	length,height	length, height	Mechanical: comma not followed by a space: space added.	fixed-by-us
+359	たばこ	explainer	spacing-fixed	tobacco,cigarettes	tobacco, cigarettes	Mechanical: comma not followed by a space: space added.	fixed-by-us
+403	出る	explainer	spacing-fixed	to appear,to leave	to appear, to leave	Mechanical: comma not followed by a space: space added.	fixed-by-us
+406	電気	explainer	spacing-fixed	electricity,electric light	electricity, electric light	Mechanical: comma not followed by a space: space added.	fixed-by-us
+412	どう	explainer	spacing-fixed	how,in what way	how, in what way	Mechanical: comma not followed by a space: space added.	fixed-by-us
+418	十日	explainer	spacing-fixed	ten days,the tenth day	ten days, the tenth day	Mechanical: comma not followed by a space: space added.	fixed-by-us
+420	時計	explainer	spacing-fixed	watch,clock	watch, clock	Mechanical: comma not followed by a space: space added.	fixed-by-us
+431	飛ぶ	explainer	spacing-fixed	to fly,to hop	to fly, to hop	Mechanical: comma not followed by a space: space added.	fixed-by-us
+450	七日	explainer	spacing-fixed	seven days,the seventh day	seven days, the seventh day	Mechanical: comma not followed by a space: space added.	fixed-by-us
+453	並ぶ	explainer	spacing-fixed	to line up,to stand in a line	to line up, to stand in a line	Mechanical: comma not followed by a space: space added.	fixed-by-us
+454	並べる	explainer	spacing-fixed	to line up,to set up	to line up, to set up	Mechanical: comma not followed by a space: space added.	fixed-by-us
+458	賑やか	explainer	spacing-fixed	bustling,busy	bustling, busy	Mechanical: comma not followed by a space: space added.	fixed-by-us
+467	ネクタイ	explainer	spacing-fixed	tie,necktie	tie, necktie	Mechanical: comma not followed by a space: space added.	fixed-by-us
+469	寝る	explainer	spacing-fixed	to go to bed,to sleep	to go to bed, to sleep	Mechanical: comma not followed by a space: space added.	fixed-by-us
+470	ノート	explainer	spacing-fixed	notebook,exercise book	notebook, exercise book	Mechanical: comma not followed by a space: space added.	fixed-by-us
+474	乗る	explainer	spacing-fixed	to get on,to ride	to get on, to ride	Mechanical: comma not followed by a space: space added.	fixed-by-us
+479	入る	explainer	spacing-fixed	to enter,to contain	to enter, to contain	Mechanical: comma not followed by a space: space added.	fixed-by-us
+481	はく	explainer	spacing-fixed	to wear,to put on trousers	to wear, to put on trousers	Mechanical: comma not followed by a space: space added.	fixed-by-us
+491	二十歳	explainer	spacing-fixed	20 years old,20th year	20 years old, 20th year	Mechanical: comma not followed by a space: space added.	fixed-by-us
+494	二十日	explainer	spacing-fixed	twenty days,twentieth	twenty days, twentieth	Mechanical: comma not followed by a space: space added.	fixed-by-us
+497	話	explainer	spacing-fixed	talk,story	talk, story	Mechanical: comma not followed by a space: space added.	fixed-by-us
 511	半分	explainer	wrong-gloss	half minute	half minute	Gloss "half minute" is a mismatch for 半分 (half).	as-published
-515	低い	explainer	other	short,low	short,low	Gloss "short,low" lists "short" first; flagged by the verifier as an unusual gloss for 低い (as published).	as-published
+515	低い	explainer	other	short,low	short, low	Gloss "short,low" lists "short" first; flagged by the verifier as an unusual gloss for 低い (as published).	as-published
+515	低い	explainer	spacing-fixed	short,low	short, low	Mechanical: comma not followed by a space: space added.	fixed-by-us
+528	広い	explainer	spacing-fixed	spacious,wide	spacious, wide	Mechanical: comma not followed by a space: space added.	fixed-by-us
 539	太い	explainer	other	fat	fat	Gloss is only "fat"; flagged by the verifier as an incomplete gloss for 太い (it normally also means thick).	as-published
+544	文章	explainer	spacing-fixed	sentence,text	sentence, text	Mechanical: comma not followed by a space: space added.	fixed-by-us
+573	曲る	explainer	spacing-fixed	to turn,to bend	to turn, to bend	Mechanical: comma not followed by a space: space added.	fixed-by-us
+575	また	explainer	spacing-fixed	again,and	again, and	Mechanical: comma not followed by a space: space added.	fixed-by-us
+576	まだ	explainer	spacing-fixed	yet,still	yet, still	Mechanical: comma not followed by a space: space added.	fixed-by-us
+577	町	explainer	spacing-fixed	town,city	town, city	Mechanical: comma not followed by a space: space added.	fixed-by-us
+579	まっすぐ	explainer	spacing-fixed	straight ahead,direct	straight ahead, direct	Mechanical: comma not followed by a space: space added.	fixed-by-us
+582	丸い/円い	explainer	spacing-fixed	round,circular	round, circular	Mechanical: comma not followed by a space: space added.	fixed-by-us
+620	休み	explainer	spacing-fixed	rest,holiday	rest, holiday	Mechanical: comma not followed by a space: space added.	fixed-by-us
+636	横	explainer	spacing-fixed	beside,side,width	beside, side, width	Mechanical: comma not followed by a space: space added.	fixed-by-us
 637	四日	explainer	typo	four days, fouth day of the month	four days, fouth day of the month	Typo "fouth" for "fourth".	as-published
+639	呼ぶ	explainer	spacing-fixed	to call out,to invite	to call out, to invite	Mechanical: comma not followed by a space: space added.	fixed-by-us
+641	夜	explainer	spacing-fixed	evening,night	evening, night	Mechanical: comma not followed by a space: space added.	fixed-by-us
+664	私	explainer	spacing-fixed	(humble) I,myself	(humble) I, myself	Mechanical: comma not followed by a space: space added.	fixed-by-us
+665	私	explainer	spacing-fixed	I,myself	I, myself	Mechanical: comma not followed by a space: space added.	fixed-by-us
 669	より、ほう	explainer	other	Used for comparison.	Used for comparison.	Entry is out of alphabetical order (last row of the list) and the gloss is a usage note, not a translation.	as-published

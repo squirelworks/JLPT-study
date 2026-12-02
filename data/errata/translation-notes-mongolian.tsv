@@ -6,61 +6,61 @@ N4	vocabulary	266	しかる	a particular	загнах, зэмлэх	English says
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	хасах, арилгах, орхих	English garbles division (x/3) as division (x, 3). Gloss taken from the Japanese explainer (remove, exclude).
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	гунигтай, гашуудах	English begins with jail cell, which does not belong to 悲. Gloss taken from the Japanese explainer.
 N3	vocabulary	63	いえ	TODO same as いいえ?	үгүй	English is a TODO pointing at いいえ. Gloss taken from the Japanese explainer (no).
-N3	vocabulary	116	命	command,decree,life,destiny	амь, амьдрал	English mixes command and decree, which belong to めい; いのち is life. Gloss taken from the Japanese explainer.
-N3	vocabulary	148	後	afterwards,since then,in the future	ард, хойно	English afterwards belongs to あと; うしろ is behind. Gloss taken from the Japanese explainer.
-N3	vocabulary	205	大家	rich family,distinguished family	байрны эзэн	English rich family belongs to たいか; おおや is a landlord. Gloss taken from the Japanese explainer.
+N3	vocabulary	116	命	command, decree, life, destiny	амь, амьдрал	English mixes command and decree, which belong to めい; いのち is life. Gloss taken from the Japanese explainer.
+N3	vocabulary	148	後	afterwards, since then, in the future	ард, хойно	English afterwards belongs to あと; うしろ is behind. Gloss taken from the Japanese explainer.
+N3	vocabulary	205	大家	rich family, distinguished family	байрны эзэн	English rich family belongs to たいか; おおや is a landlord. Gloss taken from the Japanese explainer.
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	бүс	English conduction band does not match おび; the headword is a sash. Gloss taken from the Japanese explainer.
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	мөнгө, металл	English gold and the shogi piece belong to きん; かね is money or metal. Gloss taken from the Japanese explainer.
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	хээ, зан араншин	English hilt belongs to え; がら is pattern or character. Gloss taken from the Japanese explainer.
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	мөнгө, металл	English gold and the shogi piece belong to きん; かね is money or metal. Gloss taken from the Japanese explainer.
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	хээ, зан араншин	English hilt belongs to え; がら is pattern or character. Gloss taken from the Japanese explainer.
 N3	vocabulary	388	生地	birthplace	даавуу, зуурмаг	English birthplace does not match きじ, which is cloth or dough. Gloss taken from the Japanese explainer.
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	хүчтэй	English herculean strength belongs to ごうりき; きょうりょく is powerful. Gloss taken from the Japanese explainer.
-N3	vocabulary	442	局	court lady,lady in waiting	газар, хэлтэс	English court lady belongs to つぼね; きょく is a bureau or department. Gloss taken from the Japanese explainer.
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	спорт талбай	English lists gland, grand, and electrical ground; the headword is the sports ground. Gloss taken from the Japanese explainer.
-N3	vocabulary	657	盛り	helping,serving	оргил үе	English helping belongs to もり; さかり is the peak or prime. Gloss taken from the Japanese explainer.
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	дороос түших	English gives blocked and choke senses; the headword means to support from below. Gloss taken from the Japanese explainer.
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	мөнгөн дэвсгэрт	English token and charm belong to ふだ; さつ is a banknote. Gloss taken from the Japanese explainer.
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	хүчтэй	English herculean strength belongs to ごうりき; きょうりょく is powerful. Gloss taken from the Japanese explainer.
+N3	vocabulary	442	局	court lady, lady in waiting	газар, хэлтэс	English court lady belongs to つぼね; きょく is a bureau or department. Gloss taken from the Japanese explainer.
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	спорт талбай	English lists gland, grand, and electrical ground; the headword is the sports ground. Gloss taken from the Japanese explainer.
+N3	vocabulary	657	盛り	helping, serving	оргил үе	English helping belongs to もり; さかり is the peak or prime. Gloss taken from the Japanese explainer.
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	дороос түших	English gives blocked and choke senses; the headword means to support from below. Gloss taken from the Japanese explainer.
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	мөнгөн дэвсгэрт	English token and charm belong to ふだ; さつ is a banknote. Gloss taken from the Japanese explainer.
 N3	vocabulary	766	州	sandbank	муж, аймаг	English sandbank belongs to す; しゅう is a state or province. Gloss taken from the Japanese explainer.
 N3	vocabulary	925	角	horn	булан	English says horn; reading すみ is a corner. Gloss taken from the Japanese explainer.
-N3	vocabulary	927	為る	to change,to be of use,to reach to	хийх	English repeats the kanji 為 senses; the verb means to do. Gloss taken from the Japanese explainer.
+N3	vocabulary	927	為る	to change, to be of use, to reach to	хийх	English repeats the kanji 為 senses; the verb means to do. Gloss taken from the Japanese explainer.
 N3	vocabulary	957	生物	raw food	амьд биет	English says raw food; the headword means a living thing. Gloss taken from the Japanese explainer.
 N3	vocabulary	1009	そっと	face of the earth	чимээгүй, зөөлөн	English says face of the earth; the headword means softly or quietly. Gloss taken from the Japanese explainer.
-N3	vocabulary	1015	側	side,edge,third person	хажуу, ойр	English third person does not match そば, which means beside or near. Gloss taken from the Japanese explainer.
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	ердөө, зөвхөн	English repeats the gloss of ただ; たった means only or merely. Gloss taken from the Japanese explainer.
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	хааяа	English even number and couple belong to ぐう; たま means occasionally. Gloss taken from the Japanese explainer.
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	тэгвэл, за	English gives senses of going out; では opens a new topic. Gloss taken from the Japanese explainer.
-N3	vocabulary	1232	どう	child,servant,foolishness	яаж, хэрхэн	English says child, servant, foolishness; どう means how. Gloss taken from the Japanese explainer.
+N3	vocabulary	1015	側	side, edge, third person	хажуу, ойр	English third person does not match そば, which means beside or near. Gloss taken from the Japanese explainer.
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	ердөө, зөвхөн	English repeats the gloss of ただ; たった means only or merely. Gloss taken from the Japanese explainer.
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	хааяа	English even number and couple belong to ぐう; たま means occasionally. Gloss taken from the Japanese explainer.
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	тэгвэл, за	English gives senses of going out; では opens a new topic. Gloss taken from the Japanese explainer.
+N3	vocabulary	1232	どう	child, servant, foolishness	яаж, хэрхэн	English says child, servant, foolishness; どう means how. Gloss taken from the Japanese explainer.
 N3	vocabulary	1235	どうか	copper coin	гуйя	English says copper coin; どうか is a plea. Gloss taken from the Japanese explainer.
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	цааш нь, мөн л	English says straight, mischief, ordinary; なお means furthermore or still. Gloss taken from the Japanese explainer.
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	болох	English repeats the kanji 為 senses; this なる means to become. Gloss taken from the Japanese explainer.
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	цааш нь, мөн л	English says straight, mischief, ordinary; なお means furthermore or still. Gloss taken from the Japanese explainer.
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	болох	English repeats the kanji 為 senses; this なる means to become. Gloss taken from the Japanese explainer.
 N3	vocabulary	1347	人気	sign of life	алдар нэр, эрэлттэй байдал	English says sign of life; reading にんき is popularity. Gloss taken from the Japanese explainer.
-N3	vocabulary	1369	能	being skilled in,nicely,properly	чадвар	English nicely and properly fit よく; のう is ability. Gloss taken from the Japanese explainer.
-N3	vocabulary	1393	はい	wear,put on (sword)	тийм, за	English says to wear a sword; はい is yes. Gloss taken from the Japanese explainer.
-N3	vocabulary	1426	バッグ	bag,bug	цүнх	English adds bug beside bag. Gloss keeps only bag, from the Japanese explainer.
-N3	vocabulary	1503	無	nothing,naught,nil,zero	үгүйсгэх угтвар	English zero and nil fit む; ぶ is the negative prefix. Gloss taken from the Japanese explainer.
+N3	vocabulary	1369	能	being skilled in, nicely, properly	чадвар	English nicely and properly fit よく; のう is ability. Gloss taken from the Japanese explainer.
+N3	vocabulary	1393	はい	wear, put on (sword)	тийм, за	English says to wear a sword; はい is yes. Gloss taken from the Japanese explainer.
+N3	vocabulary	1426	バッグ	bag, bug	цүнх	English adds bug beside bag. Gloss keeps only bag, from the Japanese explainer.
+N3	vocabulary	1503	無	nothing, naught, nil, zero	үгүйсгэх угтвар	English zero and nil fit む; ぶ is the negative prefix. Gloss taken from the Japanese explainer.
 N3	vocabulary	1528	縁	a means, e.g. of living	ирмэг, зах	English a means of living belongs to よすが; ふち is an edge. Gloss taken from the Japanese explainer.
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	хүрэх, дурдах	English is cut off after a fragment. Gloss taken from the Japanese explainer.
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	өөрчлөлт	English gives goblin senses; reading へんか is change. Gloss taken from the Japanese explainer.
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	хүрэх, дурдах	English is cut off after a fragment. Gloss taken from the Japanese explainer.
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	өөрчлөлт	English gives goblin senses; reading へんか is change. Gloss taken from the Japanese explainer.
 N3	vocabulary	1709	素	prime	түүхий эд, үндэс	English prime does not match もと, which is a raw material or basis. Gloss taken from the Japanese explainer.
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	эрэлхийлэх, гуйх	English ends with a dangling comma. Gloss taken from the Japanese explainer.
-N3	vocabulary	1788	来	,for (10 days),next (year)	ирэх, дараагийн	English begins with a comma and is cut off. Gloss taken from the Japanese explainer (next, as in next year).
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	эрэлхийлэх, гуйх	English ends with a dangling comma. Gloss taken from the Japanese explainer.
+N3	vocabulary	1788	来	, for (10 days), next (year)	ирэх, дараагийн	English begins with a comma and is cut off. Gloss taken from the Japanese explainer (next, as in next year).
 N3	vocabulary	1794	陸	six (used in legal documents)	хуурай газар	English six in legal documents is ろく; りく is land. Gloss taken from the Japanese explainer.
 N2	kanji	23	比	compare, race, ratio, Philipines	харьцуулах	English spells Philippines as Philipines and mixes extra senses. Gloss taken from the Japanese explainer.
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	тэнд, тэр зүг	English says duck, a probable typo for あひる; the Japanese explainer equates the headword with あちら.
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	орлох	English contains leftover tag markup (v5r,vi). Gloss taken from the Japanese explainer.
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	сэлмээр цавчих	English contains leftover tag markup (v5r). Gloss taken from the Japanese explainer.
-N2	vocabulary	439	工夫	labourer,worker	арга бодох	English labourer belongs to こうふ, not くふう. Gloss taken from the Japanese explainer.
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	орлох	English contains leftover tag markup (v5r,vi). Gloss taken from the Japanese explainer.
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	сэлмээр цавчих	English contains leftover tag markup (v5r). Gloss taken from the Japanese explainer.
+N2	vocabulary	439	工夫	labourer, worker	арга бодох	English labourer belongs to こうふ, not くふう. Gloss taken from the Japanese explainer.
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	зүтгэснийг үнэлсэн талархал	English is truncated mid-phrase. Gloss taken from the Japanese explainer (thanks for your trouble).
-N2	vocabulary	918	せめて	offense,method of attack	наад зах нь, ядаж	English offense belongs to 攻め手; せめて means at least. Gloss taken from the Japanese explainer.
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	сөргөлдөөн, эсрэгцэл	Headword 立 is truncated (対立). Gloss taken from the Japanese explainer.
+N2	vocabulary	918	せめて	offense, method of attack	наад зах нь, ядаж	English offense belongs to 攻め手; せめて means at least. Gloss taken from the Japanese explainer.
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	сөргөлдөөн, эсрэгцэл	Headword 立 is truncated (対立). Gloss taken from the Japanese explainer.
 N2	vocabulary	1030	ダム	dumb	далан, боомт	English dumb is wrong for ダム (dam). Gloss taken from the Japanese explainer.
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	статистик	English scattering is wrong for 統計. Gloss taken from the Japanese explainer.
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	буцаж эргэх	English is wrong for 引返す (to turn back). Gloss taken from the Japanese explainer.
-N2	vocabulary	1505	ブラシ	brushy,brush	сойз	English brushy is garbled. Gloss taken from the Japanese explainer.
-N2	vocabulary	1509	振り仮名	,pronunciation key	ханзны уншлага	English begins with an empty gloss. Gloss taken from the Japanese explainer.
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	статистик	English scattering is wrong for 統計. Gloss taken from the Japanese explainer.
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	буцаж эргэх	English is wrong for 引返す (to turn back). Gloss taken from the Japanese explainer.
+N2	vocabulary	1505	ブラシ	brushy, brush	сойз	English brushy is garbled. Gloss taken from the Japanese explainer.
+N2	vocabulary	1509	振り仮名	, pronunciation key	ханзны уншлага	English begins with an empty gloss. Gloss taken from the Japanese explainer.
 N2	vocabulary	1537	隔てる	to be shut out	тусгаарлах	English to be shut out is the wrong voice for 隔てる. Gloss taken from the Japanese explainer.
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	холих	English is a passive gloss copied from 混ざる. Gloss taken from the Japanese explainer.
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	олох	English to be familiar belongs to 見慣れる, not 見付ける. Gloss taken from the Japanese explainer.
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	шумбах, доор орох	English is truncated at undergroun. Gloss taken from the Japanese explainer.
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	холих	English is a passive gloss copied from 混ざる. Gloss taken from the Japanese explainer.
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	олох	English to be familiar belongs to 見慣れる, not 見付ける. Gloss taken from the Japanese explainer.
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	шумбах, доор орох	English is truncated at undergroun. Gloss taken from the Japanese explainer.
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	цуурайтах, хангинах	English leaves a cross-reference code in the gloss. Gloss taken from the Japanese explainer.
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	хийх, бүтээх, ашиг	English is cut off after as a re. Gloss taken from the Japanese explainer.
 N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	нэвтлэх, туулах	English weight 8 1, 3lbs is garbled. Gloss taken from the Japanese explainer.

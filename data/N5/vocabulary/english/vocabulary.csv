@@ -38,7 +38,7 @@ no,vocab,reading,explainer
 37,雨,あめ,rain
 38,飴,あめ,candy
 39,洗う,あらう,to wash
-40,ある,ある,"to be,to have (used for inanimate objects)"
+40,ある,ある,"to be, to have (used for inanimate objects)"
 41,歩く,あるく,to walk
 42,あれ,あれ,that
 43,いい/よい,いい/よい,good
@@ -47,7 +47,7 @@ no,vocab,reading,explainer
 46,家,いえ,house
 47,いかが,いかが,how
 48,行く,いく,to go
-49,いくつ,いくつ,"how many?,how old?"
+49,いくつ,いくつ,"how many?, how old?"
 50,いくら,いくら,how much?
 51,池,いけ,pond
 52,医者,いしゃ,medical doctor
@@ -75,7 +75,7 @@ no,vocab,reading,explainer
 74,いろいろ,いろいろ,various
 75,上,うえ,on top of
 76,後ろ,うしろ,behind
-77,薄い,うすい,"thin,weak"
+77,薄い,うすい,"thin, weak"
 78,歌,うた,song
 79,歌う,うたう,to sing
 80,生まれる,うまれる,to be born
@@ -353,11 +353,11 @@ no,vocab,reading,explainer
 352,タクシー,タクシー,taxi
 353,出す,だす,to put out
 354,立つ,たつ,to stand
-355,たて,たて,"length,height"
+355,たて,たて,"length, height"
 356,建物,たてもの,building
 357,楽しい,たのしい,enjoyable
 358,頼む,たのむ,to ask
-359,たばこ,たばこ,"tobacco,cigarettes"
+359,たばこ,たばこ,"tobacco, cigarettes"
 360,たぶん,たぶん,probably
 361,食べ物,たべもの,food
 362,食べる,たべる,to eat
@@ -401,24 +401,24 @@ no,vocab,reading,explainer
 400,では,では,with that...
 401,デパート,デパート,department store
 402,でも,でも,but
-403,出る,でる,"to appear,to leave"
+403,出る,でる,"to appear, to leave"
 404,テレビ,テレビ,television
 405,天気,てんき,weather
-406,電気,でんき,"electricity,electric light"
+406,電気,でんき,"electricity, electric light"
 407,電車,でんしゃ,electric train
 408,電話,でんわ,telephone
 409,戸,と,Japanese style door
 410,ドア,ドア,Western style door
 411,トイレ,トイレ,toilet
-412,どう,どう,"how,in what way"
+412,どう,どう,"how, in what way"
 413,どうして,どうして,for what reason
 414,どうぞ,どうぞ,please
 415,動物,どうぶつ,animal
 416,どうも,どうも,thanks
 417,遠い,とおい,far
-418,十日,とおか,"ten days,the tenth day"
+418,十日,とおか,"ten days, the tenth day"
 419,時々,ときどき,sometimes
-420,時計,とけい,"watch,clock"
+420,時計,とけい,"watch, clock"
 421,どこ,どこ,where
 422,所,ところ,place
 423,年,とし,year
@@ -429,7 +429,7 @@ no,vocab,reading,explainer
 428,どなた,どなた,who
 429,隣,となり,next door to
 430,どの,どの,which
-431,飛ぶ,とぶ,"to fly,to hop"
+431,飛ぶ,とぶ,"to fly, to hop"
 432,止まる,とまる,to come to a halt
 433,友達,ともだち,friend
 434,土曜日,どようび,Saturday
@@ -448,15 +448,15 @@ no,vocab,reading,explainer
 447,夏休み,なつやすみ,summer holiday
 448,など,など,et cetera
 449,七つ,ななつ,seven
-450,七日,なのか,"seven days,the seventh day"
+450,七日,なのか,"seven days, the seventh day"
 451,名前,なまえ,name
 452,習う,ならう,to learn
-453,並ぶ,ならぶ,"to line up,to stand in a line"
-454,並べる,ならべる,"to line up,to set up"
+453,並ぶ,ならぶ,"to line up, to stand in a line"
+454,並べる,ならべる,"to line up, to set up"
 455,なる,なる,to become
 456,何,なん/なに,what
 457,二,に,two
-458,賑やか,にぎやか,"bustling,busy"
+458,賑やか,にぎやか,"bustling, busy"
 459,肉,にく,meat
 460,西,にし,west
 461,日曜日,にちようび,Sunday
@@ -465,21 +465,21 @@ no,vocab,reading,explainer
 464,庭,にわ,garden
 465,脱ぐ,ぬぐ,to take off clothes
 466,温い,ぬるい,luke warm
-467,ネクタイ,ネクタイ,"tie,necktie"
+467,ネクタイ,ネクタイ,"tie, necktie"
 468,猫,ねこ,cat
-469,寝る,ねる,"to go to bed,to sleep"
-470,ノート,ノート,"notebook,exercise book"
+469,寝る,ねる,"to go to bed, to sleep"
+470,ノート,ノート,"notebook, exercise book"
 471,登る,のぼる,to climb
 472,飲み物,のみもの,a drink
 473,飲む,のむ,to drink
-474,乗る,のる,"to get on,to ride"
+474,乗る,のる,"to get on, to ride"
 475,歯,は,tooth
 476,パーティー,パーティー,party
 477,はい,はい,yes
 478,灰皿,はいざら,ashtray
-479,入る,はいる,"to enter,to contain"
+479,入る,はいる,"to enter, to contain"
 480,葉書,はがき,postcard
-481,はく,はく,"to wear,to put on trousers"
+481,はく,はく,"to wear, to put on trousers"
 482,箱,はこ,box
 483,橋,はし,bridge
 484,はし,はし,chopsticks
@@ -489,13 +489,13 @@ no,vocab,reading,explainer
 488,走る,はしる,to run
 489,バス,バス,bus
 490,バター,バター,butter
-491,二十歳,はたち,"20 years old,20th year"
+491,二十歳,はたち,"20 years old, 20th year"
 492,働く,はたらく,to work
 493,八,はち,eight
-494,二十日,はつか,"twenty days,twentieth"
+494,二十日,はつか,"twenty days, twentieth"
 495,花,はな,flower
 496,鼻,はな,nose
-497,話,はなし,"talk,story"
+497,話,はなし,"talk, story"
 498,話す,はなす,to speak
 499,早い,はやい,early
 500,速い,はやい,quick
@@ -513,7 +513,7 @@ no,vocab,reading,explainer
 512,東,ひがし,east
 513,引く,ひく,to pull
 514,弾く,ひく,"to play an instrument with strings, including piano"
-515,低い,ひくい,"short,low"
+515,低い,ひくい,"short, low"
 516,飛行機,ひこうき,aeroplane
 517,左,ひだり,left hand side
 518,人,ひと,person
@@ -526,7 +526,7 @@ no,vocab,reading,explainer
 525,病気,びょうき,illness
 526,昼,ひる,"noon, daytime"
 527,昼御飯,ひるごはん,midday meal
-528,広い,ひろい,"spacious,wide"
+528,広い,ひろい,"spacious, wide"
 529,フィルム,フィルム,roll of film
 530,封筒,ふうとう,envelope
 531,プール,プール,swimming pool
@@ -542,7 +542,7 @@ no,vocab,reading,explainer
 541,降る,ふる,"to fall, e.g. rain or snow"
 542,古い,ふるい,old (not used for people)
 543,ふろ,ふろ,bath
-544,文章,ぶんしょう,"sentence,text"
+544,文章,ぶんしょう,"sentence, text"
 545,ページ,ページ,page
 546,下手,へた,unskillful
 547,ベッド,ベッド,bed
@@ -571,16 +571,16 @@ no,vocab,reading,explainer
 570,毎年,まいねん/まいとし,every year
 571,毎晩,まいばん,every night
 572,前,まえ,before
-573,曲る,まがる,"to turn,to bend"
+573,曲る,まがる,"to turn, to bend"
 574,まずい,まずい,unpleasant
-575,また,また,"again,and"
-576,まだ,まだ,"yet,still"
-577,町,まち,"town,city"
+575,また,また,"again, and"
+576,まだ,まだ,"yet, still"
+577,町,まち,"town, city"
 578,待つ,まつ,to wait
-579,まっすぐ,まっすぐ,"straight ahead,direct"
+579,まっすぐ,まっすぐ,"straight ahead, direct"
 580,マッチ,マッチ,match
 581,窓,まど,window
-582,丸い/円い,まるい,"round,circular"
+582,丸い/円い,まるい,"round, circular"
 583,万,まん,ten thousand
 584,万年筆,まんねんひつ,fountain pen
 585,磨く,みがく,"to brush teeth, to polish"
@@ -618,7 +618,7 @@ no,vocab,reading,explainer
 617,野菜,やさい,vegetable
 618,易しい,やさしい,"easy, simple"
 619,安い,やすい,cheap
-620,休み,やすみ,"rest,holiday"
+620,休み,やすみ,"rest, holiday"
 621,休む,やすむ,to rest
 622,八つ,やっつ,eight
 623,山,やま,mountain
@@ -634,12 +634,12 @@ no,vocab,reading,explainer
 633,八日,ようか,"eight days, eighth day of the month"
 634,洋服,ようふく,western-style clothes
 635,よく,よく,"often, well"
-636,横,よこ,"beside,side,width"
+636,横,よこ,"beside, side, width"
 637,四日,よっか,"four days, fouth day of the month"
 638,四つ,よっつ,four
-639,呼ぶ,よぶ,"to call out,to invite"
+639,呼ぶ,よぶ,"to call out, to invite"
 640,読む,よむ,to read
-641,夜,よる,"evening,night"
+641,夜,よる,"evening, night"
 642,弱い,よわい,weak
 643,来月,らいげつ,next month
 644,来週,らいしゅう,next week
@@ -662,8 +662,8 @@ no,vocab,reading,explainer
 661,若い,わかい,young
 662,分かる,わかる,to be understood
 663,忘れる,わすれる,to forget
-664,私,わたくし,"(humble) I,myself"
-665,私,わたし,"I,myself"
+664,私,わたくし,"(humble) I, myself"
+665,私,わたし,"I, myself"
 666,渡す,わたす,to hand over
 667,渡る,わたる,to go across
 668,悪い,わるい,bad
