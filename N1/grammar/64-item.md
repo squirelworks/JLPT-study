@@ -1,15 +1,18 @@
 # ～といえども
 
-**Meaning:** Even though / no matter.
+**Meaning:** Even if; although; even though.
 
-**Formation:** Plain form + といえども
+**Formation:** Plain form / Noun + といえども
 
 **Notes:**
-- Strong concession.
+- Strong concessive. Acknowledges something but presents a contrasting reality.
+- Formal / written.
 
 **Examples:**
-- どれほど高いといえども、買います。 — No matter how expensive it is, I'll buy it.
+- 専門家といえども、間違えることがある。 — Even experts can make mistakes.
+- 子供といえども、ルールは守らなければならない。 — Even children must follow the rules.
+- 忙しいといえども、連絡はできるはずだ。 — Even if you’re busy, you should be able to contact me.
 
-**Related:** とはいえ
+**Related:** ～とはいえ, ～であっても.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
