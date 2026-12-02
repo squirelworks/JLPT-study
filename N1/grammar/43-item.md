@@ -1,15 +1,18 @@
 # ～べからず
 
-**Meaning:** Must not (classical prohibition).
+**Meaning:** Must not; should not (prohibition).
 
-**Formation:** Verb (辞書-form) + べからず
+**Formation:** Verb-dictionary + べからず
 
 **Notes:**
-- Strong literary prohibition.
+- Strong prohibition. Classical / formal written style.
+- Seen on signs or in formal writing.
 
 **Examples:**
 - 入るべからず。 — Do not enter.
+- 触るべからず。 — Do not touch.
+- ここに駐車するべからず。 — Parking prohibited here.
 
-**Related:** なさい
+**Related:** ～べきではない, ～な (prohibition).
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
