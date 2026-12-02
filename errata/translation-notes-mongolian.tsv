@@ -1,0 +1,14 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	57	一日	first of the month	нэг өдөр, сарын эхний өдөр	English gives only the first-of-month sense; reading いちにち is one day, and the Japanese explainer includes both
+N5	vocabulary	320	せっけん	Economy	саван	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	хагас	English says half minute; 半分 is half
+N5	vocabulary	559	ポスト	post	шуудангийн хайрцаг	English "post" is the wrong sense; Japanese explainer is a mailbox
+N5	vocabulary	637	四日	four days, fouth day of the month	дөрвөн өдөр, сарын дөрөв дэх өдөр	English typo "fouth"; translated as the fourth day
+N4	kanji	22	京	capital, 10**16	нийслэл	English numeral "10**16" is unrendered markup; Japanese meaning is capital
+N4	kanji	45	正	correct, justice, righteous, 10**40	зөв	English numeral "10**40" is unrendered markup; Japanese meaning is correct
+N4	vocabulary	50	受付	receipt	хүлээн авах газар	English says receipt; 受付 is the reception desk
+N4	vocabulary	123	ガス	petrol	хий	English says petrol; ガス is gaseous fuel
+N4	vocabulary	266	しかる	a particular	зэмлэх	English says a particular; しかる is to scold
+N4	vocabulary	492	林	woods,forester	төгөл	"forester" does not belong to 林; Japanese meaning is a grove
+N4	vocabulary	515	ビル	building or bill	өндөр том барилга	English adds "bill"; Japanese meaning is a tall building
+N4	vocabulary	529	舟	ship	завь	English says ship; Japanese explainer is a small boat
