@@ -369,9 +369,22 @@ th {{ background: #f0f0f0; }}
 thead {{ display: table-header-group; }}
 tr {{ page-break-inside: avoid; }}
 .toc {{ page-break-after: always; }}
-article {{ margin: 0 0 1.15em; }}
-article h1 {{ font-size: 15pt; page-break-after: avoid; }}
-ul {{ margin: 0.2em 0 0.4em 1.2em; }}
+article {{ margin: 0 0 1em; border: 1px solid #888; border-radius: 4px; page-break-inside: avoid; overflow: hidden; }}
+article header {{ background: #eef1f6; border-bottom: 1px solid #888; padding: 5px 8px; page-break-after: avoid; }}
+.numbox {{ display: inline-block; min-width: 2.2em; text-align: center; border: 1.5px solid #222; border-radius: 3px; background: #fff; font-weight: bold; font-size: 11pt; padding: 1px 4px; margin-right: 8px; }}
+.pattern {{ font-size: 15pt; font-weight: bold; }}
+.blk {{ display: flex; padding: 4px 8px; border-top: 1px solid #ddd; }}
+.blk:first-of-type {{ border-top: none; }}
+.lab {{ flex: 0 0 6.4em; font-weight: bold; color: #345; font-size: 10pt; padding-right: 6px; }}
+.val {{ flex: 1; }}
+ul {{ margin: 0; padding-left: 1.1em; }}
+.tocTable td, .tocTable th {{ white-space: nowrap; overflow: hidden; padding: 2px 6px; font-size: 10pt; }}
+.tocTable td.num, .tocTable th.num {{ width: 2.2em; text-align: center; }}
+.tocTable td.pat, .tocTable th.pat {{ width: 30%; max-width: 30%; }}
+.tocTable td.lbl {{ width: 55%; max-width: 0; text-overflow: ellipsis; }}
+.tocTable td.pg, .tocTable th.pg {{ width: 3em; text-align: right; }}
+.tocTable a {{ color: #111; text-decoration: none; }}
+a.pgref::after {{ content: target-counter(attr(href), page); }}
 </style>
 </head>
 <body>
@@ -426,8 +439,20 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "german": "Muster",
         "latin": "Forma",
     }[lang]
+    meaning_by_id = {row["id"]: row.get("meaning", "") for row in entries}
+    page_heading = {
+        "japanese": "ページ",
+        "english": "Page",
+        "chinese": "页码",
+        "korean": "쪽",
+        "german": "Seite",
+        "latin": "Pagina",
+    }[lang]
     toc_rows = "\n".join(
-        f"<tr><td>{escape(row['id'].split('-')[1])}</td><td>{escape(row['pattern'])}</td></tr>"
+        f"<tr><td class=\"num\">{escape(row['id'].split('-')[1])}</td>"
+        f'<td class="pat"><a href="#{escape(row["id"])}">{escape(row["pattern"])}</a></td>'
+        f'<td class="lbl">{escape(meaning_by_id.get(row["id"], ""))}</td>'
+        f'<td class="pg"><a class="pgref" href="#{escape(row["id"])}"></a></td></tr>'
         for row in master
     )
     meaning_l, formation_l, notes_l, examples_l, related_l = GRAMMAR_LABELS[lang]
@@ -446,24 +471,31 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
             target = by_id.get(rel_id)
             label = target["pattern"] if target else rel_id
             related.append(escape(label))
+        def block(label: str, inner: str) -> str:
+            return f'<div class="blk"><div class="lab">{escape(label)}</div><div class="val">{inner}</div></div>'
+
+        number = entry["id"].split("-")[-1]
         parts = [
-            f"<article><h1>{escape(entry['pattern'])}</h1>",
-            f"<p><strong>{escape(meaning_l)}:</strong> {escape(entry.get('meaning', ''))}</p>",
-            f"<p><strong>{escape(formation_l)}:</strong> {escape(entry.get('formation', ''))}</p>",
+            f'<article id="{escape(entry["id"])}">'
+            f'<header><span class="numbox">{escape(number)}</span>'
+            f'<span class="pattern">{escape(entry["pattern"])}</span></header>',
+            block(meaning_l, escape(entry.get("meaning", ""))),
+            block(formation_l, escape(entry.get("formation", ""))),
         ]
         if notes:
-            parts.append(f"<p><strong>{escape(notes_l)}</strong></p><ul>{notes}</ul>")
+            parts.append(block(notes_l, f"<ul>{notes}</ul>"))
         if examples:
-            parts.append(f"<p><strong>{escape(examples_l)}</strong></p><ul>{''.join(examples)}</ul>")
+            parts.append(block(examples_l, f"<ul>{''.join(examples)}</ul>"))
         if related:
-            parts.append(f"<p><strong>{escape(related_l)}:</strong> {', '.join(related)}</p>")
+            parts.append(block(related_l, ", ".join(related)))
         parts.append("</article>")
         articles.append("".join(parts))
     body = (
         f'<p class="intro">{escape(PDF_INTRO)}</p>'
         f'<section class="toc"><h1>{escape(title)}</h1>'
         f"<h2>{escape(TOC_HEADING[lang])}</h2>"
-        f"<table><thead><tr><th>#</th><th>{escape(pattern_heading)}</th></tr></thead>"
+        f'<table class="tocTable"><thead><tr><th class="num">#</th><th class="pat">{escape(pattern_heading)}</th>'
+        f'<th class="lbl">{escape(GRAMMAR_LABELS[lang][0])}</th><th class="pg">{escape(page_heading)}</th></tr></thead>'
         f"<tbody>{toc_rows}</tbody></table></section>"
         + "\n".join(articles)
     )
