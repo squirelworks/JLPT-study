@@ -19,6 +19,7 @@ const val OFFLINE_NOTE =
     "This app works offline. It has no account, no network use, and no analytics. Progress stays on this device."
 
 const val FONT_NOTE =
-    "Text is drawn with Noto Sans, Noto Sans Arabic, Noto Sans Devanagari, and Noto Sans CJK JP. " +
-        "Han, kana, and the hangul in these lists are set in Noto Sans CJK JP, so Japanese headwords keep Japanese glyph forms. " +
+    "Text is drawn with Noto Sans, Noto Sans Arabic, Noto Sans Devanagari, and Noto Sans CJK JP, SC, and KR. " +
+        "Japanese headwords, readings, and on-yomi and kun-yomi use the Japanese face. " +
+        "Chinese explanations use the simplified face, and Korean explanations use the Korean face. " +
         "The fonts are under the SIL Open Font License 1.1. See THIRD-PARTY.md."

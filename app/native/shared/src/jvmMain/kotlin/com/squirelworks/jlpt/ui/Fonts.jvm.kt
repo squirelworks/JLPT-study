@@ -11,26 +11,38 @@ import com.squirelworks.jlpt.generated.resources.notosansarabic_bold
 import com.squirelworks.jlpt.generated.resources.notosansarabic_regular
 import com.squirelworks.jlpt.generated.resources.notosanscjkjp_bold
 import com.squirelworks.jlpt.generated.resources.notosanscjkjp_regular
+import com.squirelworks.jlpt.generated.resources.notosanscjkkr_bold
+import com.squirelworks.jlpt.generated.resources.notosanscjkkr_regular
+import com.squirelworks.jlpt.generated.resources.notosanscjksc_bold
+import com.squirelworks.jlpt.generated.resources.notosanscjksc_regular
 import com.squirelworks.jlpt.generated.resources.notosansdevanagari_bold
 import com.squirelworks.jlpt.generated.resources.notosansdevanagari_regular
 import org.jetbrains.compose.resources.Font
 
 /**
- * One family, Noto Sans first, then CJK JP, Arabic, and Devanagari.
- * Desktop text shaping falls through to the next face when a glyph is missing,
- * so a search field can hold Cyrillic and kana in the same line.
+ * Noto Sans first, then the CJK faces (Japanese, then simplified, then Korean),
+ * then Arabic and Devanagari. A missing glyph falls through that chain, so a
+ * search field can mix Cyrillic, kana, and Han. Study text does not rely on
+ * this order: each run picks its own face.
  */
 @Composable
 actual fun rememberAppFontFamily(): FontFamily {
     val sans = Font(Res.font.notosans_regular, FontWeight.Normal)
     val sansBold = Font(Res.font.notosans_bold, FontWeight.Bold)
-    val cjk = Font(Res.font.notosanscjkjp_regular, FontWeight.Normal)
-    val cjkBold = Font(Res.font.notosanscjkjp_bold, FontWeight.Bold)
+    val jp = Font(Res.font.notosanscjkjp_regular, FontWeight.Normal)
+    val jpBold = Font(Res.font.notosanscjkjp_bold, FontWeight.Bold)
+    val sc = Font(Res.font.notosanscjksc_regular, FontWeight.Normal)
+    val scBold = Font(Res.font.notosanscjksc_bold, FontWeight.Bold)
+    val kr = Font(Res.font.notosanscjkkr_regular, FontWeight.Normal)
+    val krBold = Font(Res.font.notosanscjkkr_bold, FontWeight.Bold)
     val arabic = Font(Res.font.notosansarabic_regular, FontWeight.Normal)
     val arabicBold = Font(Res.font.notosansarabic_bold, FontWeight.Bold)
     val devanagari = Font(Res.font.notosansdevanagari_regular, FontWeight.Normal)
     val devanagariBold = Font(Res.font.notosansdevanagari_bold, FontWeight.Bold)
     return remember {
-        FontFamily(sans, cjk, arabic, devanagari, sansBold, cjkBold, arabicBold, devanagariBold)
+        FontFamily(
+            sans, jp, sc, kr, arabic, devanagari,
+            sansBold, jpBold, scBold, krBold, arabicBold, devanagariBold,
+        )
     }
 }

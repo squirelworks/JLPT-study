@@ -10,6 +10,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.AnnotatedString
@@ -23,6 +24,9 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.runtime.CompositionLocalProvider
 
+/** Han region for the selected language. Japanese master fields override it. */
+val LocalHanRegion = compositionLocalOf { HanRegion.Japanese }
+
 @Composable
 fun StudyText(
     text: String,
@@ -30,13 +34,17 @@ fun StudyText(
     style: TextStyle = MaterialTheme.typography.bodyLarge,
     color: androidx.compose.ui.graphics.Color = androidx.compose.ui.graphics.Color.Unspecified,
     maxLines: Int = Int.MAX_VALUE,
+    han: HanRegion? = null,
 ) {
-    val common = rememberScriptFamily(ScriptFace.Common)
-    val cjk = rememberScriptFamily(ScriptFace.Cjk)
-    val arabic = rememberScriptFamily(ScriptFace.Arabic)
-    val devanagari = rememberScriptFamily(ScriptFace.Devanagari)
+    val region = han ?: LocalHanRegion.current
+    val common = rememberScriptFamily(ScriptFace.Common, region)
+    val arabic = rememberScriptFamily(ScriptFace.Arabic, region)
+    val devanagari = rememberScriptFamily(ScriptFace.Devanagari, region)
+    val kana = rememberScriptFamily(ScriptFace.Kana, region)
+    val hangul = rememberScriptFamily(ScriptFace.Hangul, region)
+    val hanFace = rememberScriptFamily(ScriptFace.Han, region)
     Text(
-        text = styled(text, style.fontWeight, common, cjk, arabic, devanagari),
+        text = styled(text, style.fontWeight, common, arabic, devanagari, kana, hangul, hanFace),
         modifier = modifier,
         style = style,
         color = color,
@@ -52,9 +60,24 @@ fun LtrText(
     style: TextStyle = MaterialTheme.typography.bodyLarge,
     color: androidx.compose.ui.graphics.Color = androidx.compose.ui.graphics.Color.Unspecified,
     maxLines: Int = Int.MAX_VALUE,
+    japanese: Boolean = false,
 ) {
-    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-        StudyText(text, modifier, style, color, maxLines)
+    val draw = @Composable {
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            StudyText(
+                text,
+                modifier,
+                style,
+                color,
+                maxLines,
+                han = if (japanese) HanRegion.Japanese else null,
+            )
+        }
+    }
+    if (japanese) {
+        CompositionLocalProvider(LocalHanRegion provides HanRegion.Japanese) { draw() }
+    } else {
+        draw()
     }
 }
 
@@ -105,16 +128,20 @@ private fun styled(
     text: String,
     weight: FontWeight?,
     common: FontFamily,
-    cjk: FontFamily,
     arabic: FontFamily,
     devanagari: FontFamily,
+    kana: FontFamily,
+    hangul: FontFamily,
+    han: FontFamily,
 ): AnnotatedString = buildAnnotatedString {
     for ((face, run) in scriptRuns(text)) {
         val family = when (face) {
             ScriptFace.Common -> common
-            ScriptFace.Cjk -> cjk
             ScriptFace.Arabic -> arabic
             ScriptFace.Devanagari -> devanagari
+            ScriptFace.Kana -> kana
+            ScriptFace.Hangul -> hangul
+            ScriptFace.Han -> han
         }
         pushStyle(SpanStyle(fontFamily = family, fontWeight = weight))
         append(run)

@@ -70,18 +70,18 @@ fun FlashcardScreen(model: StudyAppModel, route: Route.Cards) {
                     Modifier.fillMaxWidth().clickable { model.cardRevealed = !model.cardRevealed },
                 ) {
                     Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        LtrText(card.title, style = MaterialTheme.typography.headlineMedium)
+                        LtrText(card.title, style = MaterialTheme.typography.headlineMedium, japanese = true)
                         if (card.section != Section.Kanji && card.reading.isNotBlank()) {
-                            LtrText(card.reading, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            LtrText(card.reading, color = MaterialTheme.colorScheme.onSurfaceVariant, japanese = true)
                         }
                         if (model.cardRevealed) {
                             if (card.section == Section.Kanji) {
-                                if (card.onYomi.isNotBlank()) LtrText(card.onYomi)
-                                if (card.kunYomi.isNotBlank()) LtrText(card.kunYomi)
+                                if (card.onYomi.isNotBlank()) LtrText(card.onYomi, japanese = true)
+                                if (card.kunYomi.isNotBlank()) LtrText(card.kunYomi, japanese = true)
                             }
                             if (card.body.isNotBlank()) StudyText(card.body)
                             card.grammar?.examples?.firstOrNull()?.let { example ->
-                                LtrText(example.ja)
+                                LtrText(example.ja, japanese = true)
                                 if (example.translation.isNotBlank()) StudyText(example.translation)
                             }
                         } else {

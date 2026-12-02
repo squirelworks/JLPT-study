@@ -206,7 +206,10 @@ fun App(source: StudySource, settings: SettingsStore) {
         LayoutDirection.Ltr
     }
     StudyTheme(dark = model.settings.darkTheme) {
-        CompositionLocalProvider(LocalLayoutDirection provides direction) {
+        CompositionLocalProvider(
+            LocalLayoutDirection provides direction,
+            LocalHanRegion provides hanRegionFor(model.language.code),
+        ) {
             PlatformBackHandler(enabled = model.canBack(), onBack = model::back)
             when (val route = model.route) {
                 Route.Language -> LanguageScreen(model, showDisclaimer = !model.settings.languageChosen)

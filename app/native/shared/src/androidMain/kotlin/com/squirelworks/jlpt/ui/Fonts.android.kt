@@ -23,6 +23,10 @@ import com.squirelworks.jlpt.generated.resources.notosansarabic_bold
 import com.squirelworks.jlpt.generated.resources.notosansarabic_regular
 import com.squirelworks.jlpt.generated.resources.notosanscjkjp_bold
 import com.squirelworks.jlpt.generated.resources.notosanscjkjp_regular
+import com.squirelworks.jlpt.generated.resources.notosanscjkkr_bold
+import com.squirelworks.jlpt.generated.resources.notosanscjkkr_regular
+import com.squirelworks.jlpt.generated.resources.notosanscjksc_bold
+import com.squirelworks.jlpt.generated.resources.notosanscjksc_regular
 import com.squirelworks.jlpt.generated.resources.notosansdevanagari_bold
 import com.squirelworks.jlpt.generated.resources.notosansdevanagari_regular
 import java.io.File
@@ -36,10 +40,14 @@ actual fun rememberAppFontFamily(): FontFamily {
     val immediate = FontFamily(
         Font(Res.font.notosans_regular, FontWeight.Normal),
         Font(Res.font.notosanscjkjp_regular, FontWeight.Normal),
+        Font(Res.font.notosanscjksc_regular, FontWeight.Normal),
+        Font(Res.font.notosanscjkkr_regular, FontWeight.Normal),
         Font(Res.font.notosansarabic_regular, FontWeight.Normal),
         Font(Res.font.notosansdevanagari_regular, FontWeight.Normal),
         Font(Res.font.notosans_bold, FontWeight.Bold),
         Font(Res.font.notosanscjkjp_bold, FontWeight.Bold),
+        Font(Res.font.notosanscjksc_bold, FontWeight.Bold),
+        Font(Res.font.notosanscjkkr_bold, FontWeight.Bold),
         Font(Res.font.notosansarabic_bold, FontWeight.Bold),
         Font(Res.font.notosansdevanagari_bold, FontWeight.Bold),
     )
@@ -58,6 +66,8 @@ private suspend fun fallbackFamily(context: Context): FontFamily? {
         listOf(
             "font/notosans_regular.ttf",
             "font/notosanscjkjp_regular.otf",
+            "font/notosanscjksc_regular.otf",
+            "font/notosanscjkkr_regular.otf",
             "font/notosansarabic_regular.ttf",
             "font/notosansdevanagari_regular.ttf",
         ),
@@ -68,6 +78,8 @@ private suspend fun fallbackFamily(context: Context): FontFamily? {
         listOf(
             "font/notosans_bold.ttf",
             "font/notosanscjkjp_bold.otf",
+            "font/notosanscjksc_bold.otf",
+            "font/notosanscjkkr_bold.otf",
             "font/notosansarabic_bold.ttf",
             "font/notosansdevanagari_bold.ttf",
         ),

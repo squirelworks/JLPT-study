@@ -59,18 +59,18 @@ fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     NumberBadge(shown.numberLabel, if (model.settings.showErrataMarks) shown.marks else "")
                 }
-                LtrText(shown.title, style = MaterialTheme.typography.headlineMedium)
+                LtrText(shown.title, style = MaterialTheme.typography.headlineMedium, japanese = true)
                 if (shown.section == Section.Vocabulary && shown.reading.isNotBlank()) {
-                    LtrText(shown.reading, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    LtrText(shown.reading, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, japanese = true)
                 }
                 if (shown.section == Section.Kanji) {
                     if (shown.onYomi.isNotBlank()) {
                         StudyText(text.onYomi, style = MaterialTheme.typography.labelLarge)
-                        LtrText(shown.onYomi, style = MaterialTheme.typography.titleMedium)
+                        LtrText(shown.onYomi, style = MaterialTheme.typography.titleMedium, japanese = true)
                     }
                     if (shown.kunYomi.isNotBlank()) {
                         StudyText(text.kunYomi, style = MaterialTheme.typography.labelLarge)
-                        LtrText(shown.kunYomi, style = MaterialTheme.typography.titleMedium)
+                        LtrText(shown.kunYomi, style = MaterialTheme.typography.titleMedium, japanese = true)
                     }
                 }
                 if (shown.grammar == null && shown.body.isNotBlank()) {
@@ -87,9 +87,9 @@ fun DetailScreen(model: StudyAppModel, route: Route.Entry) {
                     if (grammar.examples.isNotEmpty()) {
                         StudyText(text.examples, style = MaterialTheme.typography.labelLarge)
                         grammar.examples.forEach { example ->
-                            LtrText(example.ja, style = MaterialTheme.typography.bodyLarge)
+                            LtrText(example.ja, style = MaterialTheme.typography.bodyLarge, japanese = true)
                             if (example.reading.isNotBlank()) {
-                                LtrText(example.reading, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                LtrText(example.reading, color = MaterialTheme.colorScheme.onSurfaceVariant, japanese = true)
                             }
                             if (example.translation.isNotBlank() && example.translation != example.ja) {
                                 StudyText(example.translation)
@@ -118,6 +118,6 @@ private fun SectionBlock(title: String, body: String, ltr: Boolean = false) {
     if (body.isBlank()) return
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         StudyText(title, style = MaterialTheme.typography.labelLarge)
-        if (ltr) LtrText(body) else StudyText(body)
+        if (ltr) LtrText(body, japanese = true) else StudyText(body)
     }
 }

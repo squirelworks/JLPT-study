@@ -135,7 +135,7 @@ private fun EntryRow(entry: StudyEntry, showMarks: Boolean, known: Boolean, onCl
         Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             NumberBadge(entry.numberLabel, if (showMarks) entry.marks else "")
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
-                LtrText(entry.title, style = MaterialTheme.typography.titleMedium, maxLines = 2)
+                LtrText(entry.title, style = MaterialTheme.typography.titleMedium, maxLines = 2, japanese = true)
                 val reading = when (entry.section) {
                     Section.Vocabulary -> entry.reading
                     Section.Kanji -> listOf(entry.onYomi, entry.kunYomi).filter { it.isNotBlank() }.joinToString("   ")
@@ -147,6 +147,7 @@ private fun EntryRow(entry: StudyEntry, showMarks: Boolean, known: Boolean, onCl
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         maxLines = 2,
+                        japanese = true,
                     )
                 }
                 if (entry.body.isNotBlank()) {
