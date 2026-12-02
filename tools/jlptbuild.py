@@ -460,6 +460,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "korean": "쪽",
         "german": "Seite",
         "latin": "Pagina",
+        "russian": "Страница",
     }[lang]
     toc_rows = "\n".join(
         f"<tr><td class=\"num\">{escape(row['id'].split('-')[1])}</td>"
