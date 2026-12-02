@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "n2-001",
+    "pattern": "～ことにする",
+    "meaning": "Quyết định (quyết định cá nhân).",
+    "formation": "Plain form + ことにする",
+    "notes": [
+      "Tự quyết định."
+    ],
+    "examples": [
+      {
+        "ja": "留学することにしました。",
+        "translation": "Tôi quyết định đi du học."
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  },
+  {
+    "id": "n2-002",
+    "pattern": "～ばいいのに",
+    "meaning": "Tôi ước…; giá như… (hối tiếc hoặc phàn nàn nhẹ về điều gì đó đã không xảy ra).",
+    "formation": "Verb ば-form + いいのに",
+    "notes": [
+      "Thể hiện sự hối tiếc hoặc mong muốn điều gì đó khác đi.",
+      "Có thể nghe hơi nhẹ nhàng hoặc phàn nàn.",
+      "Thường được sử dụng về các tình huống trong quá khứ."
+    ],
+    "examples": [
+      {
+        "ja": "もっと早く来ればいいのに。",
+        "translation": "Tôi ước gì bạn đã đến sớm hơn."
+      },
+      {
+        "ja": "雨がやめばいいのに。",
+        "translation": "Tôi ước mưa sẽ tạnh."
+      },
+      {
+        "ja": "彼がいてくれればいいのに。",
+        "translation": "Tôi ước gì anh ấy ở đây."
+      }
+    ],
+    "related": [
+      "n4-032"
+    ]
+  },
+  {
+    "id": "n2-003",
+    "pattern": "～なかなか～ない",
+    "meaning": "Không dễ dàng…; khó…; phải mất một thời gian dài để…",
+    "formation": "なかなか + Negative verb / adjective",
+    "notes": [
+      "Nhấn mạnh sự khó khăn hoặc chậm trễ trong việc đạt được điều gì đó.",
+      "Thường được sử dụng cho những điều được mong đợi sẽ xảy ra nhưng không dễ dàng."
+    ],
+    "examples": [
+      {
+        "ja": "この問題はなかなか解けない。",
+        "translation": "Vấn đề này rất khó giải quyết."
+      },
+      {
+        "ja": "なかなか眠れない。",
+        "translation": "Tôi không thể dễ dàng chìm vào giấc ngủ."
+      },
+      {
+        "ja": "日本語はなかなか上達しない。",
+        "translation": "Tiếng Nhật của tôi không cải thiện dễ dàng."
+      }
+    ],
+    "related": [
+      "n3-042",
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n2-004",
+    "pattern": "～しか～ない",
+    "meaning": "Chỉ một; không có gì ngoài (với tiêu cực).",
+    "formation": "Noun/Number + しか + Negative",
+    "notes": [
+      "Luôn luôn yêu cầu một động từ phủ định.",
+      "Hạn chế mạnh hơn だけ."
+    ],
+    "examples": [
+      {
+        "ja": "これしかない。",
+        "translation": "Đây là cái duy nhất."
+      },
+      {
+        "ja": "日本語しか話せない。",
+        "translation": "Tôi chỉ có thể nói được tiếng Nhật."
+      },
+      {
+        "ja": "一人しか来なかった。",
+        "translation": "Chỉ có một người đến."
+      }
+    ],
+    "related": [
+      "n4-011"
+    ]
+  },
+  {
+    "id": "n2-005",
+    "pattern": "～わけです",
+    "meaning": "Đó là lý do tại sao / nó có nghĩa là.",
+    "formation": "Plain form + わけです",
+    "notes": [
+      "Kết luận hoặc giải thích hợp lý."
+    ],
+    "examples": [
+      {
+        "ja": "だから遅れたわけです。",
+        "translation": "Đó là lý do tại sao tôi đến muộn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-006",
+    "pattern": "～にあたる",
+    "meaning": "Tương ứng với; tương đương với; chịu trách nhiệm cho.",
+    "formation": "Noun + にあたる",
+    "notes": [
+      "Được sử dụng cho sự tương đương, thư từ hoặc nghĩa vụ/trách nhiệm.",
+      "Cũng có thể có nghĩa là “đánh” hoặc “đánh” theo nghĩa đen, nhưng ở đây trừu tượng hơn."
+    ],
+    "examples": [
+      {
+        "ja": "1ドルは約150円にあたる。",
+        "translation": "Một đô la tương đương với khoảng 150 yên."
+      },
+      {
+        "ja": "これは日本の「おにぎり」にあたる。",
+        "translation": "Điều này tương ứng với cơm nắm của Nhật Bản."
+      },
+      {
+        "ja": "その仕事は彼にあたる。",
+        "translation": "Công việc đó rơi vào tay anh ta."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-007",
+    "pattern": "以外の",
+    "meaning": "Khác hơn; ngoại trừ; bên cạnh đó.",
+    "formation": "Noun + 以外の + Noun",
+    "notes": [
+      "Được sử dụng để loại trừ một cái gì đó và đề cập đến phần còn lại.",
+      "Cũng có thể xuất hiện dưới dạng 以外に / 以外は."
+    ],
+    "examples": [
+      {
+        "ja": "これ以外の方法はありません。",
+        "translation": "Không có cách nào khác ngoài cách này."
+      },
+      {
+        "ja": "彼以外の人は全員来ました。",
+        "translation": "Tất cả mọi người ngoại trừ anh đều đến."
+      },
+      {
+        "ja": "日本語以外の言語も勉強しています。",
+        "translation": "Tôi cũng đang học các ngôn ngữ khác ngoài tiếng Nhật."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-008",
+    "pattern": "～というわけではない",
+    "meaning": "Không phải thế…; điều đó không có nghĩa là…",
+    "formation": "Plain form + というわけではない",
+    "notes": [
+      "Làm dịu đi hoặc phủ nhận một kết luận mà ai đó có thể rút ra.",
+      "Thường được sử dụng để làm rõ sự hiểu lầm."
+    ],
+    "examples": [
+      {
+        "ja": "嫌いというわけではない。",
+        "translation": "Không phải là tôi không thích nó."
+      },
+      {
+        "ja": "できないというわけではない。",
+        "translation": "Không phải là tôi không thể làm được."
+      },
+      {
+        "ja": "忙しいというわけではないが、時間が足りない。",
+        "translation": "Không phải tôi bận mà là tôi không có đủ thời gian."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-009",
+    "pattern": "なるべく",
+    "meaning": "Càng nhiều càng tốt; tốt hơn là; nếu có thể.",
+    "formation": "なるべく + Verb / Adjective",
+    "notes": [
+      "Khuyến nghị hoặc ưu tiên mềm mại.",
+      "Thường dùng với ～ように hoặc dạng đơn giản."
+    ],
+    "examples": [
+      {
+        "ja": "なるべく早く来てください。",
+        "translation": "Hãy đến càng sớm càng tốt."
+      },
+      {
+        "ja": "なるべく安いものを選ぶ。",
+        "translation": "Tôi chọn cái rẻ nhất nếu có thể."
+      },
+      {
+        "ja": "なるべく無理しないで。",
+        "translation": "Cố gắng đừng lạm dụng nó nếu bạn có thể."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-010",
+    "pattern": "別に～ない",
+    "meaning": "Không đặc biệt; không đặc biệt; nó không giống như…",
+    "formation": "別に + Negative",
+    "notes": [
+      "Từ chối nhẹ nhàng hoặc hạ thấp.",
+      "Thường được dùng để nói điều gì đó không phải là vấn đề lớn hoặc không phải vậy."
+    ],
+    "examples": [
+      {
+        "ja": "別に嫌いじゃない。",
+        "translation": "Tôi không đặc biệt thích nó."
+      },
+      {
+        "ja": "別に忙しいわけじゃない。",
+        "translation": "Không phải là tôi đặc biệt bận rộn."
+      },
+      {
+        "ja": "別に怒っていないよ。",
+        "translation": "Tôi không đặc biệt tức giận."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-011",
+    "pattern": "たしか",
+    "meaning": "Nếu tôi nhớ không lầm; Tôi tin; chắc chắn.",
+    "formation": "たしか + Sentence",
+    "notes": [
+      "Được sử dụng khi nhớ lại điều gì đó với độ tin cậy nhất định nhưng không chắc chắn 100%.",
+      "Thường ở đầu câu."
+    ],
+    "examples": [
+      {
+        "ja": "たしか明日は休みです。",
+        "translation": "Nếu tôi nhớ không lầm thì ngày mai là ngày lễ."
+      },
+      {
+        "ja": "たしか彼はアメリカ人です。",
+        "translation": "Tôi tin anh ấy là người Mỹ."
+      },
+      {
+        "ja": "たしかここに置いたはずです。",
+        "translation": "Tôi nghĩ tôi đã đặt nó ở đây."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-012",
+    "pattern": "何といっても",
+    "meaning": "Rốt cuộc; không có vấn đề gì; trên hết.",
+    "formation": "何といっても + Sentence",
+    "notes": [
+      "Nhấn mạnh điểm quan trọng nhất hoặc xác định.",
+      "Thường được sử dụng để giới thiệu một lý do hoặc đặc điểm mạnh mẽ."
+    ],
+    "examples": [
+      {
+        "ja": "何といっても日本の食べ物は美味しい。",
+        "translation": "Rốt cuộc, đồ ăn Nhật rất ngon."
+      },
+      {
+        "ja": "何といっても安全が第一です。",
+        "translation": "Trên hết, an toàn là trên hết."
+      },
+      {
+        "ja": "何といっても経験が大事だ。",
+        "translation": "Dù thế nào đi chăng nữa, kinh nghiệm là quan trọng."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-013",
+    "pattern": "やっぱり",
+    "meaning": "Đúng như mong đợi; xét cho cùng; vẫn.",
+    "formation": "やっぱり + Sentence",
+    "notes": [
+      "Xác nhận một kỳ vọng hoặc cảm giác trước đó.",
+      "Cũng có thể có nghĩa là “như tôi đã nghĩ” hoặc “tôi đã thay đổi ý định.”"
+    ],
+    "examples": [
+      {
+        "ja": "やっぱり雨が降った。",
+        "translation": "Đúng như dự đoán, trời mưa."
+      },
+      {
+        "ja": "やっぱり日本に行きたい。",
+        "translation": "Cuối cùng thì tôi cũng muốn đến Nhật Bản."
+      },
+      {
+        "ja": "やっぱりこっちにしよう。",
+        "translation": "Rốt cuộc thì tôi đã quyết định đi theo cái này."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-014",
+    "pattern": "～と言っても～",
+    "meaning": "Cho dù tôi có nói…; mặc dù tôi nói…; nó không nhiều như âm thanh.",
+    "formation": "～と言っても + Sentence",
+    "notes": [
+      "Làm mềm hoặc đủ điều kiện cho một tuyên bố trước đó.",
+      "Thường được sử dụng để ngăn chặn việc đánh giá quá cao."
+    ],
+    "examples": [
+      {
+        "ja": "日本語ができると言っても、まだ初心者です。",
+        "translation": "Ngay cả khi tôi nói tôi có thể nói được tiếng Nhật thì tôi vẫn là người mới bắt đầu."
+      },
+      {
+        "ja": "高いと言っても、1万円くらいです。",
+        "translation": "Dù có đắt tiền thì cũng chỉ khoảng 10.000 yên."
+      },
+      {
+        "ja": "忙しいと言っても、週末は空いています。",
+        "translation": "Dù bận nhưng cuối tuần tôi cũng rảnh."
+      }
+    ],
+    "related": [
+      "n1-029"
+    ]
+  },
+  {
+    "id": "n2-015",
+    "pattern": "～は～に限る",
+    "meaning": "Không gì có thể sánh bằng…; tốt nhất là…; giới hạn ở.",
+    "formation": "Noun / Verb-dictionary + に限る",
+    "notes": [
+      "Khuyến nghị mạnh mẽ một cái gì đó là lựa chọn tốt nhất.",
+      "Cũng có thể có nghĩa là “chỉ/giới hạn” trong các ngữ cảnh khác."
+    ],
+    "examples": [
+      {
+        "ja": "夏はビールに限る。",
+        "translation": "Không có gì sánh được với bia vào mùa hè."
+      },
+      {
+        "ja": "この病気にはこの薬に限る。",
+        "translation": "Thuốc này là tốt nhất cho căn bệnh này."
+      },
+      {
+        "ja": "旅行は一人に限る。",
+        "translation": "Đi du lịch một mình là tốt nhất."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-016",
+    "pattern": "～に気をつける",
+    "meaning": "Hãy cẩn thận về; chú ý tới.",
+    "formation": "Noun + に気をつける",
+    "notes": [
+      "Biểu hiện thận trọng phổ biến hàng ngày.",
+      "気をつける cũng có thể đứng một mình."
+    ],
+    "examples": [
+      {
+        "ja": "車に気をつけてください。",
+        "translation": "Xin hãy cẩn thận với ô tô."
+      },
+      {
+        "ja": "健康に気をつけています。",
+        "translation": "Tôi đang chăm sóc sức khỏe của mình."
+      },
+      {
+        "ja": "言葉に気をつけなさい。",
+        "translation": "Xem ngôn ngữ của bạn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-017",
+    "pattern": "ろくに～ない",
+    "meaning": "Không đúng cách; vừa đủ; khắc nghiệt.",
+    "formation": "ろくに + Negative",
+    "notes": [
+      "Nhấn mạnh rằng việc gì đó được thực hiện không đầy đủ hoặc kém.",
+      "Thường có giọng điệu hơi phê phán."
+    ],
+    "examples": [
+      {
+        "ja": "ろくに勉強していない。",
+        "translation": "Tôi chưa học đàng hoàng."
+      },
+      {
+        "ja": "ろくに食べないで出かけてしまった。",
+        "translation": "Tôi rời đi mà không ăn uống đàng hoàng."
+      },
+      {
+        "ja": "ろくに返事もしない。",
+        "translation": "Anh ấy thậm chí còn hầu như không trả lời."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-018",
+    "pattern": "せいか",
+    "meaning": "Có lẽ vì; có lẽ là do.",
+    "formation": "Plain form + せいか",
+    "notes": [
+      "Diễn tả một nguyên nhân có thể xảy ra hoặc không chắc chắn.",
+      "Nhẹ nhàng hơn せい."
+    ],
+    "examples": [
+      {
+        "ja": "疲れたせいか、すぐに寝てしまった。",
+        "translation": "Có lẽ vì mệt nên tôi ngủ ngay."
+      },
+      {
+        "ja": "雨のせいか、人が少ない。",
+        "translation": "Có lẽ vì trời mưa nên có ít người."
+      },
+      {
+        "ja": "年のせいか、物忘れがひどい。",
+        "translation": "Có lẽ vì lớn tuổi nên tôi quên nhiều thứ."
+      }
+    ],
+    "related": [
+      "n3-034"
+    ]
+  },
+  {
+    "id": "n2-019",
+    "pattern": "～に越したことはない",
+    "meaning": "Càng nhiều… càng tốt; không có hại gì trong…; tốt hơn nếu…",
+    "formation": "Verb-dictionary / Noun + に越したことはない",
+    "notes": [
+      "Gợi ý rằng nên làm điều gì đó tốt hơn, ngay cả khi không thực sự cần thiết.",
+      "Thường được sử dụng để tư vấn."
+    ],
+    "examples": [
+      {
+        "ja": "早いに越したことはない。",
+        "translation": "Càng sớm càng tốt."
+      },
+      {
+        "ja": "保険に入るに越したことはない。",
+        "translation": "Không có hại gì khi mua bảo hiểm."
+      },
+      {
+        "ja": "確認するに越したことはない。",
+        "translation": "Tốt hơn là nên kiểm tra."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-020",
+    "pattern": "くせに",
+    "meaning": "Mặc dù; cho dù; và chưa (quan trọng).",
+    "formation": "Plain form + くせに",
+    "notes": [
+      "Giọng điệu chỉ trích hoặc phàn nàn mạnh mẽ.",
+      "Được sử dụng khi ai đó hành động trái ngược với quan điểm của họ hoặc tuyên bố trước đó."
+    ],
+    "examples": [
+      {
+        "ja": "知っているくせに教えない。",
+        "translation": "Dù biết nhưng bạn cũng không nói cho tôi biết."
+      },
+      {
+        "ja": "子供のくせに生意気だ。",
+        "translation": "Mặc dù bạn là một đứa trẻ nhưng bạn rất táo bạo."
+      },
+      {
+        "ja": "自分はできないくせに人を批判する。",
+        "translation": "Anh ta chỉ trích người khác mặc dù bản thân anh ta không thể làm được điều đó."
+      }
+    ],
+    "related": [
+      "n4-046",
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n2-021",
+    "pattern": "ゆえに",
+    "meaning": "Vì thế; kể từ đây; vì lý do đó.",
+    "formation": "Plain form + ゆえに",
+    "notes": [
+      "Phong cách trang trọng/văn bản.",
+      "Tương tự như だから nhưng mang tính văn học hơn."
+    ],
+    "examples": [
+      {
+        "ja": "彼は優秀ゆえに選ばれた。",
+        "translation": "Anh ấy được chọn vì anh ấy xuất sắc."
+      },
+      {
+        "ja": "雨が降っているゆえに試合は中止になった。",
+        "translation": "Trận đấu bị hủy vì trời mưa."
+      },
+      {
+        "ja": "努力したゆえに成功した。",
+        "translation": "Anh ấy thành công vì đã làm việc chăm chỉ."
+      }
+    ],
+    "related": [
+      "n1-057"
+    ]
+  },
+  {
+    "id": "n2-022",
+    "pattern": "および",
+    "meaning": "Và; cũng như.",
+    "formation": "Noun + および + Noun",
+    "notes": [
+      "Trình kết nối bằng văn bản chính thức.",
+      "Được sử dụng chủ yếu trong văn bản chính thức hoặc học thuật."
+    ],
+    "examples": [
+      {
+        "ja": "氏名および住所を記入してください。",
+        "translation": "Vui lòng điền tên và địa chỉ của bạn."
+      },
+      {
+        "ja": "東京および大阪で開催されます。",
+        "translation": "Nó sẽ được tổ chức tại Tô-ky-ô và Ô-sa-ca."
+      },
+      {
+        "ja": "学生および教員が参加した。",
+        "translation": "Sinh viên và giảng viên tham gia."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n2-023",
+    "pattern": "まんいち（万一）",
+    "meaning": "Nếu có cơ hội nào đó; trong trường hợp không thể xảy ra; chỉ trong trường hợp.",
+    "formation": "万一 + Sentence",
+    "notes": [
+      "Được sử dụng cho các tình huống giả định có xác suất thấp, thường cần thận trọng hoặc có sự chuẩn bị.",
+      "まんいち là dạng nói của 万一."
+    ],
+    "examples": [
+      {
+        "ja": "万一の時のために保険に入っておく。",
+        "translation": "Tôi đang nhận bảo hiểm để đề phòng."
+      },
+      {
+        "ja": "万一遅れても連絡してください。",
+        "translation": "Liên hệ với tôi nếu có bất kỳ trường hợp nào bạn đến muộn."
+      },
+      {
+        "ja": "万一の事故に備える。",
+        "translation": "Chuẩn bị cho một tai nạn không thể xảy ra."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-024",
+    "pattern": "あえて",
+    "meaning": "Dám; cố ý; đi ra khỏi con đường của một người để",
+    "formation": "あえて + Verb",
+    "notes": [
+      "Biểu thị việc cố ý làm điều gì đó bất chấp khó khăn hoặc rủi ro.",
+      "Cũng có thể có nghĩa là “không nhất thiết” trong một số ngữ cảnh tiêu cực."
+    ],
+    "examples": [
+      {
+        "ja": "あえて危険な道を選んだ。",
+        "translation": "Anh cố tình chọn con đường nguy hiểm."
+      },
+      {
+        "ja": "あえて言わせてもらえば…",
+        "translation": "Nếu tôi dám nói…"
+      },
+      {
+        "ja": "あえて反対する必要はない。",
+        "translation": "Không cần thiết phải cố tình phản đối nó."
+      }
+    ],
+    "related": [
+      "n3-019"
+    ]
+  },
+  {
+    "id": "n2-025",
+    "pattern": "がてら",
+    "meaning": "Trong khi; đồng thời với; tận dụng cơ hội để.",
+    "formation": "Verb-stem + がてら",
+    "notes": [
+      "Làm điều gì đó thứ yếu trong khi thực hiện hành động chính.",
+      "Thường dành cho những hoạt động bình thường, nhẹ nhàng."
+    ],
+    "examples": [
+      {
+        "ja": "散歩がてら買い物に行った。",
+        "translation": "Tôi vừa đi mua sắm vừa đi dạo."
+      },
+      {
+        "ja": "旅行がてら温泉に入った。",
+        "translation": "Tôi đã đến suối nước nóng khi đi du lịch."
+      },
+      {
+        "ja": "運動がてら駅まで歩いた。",
+        "translation": "Tôi đi bộ đến nhà ga để tập thể dục."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n2-026",
+    "pattern": "かけては",
+    "meaning": "Khi nói đến; về mặt ; về.",
+    "formation": "Noun + かけては",
+    "notes": [
+      "Được sử dụng để làm nổi bật chuyên môn của ai đó hoặc một khía cạnh cụ thể.",
+      "Thường theo sau là một đánh giá tích cực."
+    ],
+    "examples": [
+      {
+        "ja": "料理にかけては彼に勝てない。",
+        "translation": "Về khoản nấu nướng, tôi không thể đánh bại anh ấy được."
+      },
+      {
+        "ja": "語学にかけては彼女が一番だ。",
+        "translation": "Về ngôn ngữ thì cô ấy là giỏi nhất."
+      },
+      {
+        "ja": "この分野にかけては専門家です。",
+        "translation": "Anh ấy là một chuyên gia khi nói đến lĩnh vực này."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-027",
+    "pattern": "かねない",
+    "meaning": "Có thể; có thể (khả năng tiêu cực); chịu trách nhiệm.",
+    "formation": "Verb-stem + かねない",
+    "notes": [
+      "Cho biết một kết quả tiêu cực hoặc không mong muốn có thể xảy ra.",
+      "Cảm giác rủi ro mạnh hơn かもしれない."
+    ],
+    "examples": [
+      {
+        "ja": "このままでは事故になりかねない。",
+        "translation": "Nếu tình trạng này tiếp tục có thể dẫn tới tai nạn."
+      },
+      {
+        "ja": "彼は秘密を漏らし兼ねない。",
+        "translation": "Anh ta có thể tiết lộ bí mật."
+      },
+      {
+        "ja": "怒りすぎると体を壊しかねない。",
+        "translation": "Quá tức giận có thể gây hại cho sức khỏe của bạn."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n2-028",
+    "pattern": "いよいよ",
+    "meaning": "Cuối cùng; Cuối cùng; ngày càng nhiều hơn nữa.",
+    "formation": "いよいよ + Verb",
+    "notes": [
+      "Được sử dụng khi điều gì đó được chờ đợi từ lâu sắp xảy ra.",
+      "Cũng có thể có nghĩa là “ngày càng tăng”."
+    ],
+    "examples": [
+      {
+        "ja": "いよいよ試合が始まる。",
+        "translation": "Trận đấu cuối cùng cũng bắt đầu."
+      },
+      {
+        "ja": "いよいよ卒業だ。",
+        "translation": "Cuối cùng cũng sắp tốt nghiệp."
+      },
+      {
+        "ja": "いよいよ寒くなってきた。",
+        "translation": "Trời càng lúc càng lạnh hơn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-029",
+    "pattern": "～からなる(成る)",
+    "meaning": "Bao gồm; bao gồm; được tạo thành từ.",
+    "formation": "Noun + からなる",
+    "notes": [
+      "Mô tả các thành phần hoặc thành viên của một cái gì đó.",
+      "Phong cách trang trọng."
+    ],
+    "examples": [
+      {
+        "ja": "このチームは5人からなる。",
+        "translation": "Đội này gồm có 5 người."
+      },
+      {
+        "ja": "日本は多くの島々からなる。",
+        "translation": "Nhật Bản được tạo thành từ nhiều hòn đảo."
+      },
+      {
+        "ja": "委員会は専門家からなる。",
+        "translation": "Ủy ban bao gồm các chuyên gia."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-030",
+    "pattern": "いつのまにか",
+    "meaning": "Trước khi người ta biết điều đó; không được chú ý; mà không nhận ra.",
+    "formation": "いつのまにか + Sentence",
+    "notes": [
+      "Biểu thị rằng một điều gì đó xảy ra dần dần mà người nói không nhận ra.",
+      "Thường được sử dụng cho thời gian trôi qua hoặc những thay đổi tinh tế."
+    ],
+    "examples": [
+      {
+        "ja": "いつのまにか春になっていた。",
+        "translation": "Trước khi tôi kịp nhận ra thì đó đã là mùa xuân."
+      },
+      {
+        "ja": "いつのまにか眠ってしまった。",
+        "translation": "Tôi ngủ quên mà không hề nhận ra."
+      },
+      {
+        "ja": "いつのまにか彼は帰っていた。",
+        "translation": "Anh ấy đã rời đi trước khi tôi nhận ra."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-031",
+    "pattern": "～ないで済む",
+    "meaning": "Có thể vượt qua mà không cần; không cần phải làm vậy; được tha khỏi.",
+    "formation": "Verb-nai + で済む",
+    "notes": [
+      "Chỉ ra rằng một cái gì đó có thể tránh được hoặc không cần thiết.",
+      "Cảm giác nhẹ nhõm tích cực."
+    ],
+    "examples": [
+      {
+        "ja": "試験を受けないで済んだ。",
+        "translation": "Tôi không phải làm bài kiểm tra."
+      },
+      {
+        "ja": "病院に行かないで済むように注意する。",
+        "translation": "Tôi sẽ cẩn thận để không phải đến bệnh viện."
+      },
+      {
+        "ja": "お金を払わないで済んだ。",
+        "translation": "Tôi quản lý mà không phải trả tiền."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-032",
+    "pattern": "せっかく",
+    "meaning": "Với nỗ lực; đặc biệt; kể từ (một người đã gặp rắc rối).",
+    "formation": "せっかく + Sentence",
+    "notes": [
+      "Thường dùng với ～のに hoặc ～から để diễn tả nỗ lực không nên lãng phí.",
+      "Cũng có thể có nghĩa là “đặc biệt/ nắm lấy cơ hội.”"
+    ],
+    "examples": [
+      {
+        "ja": "せっかく来たのに会えなかった。",
+        "translation": "Mặc dù tôi đặc biệt đến nhưng tôi không thể gặp anh ấy."
+      },
+      {
+        "ja": "せっかくの休みだから出かけよう。",
+        "translation": "Vì đây là một ngày nghỉ hiếm hoi nên chúng ta hãy đi chơi nhé."
+      },
+      {
+        "ja": "せっかく作ったのに食べてくれない。",
+        "translation": "Tôi đã bỏ công sức làm món đó nhưng anh ấy không chịu ăn."
+      }
+    ],
+    "related": [
+      "n3-019"
+    ]
+  },
+  {
+    "id": "n2-033",
+    "pattern": "～わけにはいかない",
+    "meaning": "Không thể; không được; không có cách nào có thể.",
+    "formation": "Verb-dictionary / Verb-nai + わけにはいかない",
+    "notes": [
+      "Diễn tả điều gì đó là không thể hoặc không được phép do hoàn cảnh, quy tắc hoặc lý do cá nhân.",
+      "Mạnh hơn できない."
+    ],
+    "examples": [
+      {
+        "ja": "今は帰るわけにはいかない。",
+        "translation": "Tôi không thể về nhà ngay bây giờ."
+      },
+      {
+        "ja": "約束を破るわけにはいかない。",
+        "translation": "Tôi không thể thất hứa."
+      },
+      {
+        "ja": "このまま放置するわけにはいかない。",
+        "translation": "Tôi không thể cứ để nó như thế này được."
+      }
+    ],
+    "related": [
+      "n2-034"
+    ]
+  },
+  {
+    "id": "n2-034",
+    "pattern": "～ないわけにはいかない",
+    "meaning": "Không thể không; không có lựa chọn nào khác ngoài việc; phải.",
+    "formation": "Verb-nai + わけにはいかない",
+    "notes": [
+      "Nghĩa phủ định kép “phải làm”.",
+      "Thể hiện nghĩa vụ hoặc sự tất yếu."
+    ],
+    "examples": [
+      {
+        "ja": "行くわけにはいかないが、行かないわけにはいかない。",
+        "translation": "Tôi không muốn đi, nhưng tôi không có lựa chọn nào khác."
+      },
+      {
+        "ja": "謝らないわけにはいかない。",
+        "translation": "Tôi không còn lựa chọn nào khác ngoài việc xin lỗi."
+      },
+      {
+        "ja": "助けないわけにはいかない。",
+        "translation": "Tôi không thể không giúp đỡ."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-035",
+    "pattern": "～た上で",
+    "meaning": "Sau đó; trên; trên cơ sở.",
+    "formation": "Verb-ta + 上で",
+    "notes": [
+      "Cho biết một hành động được thực hiện sau khi cân nhắc kỹ lưỡng hoặc sau một hành động khác.",
+      "Phong cách trang trọng."
+    ],
+    "examples": [
+      {
+        "ja": "よく考えた上で決めます。",
+        "translation": "Tôi sẽ quyết định sau khi suy nghĩ cẩn thận."
+      },
+      {
+        "ja": "相談した上で返事します。",
+        "translation": "Tôi sẽ trả lời sau khi tham khảo ý kiến."
+      },
+      {
+        "ja": "調べた上で報告します。",
+        "translation": "Tôi sẽ báo cáo sau khi điều tra."
+      }
+    ],
+    "related": [
+      "n5-040"
+    ]
+  },
+  {
+    "id": "n2-036",
+    "pattern": "～ような気がする",
+    "meaning": "Tôi có cảm giác rằng; có vẻ như vậy.",
+    "formation": "Plain form + ような気がする",
+    "notes": [
+      "Ấn tượng hoặc trực giác mềm mại, chủ quan.",
+      "Không phải là một khẳng định mạnh mẽ."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降りそうな気がする。",
+        "translation": "Tôi có cảm giác trời sắp mưa."
+      },
+      {
+        "ja": "彼は知っているような気がする。",
+        "translation": "Tôi cảm thấy như anh ấy biết."
+      },
+      {
+        "ja": "間違えたような気がする。",
+        "translation": "Tôi có cảm giác mình đã phạm sai lầm."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-037",
+    "pattern": "いったんーば",
+    "meaning": "Một lần… (rồi…).",
+    "formation": "いったん + Verb-ば",
+    "notes": [
+      "Có nghĩa là “một khi điều gì đó xảy ra thì…”",
+      "Thường được sử dụng cho các tình huống không thể đảo ngược hoặc do hậu quả."
+    ],
+    "examples": [
+      {
+        "ja": "いったん始まれば止まらない。",
+        "translation": "Một khi nó bắt đầu, nó sẽ không dừng lại."
+      },
+      {
+        "ja": "いったん約束すれば守らなければならない。",
+        "translation": "Một khi đã hứa thì phải giữ lời."
+      },
+      {
+        "ja": "いったん出てしまえば戻れない。",
+        "translation": "Một khi bạn rời đi, bạn không thể quay trở lại."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n2-038",
+    "pattern": "～でいいです",
+    "meaning": "… được thôi; … sẽ làm được.",
+    "formation": "Noun / Verb-dictionary + でいいです",
+    "notes": [
+      "Chỉ ra rằng một cái gì đó có thể chấp nhận được hoặc đủ.",
+      "Nhẹ nhàng hơn でいい."
+    ],
+    "examples": [
+      {
+        "ja": "これでいいです。",
+        "translation": "Điều này ổn."
+      },
+      {
+        "ja": "明日でいいです。",
+        "translation": "Ngày mai thì ổn."
+      },
+      {
+        "ja": "現金でいいです。",
+        "translation": "Tiền mặt là được."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-039",
+    "pattern": "やむをえず",
+    "meaning": "Không thể tránh khỏi; miễn cưỡng ; không có sự lựa chọn.",
+    "formation": "やむをえず + Verb",
+    "notes": [
+      "Chỉ ra rằng một hành động được thực hiện trái với ý muốn của một người do hoàn cảnh.",
+      "Chính thức."
+    ],
+    "examples": [
+      {
+        "ja": "やむをえず中止にした。",
+        "translation": "Chúng tôi không có lựa chọn nào khác ngoài việc hủy bỏ nó."
+      },
+      {
+        "ja": "やむをえず嘘をついた。",
+        "translation": "Tôi nói dối một cách miễn cưỡng."
+      },
+      {
+        "ja": "やむをえず会社を辞めた。",
+        "translation": "Tôi rời công ty là điều không thể tránh khỏi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-040",
+    "pattern": "～ではないだろうか",
+    "meaning": "Phải không…?; Tôi tự hỏi liệu…; có lẽ.",
+    "formation": "Plain form + ではないだろうか",
+    "notes": [
+      "Gợi ý nhẹ nhàng hoặc khẳng định nhẹ nhàng để tìm kiếm sự đồng ý.",
+      "Thường được sử dụng trong văn viết hoặc lời nói trang trọng."
+    ],
+    "examples": [
+      {
+        "ja": "それは間違いではないだろうか。",
+        "translation": "Đó không phải là một sai lầm sao?"
+      },
+      {
+        "ja": "彼は知っているのではないだろうか。",
+        "translation": "Tôi tự hỏi liệu anh ấy có biết không."
+      },
+      {
+        "ja": "これが最善ではないだろうか。",
+        "translation": "Đây không phải là lựa chọn tốt nhất sao?"
+      }
+    ],
+    "related": [
+      "n5-038"
+    ]
+  },
+  {
+    "id": "n2-041",
+    "pattern": "ろくに",
+    "meaning": "Đúng cách; đàng hoàng; kỹ lưỡng (thường là âm bản).",
+    "formation": "ろくに + Negative verb",
+    "notes": [
+      "Hầu như luôn được sử dụng với hình thức phủ định.",
+      "Nhấn mạnh hành động không đầy đủ hoặc không đầy đủ."
+    ],
+    "examples": [
+      {
+        "ja": "ろくに準備していない。",
+        "translation": "Tôi chưa chuẩn bị kỹ lưỡng."
+      },
+      {
+        "ja": "ろくに見ていない。",
+        "translation": "Tôi đã không nhìn nó đúng cách."
+      },
+      {
+        "ja": "ろくに話せない。",
+        "translation": "Tôi không thể nói chuyện tử tế được."
+      }
+    ],
+    "related": [
+      "n2-017"
+    ]
+  },
+  {
+    "id": "n2-042",
+    "pattern": "～より仕方がない",
+    "meaning": "Không có lựa chọn nào khác ngoài việc; không có lựa chọn nào khác ngoài việc làm vậy.",
+    "formation": "Verb-dictionary + より仕方がない",
+    "notes": [
+      "Bày tỏ rằng không có sự thay thế.",
+      "Tương tự với ～しかない."
+    ],
+    "examples": [
+      {
+        "ja": "歩くより仕方がない。",
+        "translation": "Không có lựa chọn nào khác ngoài việc đi bộ."
+      },
+      {
+        "ja": "謝るより仕方がない。",
+        "translation": "Tôi không còn lựa chọn nào khác ngoài việc xin lỗi."
+      },
+      {
+        "ja": "待つより仕方がない。",
+        "translation": "Không có gì để làm ngoài việc chờ đợi."
+      }
+    ],
+    "related": [
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n2-043",
+    "pattern": "せめて",
+    "meaning": "Ít nhất; nếu không có gì khác.",
+    "formation": "せめて + Sentence",
+    "notes": [
+      "Thể hiện một mong muốn hoặc yêu cầu tối thiểu.",
+      "Thường dùng với ～だけでも hoặc ～たい."
+    ],
+    "examples": [
+      {
+        "ja": "せめて連絡してほしかった。",
+        "translation": "Tôi ước gì bạn ít nhất đã liên lạc với tôi."
+      },
+      {
+        "ja": "せめてこれだけは守ってください。",
+        "translation": "Làm ơn ít nhất hãy giữ cái này."
+      },
+      {
+        "ja": "せめて週末は休みたい。",
+        "translation": "Tôi muốn ít nhất là cuối tuần được nghỉ."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-044",
+    "pattern": "～ものですから",
+    "meaning": "Bởi vì; kể từ (giải thích / biện minh).",
+    "formation": "Plain form + ものですから",
+    "notes": [
+      "Dùng để đưa ra lý do, thường với giọng điệu hơi xin lỗi hoặc giải thích.",
+      "Nhẹ nhàng hơn から."
+    ],
+    "examples": [
+      {
+        "ja": "急いでいたものですから。",
+        "translation": "Đó là vì tôi đang vội."
+      },
+      {
+        "ja": "初めてだったものですから。",
+        "translation": "Đó là vì đây là lần đầu tiên của tôi."
+      },
+      {
+        "ja": "子供がいるものですから。",
+        "translation": "Đó là vì tôi có con."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n2-045",
+    "pattern": "～が気になる",
+    "meaning": "Hãy quan tâm đến; lo lắng về ; ở trong tâm trí của một người.",
+    "formation": "Noun / Plain form + が気になる",
+    "notes": [
+      "Diễn tả rằng có điều gì đó đang khiến người nói bận tâm hoặc thú vị.",
+      "Mềm mại và cá tính."
+    ],
+    "examples": [
+      {
+        "ja": "彼の様子が気になる。",
+        "translation": "Tôi lo lắng về việc anh ấy trông như thế nào."
+      },
+      {
+        "ja": "結果が気になる。",
+        "translation": "Tôi lo lắng về kết quả."
+      },
+      {
+        "ja": "あの話が気になる。",
+        "translation": "Câu chuyện đó cứ lởn vởn trong tâm trí tôi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-046",
+    "pattern": "思うように",
+    "meaning": "Như một người mong muốn; như người ta hy vọng; theo cách người ta muốn.",
+    "formation": "思うように + Verb",
+    "notes": [
+      "Thường được dùng với nghĩa phủ định có nghĩa là “không như mong đợi”.",
+      "Thể hiện rằng mọi thứ đang hoặc không diễn ra theo mong muốn."
+    ],
+    "examples": [
+      {
+        "ja": "思うようにいかない。",
+        "translation": "Mọi chuyện không diễn ra như tôi mong muốn."
+      },
+      {
+        "ja": "思うように話せた。",
+        "translation": "Tôi đã có thể nói theo cách tôi muốn."
+      },
+      {
+        "ja": "思うように勉強が進まない。",
+        "translation": "Việc học của tôi không tiến triển như tôi mong muốn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-047",
+    "pattern": "よっぽど",
+    "meaning": "Rất; khá; đáng kể; Thực ra.",
+    "formation": "よっぽど + Adjective / Verb",
+    "notes": [
+      "Nhấn mạnh ở mức độ cao, thường nhiều hơn mong đợi.",
+      "Bình thường."
+    ],
+    "examples": [
+      {
+        "ja": "よっぽど疲れていたらしい。",
+        "translation": "Chắc hẳn anh ấy đã rất mệt mỏi."
+      },
+      {
+        "ja": "よっぽど好きなんだね。",
+        "translation": "Bạn phải thích nó rất nhiều."
+      },
+      {
+        "ja": "よっぽど忙しかったんだ。",
+        "translation": "Chắc hẳn là khá bận rộn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-048",
+    "pattern": "さすがに",
+    "meaning": "Đúng như mong đợi; thậm chí…; sau tất cả.",
+    "formation": "さすがに + Sentence",
+    "notes": [
+      "Được sử dụng khi điều gì đó ấn tượng như mong đợi hoặc khi ngay cả một người/vật nào đó cũng có giới hạn.",
+      "Có thể bày tỏ sự ngạc nhiên nhẹ nhàng hoặc thừa nhận những giới hạn."
+    ],
+    "examples": [
+      {
+        "ja": "さすがにプロだ。",
+        "translation": "Đúng như mong đợi của một người chuyên nghiệp."
+      },
+      {
+        "ja": "さすがにこれは無理だ。",
+        "translation": "Ngay cả điều này là không thể."
+      },
+      {
+        "ja": "さすがに疲れた。",
+        "translation": "Rốt cuộc tôi mệt mỏi rồi."
+      }
+    ],
+    "related": [
+      "n2-013"
+    ]
+  },
+  {
+    "id": "n2-049",
+    "pattern": "ものの",
+    "meaning": "Mặc dù; mặc dù; Nhưng.",
+    "formation": "Plain form + ものの",
+    "notes": [
+      "Nhượng bộ. Thừa nhận điều gì đó nhưng trình bày một tình huống tương phản.",
+      "Chính thức/bằng văn bản."
+    ],
+    "examples": [
+      {
+        "ja": "努力したものの、結果は出なかった。",
+        "translation": "Mặc dù tôi đã cố gắng rất nhiều nhưng không có kết quả."
+      },
+      {
+        "ja": "約束したものの、行けなくなった。",
+        "translation": "Dù đã hứa nhưng tôi không thể đi được."
+      },
+      {
+        "ja": "高いものの、品質は良い。",
+        "translation": "Tuy đắt nhưng chất lượng vẫn tốt."
+      }
+    ],
+    "related": [
+      "n1-058",
+      "n1-029"
+    ]
+  },
+  {
+    "id": "n2-050",
+    "pattern": "一方では",
+    "meaning": "Một mặt; trong khi; trong khi.",
+    "formation": "Sentence + 一方では",
+    "notes": [
+      "Được sử dụng để đối chiếu hai tình huống hoặc khía cạnh.",
+      "Thường kết hợp với 他方では."
+    ],
+    "examples": [
+      {
+        "ja": "一方では賛成し、他方では反対する人もいる。",
+        "translation": "Một mặt có người đồng tình, mặt khác có người phản đối."
+      },
+      {
+        "ja": "便利な一方では危険もある。",
+        "translation": "Mặc dù thuận tiện nhưng cũng có những nguy hiểm."
+      },
+      {
+        "ja": "一方では喜んでいるが、一方では心配している。",
+        "translation": "Một mặt tôi vui, mặt khác tôi lo lắng."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-051",
+    "pattern": "それにしても",
+    "meaning": "Dù vậy; tuy nhiên; vẫn.",
+    "formation": "それにしても + Sentence",
+    "notes": [
+      "Thể hiện sự ngạc nhiên hoặc chỉ trích nhẹ dù đã thừa nhận một tình huống nào đó.",
+      "Tương tự như それにしても trong cách nói thông thường."
+    ],
+    "examples": [
+      {
+        "ja": "それにしても遅すぎる。",
+        "translation": "Dù vậy thì đã quá muộn rồi."
+      },
+      {
+        "ja": "忙しいのはわかるが、それにしても連絡がない。",
+        "translation": "Tôi hiểu bạn đang bận, nhưng vẫn không có liên lạc."
+      },
+      {
+        "ja": "それにしてもよくできたね。",
+        "translation": "Dù vậy, bạn đã làm tốt."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-052",
+    "pattern": "～を～にまかせる",
+    "meaning": "Để lại… để; giao phó… cho; cứ để đó.",
+    "formation": "Noun を Noun にまかせる",
+    "notes": [
+      "Có nghĩa là giao trách nhiệm hoặc ra quyết định cho ai đó.",
+      "Có thể là まかせる một mình."
+    ],
+    "examples": [
+      {
+        "ja": "後はあなたにまかせます。",
+        "translation": "Tôi sẽ để phần còn lại cho bạn."
+      },
+      {
+        "ja": "子供を母にまかせて出かけた。",
+        "translation": "Tôi để bọn trẻ ở lại với mẹ và đi ra ngoài."
+      },
+      {
+        "ja": "判断を専門家にまかせる。",
+        "translation": "Hãy để lại quyết định cho các chuyên gia."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-053",
+    "pattern": "いたるまで（至るまで）",
+    "meaning": "Thậm chí lên đến; xa như ; tất cả các cách để.",
+    "formation": "Noun + に至るまで",
+    "notes": [
+      "Nhấn mạnh mức độ, bao gồm cả những điểm bất ngờ hoặc cực đoan.",
+      "Chính thức."
+    ],
+    "examples": [
+      {
+        "ja": "細部に至るまで調べた。",
+        "translation": "Chúng tôi đã kiểm tra đến từng chi tiết nhỏ nhất."
+      },
+      {
+        "ja": "子供に至るまで知っている。",
+        "translation": "Ngay cả trẻ em cũng biết điều đó."
+      },
+      {
+        "ja": "深夜に至るまで働いた。",
+        "translation": "Chúng tôi làm việc suốt đến khuya."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-054",
+    "pattern": "かねる",
+    "meaning": "Do dự; miễn cưỡng; cảm thấy khó khăn.",
+    "formation": "Verb-stem + かねる",
+    "notes": [
+      "Thể hiện sự khó khăn hoặc miễn cưỡng khi làm điều gì đó.",
+      "Thường được sử dụng trong những lời từ chối lịch sự hoặc khi điều gì đó khó chấp nhận."
+    ],
+    "examples": [
+      {
+        "ja": "その提案は受け入れかねます。",
+        "translation": "Tôi e rằng tôi không thể chấp nhận lời đề nghị đó."
+      },
+      {
+        "ja": "彼の意見には賛成しかねる。",
+        "translation": "Tôi thấy thật khó để đồng ý với ý kiến của anh ấy."
+      },
+      {
+        "ja": "今すぐ答えることはできかねます。",
+        "translation": "Tôi không thể trả lời ngay được."
+      }
+    ],
+    "related": [
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n2-055",
+    "pattern": "さしつかえない",
+    "meaning": "Không có gì; không sao đâu; không phản đối.",
+    "formation": "さしつかえない",
+    "notes": [
+      "Dùng để nói rằng điều gì đó có thể chấp nhận được hoặc không gây rắc rối.",
+      "Trang trọng/lịch sự."
+    ],
+    "examples": [
+      {
+        "ja": "こちらでさしつかえありません。",
+        "translation": "Nó ổn với tôi."
+      },
+      {
+        "ja": "明日でもさしつかえないです。",
+        "translation": "Ngày mai không có vấn đề gì."
+      },
+      {
+        "ja": "使ってさしつかえなければどうぞ。",
+        "translation": "Hãy sử dụng nó nếu nó không gây ra bất kỳ rắc rối nào."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-056",
+    "pattern": "たちまち",
+    "meaning": "Ngay lập tức; trong thời gian không; ngay lập tức.",
+    "formation": "たちまち + Verb",
+    "notes": [
+      "Chỉ ra rằng một cái gì đó xảy ra rất nhanh chóng.",
+      "Thường do những thay đổi đột ngột hoặc tiến triển nhanh chóng."
+    ],
+    "examples": [
+      {
+        "ja": "たちまち売り切れた。",
+        "translation": "Nó đã được bán hết trong thời gian ngắn."
+      },
+      {
+        "ja": "たちまち人気が出た。",
+        "translation": "Nó trở nên phổ biến ngay lập tức."
+      },
+      {
+        "ja": "たちまち暗くなった。",
+        "translation": "Trời tối ngay lập tức."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-057",
+    "pattern": "つうじて（通じて）",
+    "meaning": "Bởi vì; khắp; thông qua.",
+    "formation": "Noun + を通じて",
+    "notes": [
+      "Cho biết phương tiện hoặc toàn bộ thời lượng/phạm vi.",
+      "Chính thức."
+    ],
+    "examples": [
+      {
+        "ja": "インターネットを通じて知り合った。",
+        "translation": "Chúng tôi gặp nhau qua mạng."
+      },
+      {
+        "ja": "一年を通じて暖かい。",
+        "translation": "Trời ấm áp quanh năm."
+      },
+      {
+        "ja": "友人を通じて連絡した。",
+        "translation": "Tôi liên lạc với anh ấy qua một người bạn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-058",
+    "pattern": "なにしろ（何しろ）",
+    "meaning": "Dù sao; xét cho cùng; bằng mọi giá.",
+    "formation": "何しろ + Sentence",
+    "notes": [
+      "Dùng để nhấn mạnh một lý do hoặc để giới thiệu một điểm mạnh.",
+      "Thường ở đầu câu."
+    ],
+    "examples": [
+      {
+        "ja": "何しろ初めてだから緊張した。",
+        "translation": "Dù sao thì vì đây là lần đầu tiên nên tôi rất lo lắng."
+      },
+      {
+        "ja": "何しろ忙しいんだ。",
+        "translation": "Rốt cuộc thì tôi đang bận."
+      },
+      {
+        "ja": "何しろ彼は天才だ。",
+        "translation": "Dù sao đi nữa, anh ấy là một thiên tài."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-059",
+    "pattern": "かたわら（傍ら）",
+    "meaning": "Trong khi; đồng thời; bên cạnh.",
+    "formation": "Verb-dictionary + かたわら",
+    "notes": [
+      "Vừa làm một việc vừa làm một việc khác (thường là công việc chính + hoạt động phụ).",
+      "Chính thức/bằng văn bản."
+    ],
+    "examples": [
+      {
+        "ja": "会社で働きかたわら、夜学に通っている。",
+        "translation": "Khi đang làm việc tại một công ty, anh ấy đi học ban đêm."
+      },
+      {
+        "ja": "子育てのかたわら、仕事もしている。",
+        "translation": "Vừa nuôi con, cô vừa đi làm."
+      },
+      {
+        "ja": "研究のかたわら小説を書いている。",
+        "translation": "Trong khi nghiên cứu, ông viết tiểu thuyết."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n2-060",
+    "pattern": "ごとし（如し）",
+    "meaning": "Giống; như thể ; tương tự như.",
+    "formation": "Noun + のごとし / Verb + がごとし",
+    "notes": [
+      "Phong cách văn học cổ điển / trang trọng.",
+      "Được sử dụng trong văn viết hoặc lời nói trang trọng để so sánh."
+    ],
+    "examples": [
+      {
+        "ja": "山のごとき大波。",
+        "translation": "Sóng lớn như núi."
+      },
+      {
+        "ja": "彼の才能は天才のごとし。",
+        "translation": "Tài năng của anh ấy giống như một thiên tài vậy."
+      },
+      {
+        "ja": "夢を見るがごとし。",
+        "translation": "Cứ như thể tôi đang mơ vậy."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-061",
+    "pattern": "たまらない",
+    "meaning": "Không thể đứng vững; không thể chịu nổi; không thể giúp được.",
+    "formation": "Adjective-stem + くてたまらない / Verb-te + たまらない",
+    "notes": [
+      "Thể hiện cảm xúc mạnh mẽ khó có thể chịu đựng được.",
+      "Cảm xúc tích cực hoặc tiêu cực."
+    ],
+    "examples": [
+      {
+        "ja": "嬉しくてたまらない。",
+        "translation": "Tôi vui quá không chịu nổi."
+      },
+      {
+        "ja": "寒くてたまらない。",
+        "translation": "Trời lạnh quá tôi không thể chịu được."
+      },
+      {
+        "ja": "会いたくてたまらない。",
+        "translation": "Tôi nhớ anh ấy nhiều đến mức tôi không thể chịu đựng được."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-062",
+    "pattern": "とうてい",
+    "meaning": "Tuyệt đối; không hề; hầu như không (với tiêu cực).",
+    "formation": "とうてい + Negative",
+    "notes": [
+      "Nhấn mạnh sự không thể hoặc từ chối mạnh mẽ.",
+      "Luôn được sử dụng với hình thức phủ định."
+    ],
+    "examples": [
+      {
+        "ja": "とうてい勝てない。",
+        "translation": "Tôi tuyệt đối không thể thắng được."
+      },
+      {
+        "ja": "とうてい信じられない。",
+        "translation": "Tôi khó có thể tin được điều đó."
+      },
+      {
+        "ja": "とうてい間に合わない。",
+        "translation": "Hoàn toàn không có cách nào tôi có thể đến kịp."
+      }
+    ],
+    "related": [
+      "n3-004"
+    ]
+  },
+  {
+    "id": "n2-063",
+    "pattern": "のぼる",
+    "meaning": "Số tiền tới; với tới; tổng số (như về số lượng hoặc mức độ).",
+    "formation": "Number + にのぼる",
+    "notes": [
+      "Được sử dụng cho tổng số, đặc biệt là số lượng lớn hoặc số tiền.",
+      "Chính thức."
+    ],
+    "examples": [
+      {
+        "ja": "被害は100億円にのぼる。",
+        "translation": "Thiệt hại lên tới 10 tỷ yên."
+      },
+      {
+        "ja": "参加者は500人にのぼった。",
+        "translation": "Số lượng người tham gia lên tới 500."
+      },
+      {
+        "ja": "死者は数十人にのぼる。",
+        "translation": "Số người chết lên tới vài chục."
+      }
+    ],
+    "related": []
+  }
+]
