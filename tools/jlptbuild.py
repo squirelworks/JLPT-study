@@ -1,7 +1,7 @@
 """Build JLPT study PDFs and check language copies against the master CSVs.
 
 Japanese content lives at the section root. Other languages live in
-``english/``, ``chinese/``, ``korean/``, ``german/``, and ``latin/``.
+``english/``, ``chinese/``, ``korean/``, ``german/``, ``latin/``, and ``russian/``.
 Grammar is ``grammar.json``. Kanji and vocabulary are CSVs.
 """
 
@@ -25,7 +25,7 @@ from html import escape
 from pathlib import Path
 
 LEVELS = ("N5", "N4", "N3", "N2", "N1")
-LANG_FOLDERS = ("english", "chinese", "korean", "german", "latin")
+LANG_FOLDERS = ("english", "chinese", "korean", "german", "latin", "russian")
 LANGUAGES = ("japanese",) + LANG_FOLDERS
 
 LANG_LABEL = {
@@ -35,6 +35,7 @@ LANG_LABEL = {
     "korean": "Korean",
     "german": "German",
     "latin": "Latin",
+    "russian": "Russian",
 }
 
 LANG_HTML = {
@@ -44,6 +45,7 @@ LANG_HTML = {
     "korean": "ko",
     "german": "de",
     "latin": "la",
+    "russian": "ru",
 }
 
 FONT_STACK = {
@@ -53,6 +55,7 @@ FONT_STACK = {
     "korean": '"Noto Sans CJK KR", "Noto Sans CJK JP", "Noto Sans", sans-serif',
     "german": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
     "latin": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "russian": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
 }
 
 # Japanese slug is the filename section, so one language's PDFs sort and bundle cleanly.
@@ -70,6 +73,7 @@ SECTION_TITLE = {
         "korean": "문법",
         "german": "Grammatik",
         "latin": "Grammatica",
+        "russian": "Грамматика",
     },
     "kanji": {
         "japanese": "漢字",
@@ -78,6 +82,7 @@ SECTION_TITLE = {
         "korean": "한자",
         "german": "Kanji",
         "latin": "Kanji",
+        "russian": "Кандзи",
     },
     "vocabulary": {
         "japanese": "語彙",
@@ -86,6 +91,7 @@ SECTION_TITLE = {
         "korean": "어휘",
         "german": "Wortschatz",
         "latin": "Vocabula",
+        "russian": "Лексика",
     },
 }
 
@@ -96,6 +102,7 @@ TOC_HEADING = {
     "korean": "차례",
     "german": "Inhalt",
     "latin": "Index",
+    "russian": "Содержание",
 }
 
 KANJI_HEADERS = {
@@ -105,6 +112,7 @@ KANJI_HEADERS = {
     "korean": ("한자", "음독", "훈독", "설명"),
     "german": ("Kanji", "On-Lesung", "Kun-Lesung", "Erklärung"),
     "latin": ("Kanji", "Lectio Sinica", "Lectio Iaponica", "Explicatio"),
+    "russian": ("Кандзи", "Он", "Кун", "Значение"),
 }
 
 VOCAB_HEADERS = {
@@ -114,6 +122,7 @@ VOCAB_HEADERS = {
     "korean": ("어휘", "읽기", "설명"),
     "german": ("Wort", "Lesung", "Erklärung"),
     "latin": ("Vocabulum", "Lectio", "Explicatio"),
+    "russian": ("Слово", "Чтение", "Значение"),
 }
 
 CSV_SPECS = {
@@ -136,6 +145,7 @@ HEADING_RE = {
     "korean": re.compile(r"\*\*의미[:：]"),
     "german": re.compile(r"\*\*Bedeutung:"),
     "latin": re.compile(r"\*\*Significatio:"),
+    "russian": re.compile(r"\*\*Значение:"),
 }
 
 # Not a Tanos row. です is already item 01. Kept only in the English folder.
@@ -147,6 +157,7 @@ LANG_INDEX_LINKS = (
     "korean/index.md",
     "german/index.md",
     "latin/index.md",
+    "russian/index.md",
 )
 
 ROW_RE = re.compile(
@@ -343,7 +354,7 @@ def require_cjk_font() -> None:
         raise SystemExit(
             "Noto Sans CJK is required so Japanese, Chinese, and Korean render. "
             "Install it with: sudo apt-get install fonts-noto-cjk fonts-noto-core\n"
-            "The PDF uses Noto Sans CJK JP/SC/KR, and Noto Sans for German and Latin."
+            "The PDF uses Noto Sans CJK JP/SC/KR, and Noto Sans for German, Latin and Russian."
         )
 
 
@@ -408,6 +419,7 @@ GRAMMAR_LABELS = {
     "korean": ("의미", "접속", "주의", "예문", "관련"),
     "german": ("Bedeutung", "Bildung", "Hinweise", "Beispiele", "Verwandtes"),
     "latin": ("Significatio", "Formatio", "Notae", "Exempla", "Cognata"),
+    "russian": ("Значение", "Образование", "Примечания", "Примеры", "Связанное"),
 }
 
 
@@ -438,6 +450,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "korean": "문형",
         "german": "Muster",
         "latin": "Forma",
+        "russian": "Модель",
     }[lang]
     meaning_by_id = {row["id"]: row.get("meaning", "") for row in entries}
     page_heading = {
@@ -635,7 +648,7 @@ def main_validate(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--strict",
         action="store_true",
-        help="require english/chinese/korean/german/latin copies for every master that exists",
+        help="require every language copy for every master that exists",
     )
     args = parser.parse_args(argv)
     errors, warnings = validate_tree(args.root, strict=args.strict)

@@ -19,6 +19,7 @@ Other languages use the same ids, order, patterns, formation, example sentences 
 - `N#/grammar/korean/grammar.json`
 - `N#/grammar/german/grammar.json`
 - `N#/grammar/latin/grammar.json`
+- `N#/grammar/russian/grammar.json`
 
 There is no `japanese/` folder. The schema is `schema/grammar.schema.json`.
 
@@ -41,7 +42,7 @@ Japanese masters, written by the kanji/vocabulary work on `language-branches`:
 - `N#/kanji/kanji.csv` with columns `kanji`, `on-yomi`, `kun-yomi`, `explainer`
 - `N#/vocabulary/vocabulary.csv` with columns `vocab`, `reading`, `explainer`
 
-Language copies live in `english/`, `chinese/`, `korean/`, `german/` and `latin/` under the same section. They must keep the same row count and the same non-explainer columns, in order. Only `explainer` changes. `tools/validate_csv.py` checks that and reports empty explainers without failing on them.
+Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/` and `russian/` under the same section. They must keep the same row count and the same non-explainer columns, in order. Only `explainer` changes. `tools/validate_csv.py` checks that and reports empty explainers without failing on them.
 
 ## Kanji lists
 
@@ -77,7 +78,7 @@ Grammar lists compiled from the latest available Tanos.co.uk GrammarList.N*.pdf 
 
 PDFs are a build product. They go to `dist/` (gitignored) and are not committed. Continuous integration compiles and validates only; it does not publish a release.
 
-The generator needs Python 3 and a CJK font so Japanese, Chinese and Korean render. German umlauts and Latin macrons use Noto Sans, which ships with `fonts-noto-core`. On Debian or Ubuntu:
+The generator needs Python 3 and a CJK font so Japanese, Chinese and Korean render. German umlauts, Latin macrons and Russian Cyrillic use Noto Sans, which ships with `fonts-noto-core`. On Debian or Ubuntu:
 
 ```bash
 sudo apt-get install fonts-noto-cjk fonts-noto-core

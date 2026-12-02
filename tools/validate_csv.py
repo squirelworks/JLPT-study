@@ -15,7 +15,7 @@ usage: validate_csv.py [--strict] [REPO_ROOT]
 import csv, os, sys
 
 LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1']
-LANGS = ['english', 'chinese', 'korean', 'german', 'latin']
+LANGS = ['english', 'chinese', 'korean', 'german', 'latin', 'russian']
 SECTIONS = {
     'kanji': ['kanji', 'on-yomi', 'kun-yomi', 'explainer'],
     'vocabulary': ['vocab', 'reading', 'explainer'],

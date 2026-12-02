@@ -60,6 +60,7 @@ class GrammarTests(unittest.TestCase):
                 ("korean", "정중"),
                 ("german", "Höflich"),
                 ("latin", "urbana"),
+                ("russian", "Вежлив"),
             ):
                 path = output / lang / f"N5-ぶんぽう-{lang_label(lang)}.pdf"
                 text = flat(pdf_text(path))
@@ -85,7 +86,7 @@ class GrammarTests(unittest.TestCase):
                     ("kanji", ["kanji", "on-yomi", "kun-yomi", "explainer"], ["日", "ニチ", "ひ", "x"]),
                     ("vocabulary", ["vocab", "reading", "explainer"], ["水", "みず", "x"]),
                 ):
-                    for lang in (None, "english", "chinese", "korean", "german", "latin"):
+                    for lang in (None, "english", "chinese", "korean", "german", "latin", "russian"):
                         folder = root / level / section if lang is None else root / level / section / lang
                         folder.mkdir(parents=True, exist_ok=True)
                         with (folder / f"{section}.csv").open("w", encoding="utf-8", newline="") as handle:
@@ -110,6 +111,7 @@ def lang_label(lang: str) -> str:
         "korean": "Korean",
         "german": "German",
         "latin": "Latin",
+        "russian": "Russian",
     }[lang]
 
 
