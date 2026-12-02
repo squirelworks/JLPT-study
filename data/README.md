@@ -70,7 +70,7 @@ Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/`, 
 
 ## Errata policy
 
-The lists are kept as Tanos published them, including quirks such as the `.` okurigana marks and `-` affix marks in the on-yomi and kun-yomi cells, which show where a reading starts and ends. Problems found in them are listed in [`errata/`](errata/README.md), one row per problem, keyed by the entry number `no`, and a person decides on each correction. Nothing there has been silently repaired. Explainer text is ours; the Tanos English glosses are not stored in the repository.
+The lists are kept as Tanos published them, including quirks such as the `.` okurigana marks and `-` affix marks in the on-yomi and kun-yomi cells, which show where a reading starts and ends. Problems found in them are listed in [`errata/`](errata/README.md), one row per problem, keyed by the entry number `no`, and a person decides on each correction. The PDFs mark the entry numbers that have errata (`*`, `†`, `‡`) and explain the marks on the last page; see [`errata/README.md`](errata/README.md#marks-in-the-pdfs). Nothing there has been silently repaired. Explainer text is ours; the Tanos English glosses are not stored in the repository.
 
 ## Adding a language
 

@@ -194,9 +194,11 @@ class GrammarTests(unittest.TestCase):
 
         html = csv_html(ROOT / "tests" / "fixtures", "N5", "english", "kanji")
         self.assertIn('<th class="no">#</th>', html)
-        self.assertIn('<td class="no">1</td>', html)
+        # Entry 1 carries marks in the fixture errata (see tests/test_errata_marks.py); entry 2 none.
+        self.assertIn('<td class="no"><bdi dir="ltr">1*\u2020</bdi></td>', html)
+        self.assertIn('<td class="no"><bdi dir="ltr">2</bdi></td>', html)
         vocab = csv_html(ROOT / "tests" / "fixtures", "N5", "arabic", "vocabulary")
-        self.assertIn('<td class="no">1</td>', vocab)
+        self.assertIn('<td class="no"><bdi dir="ltr">1\u2020</bdi></td>', vocab)
 
 
 def lang_label(lang: str) -> str:

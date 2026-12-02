@@ -26,6 +26,8 @@ from dataclasses import dataclass, field
 from html import escape
 from pathlib import Path
 
+from errata_marks import FILLED, STAR, TRANSLATION, ErrataMarks
+
 # The study material lives in data/; the tools default to it. Tests pass a fixture root instead.
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_ROOT = REPO_ROOT / "data"
@@ -111,6 +113,109 @@ FONT_STACK = {
     "arabic": '"Noto Sans Arabic", "Noto Sans", "Noto Sans CJK JP", sans-serif',
     "kazakh": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
     "mongolian": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+}
+
+# The number column (digits and the marks `*` `†` `‡`) is set in this font stack for every
+# language, not in the script font, so the marks look the same everywhere. Noto Sans comes
+# with fonts-noto-core (which CI installs); DejaVu Sans is a fallback with the same marks.
+NUMBER_FONT = '"Noto Sans", "DejaVu Sans", sans-serif'
+
+# Where the errata files are, for the reader of a PDF. (data/ is not on main yet.)
+ERRATA_URL = "https://github.com/squirelworks/JLPT-study/tree/main/data/errata"
+
+# Legend on the last page of the kanji and vocabulary PDFs, in each language.
+LEGEND = {
+    "japanese": {
+        "title": "番号欄の記号",
+        "star": "Tanos の元リストの誤り。リポジトリの errata フォルダーを参照してください。",
+        "filled": "Tanos ではセルが空または使用不能。このプロジェクトが補った文なので、確認してください。",
+        "translation": "Tanos の英語の訳が誤り。この訳は正しい日本語の意味に従っています。",
+        "details": "詳細:",
+    },
+    "english": {
+        "title": "Marks in the number column",
+        "star": "Error in the Tanos source list; see the errata folder in the repository.",
+        "filled": "Cell empty or unusable in Tanos; text supplied by this project, please check.",
+        "translation": "The Tanos English gloss is wrong; this translation follows the correct Japanese meaning.",
+        "details": "Details:",
+    },
+    "chinese": {
+        "title": "编号栏中的符号",
+        "star": "Tanos 原始词表中的错误；详见仓库中的 errata 文件夹。",
+        "filled": "Tanos 中该单元格为空或无法使用；文字由本项目补充，请核对。",
+        "translation": "Tanos 的英文释义有误；本译文依据正确的日语词义。",
+        "details": "详情：",
+    },
+    "korean": {
+        "title": "번호 열의 표시",
+        "star": "Tanos 원본 목록의 오류입니다. 저장소의 errata 폴더를 참고하세요.",
+        "filled": "Tanos에서 칸이 비어 있거나 쓸 수 없습니다. 이 프로젝트가 채운 내용이니 확인하세요.",
+        "translation": "Tanos의 영어 뜻풀이가 틀렸습니다. 이 번역은 올바른 일본어 의미를 따랐습니다.",
+        "details": "자세한 내용:",
+    },
+    "german": {
+        "title": "Zeichen in der Nummernspalte",
+        "star": "Fehler in der Tanos-Quellliste; siehe den Ordner „errata“ im Repository.",
+        "filled": "Zelle in Tanos leer oder unbrauchbar; Text von diesem Projekt ergänzt, bitte prüfen.",
+        "translation": "Die englische Glosse von Tanos ist falsch; diese Übersetzung folgt der richtigen japanischen Bedeutung.",
+        "details": "Einzelheiten:",
+    },
+    "latin": {
+        "title": "Notae in columna numerorum",
+        "star": "Error in indice fontis Tanos; vide fasciculum «errata» in repositorio.",
+        "filled": "Cella in Tanos vacua vel inutilis; textus ab hoc incepto suppletus, quaeso inspice.",
+        "translation": "Glossa Anglica Tanos falsa est; haec translatio veram significationem Iaponicam sequitur.",
+        "details": "Singula:",
+    },
+    "russian": {
+        "title": "Пометки в столбце номеров",
+        "star": "Ошибка в исходном списке Tanos; см. папку errata в репозитории.",
+        "filled": "Ячейка в Tanos пуста или непригодна; текст добавлен проектом, пожалуйста, проверьте.",
+        "translation": "Английское толкование в Tanos неверно; этот перевод следует правильному японскому значению.",
+        "details": "Подробности:",
+    },
+    "vietnamese": {
+        "title": "Ký hiệu trong cột số thứ tự",
+        "star": "Lỗi trong danh sách gốc của Tanos; xem thư mục errata trong kho mã.",
+        "filled": "Ô trống hoặc không dùng được trong Tanos; nội dung do dự án này bổ sung, vui lòng kiểm tra.",
+        "translation": "Nghĩa tiếng Anh của Tanos bị sai; bản dịch này theo đúng nghĩa tiếng Nhật.",
+        "details": "Chi tiết:",
+    },
+    "greek": {
+        "title": "Σήματα στη στήλη αριθμών",
+        "star": "Σφάλμα στην πηγαία λίστα του Tanos· δείτε τον φάκελο errata στο αποθετήριο.",
+        "filled": "Κελί κενό ή άχρηστο στο Tanos· το κείμενο προστέθηκε από αυτό το έργο, παρακαλούμε ελέγξτε το.",
+        "translation": "Η αγγλική απόδοση του Tanos είναι λανθασμένη· αυτή η μετάφραση ακολουθεί τη σωστή ιαπωνική σημασία.",
+        "details": "Λεπτομέρειες:",
+    },
+    "hindi": {
+        "title": "क्रम-संख्या स्तंभ में चिह्न",
+        "star": "Tanos की मूल सूची में त्रुटि; रिपॉज़िटरी का errata फ़ोल्डर देखें।",
+        "filled": "Tanos में यह खाना खाली या अनुपयोगी है; पाठ इस प्रोजेक्ट ने जोड़ा है, कृपया जाँच लें।",
+        "translation": "Tanos का अंग्रेज़ी अर्थ गलत है; यह अनुवाद सही जापानी अर्थ के अनुसार है।",
+        "details": "विवरण:",
+    },
+    "arabic": {
+        "title": "الرموز في عمود الأرقام",
+        "star": "خطأ في قائمة Tanos الأصلية؛ انظر مجلد errata في المستودع.",
+        "filled": "الخلية فارغة أو غير صالحة في Tanos؛ النص من إضافة هذا المشروع، يرجى التحقق منه.",
+        "translation": "المعنى الإنجليزي في Tanos خاطئ؛ هذه الترجمة تتبع المعنى الياباني الصحيح.",
+        "details": "التفاصيل:",
+    },
+    "kazakh": {
+        "title": "Нөмір бағанындағы белгілер",
+        "star": "Tanos бастапқы тізіміндегі қате; репозиторийдегі errata қалтасын қараңыз.",
+        "filled": "Tanos-та ұяшық бос немесе жарамсыз; мәтінді осы жоба толтырды, тексеріп алыңыз.",
+        "translation": "Tanos-тағы ағылшынша мағына қате; бұл аударма жапон тіліндегі дұрыс мағынаға сәйкес.",
+        "details": "Толығырақ:",
+    },
+    "mongolian": {
+        "title": "Дугаарын баган дахь тэмдэг",
+        "star": "Tanos эх жагсаалтын алдаа; репозиторийн errata хавтсыг үзнэ үү.",
+        "filled": "Tanos-д нүд хоосон эсвэл ашиглах боломжгүй; текстийг энэ төсөл нөхсөн тул шалгана уу.",
+        "translation": "Tanos-ын англи тайлбар буруу; энэ орчуулга япон хэлний зөв утгыг баримталсан.",
+        "details": "Дэлгэрэнгүй:",
+    },
 }
 
 # Japanese slug is the filename section, so one language's PDFs sort and bundle cleanly.
@@ -514,7 +619,11 @@ article header {{ background: #eef1f6; border-bottom: 1px solid #888; padding: 5
 .lab {{ flex: 0 0 6.4em; font-weight: bold; color: #345; font-size: 10pt; padding-inline-end: 6px; }}
 .val {{ flex: 1; }}
 ul {{ margin: 0; padding-inline-start: 1.1em; }}
-th.no, td.no {{ width: 2.6em; text-align: center; white-space: nowrap; color: #444; }}
+th.no, td.no {{ width: 3.4em; text-align: center; white-space: nowrap; color: #444; font-family: {NUMBER_FONT}; }}
+.legend {{ margin-top: 1.2em; padding-top: 0.5em; border-top: 1px solid #444; font-size: 9.5pt; line-height: 1.4; page-break-inside: avoid; }}
+.legend p {{ margin: 0.15em 0; }}
+.legend .legendTitle {{ font-weight: bold; }}
+.legend .mk {{ display: inline-block; min-width: 1.3em; text-align: center; font-weight: bold; font-family: {NUMBER_FONT}; }}
 .tocTable td, .tocTable th {{ white-space: nowrap; overflow: hidden; padding: 2px 6px; font-size: 10pt; }}
 .tocTable td.num, .tocTable th.num {{ width: 2.2em; text-align: center; }}
 .tocTable td.pat, .tocTable th.pat {{ width: 30%; max-width: 30%; }}
@@ -661,7 +770,33 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
     return html_document(title, body, lang)
 
 
-def table_html(title: str, headers: tuple[str, ...], records: list[list[str]], lang: str) -> str:
+def legend_html(lang: str, marks: str) -> str:
+    """The legend for the marks in the number column, for the end of the last page."""
+    labels = LEGEND[lang]
+    texts = {STAR: labels["star"], FILLED: labels["filled"], TRANSLATION: labels["translation"]}
+    lines = "".join(
+        f'<p><bdi dir="ltr" class="mk">{escape(mark)}</bdi> {escape(texts[mark])}</p>' for mark in marks
+    )
+    return (
+        '<div class="legend">'
+        f'<p class="legendTitle">{escape(labels["title"])}</p>'
+        f"{lines}"
+        f'<p>{escape(labels["details"])} <bdi dir="ltr"><a href="{ERRATA_URL}">{escape(ERRATA_URL)}</a></bdi></p>'
+        "</div>"
+    )
+
+
+def table_html(
+    title: str,
+    headers: tuple[str, ...],
+    records: list[list[str]],
+    lang: str,
+    marks: dict[str, str] | None = None,
+    legend: str = "",
+) -> str:
+    """A kanji or vocabulary table. `marks` maps an entry number to its mark string (see
+    errata_marks); `legend` is the set of marks explained under the table."""
+    marks = marks or {}
     # The first column is the Tanos list number (`no`), a narrow column of its own.
     head = "".join(
         f'<th class="no">{escape(header)}</th>' if index == 0 else f"<th>{escape(header)}</th>"
@@ -673,7 +808,7 @@ def table_html(title: str, headers: tuple[str, ...], records: list[list[str]], l
     for record in records:
         cells = "".join(
             (
-                f'<td class="no">{escape(cell)}</td>'
+                f'<td class="no"><bdi dir="ltr">{escape(cell)}{escape(marks.get(cell, ""))}</bdi></td>'
                 if index == 0
                 else f"<td>{ltr(cell) if index < ltr_cells else escape(cell)}</td>"
             )
@@ -686,11 +821,14 @@ def table_html(title: str, headers: tuple[str, ...], records: list[list[str]], l
         f"<table><thead><tr>{head}</tr></thead><tbody>"
         + "".join(body_rows)
         + "</tbody></table>"
+        + (legend_html(lang, legend) if legend else "")
     )
     return html_document(title, body, lang)
 
 
-def csv_html(root: Path, level: str, lang: str, section: str) -> str | None:
+def csv_html(
+    root: Path, level: str, lang: str, section: str, errata: ErrataMarks | None = None
+) -> str | None:
     spec = CSV_SPECS[section]
     path = lang_dir(root, level, lang, section) / spec["filename"]
     if not path.is_file():
@@ -706,7 +844,15 @@ def csv_html(root: Path, level: str, lang: str, section: str) -> str | None:
     else:
         headers = (NUMBER_HEADER, *VOCAB_HEADERS[lang])
         records = [[row["no"], row["vocab"], row["reading"], row["explainer"]] for row in rows]
-    return table_html(title, headers, records, lang)
+    errata = errata or ErrataMarks(root)
+    return table_html(
+        title,
+        headers,
+        records,
+        lang,
+        marks=errata.marks(level, section, lang),
+        legend=errata.legend_marks(lang),
+    )
 
 
 def attribution_text(lang: str) -> str:
@@ -726,6 +872,7 @@ def build_tree(root: Path, output: Path, bundle: bool, strict: bool) -> BuildRes
     require_cjk_font()
     result = BuildResult()
     written: dict[str, list[tuple[str, str, Path]]] = {lang: [] for lang in LANGUAGES}
+    errata = ErrataMarks(root)
     levels = [level for level in LEVELS if (root / level).is_dir()]
     if not levels:
         result.errors.append(f"no level directories under {root}")
@@ -738,7 +885,7 @@ def build_tree(root: Path, output: Path, bundle: bool, strict: bool) -> BuildRes
                     if section == "grammar":
                         html = grammar_html(root, level, lang)
                     else:
-                        html = csv_html(root, level, lang, section)
+                        html = csv_html(root, level, lang, section, errata)
                 except (FileNotFoundError, ValueError, KeyError) as exc:
                     result.errors.append(f"{label}: {exc}")
                     continue
