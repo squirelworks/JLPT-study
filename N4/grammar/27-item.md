@@ -1,15 +1,18 @@
-# ～なくてもいい
+# 〜なくてもいい
 
-**Meaning:** Don't have to.
+**Meaning:** Don’t have to; it’s okay not to; no need to.
 
-**Formation:** Verb (ない-form) + でもいい / なくてもいい
+**Formation:** Verb ない-form (remove い) + くてもいい / なくてもいい
 
 **Notes:**
-- Lack of necessity.
+- Expresses that there is no obligation to do something.
+- Soft permission not to do something.
 
 **Examples:**
-- 来なくてもいいです。 — You don't have to come.
+- 明日は学校に行かなくてもいいです。 — You don’t have to go to school tomorrow.
+- 無理しなくてもいいですよ。 — You don’t have to push yourself.
+- 急がなくてもいいです。 — You don’t have to hurry.
 
-**Related:** なければならない
+**Related:** 〜てはいけない (must not), 〜なければならない (must).
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
