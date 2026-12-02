@@ -1,0 +1,66 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+-	(summary)	vocab	other			219 kana-only entries have an empty headword cell in the Tanos list; by project convention the vocab column repeats the reading, so these rows are not listed one by one. In 30 further rows vocab equals reading because Tanos prints the kana in the headword cell itself (rows 63, 111, 159, 167, 605, 620, 724, 751, 753, 754, 926, 928, 989, 1001, 1012, 1018, 1063, 1066, 1207, 1218, 1220, 1232, 1289, 1293, 1353, 1374, 1391, 1393, 1534, 1786).	filled-by-us
+63	いえ	explainer	other	TODO same as いいえ?	TODO same as いいえ?	Gloss is the placeholder text "TODO same as いいえ?" (not a translation).	as-published
+167	うん	reading	wrong-reading	（感）	うん	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+231	お目に掛かる	explainer	missing-filled		to meet (humble), to see	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+250	カード	explainer	wrong-gloss	card,curd	card,curd	Gloss "card,curd": "curd" does not look like the gloss of カード.	as-published
+418	級	explainer	typo	class, grade, rank,school class, grade	class, grade, rank,school class, grade	Inconsistent spacing after commas in the gloss.	as-published
+426	急に	explainer	missing-filled		suddenly, all of a sudden, abruptly	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+442	局	explainer	other	court lady,lady in waiting	court lady,lady in waiting	Gloss "court lady,lady in waiting" covers only one sense of 局.	as-published
+666	支える	explainer	wrong-gloss	to be blocked,to choke,to be obstructed	to be blocked,to choke,to be obstructed	Gloss "to be blocked,to choke,to be obstructed" matches 支える read つかえる, not ささえる.	as-published
+690	賛成	reading	garbled	[garbled glyphs]	さんせい	Tanos prints garbled font glyphs in the reading cell. The repo holds the reading さんせい.	filled-by-us
+714	事情	explainer	page-break-artifact-fixed	circumstances,consideration,conditions,situation,reaso ns	circumstances,consideration,conditions,situation,reasons	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+751	しまい	reading	wrong-reading	（終わり）	しまい	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+753	しまう	reading	wrong-reading	（終わる）	しまう	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+754	しまった	reading	wrong-reading	（感）	しまった	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+807	小	explainer	missing-filled		small, little, lesser	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+832	承認	explainer	page-break-artifact-fixed	recognition,acknowledgement,approval,consent,agree ment	recognition,acknowledgement,approval,consent,agreement	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+926	すみません	reading	wrong-reading	（感）	すみません	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+935	税	explainer	missing-filled		tax, duty	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+957	生物	explainer	other	raw food	raw food	Gloss "raw food" is the なまもの sense; the reading is せいぶつ (living thing).	as-published
+1009	そっと	explainer	wrong-gloss	face of the earth	face of the earth	Gloss "face of the earth" does not fit そっと.	as-published
+1018	それ	reading	wrong-reading	（接。感）	それ	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1021	それと	explainer	missing-filled		and, in addition, also	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1031	大	explainer	missing-filled		large, big, great	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1051	代表	explainer	other	representative,representation,delegation,type,example, model	representative,representation,delegation,type,example, model	The PDF wraps after "example," so it is unclear whether a space follows the comma. The repo keeps "example, model".	as-published
+1056	ダイヤ	explainer	wrong-gloss	(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond	(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond	Gloss sense (1) "dyer" is wrong for ダイヤ.	as-published
+1063	だが	explainer	missing-filled		but, however, and yet	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1098	偶	explainer	other	even number,couple,man and wife,friend	even number,couple,man and wife,friend	Gloss is for the kanji 偶 (even number, couple) while the reading たま is the word たま.	as-published
+1189	釣	explainer	missing-filled		fishing, angling, change (money returned)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1191	で	explainer	wrong-gloss	outflow,coming (going) out,graduate (of)	outflow,coming (going) out,graduate (of)	Gloss "outflow,coming (going) out,graduate (of)" looks like the gloss of the noun 出, not the particle で.	as-published
+1207	できる	reading	wrong-reading	（可能。出現。発生）	できる	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1209	できれば	explainer	missing-filled		if possible, if you can	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1218	では	explainer	wrong-gloss	chance of going out,opportunity (to succeed),moment of departure,beginning of work	chance of going out,opportunity (to succeed),moment of departure,beginning of work	Gloss "chance of going out,opportunity..." looks like the gloss of 出端 (では), not the particle では.	as-published
+1232	どう	reading	wrong-reading	（接。副）	どう	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1232	どう	explainer	wrong-gloss	child,servant,foolishness	child,servant,foolishness	Gloss "child,servant,foolishness" looks like the gloss of 童, not どう (how).	as-published
+1235	どうか	explainer	wrong-gloss	copper coin	copper coin	Gloss "copper coin" does not fit どうか (please).	as-published
+1293	とん	reading	wrong-reading	（1000	とん	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1300	なお	explainer	wrong-gloss	straight,mischief,ordinary,common	straight,mischief,ordinary,common	Gloss "straight,mischief,ordinary,common" looks like the gloss of 直, not なお (still).	as-published
+1347	人気	explainer	wrong-gloss	sign of life	sign of life	Gloss "sign of life" looks like the gloss of ひとけ; the reading is にんき (popularity).	as-published
+1353	ね	reading	wrong-reading	（感）	ね	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1353	ね	explainer	wrong-gloss	value,price,cost,worth,merit	value,price,cost,worth,merit	Gloss "value,price,cost,worth,merit" looks like the gloss of 値 (ね), not the particle ね.	as-published
+1362	熱中	explainer	wrong-gloss	nuts!,enthusiasm,zeal,mania	nuts!,enthusiasm,zeal,mania	Gloss starts with "nuts!", which is not a sense of 熱中.	as-published
+1369	能	explainer	other	being skilled in,nicely,properly	being skilled in,nicely,properly	Gloss "being skilled in,nicely,properly" flagged by the explainer writer as unusual for 能.	as-published
+1374	ノー	reading	wrong-reading	（no）	ノー	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1374	ノー	explainer	missing-filled		no	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1391	はあ	reading	wrong-reading	（感）	はあ	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1391	はあ	explainer	missing-filled		yes, I see, what? (reply showing hesitation or surprise)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1393	はい	reading	wrong-reading	（感）	はい	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1393	はい	explainer	wrong-gloss	wear,put on (sword)	wear,put on (sword)	Gloss "wear,put on (sword)" looks like the gloss of 佩く/履く, not はい (yes).	as-published
+1449	番	explainer	missing-filled		number (in a series), turn, watch, guard	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1528	縁	explainer	wrong-gloss	a means, e.g. of living	a means, e.g. of living	Gloss "a means, e.g. of living" looks like the gloss of 縁 read よすが; the reading is ふち.	as-published
+1534	ふと	reading	wrong-reading	（副）	ふと	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1534	ふと	explainer	page-break-artifact-fixed	suddenly,casually,accidentally,incidentally,unexpectedl y,unintentionally	suddenly,casually,accidentally,incidentally,unexpectedly,unintentionally	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1538	不満	explainer	page-break-artifact-fixed	dissatisfaction,displeasure,discontent,complaints,unhap piness	dissatisfaction,displeasure,discontent,complaints,unhappiness	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1545	触れる	explainer	truncated	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	Gloss ends mid-word at "...,to perceive,t".	as-published
+1561	変化	explainer	wrong-gloss	goblin,ghost,apparition,bugbear	goblin,ghost,apparition,bugbear	Gloss "goblin,ghost,apparition,bugbear" is the へんげ sense; the reading is へんか.	as-published
+1653	密	explainer	missing-filled		dense, thick, secret, close (intimate)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1679	明確	explainer	wrong-gloss	clear up,clarify,define	clear up,clarify,define	Gloss "clear up,clarify,define" is a verb sense; 明確 is a na-adjective (clear, definite).	as-published
+1712	求める	explainer	truncated	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	Gloss ends with a trailing comma after "to hunt (a job)," so a following item was cut.	as-published
+1781	余裕	explainer	other	surplus,composure,margin,room,time,allowance,scope, rope	surplus,composure,margin,room,time,allowance,scope, rope	The PDF wraps after "scope," so it is unclear whether a space follows the comma. The repo keeps "scope, rope".	as-published
+1782	より	explainer	wrong-gloss	twist,ply	twist,ply	Gloss "twist,ply" looks like the gloss of 縒り/撚り, not the particle より.	as-published
+1784	喜び	explainer	page-break-artifact-fixed	(a) joy,(a) delight,rapture,pleasure,gratification,rejoicing,congratul ations,felicitations	(a) joy,(a) delight,rapture,pleasure,gratification,rejoicing,congratulations,felicitations	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1786	よろしく	reading	wrong-reading	（感）	よろしく	Tanos prints a part-of-speech or usage note in the reading cell instead of the reading. The repo holds the reading of the headword.	filled-by-us
+1788	来	explainer	typo	,for (10 days),next (year)	,for (10 days),next (year)	Gloss starts with a stray comma: ",for (10 days),next (year)".	as-published
+1794	陸	explainer	wrong-gloss	six (used in legal documents)	six (used in legal documents)	Gloss "six (used in legal documents)" is the numeral ろく sense; the reading is りく (land).	as-published
+1799	立派	explainer	page-break-artifact-fixed	splendid,fine,handsome,elegant,imposing,prominent,le gal,legitimate	splendid,fine,handsome,elegant,imposing,prominent,legal,legitimate	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us

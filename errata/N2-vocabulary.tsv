@@ -1,0 +1,91 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+-	(summary)	vocab	other			312 kana-only entries have an empty headword cell in the Tanos list; by project convention the vocab column repeats the reading, so these rows are not listed one by one. In 7 further rows vocab equals reading because Tanos prints the kana in the headword cell itself (rows 24, 483, 514, 658, 736, 981, 1649).	filled-by-us
+15	挙げる	explainer	other	to raise,to fly	to raise,to fly	Gloss "to raise,to fly" is partial (flagged by the explainer writer).	as-published
+24	あひら	vocab	typo	あひら	あひら	Headword and reading are both あひら, which is not a word; the verifier suspects a typo for あひる or あちら. Tanos also prints an empty English cell (see missing-filled row). Conflict to resolve: the English gloss reads it as duck (あひる) while the Japanese explainer reads it as あちら ("over there"); a human should decide which was meant.	as-published
+24	あひら	explainer	missing-filled		duck (probable typo for あひる)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+75	佚	vocab	other	佚	佚	Bare kanji entry listed as a vocabulary word; gloss reads like a kanji gloss.	as-published
+81	いっていらっしゃい	explainer	missing-filled		please go and come back (said to someone leaving)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+82	いってらっしゃい	explainer	missing-filled		have a good day, see you later (said to someone leaving)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+83	いってまいります	explainer	missing-filled		I'm off, I'll be back (said when leaving)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+93	炒る	explainer	missing-filled		to roast, to parch, to fry	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+143	偉い	explainer	page-break-artifact-fixed	great,celebrated,eminent,terrible,awful,famous,remark able,excellent	great,celebrated,eminent,terrible,awful,famous,remarkable,excellent	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+166	オーバーコート	explainer	missing-filled		overcoat	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+169	おかけください	explainer	missing-filled		please take a seat, please sit down	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+175	おきのどくに	explainer	missing-filled		I'm sorry to hear that, that's too bad	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+179	おげんきで	explainer	missing-filled		take care, stay well	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+188	小父さん	explainer	duplicate	middle-aged gentleman,uncle	middle-aged gentleman,uncle	Identical gloss to rows 187 and 189 (three headwords for おじさん share one gloss).	as-published
+189	叔父さん	explainer	duplicate	middle-aged gentleman,uncle	middle-aged gentleman,uncle	Identical gloss to rows 187 and 188 (three headwords for おじさん share one gloss).	as-published
+190	おしゃれ	explainer	page-break-artifact-fixed	smartly dressed,someone smartly dressed,fashion- conscious	smartly dressed,someone smartly dressed,fashion-conscious	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+196	お出掛け	explainer	missing-filled		going out, outing	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+207	叔母さん	explainer	other	(1) aunt,(2) middle-aged lady	(1) aunt,(2) middle-aged lady	Flagged by the explainer writer with row 206 (おばさん pair); the two glosses differ, "(hon) aunt" vs "(1) aunt,(2) middle-aged lady").	as-published
+216	思いっ切り	explainer	missing-filled		with all one's might, to one's heart's content, resolutely	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+351	関西	explainer	missing-filled		Kansai (region around Osaka and Kyoto)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+439	工夫	explainer	wrong-gloss	labourer,worker	labourer,worker	Gloss "labourer,worker" is the sense of 工夫 read こうふ; the reading here is くふう (device, ingenuity).	as-published
+450	咥える	explainer	missing-filled		to hold in the mouth, to carry in the mouth	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+483	けれど/けれども	reading	other	けれど/けれども	けれど/けれども	Tanos prints the kana word in the first column and nothing in the reading cell. The repo keeps the kana as the reading.	filled-by-us
+514	こうして	vocab	other	こうして	こうして	Tanos prints こうして in both the headword and the reading cell.	as-published
+536	紅葉	explainer	wrong-gloss	(1) (Japanese) maple	(1) (Japanese) maple	Gloss "(1) (Japanese) maple" lists only one sense and has no "(2)"; 紅葉 as こうよう means autumn colours.	as-published
+560	ごぞんじですか	explainer	missing-filled		do you know?	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+563	ごちそうさま	explainer	wrong-gloss	feast	feast	Gloss "feast" belongs to ごちそう; ごちそうさま is the phrase said after a meal.	as-published
+584	コレクション	explainer	wrong-gloss	(1) collection,(2) correction	(1) collection,(2) correction	Sense "(2) correction" is wrong for コレクション.	as-published
+591	コンセント	explainer	wrong-gloss	(1) consent,(2) concentric	(1) consent,(2) concentric	Gloss "(1) consent,(2) concentric" is the etymology; コンセント means an electrical outlet.	as-published
+658	しいんと	reading	other	（する）	しいんと	Tanos prints the usage note （する） in the reading cell. The repo keeps しいんと.	filled-by-us
+685	湿気	explainer	duplicate	moisture,humidity,dampness	moisture,humidity,dampness	Identical gloss to row 686 (same headword, readings しっけ and しっき).	as-published
+736	じゅうたん	reading	other	（カーペット）	じゅうたん	Tanos prints the usage note （カーペット） in the reading cell. The repo keeps じゅうたん.	filled-by-us
+764	しょうがない	explainer	missing-filled		it can't be helped, hopeless	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+842	ずうっと	explainer	missing-filled		all the time, much more, by far, continuously	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+862	棄てる	explainer	missing-filled		to throw away, to abandon, to discard	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+874	清む	explainer	missing-filled		to become clear, to be clear (of water, sound)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+878	ずらり	explainer	missing-filled		in a row, in a line, lined up	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+883	滑れる	explainer	missing-filled		to slip out of place, to be out of alignment	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+912	せっせと	explainer	missing-filled		diligently, hard, industriously	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+918	せめて	explainer	wrong-gloss	offense,method of attack	offense,method of attack	Gloss "offense,method of attack" belongs to 攻め, not せめて (at least).	as-published
+929	先々週	explainer	missing-filled		the week before last	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+950	そうっと	explainer	missing-filled		quietly, softly, gently	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+967	そのころ	explainer	missing-filled		at that time, in those days	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+972	それなのに	explainer	missing-filled		and yet, in spite of that, nevertheless	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+978	存ずる	explainer	missing-filled		to know, to think (humble)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+980	田ぼ	vocab	typo	田ぼ	田ぼ	Tanos prints 田ぼ for たんぼ (the usual spelling is 田んぼ).	as-published
+981	だいいち	reading	other	（副）	だいいち	Tanos prints the usage note （副） in the reading cell. The repo keeps だいいち.	filled-by-us
+1003	立	vocab	unverified-glyph	□立	立	The PDF prints a missing-glyph box before 立. The reading たいりつ suggests 対立, but that is an inference, not read from the PDF. The repo keeps 立.	as-published
+1030	ダム	explainer	wrong-gloss	dumb	dumb	Gloss "dumb" is a mismatch for ダム (dam).	as-published
+1034	だらしない	explainer	other	slovenly,loose,a slut	slovenly,loose,a slut	Gloss includes the sense "a slut", which is a very loose rendering of だらしない.	as-published
+1063	茶色い	explainer	missing-filled		brown	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1102	通ずる	explainer	missing-filled		to lead to, to communicate, to be understood, to be versed in	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1180	転々	explainer	missing-filled		moving from place to place, rolling, being passed along	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1210	尖る	explainer	other	to taper to a point,to become sharp,to be sour,to look displeased	to taper to a point,to become sharp,to be sour,to look displeased	Gloss "to taper to a point,to become sharp,to be sour,to look displeased" flagged as partly wrong ("to be sour").	as-published
+1230	留まる	explainer	duplicate	(1) to be fixed,(2) to abide,to stay (in the one place)	(1) to be fixed,(2) to abide,to stay (in the one place)	Identical gloss to row 1234 (same headword, readings とどまる and とまる).	as-published
+1253	中味	explainer	duplicate	contents,interior,substance,filling,(sword) blade	contents,interior,substance,filling,(sword) blade	Identical gloss to row 1252 (same reading なかみ).	as-published
+1261	傾らか	vocab	typo	傾らか	傾らか	Tanos headword 傾らか for なだらか is not a standard spelling (probably a typo for 傾か or just なだらか). Tanos also prints an empty English cell.	as-published
+1261	傾らか	explainer	missing-filled		gentle (of a slope), smooth, easy-flowing	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1286	にこにこ	explainer	missing-filled		smiling, with a smile, beaming	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1306	寝巻	explainer	duplicate	sleep-wear,nightclothes,pyjamas,nightgown,nightdress	sleep-wear,nightclothes,pyjamas,nightgown,nightdress	Identical gloss to row 1305 (same reading ねまき).	as-published
+1326	鈍い	explainer	duplicate	dull (e.g. a knife),thickheaded,slow (opposite of fast),stupid	dull (e.g. a knife),thickheaded,slow (opposite of fast),stupid	Identical gloss to row 1293 although the readings differ (にぶい and のろい).	as-published
+1333	バイバイ	explainer	missing-filled		bye-bye, goodbye	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1341	測る	explainer	duplicate	to measure,to weigh,to survey	to measure,to weigh,to survey	Identical gloss to row 1340 (same reading はかる).	as-published
+1352	初めに	explainer	missing-filled		first of all, at first, in the beginning	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1354	斜	explainer	missing-filled		diagonal, slanting, oblique	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1360	×	vocab	other	×	×	Headword is the symbol ×; Tanos also prints an empty English cell.	as-published
+1360	×	explainer	missing-filled		cross, X mark, wrong, failure (opposite of maru)	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1393	反省	explainer	page-break-artifact-fixed	reflection,reconsideration,introspection,meditation,cont emplation	reflection,reconsideration,introspection,meditation,contemplation	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1416	ぴたり	explainer	missing-filled		exactly, precisely, snugly, stopping suddenly	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1501	殖やす	explainer	duplicate	to increase,to add to,to augment	to increase,to add to,to augment	Identical gloss to row 1500 (same reading ふやす).	as-published
+1509	振り仮名	explainer	typo	,pronunciation key	,pronunciation key	Gloss starts with a stray comma: ",pronunciation key".	as-published
+1537	隔てる	explainer	other	to be shut out	to be shut out	Gloss "to be shut out" is partial for 隔てる (to separate).	as-published
+1595	交ざる	explainer	duplicate	to be mixed,to be blended with,to associate with,to mingle with,to join	to be mixed,to be blended with,to associate with,to mingle with,to join	Identical gloss to row 1594 (same reading まざる).	as-published
+1597	交じる	explainer	duplicate	to be mixed,to be blended with,to associate with	to be mixed,to be blended with,to associate with	Identical gloss to row 1596 (same reading まじる).	as-published
+1600	交ぜる	explainer	other	to be mixed,to be blended with	to be mixed,to be blended with	Gloss "to be mixed,to be blended with" belongs to the intransitive; 交ぜる (まぜる) is transitive, and row 1599 has "to mix,to stir".	as-published
+1638	見付ける	explainer	wrong-gloss	to be familiar,to discover,to detect	to be familiar,to discover,to detect	Gloss starts with "to be familiar", which is not a sense of 見付ける (to find).	as-published
+1649	ミリ	reading	other	（メートル）	ミリ	Tanos prints the usage note （メートル） in the reading cell. The repo keeps ミリ.	filled-by-us
+1678	目下	reading	wrong-reading	めした	めした	Tanos reading めした does not match the gloss "at present,now", which is the reading もっか (めした means a subordinate).	as-published
+1692	儲ける	explainer	other	to get,to earn,to gain,to have (bear, beget) a child	to get,to earn,to gain,to have (bear, beget) a child	Gloss "to get,to earn,to gain,to have (bear, beget) a child" flagged by the explainer writer as an unusual mix.	as-published
+1697	潜る	explainer	truncated	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	Gloss ends mid-word at "...to go undergroun".	as-published
+1734	破く	explainer	missing-filled		to tear, to rip	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1737	軟らかい	explainer	other	soft,tender,limp	soft,tender,limp	Gloss "soft,tender,limp" flagged by the explainer writer as partly off.	as-published
+1769	余計	explainer	page-break-artifact-fixed	too much,unnecessary,abundance,surplus,excess,superflu ity	too much,unnecessary,abundance,surplus,excess,superfluity	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1780	因る	explainer	other	to come from	to come from	Gloss "to come from" is partial for 因る (to be due to).	as-published
+1781	慶び	explainer	page-break-artifact-fixed	(n) (a) joy,(a) delight,rapture,pleasure,gratification,rejoicing,congratul ations,felicitations	(n) (a) joy,(a) delight,rapture,pleasure,gratification,rejoicing,congratulations,felicitations	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1782	慶ぶ	explainer	missing-filled		to be glad, to rejoice	Tanos prints an empty English cell. The English text in the repo was written by us.	filled-by-us
+1787	ランチ	explainer	wrong-gloss	launch,lunch	launch,lunch	Gloss "launch,lunch" mixes two senses; the usual sense is lunch.	as-published
+1817	ローマじ	vocab	other	ローマじ	ローマじ	Headword is the kana-mixed spelling ローマじ (usually ローマ字).	as-published
+1831	割と	explainer	typo	relatively, comparitively	relatively, comparitively	Typo "comparitively" for "comparatively".	as-published

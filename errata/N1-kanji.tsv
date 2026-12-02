@@ -1,0 +1,80 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+2	統	on-yomi	garbled	トウ ホビ.	トウ ホビ.	On-yomi cell contains the fragment ホビ. (a stray kun-yomi piece).	as-published
+3	保	on-yomi	garbled	ホ ホウ タモ.	ホ ホウ タモ.	On-yomi cell contains the fragment タモ. (a kun-yomi stem).	as-published
+16	藤	explainer	other	wisteria	wisteria	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+24	展	on-yomi	truncated	テ	テ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+35	監	on-yomi	truncated	カ	カ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+38	義	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+48	佐	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+48	佐	explainer	other	assistant, help	assistant, help	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+55	響	explainer	garbled	echo, also N5116, sound, resound, ring, vibrate	echo, also N5116, sound, resound, ring, vibrate	Gloss contains the stray fragment "also N5116".	as-published
+59	士	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+67	憲	on-yomi	truncated	ケ	ケ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+73	郎	explainer	other	son, counter for sons	son, counter for sons	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+88	維	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+102	昭	on-yomi	truncated	ショ	ショ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+104	伊	explainer	other	Italy, that one	Italy, that one	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+116	儀	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+125	康	on-yomi	truncated	コ	コ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+131	紀	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+134	級	on-yomi	truncated	キュ	キュ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+145	載	explainer	garbled	ride, board, get on, place, spread, 10**44	ride, board, get on, place, spread, 10**44	Gloss contains "10**44" (power-of-ten markup unrendered).	as-published
+148	為	explainer	truncated	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+152	奈	explainer	other	Nara, what?	Nara, what?	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+163	刑	on-yomi	truncated	ケ	ケ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+175	懸	explainer	garbled	suspend, hang, 10%, install, depend, consult	suspend, hang, 10%, install, depend, consult	Gloss contains "10%" (a fraction with the markup lost).	as-published
+186	枠	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+225	智	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+227	宙	on-yomi	truncated	チュ	チュ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+254	芝	on-yomi	duplicate	シ シ	シ シ	A reading appears twice in the cell.	as-published
+257	賀	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+260	弘	explainer	other	vast, broad, wide	vast, broad, wide	Rare kanji whose gloss is partial; flagged by the explainer writer.	as-published
+287	妥	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+293	隆	on-yomi	truncated	リュ	リュ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+296	忠	on-yomi	truncated	チュ	チュ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+298	彦	explainer	other	lad, boy (ancient)	lad, boy (ancient)	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+320	貫	explainer	garbled	pierce, 8 1, 3lbs, penetrate, brace	pierce, 8 1, 3lbs, penetrate, brace	Gloss contains "8 1, 3lbs" (a fraction and weight with the slash lost).	as-published
+321	仙	on-yomi	duplicate	セン セン	セン セン	A reading appears twice in the cell.	as-published
+324	旬	explainer	garbled	decameron, 10day period, season (for specific products	decameron, 10day period, season (for specific products	Gloss contains "10day period" (a fraction/number with the markup lost).	as-published
+324	旬	explainer	truncated	decameron, 10day period, season (for specific products	decameron, 10day period, season (for specific products	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+345	詩	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+371	句	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+388	祥	on-yomi	truncated	ショ	ショ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+413	彰	on-yomi	truncated	ショ	ショ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+415	丁	explainer	truncated	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+419	之	explainer	other	of, this	of, this	Rare kanji whose gloss is partial; flagged by the explainer writer.	as-published
+425	仁	on-yomi	duplicate	ジン ニ ニ	ジン ニ ニ	A reading appears twice in the cell.	as-published
+434	雰	explainer	other	atmosphere, fog	atmosphere, fog	Rare kanji whose gloss is partial; flagged by the explainer writer.	as-published
+467	靖	explainer	other	peaceful	peaceful	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+472	随	explainer	truncated	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+478	也	explainer	other	to be (classical)	to be (classical)	Name or place-name kanji; the Tanos gloss is a literal or name-usage gloss (as published).	as-published
+486	舗	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+493	豆	kun-yomi	duplicate	まめ まめ	まめ まめ	A reading appears twice in the cell.	as-published
+582	釣	kun-yomi	duplicate	つ.る つ.り つ.り	つ.る つ.り つ.り	A reading appears twice in the cell.	as-published
+593	滋	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+602	仰	explainer	truncated	face-up, look up, depend, seek, respect, rever, drink, take	face-up, look up, depend, seek, respect, rever, drink, take	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+609	謙	on-yomi	truncated	ケ	ケ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+631	晶	on-yomi	truncated	ショ	ショ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+635	履	explainer	truncated	footgear, shoes, boots, put on (the feet	footgear, shoes, boots, put on (the feet	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+650	佳	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+674	寸	explainer	garbled	measurement, foot, 10	measurement, foot, 10	Gloss contains "10" (a fraction or unit with the markup lost).	as-published
+689	弥	explainer	other	all the more, increasingly	all the more, increasingly	Gloss "all the more, increasingly" is a partial meaning; flagged by the verifier.	as-published
+694	庄	explainer	wrong-gloss	level	level	Gloss "level" does not fit 庄 (village, manor, inn).	as-published
+696	敦	explainer	wrong-gloss	industry, kindliness	industry, kindliness	Gloss "industry, kindliness" does not fit 敦 (hospitality, kindliness).	as-published
+725	溝	explainer	garbled	gutter, ditch, sewer, drain, 10**32	gutter, ditch, sewer, drain, 10**32	Gloss contains "10**32" (power-of-ten markup unrendered).	as-published
+742	麗	explainer	wrong-gloss	lovely, companion	lovely, companion	Gloss "lovely, companion": the sense "companion" looks like it belongs to another kanji.	as-published
+800	厘	explainer	garbled	rin, 1, 10sen, 1, 10bu	rin, 1, 10sen, 1, 10bu	Gloss contains "1, 10sen, 1, 10bu" (fractions with the slash lost).	as-published
+841	斗	on-yomi	duplicate	ト ト	ト ト	A reading appears twice in the cell.	as-published
+841	斗	explainer	garbled	Big Dipper, 10 sho (vol), sake dipper	Big Dipper, 10 sho (vol), sake dipper	Gloss contains "10 sho (vol)" (number with the markup lost).	as-published
+884	峠	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+965	廉	explainer	truncated	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
+1015	杏	on-yomi	duplicate	キョウ アン コウ アン	キョウ アン コウ アン	A reading appears twice in the cell.	as-published
+1048	芙	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+1077	嗣	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+1122	穣	explainer	garbled	good crops, prosperity, 10**28	good crops, prosperity, 10**28	Gloss contains "10**28" (power-of-ten markup unrendered).	as-published
+1161	吏	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+1171	匁	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+1174	凪	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+1190	斤	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+1221	璃	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+1225	柾	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published

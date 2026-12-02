@@ -1,0 +1,10 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+-	(summary)	vocab	other			141 kana-only entries have an empty headword cell in the Tanos list; by project convention the vocab column repeats the reading, so these rows are not listed one by one.	filled-by-us
+82	起す	vocab	other	起す	起す	Older okurigana spelling (起す); the current spelling is 起こす.	as-published
+88	落る	vocab	other	落る	落る	Older okurigana spelling (落る); the current spelling is 落ちる.	as-published
+123	ガス	explainer	wrong-gloss	petrol	petrol	Gloss "petrol" does not fit ガス (gas).	as-published
+150	看護婦	vocab	other	看護婦	看護婦	Dated term (看護婦); the current official term is 看護師.	as-published
+164	決る	vocab	other	決る	決る	Older okurigana spelling (決る); the current spelling is 決まる.	as-published
+266	しかる	explainer	wrong-gloss	a particular	a particular	Gloss "a particular" does not fit しかる (to scold).	as-published
+381	楽む	vocab	typo	楽む	楽む	Tanos prints 楽む; the word is 楽しむ.	as-published
+634	泳ぎ方	vocab	other	泳ぎ方	泳ぎ方	Entry sits at the end of the list, out of alphabetical order (as published).	as-published

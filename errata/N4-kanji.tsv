@@ -1,0 +1,16 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+5	社	on-yomi	truncated	シャ ヤシ	シャ ヤシ	On-yomi cell has the fragment ヤシ (from やしろ).	as-published
+22	京	explainer	garbled	capital, 10**16	capital, 10**16	Gloss includes "10**16" (numeral usage) with the markup unrendered.	as-published
+31	意	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (イ is expected).	as-published
+39	野	kun-yomi	duplicate	の の	の の	A reading appears twice in the cell.	as-published
+45	正	explainer	garbled	correct, justice, righteous, 10**40	correct, justice, righteous, 10**40	Gloss includes "10**40" (numeral usage) with the markup unrendered.	as-published
+48	心	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (シン is expected).	as-published
+48	心	kun-yomi	wrong-reading	りっしんべん	りっしんべん	Kun-yomi cell holds the radical name りっしんべん, not a reading.	as-published
+76	住	on-yomi	garbled	ジュウ ヂュウ チュウ -ズ.マ	ジュウ ヂュウ チュウ -ズ.マ	Fragment -ズ.マ at the end of the on-yomi cell.	as-published
+123	悪	kun-yomi	garbled	わる.い わる- あ.し にく.い -にく.い ああ いずくに いずくんぞ にく.む	わる.い わる- あ.し にく.い -にく.い ああ いずくに いずくんぞ にく.む	Kun-yomi cell includes ああ, which is not a kun-yomi of 悪.	as-published
+143	洋	on-yomi	truncated	ヨ	ヨ	On-yomi is ヨ; the reading is ヨウ.	as-published
+146	夕	on-yomi	truncated	セキ ユ	セキ ユ	On-yomi セキ ユ: the second reading looks cut off.	as-published
+148	曜	on-yomi	truncated	ヨ	ヨ	On-yomi is ヨ; the reading is ヨウ.	as-published
+159	弟	on-yomi	garbled	テイ ダイ デ オトウ	テイ ダイ デ オトウ	On-yomi cell has テイ ダイ デ オトウ; デ and オトウ are fragments (オトウ is from おとうと).	as-published
+165	姉	kun-yomi	wrong-reading	あね はは	あね はは	Kun-yomi cell has あね はは; はは looks like the gloss of 母.	as-published
+166	漢	on-yomi	truncated	カ	カ	On-yomi is カ; the reading is カン.	as-published

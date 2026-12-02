@@ -1,0 +1,415 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+7	愛憎	reading	wrong-reading	あいにく	あいにく	Reading あいにく does not match the gloss "likes and dislikes" (あいぞう).	as-published
+19	明白	reading	other	あからさま	あからさま	Reading あからさま is an ateji reading; the usual reading of 明白 is めいはく. Flagged by the verifier.	as-published
+22	上がり	explainer	truncated	1. slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish, after	1. slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish, after	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ion, stop, finish, after".	as-published
+23	上がる	explainer	truncated	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... to improve, to call on,".	as-published
+30	あくどい	vocab	other	あくどい	あくどい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+31	悪日	reading	wrong-reading	あくび	あくび	Reading あくび does not match 悪日 (あくにち) and the gloss "unlucky day".	as-published
+52	他人	reading	other	あだびと	あだびと	Unusual or archaic reading, as published. Reading あだびと does not match the usual reading of 他人 (たにん); gloss is "another person, unrelated person, outsider, stranger".	as-published
+54	彼方	explainer	other	1. there, yonder, that	1. there, yonder, that	Gloss is numbered "1." but has no "2." (a sense was probably lost).	as-published
+59	あっさり	vocab	other	あっさり	あっさり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+78	あべこべ	vocab	other	あべこべ	あべこべ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+86	あやふや	vocab	other	あやふや	あやふや	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+92	あら	vocab	other	あら	あら	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+100	あられ	vocab	other	あられ	あられ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+109	合わす	explainer	truncated	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...up, to mix, to match, to".	as-published
+119	余り	explainer	truncated	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...s, balance, excess, rema".	as-published
+122	伊井	vocab	other	伊井	伊井	Headword 伊井 with reading いい and gloss "that one, Italy" looks like a data glitch in the Tanos list.	as-published
+135	歪む	explainer	truncated	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ne, to slant, to be perv".	as-published
+139	経緯	explainer	truncated	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...hings got this way, 2. c".	as-published
+143	いく	vocab	other	いく	いく	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+143	いく	explainer	other	to come, to orgasm	to come, to orgasm	Gloss "to come, to orgasm" is a narrow sense for いく; flagged by the explainer writer.	as-published
+152	いざ	vocab	other	いざ	いざ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+174	位地	vocab	other	位地	位地	Headword 位地 is an unusual spelling of 位置 (reading いち).	as-published
+197	いっそ	vocab	other	いっそ	いっそ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+221	いやに	vocab	other	いやに	いやに	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+260	打ち込む	explainer	truncated	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... throw into, to cast int".	as-published
+274	甘い	reading	other	うまい	うまい	Reading うまい is an ateji reading of 甘い; flagged by the explainer writer.	as-published
+284	潤う	explainer	truncated	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...s, to favor, to charm, t".	as-published
+288	上手	explainer	truncated	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...parisons), dexterity (on".	as-published
+292	うんざり	vocab	other	うんざり	うんざり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+300	会	explainer	wrong-gloss	understanding	understanding	Gloss "understanding" does not fit 会 read え (a Buddhist meeting/understanding sense only).	as-published
+302	えい	vocab	other	えい	えい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+343	おおい	vocab	other	おおい	おおい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+371	納まる	explainer	duplicate	to be obtained, to end, to settle into, to fit into, to be settled, to be paid, to be delivered	to be obtained, to end, to settle into, to fit into, to be settled, to be paid, to be delivered	Identical gloss to row 370 (same reading おさまる).	as-published
+388	恐れ入る	explainer	truncated	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...erted, to be sorry, to b".	as-published
+395	おっかない	vocab	other	おっかない	おっかない	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+397	乙	explainer	truncated	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...rank, second sign of the".	as-published
+405	少女	reading	other	おとめ	おとめ	Reading おとめ with gloss "daughter, young lady, virgin, maiden, little girl" (the usual reading of 少女 is しょうじょ). Flagged by the verifier.	as-published
+408	おどおど	vocab	other	おどおど	おどおど	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+427	お目出度う	explainer	other	(ateji) (int) (uk) Congratulations!, an auspicious occasion!	(ateji) (int) (uk) Congratulations!, an auspicious occasion!	Gloss carries raw dictionary tags "(ateji) (int) (uk)".	as-published
+432	重なる	reading	wrong-reading	おもなる	おもなる	Reading おもなる with gloss "main, principal, important" belongs to 主な; 重なる is かさなる.	as-published
+439	お八	vocab	typo	お八	お八	Headword お八 for おやつ (usual お八つ); the つ is missing.	as-published
+492	掲げる	explainer	truncated	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ly (a sail), to float (a".	as-published
+523	ヶ月	explainer	garbled	#NAME?	months (counter for months)	Tanos prints the spreadsheet error #NAME? instead of a gloss. The English text in the repo was written by us.	filled-by-us
+530	華奢	reading	other	かしゃ	かしゃ	Unusual or archaic reading, as published. Reading かしゃ; the usual reading for the gloss "delicate, slender" is きゃしゃ.	as-published
+551	傾く	explainer	truncated	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ward, to be prone to, to".	as-published
+552	傾ける	explainer	truncated	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... to ruin (a country), to".	as-published
+572	金庫	reading	wrong-reading	かねぐら	かねぐら	Reading かねぐら does not match 金庫 (きんこ).	as-published
+573	予言	reading	other	かねごと	かねごと	Unusual or archaic reading, as published. Reading かねごと does not match the usual reading of 予言 (よげん).	as-published
+597	加留多	explainer	other	(pt:) (n) playing cards (pt: carta)	(pt:) (n) playing cards (pt: carta)	Gloss carries raw dictionary tags "(pt:) (n)".	as-published
+600	辛うじて	explainer	truncated	barely, narrowly, just manage to do st	barely, narrowly, just manage to do st	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ly, just manage to do st".	as-published
+607	代わる	explainer	truncated	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...nge places with, to take".	as-published
+612	冠	explainer	truncated	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...of age, top character ra".	as-published
+672	がっくり	vocab	other	がっくり	がっくり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+674	がっしり	vocab	other	がっしり	がっしり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+676	がっちり	vocab	other	がっちり	がっちり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+678	合併	explainer	truncated	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...n, affiliation, incorpor".	as-published
+679	がる	vocab	other	がる	がる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+700	気兼ね	explainer	truncated	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...uples about doing someth".	as-published
+715	兆	explainer	duplicate	signs, omen, symptoms	signs, omen, symptoms	Identical gloss to row 714 (same reading きざし).	as-published
+730	きちっと	vocab	other	きちっと	きちっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+733	きっかり	vocab	other	きっかり	きっかり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+735	きっちり	vocab	other	きっちり	きっちり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+737	きっぱり	vocab	other	きっぱり	きっぱり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+863	潜る	explainer	truncated	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...r water), to go undergro".	as-published
+875	くっきり	vocab	other	くっきり	くっきり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+889	包む	explainer	truncated	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...o cover with, to dress i".	as-published
+896	ぐっと	vocab	other	ぐっと	ぐっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+897	ぐらい	vocab	other	ぐらい	ぐらい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+953	けれど	vocab	other	けれど	けれど	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+971	げっそり	vocab	other	げっそり	げっそり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1001	溝	explainer	other	10^38, hundred undecillion (American), hundred sextillion (British)	10^38, hundred undecillion (American), hundred sextillion (British)	Gloss "10^38, hundred undecillion (American)..." conflicts with the kanji list entry 溝 (10**32).	as-published
+1070	焦げ茶	explainer	wrong-gloss	black tea	black tea	Gloss "black tea" does not fit 焦げ茶 (dark brown).	as-published
+1084	凝らす	explainer	other	to freeze, to congeal	to freeze, to congeal	Reading こごらす and gloss "to freeze, to congeal" do not match the usual 凝らす (こらす, to concentrate). Flagged by the explainer writer.	as-published
+1085	凝る	explainer	other	to congeal, to freeze	to congeal, to freeze	Reading こごる and gloss "to congeal, to freeze" differ from the usual 凝る (こる, to be stiff / to be absorbed). Flagged by the explainer writer.	as-published
+1096	堪える	explainer	truncated	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... brave, to be fit for, t".	as-published
+1099	こだわる	vocab	other	こだわる	こだわる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1127	堪える	explainer	truncated	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... brave, to be fit for, t".	as-published
+1139	今日は	explainer	typo	hello, good day (daytime greeting id)	hello, good day (daytime greeting id)	Gloss ends "(daytime greeting id)".	as-published
+1149	強気	reading	wrong-reading	ごうぎ	ごうぎ	Reading ごうぎ and gloss "great, grand" look like a copy of the 強議 line; 強気 is つよき.	as-published
+1170	歳	explainer	garbled	#NAME?	years old, age (counter for years of age)	Tanos prints the spreadsheet error #NAME? instead of a gloss. The English text in the repo was written by us.	filled-by-us
+1181	再生	explainer	truncated	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...w escape, reclamation, r".	as-published
+1195	逆上る	explainer	other	to go back, to go upstream, to make retroactive	to go back, to go upstream, to make retroactive	Flagged by the explainer writer as a reading/gloss mismatch; as published (さかのぼる, "to go back, to go upstream").	as-published
+1196	盛る	reading	other	さかる	さかる	Reading さかる does not match the usual reading of 盛る (もる). Flagged by the explainer writer.	as-published
+1208	作物	explainer	other	literary work	literary work	Gloss "literary work" differs from the usual sense of 作物 (crops); flagged by the explainer writer.	as-published
+1225	さっと	vocab	other	さっと	さっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1230	真実	reading	wrong-reading	さな	さな	Reading さな does not match 真実 (しんじつ).	as-published
+1244	さん	vocab	other	さん	さん	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1248	桟橋	reading	wrong-reading	さんきょう	さんきょう	Reading さんきょう; the correct reading is さんばし (wharf, pier).	as-published
+1252	参照	explainer	typo	reference, consultation, consultation	reference, consultation, consultation	Gloss repeats a word: "reference, consultation, consultation".	as-published
+1274	し	vocab	other	し	し	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading. The gloss is a numeral (10^24); the kanji for it is not printed in the Tanos headword cell.	filled-by-us
+1284	しいんと	vocab	other	しいんと	しいんと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1302	しくじる	vocab	other	しくじる	しくじる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1323	下地	explainer	truncated	groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade	groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...n, prearrangement, spade".	as-published
+1324	認める	explainer	other	to write up	to write up	Reading したためる and gloss "to write up" are a rare reading of 認める (the usual reading is みとめる).	as-published
+1343	凌ぐ	explainer	truncated	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...pull through, to defy, t".	as-published
+1349	渋い	explainer	truncated	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ullen, bitter (taste), 3".	as-published
+1351	しぶとい	vocab	other	しぶとい	しぶとい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1358	しまった	vocab	other	しまった	しまった	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1364	僕	reading	other	しもべ	しもべ	Unusual or archaic reading, as published. Reading しもべ (servant) instead of ぼく; the gloss "manservant, servant (of God)" matches しもべ.	as-published
+1457	しょっちゅう	vocab	other	しょっちゅう	しょっちゅう	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1513	地方	reading	other	じかた	じかた	Unusual or archaic reading, as published. Reading じかた; the usual reading of 地方 is ちほう.	as-published
+1518	地形	reading	other	じぎょう	じぎょう	Unusual or archaic reading, as published. Reading じぎょう; the usual reading of 地形 is ちけい.	as-published
+1535	じっくり	vocab	other	じっくり	じっくり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1549	弱	explainer	typo	weakness, the weak, little less then	weakness, the weak, little less then	Typo "little less then" for "little less than".	as-published
+1571	畳	explainer	garbled	#NAME?	tatami mat, counter for tatami mats (room size)	Tanos prints the spreadsheet error #NAME? instead of a gloss. The English text in the repo was written by us.	filled-by-us
+1631	すばしこい	vocab	other	すばしこい	すばしこい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1637	天皇	reading	other	すめらぎ	すめらぎ	Unusual or archaic reading, as published. Reading すめらぎ; the usual reading of 天皇 is てんのう (すめらぎ is an archaic alternative).	as-published
+1643	すんなり	vocab	other	すんなり	すんなり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1645	ずばり	vocab	other	ずばり	ずばり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1647	ずらっと	vocab	other	ずらっと	ずらっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1648	ずるずる	vocab	other	ずるずる	ずるずる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1649	ずれ	vocab	other	ずれ	ずれ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1650	ずれる	vocab	other	ずれる	ずれる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1651	制	explainer	truncated	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...ssion, restraint, holdin".	as-published
+1819	徐々	reading	other	そろそろ	そろそろ	Unusual or archaic reading, as published. Reading そろそろ; the usual reading of 徐々 is じょじょ.	as-published
+1827	ぞんざい	vocab	other	ぞんざい	ぞんざい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1828	他意	explainer	page-break-artifact-fixed	ill will, malice, another intention, secret purpose, ulterior motive, fickleness, double- mindedness	ill will, malice, another intention, secret purpose, ulterior motive, fickleness, double-mindedness	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+1834	大金	explainer	wrong-gloss	great cost	great cost	Gloss "great cost" for 大金 (a large sum of money).	as-published
+1859	堪える	explainer	truncated	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... brave, to be fit for, t".	as-published
+1873	館	explainer	other	1. mansion, small castle	1. mansion, small castle	Gloss is numbered "1. mansion, small castle" without a "2.".	as-published
+1879	たった	vocab	other	たった	たった	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1881	貴い	explainer	duplicate	precious, valuable, priceless, noble, exalted, sacred	precious, valuable, priceless, noble, exalted, sacred	Identical gloss to row 1880 (same reading たっとい).	as-published
+1888	仮令	explainer	duplicate	example, even if, if, though, although	example, even if, if, though, although	Identical gloss to row 1887 (same reading たとえ).	as-published
+1895	煙草	explainer	other	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	Gloss carries raw dictionary tags "(pt:) (n) (uk)".	as-published
+1906	保つ	explainer	truncated	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...t, to endure, to keep we".	as-published
+1911	誰	explainer	wrong-gloss	adjectival suffix for a person	adjectival suffix for a person	Reading たれ with gloss "adjectival suffix for a person" does not match 誰 (who).	as-published
+1945	だぶだぶ	vocab	other	だぶだぶ	だぶだぶ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1947	だらけ	vocab	other	だらけ	だらけ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1982	ちやほや	vocab	other	ちやほや	ちやほや	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+1993	中腹	reading	wrong-reading	ちゅうっぱら	ちゅうっぱら	Reading ちゅうっぱら with gloss "irritated, offended" belongs to 中っ腹; 中腹 is ちゅうふく (mountainside).	as-published
+2017	ちょくちょく	vocab	other	ちょくちょく	ちょくちょく	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2022	一寸	explainer	other	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	Gloss carries raw dictionary tags "(ateji) (adv int) (uk)".	as-published
+2022	一寸	explainer	truncated	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...t, easily, readily, rath".	as-published
+2024	ちらっと	vocab	other	ちらっと	ちらっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2048	付き	explainer	truncated	attached to, impression, sociality, appearance, furnished with, under, to	attached to, impression, sociality, appearance, furnished with, under, to	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...urnished with, under, to".	as-published
+2057	造る	explainer	truncated	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...in, to cultivate, to org".	as-published
+2065	突っ張る	explainer	truncated	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...to (ones opinion), to in".	as-published
+2102	体裁	explainer	page-break-artifact-fixed	decency, style, form, appearance, show, get- up, format	decency, style, form, appearance, show, get-up, format	The PDF line wrap split a word or hyphenated compound and text extraction inserted a space. The printed word is whole, so the repo has the joined form.	fixed-by-us
+2124	てっきり	vocab	other	てっきり	てっきり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2153	てんで	vocab	other	てんで	てんで	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2159	でかい	vocab	other	でかい	でかい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2160	出来物	explainer	typo	able man, tumour, growth, boil, ulcer, abcess, rash, pimple	able man, tumour, growth, boil, ulcer, abcess, rash, pimple	Typo "abcess" for "abscess".	as-published
+2171	と	vocab	other	と	と	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2191	丁々	reading	other	とうとう	とうとう	Unusual or archaic reading, as published. Reading とうとう; the usual reading of 丁々 is ちょうちょう.	as-published
+2237	止める	explainer	duplicate	to stop, to cease, to put an end to	to stop, to cease, to put an end to	Identical gloss to row 2236 (same reading とどめる).	as-published
+2241	幕	reading	other	とばり	とばり	Unusual or archaic reading, as published. Reading とばり; the usual reading of 幕 is まく (とばり is a different word, 帳).	as-published
+2248	兎も角	explainer	duplicate	anyhow, anyway, somehow or other, generally speaking, in any case	anyhow, anyway, somehow or other, generally speaking, in any case	Gloss is the same as row 2239 minus the first item (兎に角 / 兎も角).	as-published
+2272	副	reading	wrong-reading	とりわけ	とりわけ	Reading とりわけ is shared with row 2271 (取り分); 副 is ふく.	as-published
+2272	副	explainer	duplicate	especially, above all	especially, above all	Identical gloss to row 2271 (取り分).	as-published
+2274	とんだ	vocab	other	とんだ	とんだ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2288	如何しても	explainer	typo	by all means, at any cost, no matter what, after all, in the long run, cravingly, at any rate, surely	by all means, at any cost, no matter what, after all, in the long run, cravingly, at any rate, surely	Gloss contains the word "cravingly", which looks like an error for a different word.	as-published
+2297	どうにか	vocab	other	どうにか	どうにか	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2301	どうやら	vocab	other	どうやら	どうやら	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2311	土産	reading	other	どさん	どさん	Unusual or archaic reading, as published. Reading どさん; the usual reading of 土産 is みやげ (どさん = product of the land).	as-published
+2369	平均	reading	other	ならし	ならし	Unusual or archaic reading, as published. Reading ならし; the usual reading of 平均 is へいきん.	as-published
+2380	なんか	vocab	other	なんか	なんか	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2382	なんだかんだ	vocab	other	なんだかんだ	なんだかんだ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2392	悪い	reading	wrong-reading	にくい	にくい	Reading にくい with gloss "hateful, abominable" reads as 憎い; 悪い is わるい.	as-published
+2430	熱量	explainer	wrong-gloss	temperature	temperature	Gloss "temperature" for 熱量 (quantity of heat).	as-published
+2431	粘り	explainer	typo	stickyness, viscosity	stickyness, viscosity	Typo "stickyness" for "stickiness".	as-published
+2462	乗り込む	explainer	truncated	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...), to help (someone) int".	as-published
+2491	剥がす	explainer	truncated	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...deprive of, to detach, t".	as-published
+2513	弾む	explainer	truncated	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "... to treat oneself to, to".	as-published
+2540	填まる	explainer	truncated	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...o, to be deceived, to be".	as-published
+2583	ばてる	vocab	other	ばてる	ばてる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2616	一向	reading	other	ひたすら	ひたすら	Unusual or archaic reading, as published. Reading ひたすら; the usual reading of 一向 is いっこう.	as-published
+2619	引っ掛ける	explainer	truncated	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...atch, to trap, to ensnar".	as-published
+2622	未	explainer	other	eighth sign of Chinese zodiac (The Ram 1pm- 3pm south-southwest June)	eighth sign of Chinese zodiac (The Ram 1pm- 3pm south-southwest June)	Gloss carries zodiac time notes ("The Ram 1pm- 3pm south-southwest June") with a stray hyphen/space after "1pm-".	as-published
+2629	一筋	reading	wrong-reading	ひとすき	ひとすき	Reading ひとすき; the usual reading is ひとすじ.	as-published
+2642	百科事典	explainer	duplicate	encyclopedia	encyclopedia	Identical gloss to row 2643 (百科辞典; same reading).	as-published
+2648	ひょっと	vocab	other	ひょっと	ひょっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2664	びっしょり	vocab	other	びっしょり	びっしょり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2666	びり	vocab	other	びり	びり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2713	不便	reading	other	ふびん	ふびん	Unusual or archaic reading, as published. Reading ふびん; the usual reading of 不便 is ふべん (ふびん = 不憫). Gloss "pity, compassion" matches ふびん.	as-published
+2731	ふんだん	vocab	other	ふんだん	ふんだん	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2736	ぶかぶか	vocab	other	ぶかぶか	ぶかぶか	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2748	ぶらぶら	vocab	other	ぶらぶら	ぶらぶら	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2787	弁償	explainer	garbled	next word, compensation, reparation, indemnity, reimbursement	next word, compensation, reparation, indemnity, reimbursement	Gloss starts with the stray text "next word,".	as-published
+2789	ぺこぺこ	vocab	other	ぺこぺこ	ぺこぺこ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2821	補強	explainer	wrong-gloss	compensation, reinforcement	compensation, reinforcement	Gloss starts with "compensation", which does not fit 補強 (reinforcement).	as-published
+2837	ほっと	vocab	other	ほっと	ほっと	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2860	卯	explainer	other	fourth sign of Chinese zodiac (The Hare 5am- 7am east February)	fourth sign of Chinese zodiac (The Hare 5am- 7am east February)	Gloss carries zodiac time notes ("The Hare 5am- 7am east February") with a stray hyphen/space after "5am-".	as-published
+2876	ぼつぼつ	vocab	other	ぼつぼつ	ぼつぼつ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2878	ぼやく	vocab	other	ぼやく	ぼやく	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2879	ぼやける	vocab	other	ぼやける	ぼやける	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2880	藍褸	vocab	other	藍褸	藍褸	Headword 藍褸 as printed by Tanos; the usual form is 襤褸 (ぼろ).	as-published
+2900	まごつく	vocab	other	まごつく	まごつく	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+2911	不味い	explainer	truncated	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...bungling, unwise, untime".	as-published
+2945	三	vocab	other	三	三	Bare numeral kanji with reading み listed as a vocabulary word.	as-published
+2952	三日月	reading	typo	みかずき	みかずき	Reading みかずき; the usual reading is みかづき.	as-published
+2990	民俗	explainer	duplicate	people, race, nation, racial customs, folk customs	people, race, nation, racial customs, folk customs	Identical gloss to row 2989 (民族; same reading).	as-published
+2991	六	vocab	other	六	六	Bare numeral kanji with reading む listed as a vocabulary word.	as-published
+3030	召す	explainer	truncated	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...t, to drink, to catch (a".	as-published
+3035	愛でたい	reading	other	めでたい	めでたい	Reading めでたい for 愛でたい (the usual form is 目出度い); flagged by the explainer writer.	as-published
+3046	申し出る	explainer	truncated	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...e forward with informati".	as-published
+3070	基	reading	other	もとい	もとい	Bare kanji 基 with reading もとい listed as a vocabulary word.	as-published
+3079	催す	explainer	truncated	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...mptoms of, to feel (sick".	as-published
+3085	もろに	vocab	other	もろに	もろに	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3088	哉	explainer	other	question mark	question mark	Bare kanji 哉 with reading や; gloss "question mark" is loose.	as-published
+3097	優	reading	other	やさ	やさ	Bare kanji 優 with reading やさ (a stem of やさしい) listed as a vocabulary word.	as-published
+3117	ややこしい	vocab	other	ややこしい	ややこしい	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3120	遣る	explainer	truncated	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	Gloss is cut off in the Tanos list (mid-word or mid-phrase) and ends "...), to dispatch (a letter".	as-published
+3144	ゆとり	vocab	other	ゆとり	ゆとり	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3151	世	vocab	other	世	世	Bare kanji 世 with reading よ listed as a vocabulary word.	as-published
+3152	好い	reading	other	よい	よい	Reading よい for 好い; flagged by the explainer writer as a bare/odd entry.	as-published
+3201	利根	reading	other	りこん	りこん	Reading りこん for 利根; flagged by the explainer writer for review.	as-published
+3211	流	explainer	typo	styleof, method of, manner of	styleof, method of, manner of	Missing space: "styleof".	as-published
+3213	了	vocab	other	了	了	Bare kanji 了 with reading りょう listed as a vocabulary word.	as-published
+3214	料	vocab	other	料	料	Bare kanji 料 with reading りょう listed as a vocabulary word.	as-published
+3254	和	vocab	other	和	和	Bare kanji 和 with reading わ listed as a vocabulary word.	as-published
+3258	技	vocab	other	技	技	Bare kanji 技 with reading わざ listed as a vocabulary word.	as-published
+3273	アイデア	vocab	other	アイデア	アイデア	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3274	アクセル	vocab	other	アクセル	アクセル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3275	アップ	vocab	other	アップ	アップ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3276	アプローチ	vocab	other	アプローチ	アプローチ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3277	アマチュア	vocab	other	アマチュア	アマチュア	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3278	アラブ	vocab	other	アラブ	アラブ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3279	アルカリ	vocab	other	アルカリ	アルカリ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3280	アルミ	vocab	other	アルミ	アルミ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3281	アワー	vocab	other	アワー	アワー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3282	アンケート	vocab	other	アンケート	アンケート	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3283	アンコール	vocab	other	アンコール	アンコール	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3284	イエス	vocab	other	イエス	イエス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3285	インターチェンジ	vocab	other	インターチェンジ	インターチェンジ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3286	インターナショナル	vocab	other	インターナショナル	インターナショナル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3287	インターフォン	vocab	other	インターフォン	インターフォン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3288	インテリ	vocab	other	インテリ	インテリ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3289	インフォメーション	vocab	other	インフォメーション	インフォメーション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3290	インフレ	vocab	other	インフレ	インフレ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3291	ウェートレス	vocab	other	ウェートレス	ウェートレス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3292	エアメール	vocab	other	エアメール	エアメール	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3293	エレガント	vocab	other	エレガント	エレガント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3294	エンジニア	vocab	other	エンジニア	エンジニア	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3295	オーケー	vocab	other	オーケー	オーケー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3296	オートマチック	vocab	other	オートマチック	オートマチック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3297	オープン	vocab	other	オープン	オープン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3298	オリエンテーション	vocab	other	オリエンテーション	オリエンテーション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3299	オレンジ	vocab	other	オレンジ	オレンジ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3300	オンライン	vocab	other	オンライン	オンライン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3301	カーペット	vocab	other	カーペット	カーペット	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3302	カクテル	vocab	other	カクテル	カクテル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3303	カット	vocab	other	カット	カット	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3304	カテゴリー	vocab	other	カテゴリー	カテゴリー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3305	カムバック	vocab	other	カムバック	カムバック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3306	カメラマン	vocab	other	カメラマン	カメラマン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3307	カルテ	vocab	other	カルテ	カルテ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3308	カンニング	vocab	other	カンニング	カンニング	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3309	ガイド	vocab	other	ガイド	ガイド	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3310	ガイドブック	vocab	other	ガイドブック	ガイドブック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3311	ガレージ	vocab	other	ガレージ	ガレージ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3312	キャッチ	vocab	other	キャッチ	キャッチ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3313	キャリア	vocab	other	キャリア	キャリア	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3314	クイズ	vocab	other	クイズ	クイズ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3315	クラブ	vocab	other	クラブ	クラブ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3316	クレーン	vocab	other	クレーン	クレーン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3317	グラフ	vocab	other	グラフ	グラフ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3318	グレー	vocab	other	グレー	グレー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3319	ゲスト	vocab	other	ゲスト	ゲスト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3320	コーナー	vocab	other	コーナー	コーナー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3321	コマーシャル	vocab	other	コマーシャル	コマーシャル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3322	コミュニケーション	vocab	other	コミュニケーション	コミュニケーション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3323	コメント	vocab	other	コメント	コメント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3324	コンタクト	vocab	other	コンタクト	コンタクト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3325	コンテスト	vocab	other	コンテスト	コンテスト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3326	コントラスト	vocab	other	コントラスト	コントラスト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3327	コントロール	vocab	other	コントロール	コントロール	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3328	コンパス	vocab	other	コンパス	コンパス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3329	サイクル	vocab	other	サイクル	サイクル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3330	サイズ	vocab	other	サイズ	サイズ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3331	サボる	vocab	other	サボる	サボる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3332	サンキュー	vocab	other	サンキュー	サンキュー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3333	サンタクロース	vocab	other	サンタクロース	サンタクロース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3334	シート	vocab	other	シート	シート	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3335	システム	vocab	other	システム	システム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3336	シック	vocab	other	シック	シック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3337	シナリオ	vocab	other	シナリオ	シナリオ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3338	ショー	vocab	other	ショー	ショー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3339	ショック	vocab	other	ショック	ショック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3340	ジーパン	vocab	other	ジーパン	ジーパン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3341	ジャズ	vocab	other	ジャズ	ジャズ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3342	ジャンパー	vocab	other	ジャンパー	ジャンパー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3343	ジャンプ	vocab	other	ジャンプ	ジャンプ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3344	ジャンボ	vocab	other	ジャンボ	ジャンボ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3345	ジャンル	vocab	other	ジャンル	ジャンル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3346	スタジオ	vocab	other	スタジオ	スタジオ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3347	スチーム	vocab	other	スチーム	スチーム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3348	ストライキ	vocab	other	ストライキ	ストライキ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3349	ストレス	vocab	other	ストレス	ストレス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3350	ストロー	vocab	other	ストロー	ストロー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3351	ストロボ	vocab	other	ストロボ	ストロボ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3352	スピード	vocab	other	スピード	スピード	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3353	スプリング	vocab	other	スプリング	スプリング	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3354	スペース	vocab	other	スペース	スペース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3355	スポーツカー	vocab	other	スポーツカー	スポーツカー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3356	スラックス	vocab	other	スラックス	スラックス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3357	セール	vocab	other	セール	セール	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3358	セクション	vocab	other	セクション	セクション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3359	セックス	vocab	other	セックス	セックス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3360	セレモニー	vocab	other	セレモニー	セレモニー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3361	センス	vocab	other	センス	センス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3362	ゼリー	vocab	other	ゼリー	ゼリー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3363	ソース	vocab	other	ソース	ソース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3364	ソックス	vocab	other	ソックス	ソックス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3365	ソロ	vocab	other	ソロ	ソロ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3366	タイトル	vocab	other	タイトル	タイトル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3367	タイピスト	vocab	other	タイピスト	タイピスト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3368	タイマー	vocab	other	タイマー	タイマー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3369	タイミング	vocab	other	タイミング	タイミング	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3370	タイム	vocab	other	タイム	タイム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3371	タイムリー	vocab	other	タイムリー	タイムリー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3372	タイヤ	vocab	other	タイヤ	タイヤ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3373	タイル	vocab	other	タイル	タイル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3374	タレント	vocab	other	タレント	タレント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3375	タワー	vocab	other	タワー	タワー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3376	ダース	vocab	other	ダース	ダース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3377	ダウン	vocab	other	ダウン	ダウン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3378	ダブる	vocab	other	ダブる	ダブる	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3379	ダンプ	vocab	other	ダンプ	ダンプ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3380	チームワーク	vocab	other	チームワーク	チームワーク	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3381	チェンジ	vocab	other	チェンジ	チェンジ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3382	チャイム	vocab	other	チャイム	チャイム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3383	チャンネル	vocab	other	チャンネル	チャンネル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3384	ティッシュペーパー	vocab	other	ティッシュペーパー	ティッシュペーパー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3385	テレックス	vocab	other	テレックス	テレックス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3386	データ	vocab	other	データ	データ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3387	デコレーション	vocab	other	デコレーション	デコレーション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3388	デザート	vocab	other	デザート	デザート	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3389	デザイン	vocab	other	デザイン	デザイン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3390	デッサン	vocab	other	デッサン	デッサン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3391	デモンストレーション	vocab	other	デモンストレーション	デモンストレーション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3392	トーン	vocab	other	トーン	トーン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3393	トラブル	vocab	other	トラブル	トラブル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3394	トランジスター	vocab	other	トランジスター	トランジスター	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3395	ドライ	vocab	other	ドライ	ドライ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3396	ドライクリーニング	vocab	other	ドライクリーニング	ドライクリーニング	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3397	ドライバー	vocab	other	ドライバー	ドライバー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3398	ドライブイン	vocab	other	ドライブイン	ドライブイン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3399	ドリル	vocab	other	ドリル	ドリル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3400	ナイター	vocab	other	ナイター	ナイター	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3401	ナプキン	vocab	other	ナプキン	ナプキン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3402	ナンセンス	vocab	other	ナンセンス	ナンセンス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3403	ニュー	vocab	other	ニュー	ニュー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3404	ニュアンス	vocab	other	ニュアンス	ニュアンス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3405	ネガ	vocab	other	ネガ	ネガ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3406	ノイローゼ	vocab	other	ノイローゼ	ノイローゼ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3407	ハンガー	vocab	other	ハンガー	ハンガー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3408	バー	vocab	other	バー	バー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3409	バッジ	vocab	other	バッジ	バッジ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3410	バット	vocab	other	バット	バット	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3411	パジャマ	vocab	other	パジャマ	パジャマ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3412	パチンコ	vocab	other	パチンコ	パチンコ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3413	パトカー	vocab	other	パトカー	パトカー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3414	パンク	vocab	other	パンク	パンク	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3415	ヒント	vocab	other	ヒント	ヒント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3416	ビールス	vocab	other	ビールス	ビールス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3417	ビジネス	vocab	other	ビジネス	ビジネス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3418	ファイト	vocab	other	ファイト	ファイト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3419	ファイル	vocab	other	ファイル	ファイル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3420	ファン	vocab	other	ファン	ファン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3421	フィルター	vocab	other	フィルター	フィルター	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3422	フェリー	vocab	other	フェリー	フェリー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3423	フォーム	vocab	other	フォーム	フォーム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3424	フロント	vocab	other	フロント	フロント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3425	ブーツ	vocab	other	ブーツ	ブーツ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3426	ブーム	vocab	other	ブーム	ブーム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3427	ブザー	vocab	other	ブザー	ブザー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3428	ブルー	vocab	other	ブルー	ブルー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3429	ベース	vocab	other	ベース	ベース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3430	ベスト	vocab	other	ベスト	ベスト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3431	ベストセラー	vocab	other	ベストセラー	ベストセラー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3432	ペア	vocab	other	ペア	ペア	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3433	ホース	vocab	other	ホース	ホース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3434	ホール	vocab	other	ホール	ホール	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3435	ボイコット	vocab	other	ボイコット	ボイコット	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3436	ボルト	vocab	other	ボルト	ボルト	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3437	ポーズ	vocab	other	ポーズ	ポーズ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3438	ポイント	vocab	other	ポイント	ポイント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3439	ポジション	vocab	other	ポジション	ポジション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3440	ポット	vocab	other	ポット	ポット	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3441	ポンプ	vocab	other	ポンプ	ポンプ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3442	マーク	vocab	other	マーク	マーク	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3443	マスコミ	vocab	other	マスコミ	マスコミ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3444	マッサージ	vocab	other	マッサージ	マッサージ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3445	ミスプリント	vocab	other	ミスプリント	ミスプリント	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3446	ミセス	vocab	other	ミセス	ミセス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3447	ミュージック	vocab	other	ミュージック	ミュージック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3448	ミリ	vocab	other	ミリ	ミリ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3449	ムード	vocab	other	ムード	ムード	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3450	メーカー	vocab	other	メーカー	メーカー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3451	メッセージ	vocab	other	メッセージ	メッセージ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3452	メディア	vocab	other	メディア	メディア	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3453	メロディー	vocab	other	メロディー	メロディー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3454	モーテル	vocab	other	モーテル	モーテル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3455	モニター	vocab	other	モニター	モニター	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3456	ヤング	vocab	other	ヤング	ヤング	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3457	ユニーク	vocab	other	ユニーク	ユニーク	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3458	ユニフォーム	vocab	other	ユニフォーム	ユニフォーム	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3459	ライス	vocab	other	ライス	ライス	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3460	ラベル	vocab	other	ラベル	ラベル	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3461	ランプ	vocab	other	ランプ	ランプ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3462	ルーズ	vocab	other	ルーズ	ルーズ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3463	ルール	vocab	other	ルール	ルール	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3464	レース	vocab	other	レース	レース	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3465	レギュラー	vocab	other	レギュラー	レギュラー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3466	レクリエーション	vocab	other	レクリエーション	レクリエーション	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3467	レッスン	vocab	other	レッスン	レッスン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3468	レディー	vocab	other	レディー	レディー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3469	レバー	vocab	other	レバー	レバー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3470	レンジ	vocab	other	レンジ	レンジ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3471	レンタカー	vocab	other	レンタカー	レンタカー	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3472	レントゲン	vocab	other	レントゲン	レントゲン	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3473	ロープ	vocab	other	ロープ	ロープ	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3475	ロマンチック	vocab	other	ロマンチック	ロマンチック	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+3476	ワット	vocab	other	ワット	ワット	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us

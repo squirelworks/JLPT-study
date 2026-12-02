@@ -1,0 +1,14 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+-	(summary)	vocab	other			165 kana-only entries have an empty headword cell in the Tanos list; by project convention the vocab column repeats the reading, so these rows are not listed one by one.	filled-by-us
+6	明い	vocab	typo	明い	明い	Tanos prints 明い for あかるい (the usual spelling is 明るい).	as-published
+31	あの	vocab	duplicate	あの	あの	Same headword and reading as row 30; Tanos lists the two senses as separate entries (may be intentional).	as-published
+31	あの	explainer	other	um...	um...	Gloss "um..." is the hesitation sense; row 30 has the demonstrative sense.	as-published
+106	伯父/叔父	vocab	other	伯父/叔父	伯父/叔父	Headword is 伯父/叔父 (uncle) while the reading おじいさん and the gloss mean grandfather.	as-published
+108	伯父/叔父	vocab	other	伯父/叔父	伯父/叔父	Same headword string as row 106 (伯父/叔父); the reading おじさん fits it, the reading of row 106 does not.	as-published
+320	せっけん	explainer	wrong-gloss	Economy	Economy	Gloss "Economy" does not fit せっけん (soap).	as-published
+349	たいへん	vocab	duplicate	たいへん	たいへん	Same headword and reading as row 348; Tanos lists the two senses as separate entries (may be intentional).	as-published
+511	半分	explainer	wrong-gloss	half minute	half minute	Gloss "half minute" is a mismatch for 半分 (half).	as-published
+515	低い	explainer	other	short,low	short,low	Gloss "short,low" lists "short" first; flagged by the verifier as an unusual gloss for 低い (as published).	as-published
+539	太い	explainer	other	fat	fat	Gloss is only "fat"; flagged by the verifier as an incomplete gloss for 太い (it normally also means thick).	as-published
+637	四日	explainer	typo	four days, fouth day of the month	four days, fouth day of the month	Typo "fouth" for "fourth".	as-published
+669	より、ほう	explainer	other	Used for comparison.	Used for comparison.	Entry is out of alphabetical order (last row of the list) and the gloss is a usage note, not a translation.	as-published

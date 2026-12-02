@@ -1,0 +1,14 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+1	日	on-yomi	garbled	ニチ ジツ -	ニチ ジツ -	Stray lone "-" at the end of the on-yomi cell.	as-published
+2	一	on-yomi	garbled	イチ イツ ヒト.	イチ イツ ヒト.	Okurigana fragment ヒト. in the on-yomi cell (it is a kun-yomi stem).	as-published
+4	人	on-yomi	garbled	ジン ニン -	ジン ニン -	Stray lone "-" at the end of the on-yomi cell.	as-published
+7	十	on-yomi	other	ジュウ ジッ ジュッ	ジュウ ジッ ジュッ	Cell has ジッ and ジュッ (sokuon forms) alongside ジュウ; listed because they are not separate readings.	as-published
+12	出	on-yomi	garbled	シュツ スイ イ.ダ	シュツ スイ イ.ダ	Okurigana fragment イ.ダ in the on-yomi cell (it is a kun-yomi stem).	as-published
+13	三	on-yomi	garbled	サン ゾウ ミッ.	サン ゾウ ミッ.	Okurigana fragment ミッ. in the on-yomi cell.	as-published
+15	行	on-yomi	garbled	コウ ギョウ アン オコ.ナ	コウ ギョウ アン オコ.ナ	Fragments アン and オコ.ナ in the on-yomi cell (オコ.ナ is a truncated kun-yomi).	as-published
+20	生	on-yomi	garbled	セイ ショウ -	セイ ショウ -	Stray lone "-" at the end of the on-yomi cell.	as-published
+23	上	kun-yomi	truncated	うえ -うえ うわ- かみ あ.げる -あ.げる あ.がる -あ.がる あ.がり -あ.がり のぼ.る のぼ.り のぼ.	うえ -うえ うわ- かみ あ.げる -あ.げる あ.がる -あ.がる あ.がり -あ.がり のぼ.る のぼ.り のぼ.	Last kun-yomi is cut off (のぼ.).	as-published
+50	名	on-yomi	garbled	メイ ミョウ -	メイ ミョウ -	Stray lone "-" at the end of the on-yomi cell.	as-published
+53	水	kun-yomi	duplicate	みず みず	みず みず	Reading みず appears twice.	as-published
+65	何	kun-yomi	duplicate	なに なん なに- なん	なに なん なに- なん	Reading なん appears twice.	as-published
+79	雨	kun-yomi	other	あめ あま- -さめ	あめ あま- -さめ	Cell has あま- and -さめ prefix/suffix forms next to あめ.	as-published
