@@ -8,7 +8,7 @@ entry gets marks that tell the reader where the source or a translation needs ca
 |---|---|---|
 | `*` | Error in the Tanos source list | `N<level>-<section>.tsv` rows with status `as-published`; every row of `review-notes-japanese.tsv`. Shown in every language. |
 | `†` | Cell empty or unusable in Tanos; text supplied by this project | `N<level>-<section>.tsv` rows with status `filled-by-us`, except the kana-only-headword convention rows. Shown in every language. |
-| `‡` | The Tanos English gloss is wrong; the translation follows the correct Japanese meaning | `translation-notes-<language>.tsv`. Shown only in that language. |
+| `‡` | The Tanos English gloss is wrong; the translation follows the correct Japanese meaning | `translation-notes-<language>.tsv`. Shown only in that language. Not for `chinese-traditional` (see `NOTES_WITHOUT_MARK`): its notes are conversion choices. |
 | `+` | Error in our own translation | Reserved. No data source marks it yet, so it never appears. |
 
 `fixed-by-us` rows (line-wrap joins) get no mark. An entry can carry several marks, always
@@ -32,6 +32,11 @@ FILLED = "\u2020"  # †
 TRANSLATION = "\u2021"  # ‡
 OWN_TRANSLATION = "+"  # reserved: no data source marks it yet
 MARK_ORDER = STAR + FILLED + TRANSLATION + OWN_TRANSLATION
+
+# Languages whose `translation-notes-<language>.tsv` records conversion choices (orthography and
+# regional wording), not wrong Tanos English glosses. The file is still checked by check_errata,
+# but its rows give no `‡` and the legend of that language does not list `‡`.
+NOTES_WITHOUT_MARK = frozenset({"chinese-traditional"})
 
 # Errata rows with this note start are the kana-only-headword convention, not a flaw to mark.
 KANA_ONLY_NOTE = "Tanos prints an empty headword cell for this kana-only word"
@@ -98,6 +103,8 @@ class ErrataMarks:
                     entries.setdefault(row["row"].strip(), set()).add(STAR)
         for path in sorted(errata.glob("translation-notes-*.tsv")):
             lang = path.stem.removeprefix("translation-notes-")
+            if lang in NOTES_WITHOUT_MARK:
+                continue
             for row in read_tsv(path):
                 if row["section"] in TABLE_SECTIONS:
                     entries = self._translation.setdefault((row["level"], row["section"], lang), {})
