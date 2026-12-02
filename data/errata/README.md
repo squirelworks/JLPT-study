@@ -8,9 +8,11 @@ The vocabulary and kanji lists in this repository follow the Tanos JLPT resource
 
 | File | Content |
 |---|---|
-| `N<level>-vocabulary.tsv` | Flagged rows of `N<level>/vocabulary/vocabulary.csv` |
-| `N<level>-kanji.tsv` | Flagged rows of `N<level>/kanji/kanji.csv` |
-| `summary.tsv` | Counts per level, section, category and status, plus a `TOTAL` line per file |
+| `N<level>-vocabulary.tsv` | Flagged rows of `N<level>/vocabulary/vocabulary.csv` (and of its English copy for `explainer`) |
+| `N<level>-kanji.tsv` | Flagged rows of `N<level>/kanji/kanji.csv` (and of its English copy for `explainer`) |
+| `summary.tsv` | Counts per level, section, category and status, plus a `TOTAL` line per file. Generated: `python3 tools/build_errata_summary.py` (CI runs it with `--check`) |
+| `review-notes-japanese.tsv` | Further suspected Tanos problems found in the Japanese review (see below) |
+| `translation-notes-<language>.tsv` | Where a translation follows the Japanese meaning instead of a wrong Tanos English gloss (see below) |
 
 A file exists only if it has rows. Grammar is not covered (it does not come from these lists).
 
@@ -59,8 +61,8 @@ All files are UTF-8, tab-separated, with this header:
 1. Decide the correct value.
 2. Edit the cell in the master CSV (`N<level>/<section>/<section>.csv`) and in the entry with the same `no` in each language copy (one folder per language next to the master). Only edit the column that was flagged (for `explainer`, the text in each language).
 3. Keep the row order, the row count and the `no` column unchanged, because the entry number is the key between languages.
-4. Update or delete the line in the matching errata file. Use a new `status` such as `corrected` when you keep the line as a record.
-5. Run `python3 tools/validate_csv.py` and `python3 tools/check_errata.py`.
+4. Update the line in the matching errata file: set `repo_value` to the new cell, set `status` to `fixed-by-us` and say in `note` what you decided. (`check_errata.py` only accepts the three statuses above, and it checks that `repo_value` is what the repository holds.)
+5. Run `python3 tools/build_errata_summary.py`, then `python3 tools/validate_csv.py` and `python3 tools/check_errata.py`.
 
 ## Reviewer notes (Japanese polish pass)
 
