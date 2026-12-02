@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "n3-001",
+    "pattern": "～たばかり",
+    "meaning": "Just did; has just done (emphasizes that something happened very recently).",
+    "formation": "Verb (た-form) + ばかり",
+    "notes": [
+      "Often used with です or in relative clauses.",
+      "Differs from plain past tense by stressing the immediacy / recency."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来たばかりです。",
+        "translation": "I have just arrived in Japan."
+      },
+      {
+        "ja": "食べたばかりなのに、またお腹が空いた。",
+        "translation": "Even though I just ate, I'm hungry again."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-002",
+    "pattern": "～ようになる",
+    "meaning": "Come to be able to; reach a state where (ability or habit changes).",
+    "formation": "Verb (辞書形 / ない-form) + ようになる",
+    "notes": [
+      "Focuses on a change over time (you couldn't before, but now you can / do).",
+      "Common with potential form or plain dictionary form for abilities/habits."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が話せるようになりました。",
+        "translation": "I have come to be able to speak Japanese."
+      },
+      {
+        "ja": "早く起きるようになった。",
+        "translation": "I've started getting up early."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n3-003",
+    "pattern": "～ことになる",
+    "meaning": "It has been decided that; it turns out that (decision or result by circumstance or others).",
+    "formation": "Verb (辞書形 / ない-form) + ことになる",
+    "notes": [
+      "Often implies a decision made by others, rules, or external circumstances (not necessarily the speaker's own choice).",
+      "Contrast with ～ことにする (speaker decides)."
+    ],
+    "examples": [
+      {
+        "ja": "来月、日本へ出張することになりました。",
+        "translation": "It has been decided that I will go to Japan next month."
+      },
+      {
+        "ja": "会議は延期することになった。",
+        "translation": "The meeting ended up being postponed."
+      }
+    ],
+    "related": [
+      "n4-050",
+      "n2-001"
+    ]
+  },
+  {
+    "id": "n3-004",
+    "pattern": "～とても～ない",
+    "meaning": "Cannot possibly; not at all (strong negative of ability or possibility).",
+    "formation": "とても + Verb (潜在形 / ない-form) or とても + い-adj (くない) / な-adj (ではない)",
+    "notes": [
+      "Stronger than plain negative. Emphasizes impossibility or strong denial.",
+      "Common in spoken and written Japanese at N3+."
+    ],
+    "examples": [
+      {
+        "ja": "この問題はとても解けない。",
+        "translation": "I cannot possibly solve this problem."
+      },
+      {
+        "ja": "そんなことはとても信じられない。",
+        "translation": "I can't believe that at all."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-005",
+    "pattern": "～らしい",
+    "meaning": "Seems; appears to; I heard that (based on evidence or hearsay).",
+    "formation": "",
+    "notes": [
+      "Used when the speaker has some evidence or has heard something (more objective than そう).",
+      "Conjugates like an い-adjective (らしかった, らしくない, etc.)."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨が降るらしい。",
+        "translation": "It seems it will rain tomorrow."
+      },
+      {
+        "ja": "彼は忙しいらしい。",
+        "translation": "He seems to be busy."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n3-006",
+    "pattern": "～て初めて",
+    "meaning": "Only after doing; not until one does (realization or result only after the action).",
+    "formation": "Verb (て-form) + 初めて",
+    "notes": [
+      "Emphasizes that the following realization or action became possible only after the first action.",
+      "Often used for personal discoveries or important turning points."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来て初めて、お菓子のおいしさが分かった。",
+        "translation": "Only after coming to Japan did I understand how delicious oden is."
+      },
+      {
+        "ja": "実際に会って初めて、彼の人柄が分かった。",
+        "translation": "Only after actually meeting him did I understand his personality."
+      }
+    ],
+    "related": [
+      "n3-001",
+      "n5-040"
+    ]
+  },
+  {
+    "id": "n3-007",
+    "pattern": "～ないで",
+    "meaning": "Without doing; instead of doing (negative of て-form for manner or condition).",
+    "formation": "Verb (ない-form without ない) + で (e.g. 行かない → 行かないで)",
+    "notes": [
+      "Used to describe an action done without another action, or as a negative request/command softener.",
+      "More formal/written than ～ないで in some contexts; common in instructions."
+    ],
+    "examples": [
+      {
+        "ja": "朝ごはんを食べないで学校に行きました。",
+        "translation": "I went to school without eating breakfast."
+      },
+      {
+        "ja": "言わないでください。",
+        "translation": "Please don't say anything."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-008",
+    "pattern": "～によって",
+    "meaning": "By means of; depending on; due to; according to (cause, method, or source).",
+    "formation": "Noun + によって / により",
+    "notes": [
+      "Multiple uses:",
+      "1. Cause: 地震によって (due to the earthquake)",
+      "2. Method/means: インターネットによって (via the internet)",
+      "3. According to: 新聞によると (according to the news)",
+      "によると is a common hearsay/source pattern."
+    ],
+    "examples": [
+      {
+        "ja": "このデータはアンケートによって収集されました。",
+        "translation": "This data was collected by means of a survey."
+      },
+      {
+        "ja": "場合によっては、変更があります。",
+        "translation": "Depending on the situation, there may be changes."
+      }
+    ],
+    "related": [
+      "n3-045"
+    ]
+  },
+  {
+    "id": "n3-009",
+    "pattern": "～のような",
+    "meaning": "Like; such as; of the kind (similarity or example).",
+    "formation": "Noun + のような / のように / のようだ",
+    "notes": [
+      "のような modifies a noun.",
+      "のように modifies a verb/adjective.",
+      "のようだ is the predicate form."
+    ],
+    "examples": [
+      {
+        "ja": "彼は子供のような心を持っている。",
+        "translation": "He has a heart like a child."
+      },
+      {
+        "ja": "アニメのような世界で暮らしたい。",
+        "translation": "I want to live in a world like anime."
+      }
+    ],
+    "related": [
+      "n4-028",
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n3-010",
+    "pattern": "～ば～ほど",
+    "meaning": "The more... the more... (proportional relationship).",
+    "formation": "",
+    "notes": [
+      "Shows that as one thing increases, another increases (or decreases in some cases).",
+      "Very common at N3 for expressing degrees and correlations."
+    ],
+    "examples": [
+      {
+        "ja": "練習すればするほど、上手になる。",
+        "translation": "The more you practice, the better you get."
+      },
+      {
+        "ja": "安ければ安いほど、買いたくなる。",
+        "translation": "The cheaper it is, the more I want to buy it."
+      }
+    ],
+    "related": [
+      "n3-017"
+    ]
+  },
+  {
+    "id": "n3-011",
+    "pattern": "N+ばかり",
+    "meaning": "Only; just; nothing but (emphasizes exclusivity or abundance of one thing).",
+    "formation": "Noun + ばかり",
+    "notes": [
+      "Can mean \"only that\" or \"a lot of that.\"",
+      "Often negative when meaning \"only\" in a complaining sense."
+    ],
+    "examples": [
+      {
+        "ja": "ケーキばかり食べている。",
+        "translation": "I'm eating nothing but cake."
+      },
+      {
+        "ja": "彼は遊んでばかりいる。",
+        "translation": "He does nothing but play."
+      }
+    ],
+    "related": [
+      "n4-011",
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n3-012",
+    "pattern": "～は～で有名",
+    "meaning": "Is famous for; known for.",
+    "formation": "Noun + は + Noun + で有名",
+    "notes": [
+      "Straightforward pattern for stating what something is well-known for."
+    ],
+    "examples": [
+      {
+        "ja": "京都はお寺で有名です。",
+        "translation": "Kyoto is famous for its temples."
+      },
+      {
+        "ja": "この街はレストランで有名だ。",
+        "translation": "This street is famous for restaurants."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-013",
+    "pattern": "N+を始め",
+    "meaning": "Starting with; including; and others (lists examples with the first being the main one).",
+    "formation": "Noun + を始めて / を始めとする",
+    "notes": [
+      "Used when listing things and highlighting one as the representative or first example."
+    ],
+    "examples": [
+      {
+        "ja": "日本を始め、アジアの国々を旅行した。",
+        "translation": "I traveled to Asian countries, starting with Japan."
+      },
+      {
+        "ja": "先生を始め、みんなが助けてくれた。",
+        "translation": "Everyone helped, starting with the teacher."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-014",
+    "pattern": "的",
+    "meaning": "-like; -ish; related to; typical of (turns a noun into an adjective-like form).",
+    "formation": "Noun + 的",
+    "notes": [
+      "Very productive suffix. Makes nouns function like na-adjectives in many cases.",
+      "Common in formal/written style."
+    ],
+    "examples": [
+      {
+        "ja": "科学的な方法",
+        "translation": "a scientific method"
+      },
+      {
+        "ja": "実際的には難しい。",
+        "translation": "Practically speaking, it's difficult."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-015",
+    "pattern": "～は～くらいです",
+    "meaning": "Is about the size/extent of; is as ... as (rough comparison of degree).",
+    "formation": "Noun + は + Noun + くらいです",
+    "notes": [
+      "Soft, approximate comparison."
+    ],
+    "examples": [
+      {
+        "ja": "この都市は東京くらいです。",
+        "translation": "This city is about the size of Tokyo."
+      },
+      {
+        "ja": "彼の日本語は私くらいです。",
+        "translation": "His Japanese is about as good as mine."
+      }
+    ],
+    "related": [
+      "n3-017",
+      "n3-023"
+    ]
+  },
+  {
+    "id": "n3-016",
+    "pattern": "～さえ～ば",
+    "meaning": "As long as; if only; even just (one condition is sufficient).",
+    "formation": "",
+    "notes": [
+      "Emphasizes that the single condition is the minimum or only requirement for the result.",
+      "Very useful for advice or minimum conditions."
+    ],
+    "examples": [
+      {
+        "ja": "勉強さえすれば、合格できる。",
+        "translation": "As long as you study, you can pass."
+      },
+      {
+        "ja": "お金さえあれば、何でも買える。",
+        "translation": "As long as you have money, you can buy anything."
+      }
+    ],
+    "related": [
+      "n3-039"
+    ]
+  },
+  {
+    "id": "n3-017",
+    "pattern": "ほど",
+    "meaning": "To the extent that; so ... that; about as much as (degree or approximate amount).",
+    "formation": "",
+    "notes": [
+      "Multiple uses: degree (so much that), approximate quantity, or in comparisons (～ほど～ない)."
+    ],
+    "examples": [
+      {
+        "ja": "死ぬほど疲れた。",
+        "translation": "I was so tired I could die."
+      },
+      {
+        "ja": "いつものほど美味しくない。",
+        "translation": "It's not as delicious as usual."
+      }
+    ],
+    "related": [
+      "n3-010"
+    ]
+  },
+  {
+    "id": "n3-018",
+    "pattern": "まま",
+    "meaning": "As is; in the state of; without changing.",
+    "formation": "",
+    "notes": [
+      "Indicates continuing in the same state without alteration."
+    ],
+    "examples": [
+      {
+        "ja": "靴を履いたまま部屋に入った。",
+        "translation": "I entered the room with my shoes still on."
+      },
+      {
+        "ja": "そのまま待っていてください。",
+        "translation": "Please wait just like that."
+      }
+    ],
+    "related": [
+      "n1-065",
+      "n3-007"
+    ]
+  },
+  {
+    "id": "n3-019",
+    "pattern": "わざわざ",
+    "meaning": "Go out of one's way to; specially; deliberately (often with a sense of extra effort).",
+    "formation": "Adverb わざわざ + verb",
+    "notes": [
+      "Implies that someone made a special effort that wasn't strictly necessary."
+    ],
+    "examples": [
+      {
+        "ja": "わざわざ会いに来てくれた。",
+        "translation": "He went out of his way to come meet me."
+      },
+      {
+        "ja": "わざわざ買いに行かなくてもいいです。",
+        "translation": "You don't have to go specially to buy it."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-020",
+    "pattern": "～としたら",
+    "meaning": "If we assume that; supposing that; if it were the case that.",
+    "formation": "Plain form + としたら / とすると",
+    "notes": [
+      "Hypothetical or conditional assumption.",
+      "Softer or more speculative than plain ～たら."
+    ],
+    "examples": [
+      {
+        "ja": "もし宝くじにあったとしたら、いつ帰る？",
+        "translation": "If you were at home, when would you be back?"
+      },
+      {
+        "ja": "それが本当だとしたら、大変だ。",
+        "translation": "If that were true, it would be a big deal."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n3-021",
+    "pattern": "～たものだ",
+    "meaning": "Used to do (habitual past); I remember doing (nostalgic recollection).",
+    "formation": "Verb (た-form) + ものだ",
+    "notes": [
+      "Often used for childhood memories or past habits that no longer continue."
+    ],
+    "examples": [
+      {
+        "ja": "子供の頃、よく遊んだものだ。",
+        "translation": "When I was a child, I used to play a lot."
+      },
+      {
+        "ja": "あの店でよく食べたものだ。",
+        "translation": "I used to often eat at that restaurant."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-022",
+    "pattern": "～たて",
+    "meaning": "Just (done); freshly; newly (emphasizes very recent completion).",
+    "formation": "Verb (ます-stem) + たて",
+    "notes": [
+      "Similar to ～たばかり but often used as a noun modifier."
+    ],
+    "examples": [
+      {
+        "ja": "焼きたてのパン",
+        "translation": "freshly baked bread"
+      },
+      {
+        "ja": "生まれたての赤ん坊",
+        "translation": "a newborn baby"
+      }
+    ],
+    "related": [
+      "n3-001"
+    ]
+  },
+  {
+    "id": "n3-023",
+    "pattern": "～ぐらい",
+    "meaning": "About; approximately; to the extent of (quantity, degree, or example).",
+    "formation": "Noun / number + ぐらい / くらい",
+    "notes": [
+      "Soft approximation. Also used for \"at least\" in some contexts."
+    ],
+    "examples": [
+      {
+        "ja": "10分ぐらい待ってください。",
+        "translation": "Please wait about 10 minutes."
+      },
+      {
+        "ja": "そんなことぐらい知っている。",
+        "translation": "I know at least that much."
+      }
+    ],
+    "related": [
+      "n3-017"
+    ]
+  },
+  {
+    "id": "n3-024",
+    "pattern": "～かえって",
+    "meaning": "On the contrary; instead; rather (unexpected opposite result).",
+    "formation": "かえって + sentence / clause",
+    "notes": [
+      "Used when the result is the opposite of what was expected."
+    ],
+    "examples": [
+      {
+        "ja": "安いものを買ったかえって、高くついた。",
+        "translation": "I bought something cheap, but it ended up costing more."
+      },
+      {
+        "ja": "勉強したかえって点が下がった。",
+        "translation": "I studied, but my score went down instead."
+      }
+    ],
+    "related": [
+      "n3-038"
+    ]
+  },
+  {
+    "id": "n3-025",
+    "pattern": "～には～の～がある",
+    "meaning": "Has the quality of; there is something about it that (describes a characteristic).",
+    "formation": "Noun + には + Noun + の + Noun + がある",
+    "notes": [
+      "Often used for describing atmosphere, feeling, or distinctive features."
+    ],
+    "examples": [
+      {
+        "ja": "この町には古い気配がある。",
+        "translation": "This town has an old atmosphere."
+      },
+      {
+        "ja": "彼の話には信頼できるところがある。",
+        "translation": "There's something trustworthy about his story."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-026",
+    "pattern": "～っぽい",
+    "meaning": "-ish; seems like; looks like (casual similarity or tendency).",
+    "formation": "",
+    "notes": [
+      "Casual, spoken style. Often slightly negative or childish."
+    ],
+    "examples": [
+      {
+        "ja": "子供っぽい言い方",
+        "translation": "a childish way of speaking"
+      },
+      {
+        "ja": "怒ってるっぽい。",
+        "translation": "He seems angry."
+      }
+    ],
+    "related": [
+      "n3-005",
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n3-027",
+    "pattern": "～に関する",
+    "meaning": "Concerning; regarding; related to.",
+    "formation": "Noun + に関する / に関して / に関すること",
+    "notes": [
+      "Formal way to introduce a topic."
+    ],
+    "examples": [
+      {
+        "ja": "この問題に関する資料",
+        "translation": "materials concerning this issue"
+      },
+      {
+        "ja": "環境に関して話そう。",
+        "translation": "Let's talk about the environment."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-028",
+    "pattern": "まさか",
+    "meaning": "No way; it can't be; surely not (disbelief or surprise).",
+    "formation": "Adverb まさか + negative or question",
+    "notes": [
+      "Expresses that something is hard to believe."
+    ],
+    "examples": [
+      {
+        "ja": "まさか、彼が来ないはずがない。",
+        "translation": "No way, he must be coming."
+      },
+      {
+        "ja": "まさかのことが起こった。",
+        "translation": "Something unbelievable happened."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-029",
+    "pattern": "～まい",
+    "meaning": "Probably won't; will not; (negative intention or conjecture, formal/old-fashioned).",
+    "formation": "",
+    "notes": [
+      "Literary or formal. Less common in daily speech."
+    ],
+    "examples": [
+      {
+        "ja": "そんなことはあるまい。",
+        "translation": "That probably won't happen."
+      },
+      {
+        "ja": "もう二度と行くまい。",
+        "translation": "I won't go again."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-030",
+    "pattern": "～きり",
+    "meaning": "Only; just; since (limiting to one thing, or \"since then no more\").",
+    "formation": "",
+    "notes": [
+      "Often implies \"and nothing else\" or that something stopped after that point."
+    ],
+    "examples": [
+      {
+        "ja": "彼は一人きりで食べている。",
+        "translation": "He's eating alone (just by himself)."
+      },
+      {
+        "ja": "会ったきり、連絡がない。",
+        "translation": "Since we met, there's been no contact."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-031",
+    "pattern": "いったい（一体）",
+    "meaning": "What on earth; in the world (emphasizes surprise or strong questioning).",
+    "formation": "いったい + question word",
+    "notes": [
+      "Strengthens a question, often with frustration or disbelief."
+    ],
+    "examples": [
+      {
+        "ja": "いったい何をしてるんですか？",
+        "translation": "What on earth are you doing?"
+      },
+      {
+        "ja": "いったいどうしたの？",
+        "translation": "What in the world happened?"
+      }
+    ],
+    "related": [
+      "n3-028"
+    ]
+  },
+  {
+    "id": "n3-032",
+    "pattern": "～ふり",
+    "meaning": "Pretend to; act as if.",
+    "formation": "",
+    "notes": [
+      "Used for deliberate pretense."
+    ],
+    "examples": [
+      {
+        "ja": "寝ているふりをした。",
+        "translation": "I pretended to be asleep."
+      },
+      {
+        "ja": "知らないふりをする。",
+        "translation": "He acts as if he doesn't know."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-033",
+    "pattern": "どうやら",
+    "meaning": "Apparently; it seems; somehow (based on vague evidence).",
+    "formation": "Adverb どうやら + ～らしい / ～そうだ / sentence",
+    "notes": [
+      "Soft inference from limited information."
+    ],
+    "examples": [
+      {
+        "ja": "どうやら彼は来ないらしい。",
+        "translation": "Apparently he isn't coming."
+      },
+      {
+        "ja": "どうやら間に合ったようだ。",
+        "translation": "It seems I made it in time somehow."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n3-034",
+    "pattern": "～おかげで",
+    "meaning": "Thanks to; because of (positive cause or reason).",
+    "formation": "",
+    "notes": [
+      "Used for positive results. Contrast with ～せいで (negative cause).",
+      "Often expresses gratitude or recognition of help."
+    ],
+    "examples": [
+      {
+        "ja": "先生のおかげで、合格できました。",
+        "translation": "Thanks to the teacher, I was able to pass."
+      },
+      {
+        "ja": "大事な友達がいるおかげで、安心です。",
+        "translation": "Thanks to having good friends, I feel at ease."
+      }
+    ],
+    "related": [
+      "n3-043"
+    ]
+  },
+  {
+    "id": "n3-035",
+    "pattern": "さらに（更に）",
+    "meaning": "Moreover; furthermore; even more.",
+    "formation": "Adverb さらに",
+    "notes": [
+      "Adds additional information, often intensifying."
+    ],
+    "examples": [
+      {
+        "ja": "今日は雨で、さらに風も強い。",
+        "translation": "It's raining today, and on top of that the wind is strong."
+      },
+      {
+        "ja": "さらに努力しなければならない。",
+        "translation": "We need to work even harder."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-036",
+    "pattern": "すでに（既に）",
+    "meaning": "Already.",
+    "formation": "Adverb すでに",
+    "notes": [
+      "More formal than もう."
+    ],
+    "examples": [
+      {
+        "ja": "すでに出発しました。",
+        "translation": "They have already departed."
+      },
+      {
+        "ja": "すでに知っている。",
+        "translation": "I already know."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-037",
+    "pattern": "つい",
+    "meaning": "Unintentionally; accidentally; just (did something without meaning to).",
+    "formation": "Adverb つい + verb",
+    "notes": [
+      "Often with regret or for minor slips."
+    ],
+    "examples": [
+      {
+        "ja": "つい言ってしまった。",
+        "translation": "I accidentally said it."
+      },
+      {
+        "ja": "つい寝過ごしてしまった。",
+        "translation": "I ended up oversleeping."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-038",
+    "pattern": "むしろ",
+    "meaning": "Rather; instead; on the contrary (preference or correction).",
+    "formation": "Adverb むしろ",
+    "notes": [
+      "Used when correcting or preferring one option over another."
+    ],
+    "examples": [
+      {
+        "ja": "難しいというよりむしろ面白い。",
+        "translation": "Rather than difficult, it's more interesting."
+      },
+      {
+        "ja": "いや、むしろ私が行きます。",
+        "translation": "No, rather I'll go."
+      }
+    ],
+    "related": [
+      "n3-024"
+    ]
+  },
+  {
+    "id": "n3-039",
+    "pattern": "～さえ",
+    "meaning": "Even; if only (emphasizes the extreme or minimum case).",
+    "formation": "Noun / verb stem + さえ",
+    "notes": [
+      "Stronger than ～も. Often in ～さえ～ば patterns."
+    ],
+    "examples": [
+      {
+        "ja": "子供でさえ知っている。",
+        "translation": "Even children know that."
+      },
+      {
+        "ja": "水さえあれば大丈夫だ。",
+        "translation": "As long as there's water, it's fine."
+      }
+    ],
+    "related": [
+      "n3-016"
+    ]
+  },
+  {
+    "id": "n3-040",
+    "pattern": "～になれる",
+    "meaning": "Can become; get used to becoming (potential of なる).",
+    "formation": "Noun / な-adj + になれる",
+    "notes": [
+      "Potential form focusing on ability to change state."
+    ],
+    "examples": [
+      {
+        "ja": "日本人になれるといいな。",
+        "translation": "I wish I could become Japanese."
+      },
+      {
+        "ja": "上手になれるように練習している。",
+        "translation": "I'm practicing so I can get good at it."
+      }
+    ],
+    "related": [
+      "n3-002"
+    ]
+  },
+  {
+    "id": "n3-041",
+    "pattern": "～に違いない",
+    "meaning": "Must be; there is no doubt that; I'm sure that (strong conviction).",
+    "formation": "",
+    "notes": [
+      "Expresses the speaker's strong belief based on evidence or logic.",
+      "More certain than ～はず or ～らしい."
+    ],
+    "examples": [
+      {
+        "ja": "彼は今日来るに違いない。",
+        "translation": "He must be coming today (I'm sure)."
+      },
+      {
+        "ja": "これは本物に違いない。",
+        "translation": "This must be the real thing."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-042",
+    "pattern": "なかなか",
+    "meaning": "Quite; fairly; not easily (with negative: doesn't easily happen).",
+    "formation": "Adverb なかなか + positive or negative",
+    "notes": [
+      "With positive: \"quite good.\" With negative: \"doesn't readily.\""
+    ],
+    "examples": [
+      {
+        "ja": "なかなか上手だね。",
+        "translation": "You're quite skilled."
+      },
+      {
+        "ja": "なかなか見つからない。",
+        "translation": "I can't easily find it."
+      }
+    ],
+    "related": [
+      "n2-003"
+    ]
+  },
+  {
+    "id": "n3-043",
+    "pattern": "～ために",
+    "meaning": "In order to; for the purpose of; because of (purpose or cause).",
+    "formation": "",
+    "notes": [
+      "Purpose is more common at this level; cause is also possible."
+    ],
+    "examples": [
+      {
+        "ja": "日本語を勉強するために来ました。",
+        "translation": "I came in order to study Japanese."
+      },
+      {
+        "ja": "遅刻のために間に合わなかった。",
+        "translation": "I didn't make it because of being late."
+      }
+    ],
+    "related": [
+      "n3-051"
+    ]
+  },
+  {
+    "id": "n3-044",
+    "pattern": "～ず",
+    "meaning": "Without doing (formal/literary negative of て-form).",
+    "formation": "Verb (ない-form without ない) + ず",
+    "notes": [
+      "More formal than ～ないで. Common in written Japanese."
+    ],
+    "examples": [
+      {
+        "ja": "何も食べずに出かけた。",
+        "translation": "He left without eating anything."
+      },
+      {
+        "ja": "言わずに去った。",
+        "translation": "He left without saying anything."
+      }
+    ],
+    "related": [
+      "n3-007"
+    ]
+  },
+  {
+    "id": "n3-045",
+    "pattern": "～によると",
+    "meaning": "According to; based on (source of information).",
+    "formation": "Noun + によると / によれば",
+    "notes": [
+      "Used for citing sources (news, people, data)."
+    ],
+    "examples": [
+      {
+        "ja": "新聞によると、明日は晴れです。",
+        "translation": "According to the news, it will be sunny tomorrow."
+      },
+      {
+        "ja": "彼の話によると、実験は難しかった。",
+        "translation": "According to him, the experiment was difficult."
+      }
+    ],
+    "related": [
+      "n3-008",
+      "n4-038"
+    ]
+  },
+  {
+    "id": "n3-046",
+    "pattern": "～代わり",
+    "meaning": "Instead of; in place of; in exchange for.",
+    "formation": "",
+    "notes": [
+      "Substitution or compensation."
+    ],
+    "examples": [
+      {
+        "ja": "今日は私の代わりに彼が行きます。",
+        "translation": "He will go in my place today."
+      },
+      {
+        "ja": "遅く来た代わりに、プレゼントを買った。",
+        "translation": "In exchange for being late, I bought a present."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-047",
+    "pattern": "～ようにする",
+    "meaning": "Make an effort to; try to; make sure to (intentional habit or effort).",
+    "formation": "Verb (辞書形 / ない-form) + ようにする",
+    "notes": [
+      "Focuses on the speaker's effort to do or not do something."
+    ],
+    "examples": [
+      {
+        "ja": "毎日運動するようにしている。",
+        "translation": "I'm trying to exercise every day."
+      },
+      {
+        "ja": "遅刻しないようにする。",
+        "translation": "I'll make sure not to be late."
+      }
+    ],
+    "related": [
+      "n3-002",
+      "n3-051"
+    ]
+  },
+  {
+    "id": "n3-048",
+    "pattern": "～始める",
+    "meaning": "Begin to; start doing (inceptive aspect).",
+    "formation": "Verb (ます-stem) + 始める",
+    "notes": [
+      "Indicates the start of an action."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降り始めた。",
+        "translation": "It started raining."
+      },
+      {
+        "ja": "日本語を勉強し始めた。",
+        "translation": "I started studying Japanese."
+      }
+    ],
+    "related": [
+      "n3-002"
+    ]
+  },
+  {
+    "id": "n3-049",
+    "pattern": "～ても",
+    "meaning": "Even if; even though (concessive).",
+    "formation": "",
+    "notes": [
+      "Basic concessive pattern."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降っても行きます。",
+        "translation": "I'll go even if it rains."
+      },
+      {
+        "ja": "高くても買います。",
+        "translation": "I'll buy it even if it's expensive."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n3-050",
+    "pattern": "～として",
+    "meaning": "As; in the role of; in the capacity of.",
+    "formation": "Noun + として",
+    "notes": [
+      "Indicates role, position, or status."
+    ],
+    "examples": [
+      {
+        "ja": "学生として、勉強しなければならない。",
+        "translation": "As a student, I must study."
+      },
+      {
+        "ja": "会社の代表として参加した。",
+        "translation": "I participated as a representative of the company."
+      }
+    ],
+    "related": [
+      "n4-038"
+    ]
+  },
+  {
+    "id": "n3-051",
+    "pattern": "～ように",
+    "meaning": "So that; in order to; in such a way that (purpose or manner).",
+    "formation": "Verb (辞書形 / ない-form) + ように",
+    "notes": [
+      "Common for purpose or desired result."
+    ],
+    "examples": [
+      {
+        "ja": "遅刻しないように早く出た。",
+        "translation": "I left early so that I wouldn't be late."
+      },
+      {
+        "ja": "みんなに分かるように説明してください。",
+        "translation": "Please explain so that everyone can understand."
+      }
+    ],
+    "related": [
+      "n3-043",
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n3-052",
+    "pattern": "～こそ",
+    "meaning": "Exactly; precisely; it is ... that (emphasis).",
+    "formation": "Noun / phrase + こそ",
+    "notes": [
+      "Strong emphasis on the marked element."
+    ],
+    "examples": [
+      {
+        "ja": "あなたこそが必要だ。",
+        "translation": "You are exactly the one we need."
+      },
+      {
+        "ja": "今こそがチャンスだ。",
+        "translation": "Now is precisely the chance."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n3-053",
+    "pattern": "～ないうちに",
+    "meaning": "While not yet; before (something happens); while still not.",
+    "formation": "Verb (ない-form) + うちに",
+    "notes": [
+      "Indicates doing something before a change occurs."
+    ],
+    "examples": [
+      {
+        "ja": "忘れないうちに書いておいてください。",
+        "translation": "Please write it down before you forget."
+      },
+      {
+        "ja": "雨が降らないうちに帰ろう。",
+        "translation": "Let's go home before it rains."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-054",
+    "pattern": "どうしても",
+    "meaning": "No matter what; by any means; absolutely (strong insistence or inability).",
+    "formation": "Adverb どうしても",
+    "notes": [
+      "With positive: strong desire. With negative: cannot no matter what."
+    ],
+    "examples": [
+      {
+        "ja": "どうしても行きたい。",
+        "translation": "I want to go no matter what."
+      },
+      {
+        "ja": "どうしても分からない。",
+        "translation": "I can't understand it no matter what I do."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-055",
+    "pattern": "～がち",
+    "meaning": "Tend to; prone to; often (negative tendency or habit).",
+    "formation": "Verb (ます-stem) + がち",
+    "notes": [
+      "Usually describes undesirable tendencies.",
+      "Common with verbs related to forgetting, being late, getting sick, etc."
+    ],
+    "examples": [
+      {
+        "ja": "忙しい時は、朝ごはんを食べずに出かけがちだ。",
+        "translation": "When I'm busy, I tend to leave without eating breakfast."
+      },
+      {
+        "ja": "寒いと、風邪を引きがちだ。",
+        "translation": "When it's cold, I tend to catch a cold."
+      }
+    ],
+    "related": [
+      "n4-039"
+    ]
+  },
+  {
+    "id": "n3-056",
+    "pattern": "せいぜい",
+    "meaning": "At most; at best; no more than (upper limit).",
+    "formation": "Adverb せいぜい + amount / degree",
+    "notes": [
+      "Indicates the maximum expected amount."
+    ],
+    "examples": [
+      {
+        "ja": "せいぜい10分くらいです。",
+        "translation": "It will take at most about 10 minutes."
+      },
+      {
+        "ja": "せいぜいそんなものだろう。",
+        "translation": "That's about as good as it gets."
+      }
+    ],
+    "related": [
+      "n3-017"
+    ]
+  },
+  {
+    "id": "n3-057",
+    "pattern": "～限る",
+    "meaning": "Limited to; only; as long as (restriction or condition).",
+    "formation": "",
+    "notes": [
+      "Expresses limitation or a necessary condition."
+    ],
+    "examples": [
+      {
+        "ja": "参加は会員に限る。",
+        "translation": "Participation is limited to members."
+      },
+      {
+        "ja": "生きている限り、希望はある。",
+        "translation": "As long as we're alive, there's hope."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-058",
+    "pattern": "～とともに～",
+    "meaning": "Along with; as; together with (simultaneous change or accompaniment).",
+    "formation": "",
+    "notes": [
+      "Indicates something happening at the same time as another."
+    ],
+    "examples": [
+      {
+        "ja": "年を取るとともに、体が弱くなった。",
+        "translation": "As I got older, my body weakened."
+      },
+      {
+        "ja": "科学の進歩とともに、生活が変わった。",
+        "translation": "Along with scientific progress, life changed."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-059",
+    "pattern": "～たび～",
+    "meaning": "Every time; whenever (repetition).",
+    "formation": "Verb (辞書形) + たびに",
+    "notes": [
+      "Indicates that every time A happens, B also happens."
+    ],
+    "examples": [
+      {
+        "ja": "この歌を聞くたびに、子供の頃を思い出す。",
+        "translation": "Every time I hear this song, I remember my childhood."
+      },
+      {
+        "ja": "旅行するたびに、写真を撮る。",
+        "translation": "Whenever I travel, I take photos."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n3-060",
+    "pattern": "～すぎない（過ぎない）",
+    "meaning": "Nothing more than; merely; only (downplaying importance).",
+    "formation": "Noun / plain form + にすぎない",
+    "notes": [
+      "Minimizes the importance or scope of something."
+    ],
+    "examples": [
+      {
+        "ja": "それは口説にすぎない。",
+        "translation": "That's nothing more than a rumor."
+      },
+      {
+        "ja": "私は学生にすぎない。",
+        "translation": "I'm merely a student."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-061",
+    "pattern": "～おいて（於いて）",
+    "meaning": "In; at; on (formal location or situation).",
+    "formation": "Noun + において / における",
+    "notes": [
+      "Formal equivalent of で or に for location/situation."
+    ],
+    "examples": [
+      {
+        "ja": "会議は東京において行われた。",
+        "translation": "The conference was held in Tokyo."
+      },
+      {
+        "ja": "この分野において、彼は優秀だ。",
+        "translation": "In this field, he is outstanding."
+      }
+    ],
+    "related": [
+      "n5-003"
+    ]
+  },
+  {
+    "id": "n3-062",
+    "pattern": "～げ",
+    "meaning": "Appearing to; seeming (visual or sensory impression).",
+    "formation": "",
+    "notes": [
+      "Describes how something looks or seems from the outside."
+    ],
+    "examples": [
+      {
+        "ja": "彼は寂しげだ。",
+        "translation": "He looks lonely."
+      },
+      {
+        "ja": "食べたげな顔をしている。",
+        "translation": "She has a face that looks like she wants to eat it."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n3-063",
+    "pattern": "～つもりで",
+    "meaning": "With the intention of; intending to; as if (intention or pretense).",
+    "formation": "",
+    "notes": [
+      "Can express intention or acting as if."
+    ],
+    "examples": [
+      {
+        "ja": "明日出発するつもりでいる。",
+        "translation": "I intend to leave tomorrow."
+      },
+      {
+        "ja": "知らないつもりで言った。",
+        "translation": "He said it as if he didn't know."
+      }
+    ],
+    "related": [
+      "n3-032"
+    ]
+  }
+]

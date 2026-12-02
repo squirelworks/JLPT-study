@@ -1,0 +1,1761 @@
+[
+  {
+    "id": "n1-001",
+    "pattern": "～めく",
+    "meaning": "Seems / looks like / has the appearance of.",
+    "formation": "Noun + めく",
+    "notes": [
+      "Gives the quality or atmosphere of the noun."
+    ],
+    "examples": [
+      {
+        "ja": "春めいてきました。",
+        "translation": "It has started to feel like spring."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-002",
+    "pattern": "～かたわら",
+    "meaning": "While; at the same time as; alongside.",
+    "formation": "Verb-dictionary form + かたわら",
+    "notes": [
+      "Indicates doing one activity while also doing another (often a primary occupation + secondary).",
+      "Formal / written style. More formal than ～ながら."
+    ],
+    "examples": [
+      {
+        "ja": "会社員として働くかたわら、夜は大学院に通っている。",
+        "translation": "While working as a company employee, he attends graduate school at night."
+      },
+      {
+        "ja": "子育てのかたわら、小説を書いている。",
+        "translation": "While raising children, she writes novels."
+      },
+      {
+        "ja": "研究のかたわらボランティア活動もしている。",
+        "translation": "While doing research, he also does volunteer work."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n1-003",
+    "pattern": "～と思いきや",
+    "meaning": "Just when I thought…; contrary to expectations.",
+    "formation": "Plain form + と思いきや",
+    "notes": [
+      "Expresses that the reality was the opposite of what was expected.",
+      "Often used for surprising or ironic outcomes."
+    ],
+    "examples": [
+      {
+        "ja": "合格したと思いきや、不合格だった。",
+        "translation": "Just when I thought I had passed, I had failed."
+      },
+      {
+        "ja": "簡単だと思いきや、とても難しかった。",
+        "translation": "I thought it would be easy, but it was very difficult."
+      },
+      {
+        "ja": "彼は来ると思いきや、来なかった。",
+        "translation": "Just when I thought he would come, he didn’t."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-004",
+    "pattern": "～が早いか",
+    "meaning": "As soon as.",
+    "formation": "Verb (た-form) + が早いか",
+    "notes": [
+      "Immediate sequence."
+    ],
+    "examples": [
+      {
+        "ja": "ベルが鳴ったが早いか走り出した。",
+        "translation": "As soon as the bell rang, he started running."
+      }
+    ],
+    "related": [
+      "n1-007"
+    ]
+  },
+  {
+    "id": "n1-005",
+    "pattern": "ただ～のみ",
+    "meaning": "Only; nothing but; solely.",
+    "formation": "ただ + Noun/Verb + のみ",
+    "notes": [
+      "Emphasizes exclusivity. More formal than だけ.",
+      "のみ is classical-style."
+    ],
+    "examples": [
+      {
+        "ja": "ただ努力のみが成功への道だ。",
+        "translation": "Only effort is the path to success."
+      },
+      {
+        "ja": "ただ一人のみが残った。",
+        "translation": "Only one person remained."
+      },
+      {
+        "ja": "ただ待つのみだ。",
+        "translation": "All we can do is wait."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-006",
+    "pattern": "～なり",
+    "meaning": "As soon as / while.",
+    "formation": "Verb (辞書-form) + なり",
+    "notes": [
+      "Immediate or simultaneous action."
+    ],
+    "examples": [
+      {
+        "ja": "家に帰るなり寝た。",
+        "translation": "He went to bed as soon as he got home."
+      }
+    ],
+    "related": [
+      "n1-004"
+    ]
+  },
+  {
+    "id": "n1-007",
+    "pattern": "～や否や（いなや）",
+    "meaning": "As soon as; the moment; no sooner than.",
+    "formation": "Verb-dictionary + や否や",
+    "notes": [
+      "Indicates that one action happens immediately after another.",
+      "Formal / written. Similar to ～たとたん."
+    ],
+    "examples": [
+      {
+        "ja": "家に着くや否や、電話が鳴った。",
+        "translation": "As soon as I arrived home, the phone rang."
+      },
+      {
+        "ja": "彼が来るや否や、会議が始まった。",
+        "translation": "The moment he arrived, the meeting started."
+      },
+      {
+        "ja": "終了や否や、皆が帰った。",
+        "translation": "As soon as it ended, everyone left."
+      }
+    ],
+    "related": [
+      "n1-006",
+      "n1-004"
+    ]
+  },
+  {
+    "id": "n1-008",
+    "pattern": "～ごとき",
+    "meaning": "Like; as if; such as.",
+    "formation": "Noun + ごとき / Verb + がごとき",
+    "notes": [
+      "Classical / literary style for comparison.",
+      "Can carry a slightly dismissive or formal tone."
+    ],
+    "examples": [
+      {
+        "ja": "子供ごときが口を出すな。",
+        "translation": "Don’t interfere, you’re just a child."
+      },
+      {
+        "ja": "夢を見るがごとき出来事だった。",
+        "translation": "It was an event like a dream."
+      },
+      {
+        "ja": "彼のごとき天才は稀だ。",
+        "translation": "Geniuses like him are rare."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-009",
+    "pattern": "～がてら",
+    "meaning": "While; taking the opportunity to; at the same time.",
+    "formation": "Verb-stem + がてら",
+    "notes": [
+      "Doing a secondary action while doing a main one.",
+      "Often for casual or light activities. Same as N2 pattern."
+    ],
+    "examples": [
+      {
+        "ja": "散歩がてら本屋に寄った。",
+        "translation": "I stopped by the bookstore while taking a walk."
+      },
+      {
+        "ja": "運動がてら駅まで歩いた。",
+        "translation": "I walked to the station for exercise."
+      },
+      {
+        "ja": "旅行がてら温泉に入った。",
+        "translation": "I went to a hot spring while traveling."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-010",
+    "pattern": "～を皮切りに",
+    "meaning": "Starting with; beginning with; as the start of.",
+    "formation": "Noun + を皮切りに",
+    "notes": [
+      "Indicates the starting point of a series of events or actions.",
+      "Formal / written."
+    ],
+    "examples": [
+      {
+        "ja": "東京を皮切りに全国ツアーが始まった。",
+        "translation": "The national tour started with Tokyo."
+      },
+      {
+        "ja": "この事件を皮切りに次々と問題が起きた。",
+        "translation": "Starting with this incident, problems arose one after another."
+      },
+      {
+        "ja": "彼の発言を皮切りに議論が始まった。",
+        "translation": "The discussion began with his remark."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-011",
+    "pattern": "～をもって",
+    "meaning": "With; by means of; as of (a certain time).",
+    "formation": "Noun + をもって",
+    "notes": [
+      "Used to indicate the means or the point in time when something ends/begins.",
+      "Formal. Often in announcements."
+    ],
+    "examples": [
+      {
+        "ja": "本日をもって営業を終了します。",
+        "translation": "We will close business as of today."
+      },
+      {
+        "ja": "これをもって会議を終了します。",
+        "translation": "With this, we conclude the meeting."
+      },
+      {
+        "ja": "彼の努力をもって成功した。",
+        "translation": "He succeeded through his effort."
+      }
+    ],
+    "related": [
+      "n3-008"
+    ]
+  },
+  {
+    "id": "n1-012",
+    "pattern": "～が最後",
+    "meaning": "Once… (then it’s over / irreversible).",
+    "formation": "Verb-ta + が最後",
+    "notes": [
+      "Indicates that once something happens, the situation becomes irreversible or extreme.",
+      "Often negative or warning tone."
+    ],
+    "examples": [
+      {
+        "ja": "一度口を開いたが最後、止まらなくなった。",
+        "translation": "Once he started talking, he couldn’t stop."
+      },
+      {
+        "ja": "彼に任せたが最後、何も返ってこない。",
+        "translation": "Once you leave it to him, nothing comes back."
+      },
+      {
+        "ja": "飲み始めたが最後、朝まで続く。",
+        "translation": "Once he starts drinking, it continues until morning."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-013",
+    "pattern": "～まみれ",
+    "meaning": "Covered in; smeared with; full of.",
+    "formation": "Noun + まみれ",
+    "notes": [
+      "Indicates being thoroughly covered or stained with something (often negative).",
+      "Casual to semi-formal."
+    ],
+    "examples": [
+      {
+        "ja": "汗まみれになって働いた。",
+        "translation": "I worked covered in sweat."
+      },
+      {
+        "ja": "泥まみれの子供が帰ってきた。",
+        "translation": "A child covered in mud came home."
+      },
+      {
+        "ja": "血まみれの服を着ていた。",
+        "translation": "He was wearing clothes covered in blood."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-014",
+    "pattern": "～とあれば",
+    "meaning": "If it is for…; if the situation is…",
+    "formation": "Noun / Plain form + とあれば",
+    "notes": [
+      "Indicates willingness to do something if a certain condition or person is involved.",
+      "Often used with desire or necessity."
+    ],
+    "examples": [
+      {
+        "ja": "子供のためとあれば何でもする。",
+        "translation": "If it’s for the children, I’ll do anything."
+      },
+      {
+        "ja": "必要とあれば手伝います。",
+        "translation": "If it’s necessary, I’ll help."
+      },
+      {
+        "ja": "彼の頼みとあれば断れない。",
+        "translation": "If it’s his request, I can’t refuse."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-015",
+    "pattern": "～ともなると",
+    "meaning": "When it comes to; once one becomes; at the level of.",
+    "formation": "Noun + ともなると",
+    "notes": [
+      "Indicates a change in situation or expectations once a certain level or status is reached.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "社長ともなると責任が重い。",
+        "translation": "Once you become president, the responsibility is heavy."
+      },
+      {
+        "ja": "冬ともなると雪が降る。",
+        "translation": "When it becomes winter, it snows."
+      },
+      {
+        "ja": "大人ともなると我慢しなければならない。",
+        "translation": "Once you become an adult, you have to endure."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-016",
+    "pattern": "～なくしては",
+    "meaning": "Without; if not for.",
+    "formation": "Noun + なくしては",
+    "notes": [
+      "Indicates that something is impossible or difficult without a certain condition.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "努力なくしては成功できない。",
+        "translation": "You can’t succeed without effort."
+      },
+      {
+        "ja": "彼の助けなくしては完成しなかった。",
+        "translation": "It wouldn’t have been completed without his help."
+      },
+      {
+        "ja": "信頼なくしては関係は続かない。",
+        "translation": "A relationship can’t continue without trust."
+      }
+    ],
+    "related": [
+      "n1-017"
+    ]
+  },
+  {
+    "id": "n1-017",
+    "pattern": "～なしに",
+    "meaning": "Without; without doing.",
+    "formation": "Noun + なしに / Verb-nai + なしに",
+    "notes": [
+      "Indicates doing something without another action or condition.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "許可なしに入ってはいけない。",
+        "translation": "You must not enter without permission."
+      },
+      {
+        "ja": "挨拶なしに帰った。",
+        "translation": "He left without saying goodbye."
+      },
+      {
+        "ja": "努力なしに成功はない。",
+        "translation": "There is no success without effort."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-018",
+    "pattern": "～ならでは",
+    "meaning": "Unique to; only possible with; characteristic of.",
+    "formation": "Noun + ならでは",
+    "notes": [
+      "Emphasizes something that is special or only possible because of a particular person, place, or thing.",
+      "Positive tone."
+    ],
+    "examples": [
+      {
+        "ja": "京都ならではの雰囲気だ。",
+        "translation": "It’s an atmosphere unique to Kyoto."
+      },
+      {
+        "ja": "彼ならではの発想だ。",
+        "translation": "It’s an idea unique to him."
+      },
+      {
+        "ja": "日本ならではのサービスだ。",
+        "translation": "It’s service unique to Japan."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-019",
+    "pattern": "～に足る",
+    "meaning": "Worth; sufficient to; deserving of.",
+    "formation": "Verb-dictionary + に足る",
+    "notes": [
+      "Indicates that something is worthy or sufficient for a certain purpose.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "信頼するに足る人物だ。",
+        "translation": "He is a person worthy of trust."
+      },
+      {
+        "ja": "見るに足る映画だった。",
+        "translation": "It was a movie worth watching."
+      },
+      {
+        "ja": "彼の説明は納得するに足る。",
+        "translation": "His explanation is sufficient to convince."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-020",
+    "pattern": "～とあって",
+    "meaning": "Because of; due to; given that.",
+    "formation": "Plain form + とあって",
+    "notes": [
+      "Indicates a reason that leads to a certain result, often with a sense of expectation.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "連休とあって、道路は渋滞した。",
+        "translation": "Because it was a long weekend, the roads were congested."
+      },
+      {
+        "ja": "有名な俳優とあって、人が集まった。",
+        "translation": "Because he is a famous actor, people gathered."
+      },
+      {
+        "ja": "初めての海外旅行とあって、緊張した。",
+        "translation": "Because it was my first overseas trip, I was nervous."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-021",
+    "pattern": "～べく",
+    "meaning": "In order to (formal).",
+    "formation": "Verb (辞書-form) + べく",
+    "notes": [
+      "Purpose (literary/formal)."
+    ],
+    "examples": [
+      {
+        "ja": "合格すべく勉強した。",
+        "translation": "I studied in order to pass."
+      }
+    ],
+    "related": [
+      "n3-043"
+    ]
+  },
+  {
+    "id": "n1-022",
+    "pattern": "～かたがた",
+    "meaning": "While; at the same time; taking the opportunity to.",
+    "formation": "Noun + かたがた",
+    "notes": [
+      "Doing one thing while also accomplishing another purpose.",
+      "Formal / written. Often for visits or communications."
+    ],
+    "examples": [
+      {
+        "ja": "お見舞いかたがたお礼を申し上げます。",
+        "translation": "I would like to thank you while visiting you in the hospital."
+      },
+      {
+        "ja": "挨拶かたがた近況を報告します。",
+        "translation": "I will report on recent events while greeting you."
+      },
+      {
+        "ja": "視察かたがた意見を聞いた。",
+        "translation": "I heard opinions while inspecting."
+      }
+    ],
+    "related": [
+      "n1-009"
+    ]
+  },
+  {
+    "id": "n1-023",
+    "pattern": "～たところで",
+    "meaning": "Even if; no matter how much (with limited effect).",
+    "formation": "Verb-ta + ところで",
+    "notes": [
+      "Indicates that even if an action is done, the result will be limited or useless.",
+      "Often negative or resigned tone."
+    ],
+    "examples": [
+      {
+        "ja": "今さら謝ったところで許されない。",
+        "translation": "Even if you apologize now, you won’t be forgiven."
+      },
+      {
+        "ja": "急いだところで間に合わない。",
+        "translation": "Even if I hurry, I won’t make it."
+      },
+      {
+        "ja": "文句を言ったところで仕方がない。",
+        "translation": "There’s no point complaining."
+      }
+    ],
+    "related": [
+      "n4-025",
+      "n3-049"
+    ]
+  },
+  {
+    "id": "n1-024",
+    "pattern": "～であれ",
+    "meaning": "Whether… or…; even if.",
+    "formation": "Noun / な-adj + であれ",
+    "notes": [
+      "Used in pairs or lists to mean “whether A or B.”",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "学生であれ社会人であれ、努力は必要だ。",
+        "translation": "Whether student or working adult, effort is necessary."
+      },
+      {
+        "ja": "男であれ女であれ、平等であるべきだ。",
+        "translation": "Whether man or woman, they should be equal."
+      },
+      {
+        "ja": "誰であれルールは守らなければならない。",
+        "translation": "Whoever it is, the rules must be followed."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-025",
+    "pattern": "～にたえない",
+    "meaning": "Cannot bear / too much to.",
+    "formation": "Noun / Verb + にたえない",
+    "notes": [
+      "Unbearable or excessive."
+    ],
+    "examples": [
+      {
+        "ja": "感謝の念にたえない。",
+        "translation": "I cannot thank you enough."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-026",
+    "pattern": "～を限りに",
+    "meaning": "As of; ending with; from this point on.",
+    "formation": "Noun + を限りに",
+    "notes": [
+      "Indicates the final point or the end of something.",
+      "Often used for announcements of endings."
+    ],
+    "examples": [
+      {
+        "ja": "今日を限りにこの店は閉店します。",
+        "translation": "As of today, this shop will close."
+      },
+      {
+        "ja": "これを限りに二度と会わない。",
+        "translation": "This will be the last time we meet."
+      },
+      {
+        "ja": "今を限りに頑張る。",
+        "translation": "I’ll do my best from now on."
+      }
+    ],
+    "related": [
+      "n1-011"
+    ]
+  },
+  {
+    "id": "n1-027",
+    "pattern": "～ところを",
+    "meaning": "Even though; despite the situation; at a time when.",
+    "formation": "Plain form + ところを",
+    "notes": [
+      "Used when interrupting or commenting on a situation, often with gratitude or apology.",
+      "Common in polite expressions."
+    ],
+    "examples": [
+      {
+        "ja": "お忙しいところをすみません。",
+        "translation": "Sorry to bother you when you’re busy."
+      },
+      {
+        "ja": "休んでいるところを起こしてしまった。",
+        "translation": "I woke him up even though he was resting."
+      },
+      {
+        "ja": "危険なところを助けてくれた。",
+        "translation": "You helped me in a dangerous situation."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-028",
+    "pattern": "～にそくして",
+    "meaning": "In accordance with; based on; conforming to.",
+    "formation": "Noun + に即して",
+    "notes": [
+      "Indicates following rules, reality, or a certain standard.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "法律に即して判断する。",
+        "translation": "Judge in accordance with the law."
+      },
+      {
+        "ja": "現実に即した計画を立てる。",
+        "translation": "Make a plan based on reality."
+      },
+      {
+        "ja": "規則に即して行動する。",
+        "translation": "Act in accordance with the rules."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-029",
+    "pattern": "～とはいえ",
+    "meaning": "Although; even though; be that as it may.",
+    "formation": "Plain form + とはいえ",
+    "notes": [
+      "Concessive. Acknowledges a fact but presents a contrasting point.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "忙しいとはいえ、連絡くらいできるはずだ。",
+        "translation": "Even though you’re busy, you should at least be able to contact me."
+      },
+      {
+        "ja": "小さいとはいえ、役に立つ。",
+        "translation": "Even though it’s small, it’s useful."
+      },
+      {
+        "ja": "失敗したとはいえ、経験になった。",
+        "translation": "Even though I failed, it became experience."
+      }
+    ],
+    "related": [
+      "n1-064",
+      "n2-049"
+    ]
+  },
+  {
+    "id": "n1-030",
+    "pattern": "～ものを",
+    "meaning": "Even though; if only (regret / complaint).",
+    "formation": "Plain form + ものを",
+    "notes": [
+      "Expresses regret or mild complaint that something didn’t happen.",
+      "Often implies “it would have been better if…”"
+    ],
+    "examples": [
+      {
+        "ja": "知っているものを、教えてくれなかった。",
+        "translation": "Even though you knew, you didn’t tell me."
+      },
+      {
+        "ja": "早く言えばよかったものを。",
+        "translation": "If only you had said it earlier."
+      },
+      {
+        "ja": "もっと勉強すればよかったものを。",
+        "translation": "If only I had studied more."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n1-031",
+    "pattern": "～ようが",
+    "meaning": "No matter how; whether or not.",
+    "formation": "Verb-volitional + が / ようと",
+    "notes": [
+      "Indicates that the result doesn’t change regardless of the action.",
+      "Often used in pairs."
+    ],
+    "examples": [
+      {
+        "ja": "何をしようが彼の自由だ。",
+        "translation": "Whatever he does is his freedom."
+      },
+      {
+        "ja": "行こうが行くまいが関係ない。",
+        "translation": "Whether you go or not doesn’t matter."
+      },
+      {
+        "ja": "どう言おうが聞く耳を持たない。",
+        "translation": "No matter what I say, he won’t listen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-032",
+    "pattern": "～いかん",
+    "meaning": "Depending on; according to; whether or not.",
+    "formation": "Noun + いかん",
+    "notes": [
+      "Indicates that the outcome depends on a certain condition.",
+      "Formal. Often ～いかんによって or ～いかんでは."
+    ],
+    "examples": [
+      {
+        "ja": "結果いかんでは計画を変更する。",
+        "translation": "Depending on the result, we will change the plan."
+      },
+      {
+        "ja": "成績いかんによって進路が決まる。",
+        "translation": "The path is decided depending on the grades."
+      },
+      {
+        "ja": "天候いかんにかかわらず出発する。",
+        "translation": "We will depart regardless of the weather."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-033",
+    "pattern": "～と相まって",
+    "meaning": "Coupled with; together with; combined with.",
+    "formation": "Noun + と相まって",
+    "notes": [
+      "Indicates that two factors combine to produce a stronger effect.",
+      "Formal / written."
+    ],
+    "examples": [
+      {
+        "ja": "好天と相まって、祭りは大成功だった。",
+        "translation": "Coupled with the good weather, the festival was a great success."
+      },
+      {
+        "ja": "彼の才能と努力と相まって、成功した。",
+        "translation": "Combined with his talent and effort, he succeeded."
+      },
+      {
+        "ja": "円安と相まって輸出が増えた。",
+        "translation": "Combined with the weak yen, exports increased."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-034",
+    "pattern": "～をよそに",
+    "meaning": "Despite; ignoring; without regard to.",
+    "formation": "Noun + をよそに",
+    "notes": [
+      "Indicates doing something while ignoring or disregarding something else.",
+      "Often critical tone."
+    ],
+    "examples": [
+      {
+        "ja": "親の心配をよそに遊び続けた。",
+        "translation": "He kept playing, ignoring his parents’ worry."
+      },
+      {
+        "ja": "周りの反対をよそに結婚した。",
+        "translation": "They got married despite opposition from those around them."
+      },
+      {
+        "ja": "忠告をよそに同じ失敗を繰り返した。",
+        "translation": "He repeated the same mistake, ignoring the advice."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-035",
+    "pattern": "～ないまでも",
+    "meaning": "Even if not; if not quite; at least not.",
+    "formation": "Verb-nai + までも",
+    "notes": [
+      "Softens a statement by saying “even if not completely…”",
+      "Often followed by a milder alternative."
+    ],
+    "examples": [
+      {
+        "ja": "完璧でないまでも、十分だ。",
+        "translation": "Even if it’s not perfect, it’s enough."
+      },
+      {
+        "ja": "優勝できないまでも、入賞はしたい。",
+        "translation": "Even if I can’t win, I want to place."
+      },
+      {
+        "ja": "全部理解できないまでも、だいたいわかる。",
+        "translation": "Even if I can’t understand everything, I get the gist."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-036",
+    "pattern": "～てもさしつかえない",
+    "meaning": "It’s fine even if; no problem even if; may.",
+    "formation": "Verb-te + もさしつかえない",
+    "notes": [
+      "Gives permission or says something is acceptable.",
+      "Formal / polite."
+    ],
+    "examples": [
+      {
+        "ja": "明日来てもさしつかえありません。",
+        "translation": "It’s fine if you come tomorrow."
+      },
+      {
+        "ja": "質問してもさしつかえないです。",
+        "translation": "It’s okay to ask questions."
+      },
+      {
+        "ja": "少し遅れてもさしつかえない。",
+        "translation": "It’s no problem even if you’re a little late."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-037",
+    "pattern": "～たる",
+    "meaning": "As a; in the capacity of; worthy of being.",
+    "formation": "Noun + たる",
+    "notes": [
+      "Emphasizes the status or role someone should live up to.",
+      "Formal / written. Often critical when not met."
+    ],
+    "examples": [
+      {
+        "ja": "教師たる者は生徒の模範でなければならない。",
+        "translation": "As a teacher, one must be a model for students."
+      },
+      {
+        "ja": "大人たる者の責任だ。",
+        "translation": "It is the responsibility of an adult."
+      },
+      {
+        "ja": "リーダーたる者は決断しなければならない。",
+        "translation": "As a leader, one must make decisions."
+      }
+    ],
+    "related": [
+      "n3-050"
+    ]
+  },
+  {
+    "id": "n1-038",
+    "pattern": "～まじき",
+    "meaning": "Should not; unbecoming of; inappropriate for.",
+    "formation": "Verb-dictionary + まじき",
+    "notes": [
+      "Strongly indicates that an action is inappropriate for a certain role or status.",
+      "Formal / written. Often critical."
+    ],
+    "examples": [
+      {
+        "ja": "教師にあるまじき行為だ。",
+        "translation": "It is behavior unbecoming of a teacher."
+      },
+      {
+        "ja": "社会人としてあるまじき発言だ。",
+        "translation": "It is a remark inappropriate for a working adult."
+      },
+      {
+        "ja": "子供にあるまじき言葉を使った。",
+        "translation": "He used words unbecoming of a child."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-039",
+    "pattern": "～極まる",
+    "meaning": "Extremely; utterly; the height of.",
+    "formation": "な-adj stem + 極まる / い-adj + こと極まりない",
+    "notes": [
+      "Emphasizes an extreme degree, often negative.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "無礼極まる態度だ。",
+        "translation": "It’s an extremely rude attitude."
+      },
+      {
+        "ja": "危険極まりない行為だ。",
+        "translation": "It’s an extremely dangerous act."
+      },
+      {
+        "ja": "残念極まる結果だった。",
+        "translation": "It was an extremely regrettable result."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-040",
+    "pattern": "～にかこつけて",
+    "meaning": "Using… as an excuse; under the pretext of.",
+    "formation": "Noun + にかこつけて",
+    "notes": [
+      "Indicates doing something while using another reason as a cover or excuse.",
+      "Often slightly negative."
+    ],
+    "examples": [
+      {
+        "ja": "病気にかこつけて仕事を休んだ。",
+        "translation": "He took a day off using illness as an excuse."
+      },
+      {
+        "ja": "出張にかこつけて観光した。",
+        "translation": "He went sightseeing under the pretext of a business trip."
+      },
+      {
+        "ja": "忙しさにかこつけて連絡しなかった。",
+        "translation": "He didn’t contact me, using busyness as an excuse."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-041",
+    "pattern": "～に（は）あたらない",
+    "meaning": "Not worth; no need to; doesn’t warrant.",
+    "formation": "Verb-dictionary + にはあたらない",
+    "notes": [
+      "Indicates that something is not necessary or not worth doing.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "驚くにはあたらない。",
+        "translation": "There’s no need to be surprised."
+      },
+      {
+        "ja": "褒めるにはあたらない。",
+        "translation": "It’s not worth praising."
+      },
+      {
+        "ja": "心配するにはあたらない。",
+        "translation": "There’s no need to worry."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-042",
+    "pattern": "～にかたくない",
+    "meaning": "Not hard to; easy to imagine/understand.",
+    "formation": "Verb-dictionary + にかたくない",
+    "notes": [
+      "Indicates that something is easy to do, especially imagine or understand.",
+      "Formal. Common with 想像する / 理解する."
+    ],
+    "examples": [
+      {
+        "ja": "彼の気持ちは想像するにかたくない。",
+        "translation": "It’s not hard to imagine his feelings."
+      },
+      {
+        "ja": "その理由は理解するにかたくない。",
+        "translation": "It’s easy to understand the reason."
+      },
+      {
+        "ja": "結果は予想するにかたくない。",
+        "translation": "The result is not hard to predict."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-043",
+    "pattern": "～べからず",
+    "meaning": "Must not; should not (prohibition).",
+    "formation": "Verb-dictionary + べからず",
+    "notes": [
+      "Strong prohibition. Classical / formal written style.",
+      "Seen on signs or in formal writing."
+    ],
+    "examples": [
+      {
+        "ja": "入るべからず。",
+        "translation": "Do not enter."
+      },
+      {
+        "ja": "触るべからず。",
+        "translation": "Do not touch."
+      },
+      {
+        "ja": "ここに駐車するべからず。",
+        "translation": "Parking prohibited here."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-044",
+    "pattern": "～を禁じ得ない",
+    "meaning": "Cannot help but; cannot suppress.",
+    "formation": "Noun + を禁じ得ない",
+    "notes": [
+      "Expresses that one cannot control a strong emotion.",
+      "Formal. Common with 涙 / 怒り / 笑い."
+    ],
+    "examples": [
+      {
+        "ja": "その話を聞いて涙を禁じ得なかった。",
+        "translation": "Hearing that story, I couldn’t hold back my tears."
+      },
+      {
+        "ja": "彼の態度に怒りを禁じ得ない。",
+        "translation": "I can’t help but feel angry at his attitude."
+      },
+      {
+        "ja": "嬉しさに笑顔を禁じ得なかった。",
+        "translation": "I couldn’t suppress my smile from happiness."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-045",
+    "pattern": "～たりとも",
+    "meaning": "Not even; not a single.",
+    "formation": "Number + たりとも + Negative",
+    "notes": [
+      "Emphasizes “not even one” or the smallest amount.",
+      "Formal. Always with negative."
+    ],
+    "examples": [
+      {
+        "ja": "一秒たりとも無駄にできない。",
+        "translation": "I can’t waste even one second."
+      },
+      {
+        "ja": "一人たりとも見逃さない。",
+        "translation": "I won’t let even one person escape."
+      },
+      {
+        "ja": "一滴たりとも残さない。",
+        "translation": "I won’t leave even a single drop."
+      }
+    ],
+    "related": [
+      "n5-002"
+    ]
+  },
+  {
+    "id": "n1-046",
+    "pattern": "～きらいがある",
+    "meaning": "Tend to; have a tendency to; be inclined to.",
+    "formation": "Plain form + きらいがある",
+    "notes": [
+      "Indicates a tendency, often negative or undesirable.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "彼は物事を大げさに言うきらいがある。",
+        "translation": "He tends to exaggerate things."
+      },
+      {
+        "ja": "最近の若者はすぐに諦めるきらいがある。",
+        "translation": "Young people nowadays tend to give up easily."
+      },
+      {
+        "ja": "この地域は雨が多いきらいがある。",
+        "translation": "This area tends to have a lot of rain."
+      }
+    ],
+    "related": [
+      "n3-055"
+    ]
+  },
+  {
+    "id": "n1-047",
+    "pattern": "～しまつだ",
+    "meaning": "End up; result in (negative outcome).",
+    "formation": "Plain form + 始末だ",
+    "notes": [
+      "Indicates a bad or undesirable result after a series of events.",
+      "Critical or resigned tone. Formal."
+    ],
+    "examples": [
+      {
+        "ja": "結局、何もできずに終わる始末だ。",
+        "translation": "In the end, I ended up being able to do nothing."
+      },
+      {
+        "ja": "遅刻した上に忘れ物をする始末だ。",
+        "translation": "On top of being late, I ended up forgetting something."
+      },
+      {
+        "ja": "お金を借りて返す始末だ。",
+        "translation": "I ended up borrowing money and having to pay it back."
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  },
+  {
+    "id": "n1-048",
+    "pattern": "～を余儀なくされる",
+    "meaning": "Be forced to; have no choice but to.",
+    "formation": "Noun + を余儀なくされる",
+    "notes": [
+      "Indicates being compelled to do something due to circumstances.",
+      "Formal / written."
+    ],
+    "examples": [
+      {
+        "ja": "天候不良で試合の中止を余儀なくされた。",
+        "translation": "Due to bad weather, the match was forced to be canceled."
+      },
+      {
+        "ja": "会社の都合で転勤を余儀なくされた。",
+        "translation": "Due to company circumstances, I was forced to transfer."
+      },
+      {
+        "ja": "病気で休職を余儀なくされた。",
+        "translation": "Due to illness, I was forced to take leave."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-049",
+    "pattern": "～てやまない",
+    "meaning": "Never stop; always; deeply (emotion).",
+    "formation": "Verb-te + やまない",
+    "notes": [
+      "Expresses a continuous, deep emotion or wish.",
+      "Formal. Common with 祈る / 愛する / 尊敬する."
+    ],
+    "examples": [
+      {
+        "ja": "皆様のご健康を祈ってやみません。",
+        "translation": "I never stop praying for your good health."
+      },
+      {
+        "ja": "彼を尊敬してやまない。",
+        "translation": "I never stop respecting him."
+      },
+      {
+        "ja": "故郷を愛してやまない。",
+        "translation": "I never stop loving my hometown."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-050",
+    "pattern": "～割りに（は）",
+    "meaning": "For; considering; in spite of.",
+    "formation": "Noun / Plain form + 割に",
+    "notes": [
+      "Indicates that the result is surprising given the condition.",
+      "Can be positive or negative."
+    ],
+    "examples": [
+      {
+        "ja": "年齢の割に若く見える。",
+        "translation": "He looks young for his age."
+      },
+      {
+        "ja": "勉強した割には成績が悪い。",
+        "translation": "Considering how much I studied, my grades are bad."
+      },
+      {
+        "ja": "値段の割に美味しい。",
+        "translation": "It’s delicious for the price."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-051",
+    "pattern": "～かいもなく",
+    "meaning": "In vain; to no avail; without result.",
+    "formation": "Noun + のかいもなく",
+    "notes": [
+      "Indicates that effort or expectation was wasted.",
+      "Formal. Often 努力のかいもなく / 期待のかいもなく."
+    ],
+    "examples": [
+      {
+        "ja": "努力のかいもなく、失敗した。",
+        "translation": "My efforts were in vain and I failed."
+      },
+      {
+        "ja": "期待のかいもなく、結果は出なかった。",
+        "translation": "Expectations were in vain and there were no results."
+      },
+      {
+        "ja": "準備のかいもなく、雨で中止になった。",
+        "translation": "Preparations were in vain and it was canceled due to rain."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-052",
+    "pattern": "～だけまし",
+    "meaning": "At least; better than nothing; thankful that.",
+    "formation": "Plain form + だけまし",
+    "notes": [
+      "Expresses that the situation could be worse, so one should be somewhat grateful.",
+      "Casual to semi-formal."
+    ],
+    "examples": [
+      {
+        "ja": "怪我しなかっただけましだ。",
+        "translation": "At least I wasn’t injured."
+      },
+      {
+        "ja": "雨が降らなかっただけましだ。",
+        "translation": "At least it didn’t rain."
+      },
+      {
+        "ja": "仕事があるだけましだ。",
+        "translation": "At least I have a job."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-053",
+    "pattern": "～ないではすまない",
+    "meaning": "Cannot get away without; must; will not be okay unless.",
+    "formation": "Verb-nai + ではすまない",
+    "notes": [
+      "Indicates that one must do something; there is no way to avoid it.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "謝らないではすまない。",
+        "translation": "I can’t get away without apologizing."
+      },
+      {
+        "ja": "この問題は解決しないではすまない。",
+        "translation": "This problem won’t be okay unless it’s solved."
+      },
+      {
+        "ja": "報告しないではすまない事態だ。",
+        "translation": "It’s a situation that won’t be okay unless reported."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-054",
+    "pattern": "～をふまえて",
+    "meaning": "Based on; taking into account; in light of.",
+    "formation": "Noun + を踏まえて",
+    "notes": [
+      "Indicates making a decision or action while considering previous information or conditions.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "前回の結果を踏まえて計画を立てる。",
+        "translation": "We make a plan based on the previous results."
+      },
+      {
+        "ja": "意見を踏まえて結論を出す。",
+        "translation": "We reach a conclusion taking opinions into account."
+      },
+      {
+        "ja": "現状を踏まえて判断する。",
+        "translation": "We judge in light of the current situation."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-055",
+    "pattern": "～をおして",
+    "meaning": "Despite; pushing through; against.",
+    "formation": "Noun + を押して",
+    "notes": [
+      "Indicates doing something despite opposition or difficulty.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "周囲の反対を押して実行した。",
+        "translation": "He carried it out despite opposition from those around him."
+      },
+      {
+        "ja": "病気を押して出席した。",
+        "translation": "He attended despite his illness."
+      },
+      {
+        "ja": "雨を押して試合は行われた。",
+        "translation": "The match was held despite the rain."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-056",
+    "pattern": "～を経て",
+    "meaning": "Through; after going through; via.",
+    "formation": "Noun + を経て",
+    "notes": [
+      "Indicates the process or stages one goes through.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "多くの困難を経て成功した。",
+        "translation": "He succeeded after going through many difficulties."
+      },
+      {
+        "ja": "長い議論を経て結論が出た。",
+        "translation": "A conclusion was reached after long discussion."
+      },
+      {
+        "ja": "試験を経て合格した。",
+        "translation": "He passed after going through the exam."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-057",
+    "pattern": "～ゆえ",
+    "meaning": "Because of; due to; for the reason of.",
+    "formation": "Noun / Plain form + ゆえ",
+    "notes": [
+      "Formal / literary reason expression.",
+      "Similar to ゆえに but can stand alone or with の."
+    ],
+    "examples": [
+      {
+        "ja": "若さゆえの過ちだ。",
+        "translation": "It’s a mistake due to youth."
+      },
+      {
+        "ja": "彼の努力ゆえの成功だ。",
+        "translation": "It’s success due to his effort."
+      },
+      {
+        "ja": "貧乏ゆえに教育を受けられなかった。",
+        "translation": "Because of poverty, he couldn’t receive an education."
+      }
+    ],
+    "related": [
+      "n2-021"
+    ]
+  },
+  {
+    "id": "n1-058",
+    "pattern": "～ながらも",
+    "meaning": "Although; even while; despite.",
+    "formation": "Verb-stem / Noun + ながらも",
+    "notes": [
+      "Concessive. Doing or being something while also having a contrasting situation.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "小さいながらも役に立つ。",
+        "translation": "Even though it’s small, it’s useful."
+      },
+      {
+        "ja": "知っていながらも言わなかった。",
+        "translation": "Even though he knew, he didn’t say."
+      },
+      {
+        "ja": "忙しいながらも楽しんでいる。",
+        "translation": "Even while busy, he’s enjoying himself."
+      }
+    ],
+    "related": [
+      "n4-031",
+      "n2-049"
+    ]
+  },
+  {
+    "id": "n1-059",
+    "pattern": "～ことなしに",
+    "meaning": "Without; without doing.",
+    "formation": "Verb-dictionary + ことなしに",
+    "notes": [
+      "Indicates doing something without performing another action.",
+      "Formal. Similar to ～なしに."
+    ],
+    "examples": [
+      {
+        "ja": "努力することなしに成功はない。",
+        "translation": "There is no success without effort."
+      },
+      {
+        "ja": "許可を得ることなしに使用してはならない。",
+        "translation": "You must not use it without obtaining permission."
+      },
+      {
+        "ja": "誰にも言うことなしに去った。",
+        "translation": "He left without telling anyone."
+      }
+    ],
+    "related": [
+      "n1-017"
+    ]
+  },
+  {
+    "id": "n1-060",
+    "pattern": "～ではあるまいし",
+    "meaning": "It’s not like; it’s not as if.",
+    "formation": "Noun + ではあるまいし",
+    "notes": [
+      "Used to criticize or point out that something is unnecessary or inappropriate.",
+      "Often implies “you’re not X, so why…?”"
+    ],
+    "examples": [
+      {
+        "ja": "子供ではあるまいし、そんなことするな。",
+        "translation": "It’s not like you’re a child, so don’t do that."
+      },
+      {
+        "ja": "初心者ではあるまいし、こんなミスはしないはずだ。",
+        "translation": "It’s not like you’re a beginner, so you shouldn’t make this kind of mistake."
+      },
+      {
+        "ja": "他人ではあるまいし、助けてあげよう。",
+        "translation": "It’s not like he’s a stranger, so let’s help him."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-061",
+    "pattern": "～てからというもの",
+    "meaning": "Ever since; since the time.",
+    "formation": "Verb-te + からというもの",
+    "notes": [
+      "Emphasizes a continuous state or change since a certain point in time.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "彼と出会ってからというもの、毎日が楽しい。",
+        "translation": "Ever since I met him, every day has been fun."
+      },
+      {
+        "ja": "その事件が起きてからというもの、町は静かになった。",
+        "translation": "Ever since that incident happened, the town has become quiet."
+      },
+      {
+        "ja": "転職してからというもの、生活が変わった。",
+        "translation": "Ever since I changed jobs, my life has changed."
+      }
+    ],
+    "related": [
+      "n5-040"
+    ]
+  },
+  {
+    "id": "n1-062",
+    "pattern": "～としたところで",
+    "meaning": "Even if; no matter how much (limited effect).",
+    "formation": "Plain form + としたところで",
+    "notes": [
+      "Indicates that even if something is assumed or done, the result is limited.",
+      "Similar to ～たところで."
+    ],
+    "examples": [
+      {
+        "ja": "今から頑張ったとしたところで、間に合わない。",
+        "translation": "Even if I start working hard now, I won’t make it."
+      },
+      {
+        "ja": "謝ったとしたところで、許されないだろう。",
+        "translation": "Even if you apologize, you probably won’t be forgiven."
+      },
+      {
+        "ja": "調べたとしたところで、答えは出ない。",
+        "translation": "Even if I investigate, I won’t find the answer."
+      }
+    ],
+    "related": [
+      "n1-023"
+    ]
+  },
+  {
+    "id": "n1-063",
+    "pattern": "～（で）すら",
+    "meaning": "Even; not even.",
+    "formation": "Noun + すら",
+    "notes": [
+      "Emphasizes an extreme example. “Even X (the least expected).”",
+      "Formal. Can be used with positive or negative."
+    ],
+    "examples": [
+      {
+        "ja": "彼ですら知らなかった。",
+        "translation": "Even he didn’t know."
+      },
+      {
+        "ja": "子供ですらできる問題だ。",
+        "translation": "It’s a problem that even children can do."
+      },
+      {
+        "ja": "名前すら思い出せない。",
+        "translation": "I can’t even remember the name."
+      }
+    ],
+    "related": [
+      "n3-039"
+    ]
+  },
+  {
+    "id": "n1-064",
+    "pattern": "～といえども",
+    "meaning": "Even if; although; even though.",
+    "formation": "Plain form / Noun + といえども",
+    "notes": [
+      "Strong concessive. Acknowledges something but presents a contrasting reality.",
+      "Formal / written."
+    ],
+    "examples": [
+      {
+        "ja": "専門家といえども、間違えることがある。",
+        "translation": "Even experts can make mistakes."
+      },
+      {
+        "ja": "子供といえども、ルールは守らなければならない。",
+        "translation": "Even children must follow the rules."
+      },
+      {
+        "ja": "忙しいといえども、連絡はできるはずだ。",
+        "translation": "Even if you’re busy, you should be able to contact me."
+      }
+    ],
+    "related": [
+      "n1-029"
+    ]
+  },
+  {
+    "id": "n1-065",
+    "pattern": "～っぱなし",
+    "meaning": "Leave as is; keep doing; leave in a state.",
+    "formation": "Verb-stem + っぱなし",
+    "notes": [
+      "Indicates leaving something in a certain state without finishing or cleaning up.",
+      "Often negative or critical."
+    ],
+    "examples": [
+      {
+        "ja": "窓を開けっぱなしにした。",
+        "translation": "I left the window open."
+      },
+      {
+        "ja": "電気をつけっぱなしで出かけた。",
+        "translation": "I went out with the lights left on."
+      },
+      {
+        "ja": "彼は言いっぱなしで何もしない。",
+        "translation": "He just says things and doesn’t do anything."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-066",
+    "pattern": "～ずくめ",
+    "meaning": "All; nothing but; entirely.",
+    "formation": "Noun + ずくめ",
+    "notes": [
+      "Indicates that something is entirely composed of a certain quality or thing.",
+      "Often positive or descriptive."
+    ],
+    "examples": [
+      {
+        "ja": "黒ずくめの服装。",
+        "translation": "An all-black outfit."
+      },
+      {
+        "ja": "いいことずくめの一年だった。",
+        "translation": "It was a year full of good things."
+      },
+      {
+        "ja": "規則ずくめの生活。",
+        "translation": "A life full of rules."
+      }
+    ],
+    "related": [
+      "n1-013"
+    ]
+  },
+  {
+    "id": "n1-067",
+    "pattern": "～ながらに",
+    "meaning": "While; in the state of; as is.",
+    "formation": "Verb-stem / Noun + ながらに",
+    "notes": [
+      "Indicates doing something while in a certain state.",
+      "Formal / literary."
+    ],
+    "examples": [
+      {
+        "ja": "生まれながらに才能があった。",
+        "translation": "He had talent from birth."
+      },
+      {
+        "ja": "涙ながらに訴えた。",
+        "translation": "He appealed while in tears."
+      },
+      {
+        "ja": "昔ながらの方法で作っている。",
+        "translation": "It’s made in the traditional way."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n1-068",
+    "pattern": "～にもまして",
+    "meaning": "Even more than; above all; more than ever.",
+    "formation": "Noun + にもまして",
+    "notes": [
+      "Emphasizes that something is greater than another thing.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "去年にもまして今年は暑い。",
+        "translation": "This year is even hotter than last year."
+      },
+      {
+        "ja": "何にもまして健康が大事だ。",
+        "translation": "Above all, health is important."
+      },
+      {
+        "ja": "以前にもまして忙しくなった。",
+        "translation": "I’ve become busier than ever before."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-069",
+    "pattern": "～にひきかえ",
+    "meaning": "In contrast to; whereas; compared to.",
+    "formation": "Noun + にひきかえ",
+    "notes": [
+      "Used to contrast two things.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "兄にひきかえ、弟は勉強が嫌いだ。",
+        "translation": "In contrast to the older brother, the younger brother hates studying."
+      },
+      {
+        "ja": "去年にひきかえ、今年は客が多い。",
+        "translation": "Compared to last year, there are more customers this year."
+      },
+      {
+        "ja": "彼にひきかえ、私は何もできない。",
+        "translation": "In contrast to him, I can’t do anything."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n1-070",
+    "pattern": "～はおろか",
+    "meaning": "Let alone; not to mention; much less.",
+    "formation": "Noun + はおろか",
+    "notes": [
+      "Indicates that even a more basic or expected thing is not true, so a higher one is even less so.",
+      "Formal. Often with negative."
+    ],
+    "examples": [
+      {
+        "ja": "漢字はおろか、ひらがなも書けない。",
+        "translation": "He can’t even write hiragana, let alone kanji."
+      },
+      {
+        "ja": "食事はおろか、水すら飲めなかった。",
+        "translation": "I couldn’t even drink water, let alone eat."
+      },
+      {
+        "ja": "歩くのはおろか、立つことすら難しい。",
+        "translation": "Standing is difficult, let alone walking."
+      }
+    ],
+    "related": []
+  }
+]
