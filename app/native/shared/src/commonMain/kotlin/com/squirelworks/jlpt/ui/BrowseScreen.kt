@@ -100,6 +100,9 @@ fun BrowseScreen(model: StudyAppModel, route: Route.Browse) {
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+                if (route.section != Section.Grammar && model.settings.showErrataMarks) {
+                    MarksLegend(includeTranslation = model.showsTranslationMark())
+                }
                 StudyOutlinedButton(text.flashcards, onClick = model::openCards, modifier = Modifier.fillMaxWidth())
             }
             when {
@@ -124,7 +127,7 @@ fun BrowseScreen(model: StudyAppModel, route: Route.Browse) {
             onDismissRequest = { showMarks = false },
             confirmButton = { StudyTextButton(text.back) { showMarks = false } },
             title = { StudyText(text.marksTitle, style = MaterialTheme.typography.titleLarge) },
-            text = { MarksLegend() },
+            text = { MarksLegend(includeTranslation = model.showsTranslationMark()) },
         )
     }
 }
@@ -181,11 +184,12 @@ internal fun NumberBadge(label: String, marks: String) {
 }
 
 @Composable
-internal fun MarksLegend() {
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+internal fun MarksLegend(includeTranslation: Boolean) {
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         LtrText(MARK_STAR, style = MaterialTheme.typography.bodyMedium)
         LtrText(MARK_FILLED, style = MaterialTheme.typography.bodyMedium)
-        LtrText(MARK_TRANSLATION, style = MaterialTheme.typography.bodyMedium)
-        LtrText(MARK_RESERVED, style = MaterialTheme.typography.bodyMedium)
+        if (includeTranslation) {
+            LtrText(MARK_TRANSLATION, style = MaterialTheme.typography.bodyMedium)
+        }
     }
 }

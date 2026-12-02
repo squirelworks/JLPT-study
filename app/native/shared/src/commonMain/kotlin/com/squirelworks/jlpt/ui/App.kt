@@ -63,7 +63,11 @@ class StudyAppModel(
 
     val manifest get() = repository.manifest
 
-    val language get() = manifest.language(settings.languageCode) ?: manifest.languages.first()
+    val language get() = manifest.language(settings.languageCode)
+        ?: manifest.languagesForPicker().firstOrNull()
+        ?: manifest.languages.first()
+
+    fun showsTranslationMark(): Boolean = repository.showsTranslationMark(settings.languageCode)
 
     fun update(block: (StudySettings) -> StudySettings) {
         settings = block(settings)

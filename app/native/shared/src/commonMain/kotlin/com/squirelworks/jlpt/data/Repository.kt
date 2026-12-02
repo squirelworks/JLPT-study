@@ -30,6 +30,12 @@ class StudyRepository(private val source: StudySource) {
     fun language(code: String): Language =
         manifest.language(code) ?: error("Unknown language '$code'")
 
+    /** Whether this language's lists include the `‡` mark. */
+    fun showsTranslationMark(languageCode: String): Boolean {
+        val folder = manifest.language(languageCode)?.folder ?: return false
+        return errata.showsTranslationMark(folder)
+    }
+
     suspend fun page(
         section: Section,
         chosen: Level,

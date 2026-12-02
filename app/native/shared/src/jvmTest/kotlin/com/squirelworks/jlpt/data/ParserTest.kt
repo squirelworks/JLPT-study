@@ -84,7 +84,8 @@ class ManifestGrammarTest {
         assertNull(japanese.folder)
         assertEquals(ScriptDirection.Ltr, japanese.direction)
         val names = manifest.languagesForPicker().map { it.name }
-        assertEquals(listOf("Arabic", "Chinese", "English", "Japanese"), names)
+        assertEquals(listOf("Chinese", "English", "Japanese"), names)
+        assertTrue(manifest.languagesForPicker().none { it.code == "ar" })
         assertEquals(2, manifest.entries.getValue(Section.Vocabulary).getValue(Level.N5))
     }
 
@@ -159,6 +160,24 @@ class ErrataTest {
         val grammar = repo.loaded(Section.Grammar, Level.N5, "ar", cumulative = true, easiestFirst = false)
         assertTrue(grammar.entries.all { it.marks.isEmpty() })
     }
+
+    @Test
+    fun traditionalChineseNotesDoNotGetTheTranslationMark() {
+        val header = "level\tsection\trow\theadword\tenglish\ttranslated\treason\n"
+        val row = "N5\tkanji\t1\t日\tx\ty\tz\n"
+        val source = object : StudySource {
+            private val files = mapOf(
+                "errata/translation-notes-chinese-traditional.tsv" to header + row,
+                "errata/translation-notes-arabic.tsv" to header + row,
+            )
+            override fun read(path: String): ByteArray? = files[path]?.encodeToByteArray()
+        }
+        val index = ErrataIndex.load(source, listOf("chinese-traditional", "arabic"))
+        assertEquals("", index.marks(Level.N5, Section.Kanji, 1, "chinese-traditional"))
+        assertEquals("\u2021", index.marks(Level.N5, Section.Kanji, 1, "arabic"))
+        assertEquals(false, index.showsTranslationMark("chinese-traditional"))
+        assertEquals(true, index.showsTranslationMark("arabic"))
+    }
 }
 
 class RepositoryTest {
@@ -227,7 +246,8 @@ class BundledDataTest {
     fun copiedRepositoryDataParses() {
         val manifest = ManifestParser.parse(resource("manifest.json"))
         assertEquals(1, manifest.schemaVersion)
-        assertEquals(13, manifest.languages.size)
+        assertEquals(14, manifest.languages.size)
+        assertTrue(manifest.languages.any { it.code == "zh-Hant-TW" && it.folder == "chinese-traditional" && it.complete })
         assertTrue(manifest.languages.any { it.direction == ScriptDirection.Rtl })
         val kanji = Tables.kanji(resource("N5/kanji/kanji.csv"), "N5/kanji/kanji.csv")
         assertTrue(kanji.isNotEmpty())

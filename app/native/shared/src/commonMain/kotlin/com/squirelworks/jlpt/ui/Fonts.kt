@@ -15,6 +15,8 @@ import com.squirelworks.jlpt.generated.resources.notosanscjkkr_bold
 import com.squirelworks.jlpt.generated.resources.notosanscjkkr_regular
 import com.squirelworks.jlpt.generated.resources.notosanscjksc_bold
 import com.squirelworks.jlpt.generated.resources.notosanscjksc_regular
+import com.squirelworks.jlpt.generated.resources.notosanscjktc_bold
+import com.squirelworks.jlpt.generated.resources.notosanscjktc_regular
 import com.squirelworks.jlpt.generated.resources.notosansdevanagari_bold
 import com.squirelworks.jlpt.generated.resources.notosansdevanagari_regular
 import org.jetbrains.compose.resources.Font
@@ -30,6 +32,7 @@ fun rememberScriptFamily(face: ScriptFace, han: HanRegion): FontFamily {
     return when (cjkFace(face, han)) {
         CjkFace.Japanese -> rememberCjkFamily(CjkFace.Japanese)
         CjkFace.Simplified -> rememberCjkFamily(CjkFace.Simplified)
+        CjkFace.Traditional -> rememberCjkFamily(CjkFace.Traditional)
         CjkFace.Korean -> rememberCjkFamily(CjkFace.Korean)
         null -> when (face) {
             ScriptFace.Arabic -> arabic
@@ -43,6 +46,7 @@ fun rememberScriptFamily(face: ScriptFace, han: HanRegion): FontFamily {
 fun rememberCjkFamily(face: CjkFace): FontFamily = when (face) {
     CjkFace.Japanese -> rememberFamily(Res.font.notosanscjkjp_regular, Res.font.notosanscjkjp_bold)
     CjkFace.Simplified -> rememberFamily(Res.font.notosanscjksc_regular, Res.font.notosanscjksc_bold)
+    CjkFace.Traditional -> rememberFamily(Res.font.notosanscjktc_regular, Res.font.notosanscjktc_bold)
     CjkFace.Korean -> rememberFamily(Res.font.notosanscjkkr_regular, Res.font.notosanscjkkr_bold)
 }
 

@@ -68,8 +68,9 @@ data class Manifest(
     fun language(code: String): Language? = languages.firstOrNull { it.code == code }
 
     /** English name, A to Z. Japanese is the default selection, not a pinned row. */
+    /** Complete languages only, A to Z by English name. Japanese is the default, not a pinned row. */
     fun languagesForPicker(): List<Language> =
-        languages.sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.name })
+        languages.filter { it.complete }.sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.name })
 }
 
 data class VocabularyRow(

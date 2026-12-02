@@ -17,12 +17,14 @@ enum class ScriptFace {
 enum class HanRegion {
     Japanese,
     Simplified,
+    Traditional,
     Korean,
 }
 
 enum class CjkFace {
     Japanese,
     Simplified,
+    Traditional,
     Korean,
 }
 
@@ -33,6 +35,7 @@ enum class CjkFace {
  */
 fun hanRegionFor(languageCode: String): HanRegion = when (languageCode) {
     "zh-Hans" -> HanRegion.Simplified
+    "zh-Hant-TW" -> HanRegion.Traditional
     "ko" -> HanRegion.Korean
     else -> HanRegion.Japanese
 }
@@ -72,6 +75,7 @@ fun cjkFace(script: ScriptFace, han: HanRegion): CjkFace? = when (script) {
     ScriptFace.Han -> when (han) {
         HanRegion.Japanese -> CjkFace.Japanese
         HanRegion.Simplified -> CjkFace.Simplified
+        HanRegion.Traditional -> CjkFace.Traditional
         HanRegion.Korean -> CjkFace.Korean
     }
     else -> null

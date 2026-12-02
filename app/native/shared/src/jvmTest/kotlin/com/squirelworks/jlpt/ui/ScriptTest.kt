@@ -34,6 +34,7 @@ class ScriptTest {
     @Test
     fun chineseAndKoreanContentUseTheirHanFace() {
         assertEquals(HanRegion.Simplified, hanRegionFor("zh-Hans"))
+        assertEquals(HanRegion.Traditional, hanRegionFor("zh-Hant-TW"))
         assertEquals(HanRegion.Korean, hanRegionFor("ko"))
         assertEquals(HanRegion.Japanese, hanRegionFor("ja"))
         assertEquals(HanRegion.Japanese, hanRegionFor("en"))
@@ -46,6 +47,7 @@ class ScriptTest {
         assertEquals(CjkFace.Japanese, cjkFace(ScriptFace.Kana, HanRegion.Simplified))
         assertEquals(CjkFace.Japanese, cjkFace(ScriptFace.Kana, HanRegion.Korean))
         assertEquals(CjkFace.Simplified, cjkFace(ScriptFace.Han, HanRegion.Simplified))
+        assertEquals(CjkFace.Traditional, cjkFace(ScriptFace.Han, HanRegion.Traditional))
         assertEquals(CjkFace.Korean, cjkFace(ScriptFace.Han, HanRegion.Korean))
         assertEquals(CjkFace.Korean, cjkFace(ScriptFace.Hangul, HanRegion.Japanese))
         assertEquals(CjkFace.Korean, cjkFace(ScriptFace.Hangul, HanRegion.Simplified))

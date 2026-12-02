@@ -97,9 +97,12 @@ fun AboutScreen(model: StudyAppModel) {
             ) {
                 StudyText("JLPT Study", style = MaterialTheme.typography.headlineSmall)
                 StudyText(DISCLAIMER)
-                StudyText(ATTRIBUTION)
+                StudyText(SOURCE_CREDIT)
+                StudyText(GLOSS_NOTE)
+                StudyText(OUR_LICENCE)
+                StudyText(CREDIT_LINE)
                 StudyText(text.marksTitle, style = MaterialTheme.typography.titleMedium)
-                MarksLegend()
+                MarksLegend(includeTranslation = model.showsTranslationMark())
                 StudyText(FONT_NOTE)
                 StudyText(OFFLINE_NOTE)
             }
