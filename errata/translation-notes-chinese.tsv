@@ -37,3 +37,24 @@ N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to fee
 N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	变化	English gives goblin senses; reading へんか is change
 N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	寻求；请求；要求；想要；希望；寻找；追求（快乐）；找（工作）	"English ends with a dangling comma after ""to hunt (a job)"""
 N3	vocabulary	1788	来	,for (10 days),next (year)	下（十天）；明年	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
+N3	vocabulary	116	命	command,decree,life,destiny	生命；命运	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards,since then,in the future	后面；背后	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family,distinguished family	房东	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	腰带；衣带	conduction band is not おび; the headword is a sash
+N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	钱；金属	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	花纹；性格	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	布料；面团	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	强有力	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady,lady in waiting	局；部门	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	657	盛り	helping,serving	最盛期；巅峰	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	纸币	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	州	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	1015	側	side,edge,third person	旁边；附近	third person does not match そば, which means beside or near
+N3	vocabulary	1098	偶	even number,couple,man and wife,friend	偶尔；偶然	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1369	能	being skilled in,nicely,properly	才能；能力	nicely and properly fit よく; のう is ability
+N3	vocabulary	1503	無	nothing,naught,nil,zero	无；没有	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1528	縁	a means, e.g. of living	边缘；边	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1709	素	prime	原料；基础	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1794	陸	six (used in legal documents)	陆地	six in legal documents is ろく; りく is land
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	排除；除法（x/3）；废除；取消；除了	"comma in ""division (x, 3)"" stands for the slash in x/3"
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	悲伤；痛惜；后悔	jail cell does not belong to 悲
