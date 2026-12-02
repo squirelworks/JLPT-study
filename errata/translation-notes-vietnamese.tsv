@@ -1,0 +1,135 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	xà phòng	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	một nửa	English says half minute; 半分 is half
+N4	vocabulary	50	受付	receipt	quầy tiếp tân	English says receipt; 受付 is the reception desk
+N4	vocabulary	266	しかる	a particular	mắng, quở trách	English says a particular; しかる is to scold
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	loại bỏ, trừ đi, bỏ	comma in "division (x, 3)" stands for a slash; Japanese explainer is to remove or exclude
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	buồn, đau thương	jail cell does not belong to 悲; Japanese explainer is sorrow
+N3	vocabulary	63	いえ	TODO same as いいえ?	không	English is a TODO pointing at いいえ; translated as no
+N3	vocabulary	116	命	command,decree,life,destiny	mạng sống, sinh mệnh	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards,since then,in the future	phía sau, đằng sau	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family,distinguished family	chủ nhà	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	dải lưng, đai áo	conduction band is not おび; the headword is a sash
+N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	tiền, kim loại	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	hoa văn, tính cách	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	vải, bột nhào	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	mạnh, có sức mạnh	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady,lady in waiting	cục, phòng ban	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland,grand,(electrical) ground	sân vận động	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping,serving	lúc cực thịnh, độ rộ	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	chống đỡ, đỡ từ bên dưới	English gives blocked or choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	tiền giấy	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	bang, tỉnh	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	925	角	horn	góc	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change,to be of use,to reach to	làm	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	sinh vật	English says raw food; headword means a living thing
+N3	vocabulary	1009	そっと	face of the earth	khẽ, nhẹ nhàng	English says face of the earth; headword means softly or quietly
+N3	vocabulary	1015	側	side,edge,third person	bên cạnh, gần	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	chỉ, mỗi	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number,couple,man and wife,friend	thỉnh thoảng, đôi khi	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	vậy thì, thế thì	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child,servant,foolishness	thế nào	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	xin hãy, mong rằng	English says copper coin; どうか is a plea
+N3	vocabulary	1300	なお	straight,mischief,ordinary,common	hơn nữa, vẫn	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change,to be of use,to reach to	trở thành, trở nên	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	sự nổi tiếng, được ưa chuộng	English says sign of life; reading にんき is popularity
+N3	vocabulary	1369	能	being skilled in,nicely,properly	năng lực, tài năng	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear,put on (sword)	vâng, dạ	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag,bug	túi xách	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing,naught,nil,zero	không, không có	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1528	縁	a means, e.g. of living	mép, rìa	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	chạm, đề cập	English ends in a cut-off fragment; Japanese explainer is to touch or mention
+N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	sự thay đổi, biến đổi	English gives goblin senses; reading へんか is change
+N3	vocabulary	1709	素	prime	nguyên liệu, cơ sở	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	tìm, yêu cầu	English ends with a dangling comma; Japanese explainer is to seek or request
+N3	vocabulary	1788	来	,for (10 days),next (year)	tới, sau	English begins with a comma and is cut off; Japanese explainer is the next year, month, or week
+N3	vocabulary	1794	陸	six (used in legal documents)	đất liền	six in legal documents is ろく; りく is land
+N2	kanji	23	比	compare, race, ratio, Philipines	so sánh, thi đấu, tỉ lệ, Phi Luật Tân	Tanos spells Philippines as Philipines; gloss uses the country name
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	phía kia, đằng kia	English says duck, a probable typo for あひる; Japanese master glosses あひら as あちら
+N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	thay thế, làm thay	English contains leftover tag markup (v5r,vi); Japanese explainer is to take someone's place
+N2	vocabulary	409	斬る	(v5r) to behead,to murder	chém, chặt	English contains leftover tag markup (v5r); Japanese explainer is to cut with a blade
+N2	vocabulary	439	工夫	labourer,worker	nghĩ cách, cải tiến	English gloss belongs to the reading こうふ, not くふう; Japanese explainer is devising a better way
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	cảm ơn vì đã vất vả	English is truncated mid-phrase; ご苦労様 thanks someone for their trouble
+N2	vocabulary	918	せめて	offense,method of attack	ít nhất, chí ít	English offense and method of attack belong to 攻め手; せめて means at least
+N2	vocabulary	1003	立	confrontation,opposition,antagonism	đối lập, đối đầu	headword 立 is a truncated entry for 対立; Japanese explainer is confrontation
+N2	vocabulary	1030	ダム	dumb	đập nước	English dumb is wrong for ダム; the word is a dam
+N2	vocabulary	1192	統計	scattering,a scatter,dispersion	thống kê	English glosses scattering, which is wrong for 統計
+N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	quay lại, đi trở về	English is wrong for 引返す, which means to turn back
+N2	vocabulary	1505	ブラシ	brushy,brush	bàn chải	brushy is garbled; the headword is a brush
+N2	vocabulary	1509	振り仮名	,pronunciation key	chữ đọc bên cạnh chữ Hán	English begins with an empty first gloss; the headword is furigana
+N2	vocabulary	1537	隔てる	to be shut out	ngăn cách, tách ra	English to be shut out mismatches 隔てる; Japanese explainer is to separate
+N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	trộn, pha vào	English is a passive gloss copied from 混ざる; 交ぜる means to mix
+N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	tìm thấy, phát hiện	to be familiar belongs to 見慣れる, not 見付ける
+N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	lặn, chui vào	English is truncated mid-word at undergroun; Japanese explainer is to dive or go under
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	vang, âm thanh, ngân, rung	Tanos cross-reference code N5116 is not a meaning; gloss follows the Japanese explainer
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	làm, thực hiện, lợi ích	English cuts off after "as a re"; Japanese explainer is to do, to make, or a benefit
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	xuyên qua, xuyên suốt	garbled weight "8 1, 3lbs" is not in the Japanese explainer, which means to pierce or carry through
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	mùa ngon nhất, khoảng mười ngày	English cuts off inside "season (for specific products"; Japanese explainer is the best season or a ten-day period
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	đều nhau, chỉnh tề, cùng lúc	English cuts off after "similar variety of"; Japanese explainer is alike or lined up together
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	khu phố, lượng từ, cân xứng	English cuts off after "4th calendar sig"; Japanese explainer is a town block, a counter, or an even match
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	đi theo, tùy theo	English cuts off inside "at the mercy of (the wave"; Japanese explainer is to follow or to leave to
+N1	kanji	543	雷	thunder, lightening bolt	sấm, tia sét	Tanos spells lightning as lightening; Japanese explainer is thunder
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	mang giày, trải qua	English cuts off inside "put on (the feet"; Japanese explainer is to put on footwear or what one has been through
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	ký túc xá, nhà tập thể	Tanos spells pavilion as pavillion; Japanese explainer is a dormitory where people live together
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	đơn vị nhỏ của tiền và độ dài	garbled fractions "1, 10sen, 1, 10bu"; Japanese explainer is a small unit of money or length
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	rẻ, trong sạch	English cuts off after "peacef"; Japanese explainer is cheap or pure-hearted
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	cây mayumi, gỗ đàn, thí chủ	Tanos spells sandalwood as sandlewood; Japanese explainer is the spindle tree, sandalwood, or a temple patron
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	đi lên, trở nên tốt hơn	English is truncated after "to call on,"; Japanese explainer is to go up or to improve
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	hợp lại, làm cho khớp	English is truncated after a dangling "to"; Japanese explainer is to join or to make things match
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	quá, lắm, phần còn lại	English is truncated mid-word at "rema"; Japanese explainer is excessively or a remainder
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	méo, cong, tính tình lệch	English is truncated mid-word at "perv"; Japanese explainer is to warp or for one's mind to twist
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	diễn biến, đầu đuôi	English is truncated at "2. c"; Japanese explainer is the course of events
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	đóng vào, dồn hết sức	English is truncated mid-word at "to cast int"; Japanese explainer is to drive in or to devote oneself
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	ẩm, được hưởng lợi	English is truncated mid-word; Japanese explainer is to be moist or to prosper
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	phía trên, giỏi hơn	English is truncated at "dexterity (on"; Japanese explainer is the upper side or being a cut above
+N1	vocabulary	336	お出でになる	to be	đi, đến, ở	English is cut down to "to be"; Japanese explainer is the honorific of 行く, 来る, and いる
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	xin lỗi, cảm kích, ngạc nhiên	English is truncated mid-word at "to b"; Japanese explainer is to feel obliged or surprised
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	thứ hai, độc đáo	English is truncated at "second sign of the"; Japanese explainer is second in order or quaint
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	giương cao, nêu rõ	English is truncated at "to float (a"; Japanese explainer is to hoist or to state a goal
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	nghiêng, suy yếu	English is truncated after a dangling "to"; Japanese explainer is to incline or to decline
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	làm nghiêng, dồn vào	English is truncated after a dangling "to"; Japanese explainer is to tilt or to devote
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	vừa kịp, suýt soát	English is truncated mid-word at "st"; Japanese explainer is barely or just in time
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	thay thế, đổi chỗ	English is truncated after "to take"; Japanese explainer is to take someone's place
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	vương miện, mũ miện	English is truncated mid-word at "top character ra"; Japanese explainer is a crown
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	sáp nhập, hợp nhất	English is truncated mid-word at "incorpor"; Japanese explainer is two or more things becoming one
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	ngại, e dè	English is truncated mid-word at "someth"; Japanese explainer is holding back out of consideration
+N1	vocabulary	744	気品	aroma	phẩm cách cao, thanh nhã	English aroma is wrong for 気品; Japanese explainer is refined dignity
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	chui qua, lặn	English is truncated mid-word at "undergro"; Japanese explainer is to pass under or to dive
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	bọc, quấn	English is truncated mid-word at "to dress i"; Japanese explainer is to wrap
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	đơn vị số lớn (10 mũ 32)	English gives 10^38; Japanese explainer is the numeral with thirty-two zeros
+N1	vocabulary	1070	焦げ茶	black tea	nâu sẫm	English black tea is wrong for 焦げ茶; Japanese explainer is dark brown
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	chịu đựng, cảm thấy nặng	English is truncated at "to be fit for, t"; Japanese explainer is to endure or to feel something keenly
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	nén lại, chịu đựng	English is truncated at "to be fit for, t"; Japanese explainer is to hold back pain or tears
+N1	vocabulary	1149	強気	great, grand	tự tin, cứng rắn	English great and grand do not match 強気; Japanese explainer is a confident, unyielding attitude
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	phát lại, hồi sinh, tái sử dụng	English is truncated after "reclamation, r"; Japanese explainer is playback, coming back to life, or reusing
+N1	vocabulary	1208	作物	literary work	tác phẩm văn học	reading さくぶつ is a literary work in the Japanese explainer, not crops
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	chịu đựng, vượt qua, hơn	English is truncated after "to defy, t"; Japanese explainer is to endure, get through, or surpass
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	chững chạc, chát, cau có	English is truncated at a dangling "3"; Japanese explainer is tasteful, astringent, or sullen
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	đến công ty	English arrival gloss is garbled; Japanese explainer is going to the office for work
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	chế độ, quy định	English is truncated mid-word at "holdin"; Japanese explainer is a system or a set of rules
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	chịu đựng	English is truncated mid-word at "to be fit for, t"; Japanese explainer is to endure
+N1	vocabulary	1873	館	1. mansion, small castle	dinh thự, thành nhỏ	English begins with a stray list number; Japanese explainer is a lord's residence or a small castle
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	thuốc lá	English contains raw dictionary markup; Japanese explainer is tobacco or cigarettes
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	giữ, duy trì	English is truncated mid-word at "to keep we"; Japanese explainer is to keep a state as it is
+N1	vocabulary	1911	誰	adjectival suffix for a person	ai	English adjectival suffix does not fit 誰; Japanese explainer is the old word for who
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	rủ xuống, nhỏ giọt	English is truncated at "to leave"; Japanese explainer is to hang down or to drip
+N1	vocabulary	1993	中腹	irritated, offended	tức giận, bực mình	reading ちゅうっぱら matches anger in the Japanese explainer, not a mountainside
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	một chút, chờ một lát	English is truncated mid-word at "rath" and contains ateji markup; Japanese explainer is a short while or a casual call
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	làm, xây dựng	English is truncated mid-word at "to org"; Japanese explainer is to build something large
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	chống lại, cố chấp	English is truncated at "to in"; Japanese explainer is to brace against or to be stubborn
+N1	vocabulary	2127	鉄片	iron scraps	đỉnh, chỏm	English iron scraps fits 鉄片, but reading てっぺん is the top
+N1	vocabulary	2272	副	especially, above all	đặc biệt, hơn hết	English fits the reading とりわけ, not the prefix 副; Japanese explainer is especially
+N1	vocabulary	2273	蕩ける	to be enchanted with	tan chảy, ngây ngất	English gives only the enchanted sense; Japanese explainer is to melt or to be enchanted
+N1	vocabulary	2430	熱量	temperature	nhiệt lượng	English temperature is wrong for 熱量; Japanese explainer is quantity of heat
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	lên xe, đi vào	English is truncated mid-word at "to help (someone) int"; Japanese explainer is to board or to enter a place
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	bóc, gỡ ra	English is truncated at "to detach, t"; Japanese explainer is to peel something off
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	nảy, hứng khởi	English is truncated at the end; Japanese explainer is to bounce or to grow lively
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	vừa khít, sa vào, say mê	English is truncated at "to be deceived, to be"; Japanese explainer is to fit, to fall into, or to get absorbed
+N1	vocabulary	2573	倍率	diameter, magnification	độ phóng đại, tỉ lệ chọi	English diameter is not the sense of 倍率; Japanese explainer is magnification or a competition ratio
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	móc vào, treo vào	English is truncated mid-word at "to ensnar"; Japanese explainer is to hang something on a hook
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	bồi thường	"next word" is a stray fragment; Japanese explainer is to repay a loss
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	dở, tệ	English is truncated mid-word at "untime"; Japanese explainer is bad-tasting or in a bad state
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	gọi, mặc, ăn, uống	English is truncated inside "to catch (a"; Japanese explainer is the honorific for call, wear, eat, or drink
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	đề xuất, bày tỏ	English is truncated mid-word at "informati"; Japanese explainer is to offer one's own request or opinion
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	tổ chức, cảm thấy	English is truncated inside "to feel (sick"; Japanese explainer is to hold an event or to feel a certain way
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	làm, cho, đi	English is truncated inside "to dispatch (a letter"; Japanese explainer is to do, to go, or to give

@@ -1,0 +1,686 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "meaning": "Hệ từ lịch sự (là).",
+    "formation": "Noun / な-adj + です",
+    "notes": [
+      "Dạng lịch sự cơ bản của だ."
+    ],
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "Đây là một quyển sách."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "meaning": "Cũng.",
+    "formation": "Noun + も",
+    "notes": [
+      "Thay は/が khi nghĩa là «cũng»."
+    ],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "Tôi cũng là học sinh."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n5-003",
+    "pattern": "で",
+    "meaning": "Nơi diễn ra hành động / phương tiện / chất liệu.",
+    "formation": "Noun + で",
+    "notes": [
+      "Nơi hành động, công cụ, chất liệu."
+    ],
+    "examples": [
+      {
+        "ja": "図書館で勉強します。",
+        "translation": "Tôi học ở thư viện."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-004",
+    "pattern": "に/へ",
+    "meaning": "Trợ từ chỉ hướng / đích (đến / về phía).",
+    "formation": "Noun + に or へ",
+    "notes": [
+      "に thường dùng cho đích đến; へ nhấn mạnh hướng."
+    ],
+    "examples": [
+      {
+        "ja": "東京に行きます。",
+        "translation": "Tôi đi đến Tô-ky-ô."
+      },
+      {
+        "ja": "東京へ行きます。",
+        "translation": "Tôi đang đi về phía Tô-ky-ô."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-005",
+    "pattern": "に",
+    "meaning": "Đích đến / thời điểm / mục đích.",
+    "formation": "Noun + に",
+    "notes": [
+      "Hướng, mốc thời gian, mục đích."
+    ],
+    "examples": [
+      {
+        "ja": "学校に行きます。",
+        "translation": "Tôi đi đến trường."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-006",
+    "pattern": "を",
+    "meaning": "Trợ từ tân ngữ.",
+    "formation": "Noun + を",
+    "notes": [
+      "Tân ngữ trực tiếp của động từ tha động."
+    ],
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "translation": "Tôi đọc sách."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-007",
+    "pattern": "～ませんか",
+    "meaning": "Cùng… nhé? / Bạn… không?",
+    "formation": "Verb (ます-stem) + ませんか",
+    "notes": [
+      "Lời rủ."
+    ],
+    "examples": [
+      {
+        "ja": "一緒に行きませんか。",
+        "translation": "Bạn đi cùng tôi không?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-008",
+    "pattern": "は",
+    "meaning": "Trợ từ chủ đề.",
+    "formation": "Noun + は",
+    "notes": [
+      "Đánh dấu chủ đề của câu."
+    ],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "translation": "Tôi là học sinh."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-009",
+    "pattern": "～があります",
+    "meaning": "Có / tồn tại (vô sinh).",
+    "formation": "Noun + があります",
+    "notes": [
+      "Dùng cho đồ vật, không dùng cho người hay động vật."
+    ],
+    "examples": [
+      {
+        "ja": "デスクの上に本があります。",
+        "translation": "Có một quyển sách trên bàn."
+      }
+    ],
+    "related": [
+      "n5-010"
+    ]
+  },
+  {
+    "id": "n5-010",
+    "pattern": "～がいます",
+    "meaning": "Có / tồn tại (hữu sinh).",
+    "formation": "Noun + がいます",
+    "notes": [
+      "Dùng cho người và động vật."
+    ],
+    "examples": [
+      {
+        "ja": "部屋に犬がいます。",
+        "translation": "Có một con chó trong phòng."
+      }
+    ],
+    "related": [
+      "n5-009"
+    ]
+  },
+  {
+    "id": "n5-011",
+    "pattern": "と",
+    "meaning": "Và / với / trích dẫn.",
+    "formation": "Noun + と",
+    "notes": [
+      "Nối danh từ; cũng đánh dấu lời trích."
+    ],
+    "examples": [
+      {
+        "ja": "果物と野菜を買います。",
+        "translation": "Tôi mua hoa quả và rau."
+      }
+    ],
+    "related": [
+      "n5-032"
+    ]
+  },
+  {
+    "id": "n5-012",
+    "pattern": "～ましょう",
+    "meaning": "Chúng ta hãy…",
+    "formation": "Verb (ます-stem) + ましょう",
+    "notes": [
+      "Đề nghị cùng làm."
+    ],
+    "examples": [
+      {
+        "ja": "行きましょう。",
+        "translation": "Chúng ta đi thôi."
+      }
+    ],
+    "related": [
+      "n5-007"
+    ]
+  },
+  {
+    "id": "n5-013",
+    "pattern": "～ましょうか",
+    "meaning": "Chúng ta… nhé? / Tôi… nhé?",
+    "formation": "Verb (ます-stem) + ましょうか",
+    "notes": [
+      "Đề nghị giúp hoặc gợi ý một việc."
+    ],
+    "examples": [
+      {
+        "ja": "手伝いましょうか。",
+        "translation": "Tôi giúp nhé?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-014",
+    "pattern": "～てください",
+    "meaning": "Hãy làm giúp.",
+    "formation": "Verb (て-form) + ください",
+    "notes": [
+      "Lời yêu cầu lịch sự."
+    ],
+    "examples": [
+      {
+        "ja": "座ってください。",
+        "translation": "Mời ngồi."
+      }
+    ],
+    "related": [
+      "n4-023"
+    ]
+  },
+  {
+    "id": "n5-015",
+    "pattern": "～てもいいです",
+    "meaning": "Được phép / có thể.",
+    "formation": "Verb (て-form) + もいいです",
+    "notes": [
+      "Sự cho phép."
+    ],
+    "examples": [
+      {
+        "ja": "写真を撮ってもいいです。",
+        "translation": "Bạn được chụp ảnh."
+      }
+    ],
+    "related": [
+      "n5-016"
+    ]
+  },
+  {
+    "id": "n5-016",
+    "pattern": "～てはいけません",
+    "meaning": "Không được.",
+    "formation": "Verb (て-form) + はいけません",
+    "notes": [
+      "Sự cấm đoán."
+    ],
+    "examples": [
+      {
+        "ja": "ここで泳いではいけません。",
+        "translation": "Không được bơi ở đây."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-017",
+    "pattern": "～から",
+    "meaning": "Vì / từ.",
+    "formation": "Clause + から",
+    "notes": [
+      "Lý do hoặc điểm bắt đầu."
+    ],
+    "examples": [
+      {
+        "ja": "忙しいから行きません。",
+        "translation": "Tôi không đi vì bận."
+      }
+    ],
+    "related": [
+      "n5-036"
+    ]
+  },
+  {
+    "id": "n5-018",
+    "pattern": "～ている",
+    "meaning": "Đang tiếp diễn / trạng thái.",
+    "formation": "Verb (て-form) + いる",
+    "notes": [
+      "Tiếp diễn hoặc trạng thái kết quả."
+    ],
+    "examples": [
+      {
+        "ja": "今勉強しています。",
+        "translation": "Bây giờ tôi đang học."
+      }
+    ],
+    "related": [
+      "n4-042"
+    ]
+  },
+  {
+    "id": "n5-019",
+    "pattern": "～にいく",
+    "meaning": "Đi để làm.",
+    "formation": "Verb (ます-stem) + に行く",
+    "notes": [
+      "Mục đích của việc đi."
+    ],
+    "examples": [
+      {
+        "ja": "ショッピングしに行きます。",
+        "translation": "Tôi đi mua sắm."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-020",
+    "pattern": "ないでください",
+    "meaning": "Xin đừng.",
+    "formation": "Verb (ない-form) + でください",
+    "notes": [
+      "Lời yêu cầu phủ định."
+    ],
+    "examples": [
+      {
+        "ja": "ここで食べないでください。",
+        "translation": "Xin đừng ăn ở đây."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n5-021",
+    "pattern": "～のがすきです",
+    "meaning": "Thích làm.",
+    "formation": "Verb (辞書-form) + のがすきです",
+    "notes": [
+      "Diễn tả sở thích đối với một hành động."
+    ],
+    "examples": [
+      {
+        "ja": "泳ぐのがすきです。",
+        "translation": "Tôi thích bơi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-022",
+    "pattern": "～のがじょうずです",
+    "meaning": "Giỏi.",
+    "formation": "Verb (辞書-form) + のがじょうずです",
+    "notes": [
+      "Kỹ năng hoặc sự thành thạo."
+    ],
+    "examples": [
+      {
+        "ja": "歌うのがじょうずです。",
+        "translation": "Tôi hát giỏi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-023",
+    "pattern": "～のがへたです",
+    "meaning": "Kém.",
+    "formation": "Verb (辞書-form) + のがへたです",
+    "notes": [
+      "Thiếu kỹ năng."
+    ],
+    "examples": [
+      {
+        "ja": "料理するのがへたです。",
+        "translation": "Tôi nấu ăn kém."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-024",
+    "pattern": "まだ～ていません",
+    "meaning": "Vẫn chưa làm.",
+    "formation": "まだ + Verb (て-form) + いません",
+    "notes": [
+      "Chưa xảy ra cho đến lúc này."
+    ],
+    "examples": [
+      {
+        "ja": "まだ朝ご飯を食べていません。",
+        "translation": "Tôi vẫn chưa ăn sáng."
+      }
+    ],
+    "related": [
+      "n5-031"
+    ]
+  },
+  {
+    "id": "n5-025",
+    "pattern": "～のほうが～より",
+    "meaning": "… hơn …",
+    "formation": "Noun/動詞 + のほうが + Noun/動詞 + より",
+    "notes": [
+      "So sánh hơn."
+    ],
+    "examples": [
+      {
+        "ja": "バスのほうが電車より便利です。",
+        "translation": "Xe buýt tiện hơn tàu điện."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-026",
+    "pattern": "～のなかで～がいちばん～",
+    "meaning": "… nhất trong số …",
+    "formation": "Noun + のなかで + Noun + がいちばん",
+    "notes": [
+      "So sánh nhất trong một nhóm."
+    ],
+    "examples": [
+      {
+        "ja": "この中でこの本がいちばん面白いです。",
+        "translation": "Trong số này, quyển sách này hay nhất."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-027",
+    "pattern": "つもりです",
+    "meaning": "Định / dự định.",
+    "formation": "Verb (辞書-form) + つもりです",
+    "notes": [
+      "Ý định về sau."
+    ],
+    "examples": [
+      {
+        "ja": "明日東京に行くつもりです。",
+        "translation": "Ngày mai tôi định đi Tô-ky-ô."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n5-028",
+    "pattern": "～く/ ～になる",
+    "meaning": "Trở nên, trở thành.",
+    "formation": "い-adj (く) / な-adj/名詞 + に + なる",
+    "notes": [
+      "Sự thay đổi trạng thái."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりました。",
+        "translation": "Tiếng Nhật của tôi đã tiến bộ."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-029",
+    "pattern": "stem +たいです",
+    "meaning": "Muốn.",
+    "formation": "Verb (ます-stem) + たいです",
+    "notes": [
+      "Mong muốn."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行きたいです。",
+        "translation": "Tôi muốn đi Nhật Bản."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-030",
+    "pattern": "～たり …～たりする",
+    "meaning": "Làm những việc như…",
+    "formation": "Verb (た-form) + り + Verb (た-form) + りする",
+    "notes": [
+      "Liệt kê một vài hành động tiêu biểu."
+    ],
+    "examples": [
+      {
+        "ja": "週末は映画を見たり買い物したりします。",
+        "translation": "Cuối tuần tôi làm những việc như xem phim và mua sắm."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-031",
+    "pattern": "～たことがある",
+    "meaning": "Đã từng.",
+    "formation": "Verb (た-form) + ことがある",
+    "notes": [
+      "Kinh nghiệm."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行ったことがあります。",
+        "translation": "Tôi đã từng đến Nhật Bản."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n5-032",
+    "pattern": "や",
+    "meaning": "Và (liệt kê chưa hết).",
+    "formation": "Noun + や + Noun",
+    "notes": [
+      "Ngụ ý còn những thứ khác."
+    ],
+    "examples": [
+      {
+        "ja": "果物や野菜を買いました。",
+        "translation": "Tôi đã mua hoa quả, rau và những thứ khác."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n5-033",
+    "pattern": "～んです",
+    "meaning": "Giải thích.",
+    "formation": "Plain form + んです",
+    "notes": [
+      "Giải thích hoặc làm câu nhẹ hơn."
+    ],
+    "examples": [
+      {
+        "ja": "どうしたんですか。",
+        "translation": "Có chuyện gì vậy?"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-034",
+    "pattern": "～すぎる",
+    "meaning": "Quá.",
+    "formation": "Verb/adj stem + すぎる",
+    "notes": [
+      "Sự thái quá."
+    ],
+    "examples": [
+      {
+        "ja": "食べすぎました。",
+        "translation": "Tôi đã ăn quá nhiều."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-035",
+    "pattern": "～ほうがいい",
+    "meaning": "Nên.",
+    "formation": "Verb (た-form) / ない + ほうがいい",
+    "notes": [
+      "Lời khuyên."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝たほうがいい。",
+        "translation": "Bạn nên đi ngủ sớm."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-036",
+    "pattern": "ので",
+    "meaning": "Vì (nhẹ hơn).",
+    "formation": "Plain form + ので",
+    "notes": [
+      "Lý do, trang trọng hoặc nhẹ hơn から."
+    ],
+    "examples": [
+      {
+        "ja": "雨なので行きません。",
+        "translation": "Vì trời mưa nên tôi không đi."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n5-037",
+    "pattern": "～なくちゃいけない",
+    "meaning": "Phải (thân mật).",
+    "formation": "Verb (ない-stem) + なくちゃいけない",
+    "notes": [
+      "Nghĩa vụ (khẩu ngữ)."
+    ],
+    "examples": [
+      {
+        "ja": "行かなくちゃいけない。",
+        "translation": "Tôi phải đi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-038",
+    "pattern": "でしょう",
+    "meaning": "Chắc là / phải không?",
+    "formation": "Plain form + でしょう",
+    "notes": [
+      "Phỏng đoán hoặc hỏi xác nhận."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨でしょう。",
+        "translation": "Ngày mai chắc mưa."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n5-039",
+    "pattern": "～まえに",
+    "meaning": "Trước khi.",
+    "formation": "Verb (辞書-form) + まえに",
+    "notes": [
+      "Hành động xảy ra trước."
+    ],
+    "examples": [
+      {
+        "ja": "食べるまえに手を洗います。",
+        "translation": "Tôi rửa tay trước khi ăn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-040",
+    "pattern": "～てから",
+    "meaning": "Sau khi làm.",
+    "formation": "Verb (て-form) + から",
+    "notes": [
+      "Hành động nối tiếp."
+    ],
+    "examples": [
+      {
+        "ja": "家に帰ってから食べます。",
+        "translation": "Tôi sẽ ăn sau khi về nhà."
+      }
+    ],
+    "related": []
+  }
+]
