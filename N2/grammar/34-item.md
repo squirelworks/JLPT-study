@@ -1,15 +1,18 @@
 # ～ないわけにはいかない
 
-**Meaning:** Must / have no choice but to.
+**Meaning:** Cannot help but; have no choice but to; must.
 
-**Formation:** Verb (ない-form) + わけにはいかない
+**Formation:** Verb-nai + わけにはいかない
 
 **Notes:**
-- Strong obligation.
+- Double negative meaning “must do.”
+- Expresses obligation or inevitability.
 
 **Examples:**
-- 行かないわけにはいかない。 — I have no choice but to go.
+- 行くわけにはいかないが、行かないわけにはいかない。 — I don’t want to go, but I have no choice.
+- 謝らないわけにはいかない。 — I have no choice but to apologize.
+- 助けないわけにはいかない。 — I can’t help but help.
 
-**Related:** なければならない
+**Related:** ～ざるを得ない, ～なければならない.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

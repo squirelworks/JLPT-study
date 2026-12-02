@@ -1,15 +1,18 @@
 # ～でいいです
 
-**Meaning:** It's fine with / is enough.
+**Meaning:** … is fine; … will do.
 
-**Formation:** Noun + でいいです
+**Formation:** Noun / Verb-dictionary + でいいです
 
 **Notes:**
-- Sufficiency or acceptability.
+- Indicates that something is acceptable or sufficient.
+- Softer than でいい.
 
 **Examples:**
 - これでいいです。 — This is fine.
+- 明日でいいです。 — Tomorrow is fine.
+- 現金でいいです。 — Cash is fine.
 
-**Related:** 
+**Related:** ～でいい, ～で構わない.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
