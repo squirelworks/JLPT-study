@@ -1,15 +1,19 @@
-# しか～ない
+# しか〜ない
 
-**Meaning:** Only / nothing but.
+**Meaning:** Only; nothing but (emphasizes limitation). Requires a negative verb.
 
-**Formation:** Noun + しか + Negative
+**Formation:** Noun / Number + しか + Negative form
 
 **Notes:**
-- Exclusive.
+- Always used with a negative verb.
+- Stronger sense of “only” / “nothing more than” than だけ.
+- しか is not a particle in the usual sense; it replaces the particle that would normally appear.
 
 **Examples:**
-- お金しかありません。 — I only have money / I have nothing but money.
+- 日本語しか話せません。 — I can only speak Japanese.
+- お金が500円しかありません。 — I only have 500 yen.
+- 一人しか来ませんでした。 — Only one person came.
 
-**Related:** だけ
+**Related:** だけ, 〜しかない (no choice but).
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
