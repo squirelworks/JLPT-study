@@ -6,61 +6,61 @@ N4	vocabulary	266	しかる	a particular	ұрысу, сөгу	English says a par
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	алып тастау, жою, шығарып тастау	English formula division (x, 3) is garbled (the comma stands for a slash); Japanese meaning used
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	қайғы, мұң, өкіну	jail cell does not belong to 悲; Japanese meaning used
 N3	vocabulary	63	いえ	TODO same as いいえ?	жоқ	English is a TODO pointing at いいえ; Japanese meaning used (no)
-N3	vocabulary	116	命	command,decree,life,destiny	өмір, тіршілік	command and decree belong to めい; いのち is life; Japanese meaning used
-N3	vocabulary	148	後	afterwards,since then,in the future	арт, сырт	afterwards belongs to あと; うしろ is behind; Japanese meaning used
-N3	vocabulary	205	大家	rich family,distinguished family	үй иесі, пәтер иесі	rich family belongs to たいか; おおや is a landlord; Japanese meaning used
+N3	vocabulary	116	命	command, decree, life, destiny	өмір, тіршілік	command and decree belong to めい; いのち is life; Japanese meaning used
+N3	vocabulary	148	後	afterwards, since then, in the future	арт, сырт	afterwards belongs to あと; うしろ is behind; Japanese meaning used
+N3	vocabulary	205	大家	rich family, distinguished family	үй иесі, пәтер иесі	rich family belongs to たいか; おおや is a landlord; Japanese meaning used
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	белбеу	conduction band is not おび; the headword is a sash; Japanese meaning used
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	ақша, металл	gold and the shogi piece belong to きん; かね is money or metal; Japanese meaning used
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	өрнек, мінез	hilt belongs to え; がら is pattern or character; Japanese meaning used
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	ақша, металл	gold and the shogi piece belong to きん; かね is money or metal; Japanese meaning used
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	өрнек, мінез	hilt belongs to え; がら is pattern or character; Japanese meaning used
 N3	vocabulary	388	生地	birthplace	мата, қамыр	birthplace does not match きじ, which is cloth or dough; Japanese meaning used
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	күшті, қуатты	herculean strength belongs to ごうりき; きょうりょく is powerful; Japanese meaning used
-N3	vocabulary	442	局	court lady,lady in waiting	бөлім, мекеме	court lady belongs to つぼね; きょく is a bureau or department; Japanese meaning used
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	спорт алаңы	English lists gland, grand, and electrical ground; headword is the sports ground; Japanese meaning used
-N3	vocabulary	657	盛り	helping,serving	шарықтау, ең қуатты шақ	a serving belongs to もり; さかり is the peak or prime; Japanese meaning used
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	төменнен тіреу, сүйеу	English gives blocked and choke senses; ささえる means to support from below; Japanese meaning used
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	қағаз ақша, банкнот	token and charm belong to ふだ; さつ is a banknote; Japanese meaning used
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	күшті, қуатты	herculean strength belongs to ごうりき; きょうりょく is powerful; Japanese meaning used
+N3	vocabulary	442	局	court lady, lady in waiting	бөлім, мекеме	court lady belongs to つぼね; きょく is a bureau or department; Japanese meaning used
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	спорт алаңы	English lists gland, grand, and electrical ground; headword is the sports ground; Japanese meaning used
+N3	vocabulary	657	盛り	helping, serving	шарықтау, ең қуатты шақ	a serving belongs to もり; さかり is the peak or prime; Japanese meaning used
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	төменнен тіреу, сүйеу	English gives blocked and choke senses; ささえる means to support from below; Japanese meaning used
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	қағаз ақша, банкнот	token and charm belong to ふだ; さつ is a banknote; Japanese meaning used
 N3	vocabulary	766	州	sandbank	штат, облыс	sandbank belongs to す; しゅう is a state or province; Japanese meaning used
 N3	vocabulary	925	角	horn	бұрыш	English says horn; reading すみ is a corner; Japanese meaning used
-N3	vocabulary	927	為る	to change,to be of use,to reach to	істеу, ету	English repeats the kanji 為 senses; する means to do; Japanese meaning used
+N3	vocabulary	927	為る	to change, to be of use, to reach to	істеу, ету	English repeats the kanji 為 senses; する means to do; Japanese meaning used
 N3	vocabulary	957	生物	raw food	тірі жан, жануар немесе өсімдік	English says raw food; せいぶつ is a living thing; Japanese meaning used
 N3	vocabulary	1009	そっと	face of the earth	ақырын, тыныш	English says face of the earth; そっと means softly or quietly; Japanese meaning used
-N3	vocabulary	1015	側	side,edge,third person	қасы, жаны	third person does not match そば, which means beside or near; Japanese meaning used
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	тек, ғана	English repeats the gloss of ただ; たった means only or merely; Japanese meaning used
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	анда-санда, сирек	even number and couple belong to ぐう; たま means occasionally; Japanese meaning used
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	ендеше, ал	English gives senses of going out; では opens a new topic; Japanese meaning used
-N3	vocabulary	1232	どう	child,servant,foolishness	қалай	English says child, servant, foolishness; どう means how; Japanese meaning used
+N3	vocabulary	1015	側	side, edge, third person	қасы, жаны	third person does not match そば, which means beside or near; Japanese meaning used
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	тек, ғана	English repeats the gloss of ただ; たった means only or merely; Japanese meaning used
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	анда-санда, сирек	even number and couple belong to ぐう; たま means occasionally; Japanese meaning used
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	ендеше, ал	English gives senses of going out; では opens a new topic; Japanese meaning used
+N3	vocabulary	1232	どう	child, servant, foolishness	қалай	English says child, servant, foolishness; どう means how; Japanese meaning used
 N3	vocabulary	1235	どうか	copper coin	өтінемін, сұраймын	English says copper coin; どうか is a plea; Japanese meaning used
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	сонымен қатар, әлі де	English says straight, mischief, ordinary; なお means furthermore or still; Japanese meaning used
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	айналу, болу	English repeats the kanji 為 senses; なる means to become; Japanese meaning used
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	сонымен қатар, әлі де	English says straight, mischief, ordinary; なお means furthermore or still; Japanese meaning used
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	айналу, болу	English repeats the kanji 為 senses; なる means to become; Japanese meaning used
 N3	vocabulary	1347	人気	sign of life	танымалдық, сұраныс	English says sign of life; reading にんき is popularity; Japanese meaning used
-N3	vocabulary	1369	能	being skilled in,nicely,properly	қабілет, шеберлік	nicely and properly fit よく; のう is ability; Japanese meaning used
-N3	vocabulary	1393	はい	wear,put on (sword)	иә, жарайды	English says to wear a sword; はい is yes; Japanese meaning used
-N3	vocabulary	1426	バッグ	bag,bug	сөмке	English adds bug beside bag; Japanese meaning used (bag)
-N3	vocabulary	1503	無	nothing,naught,nil,zero	жоқ, болымсыздық	zero and nil fit む; ぶ is the negative prefix, as in 無事; Japanese meaning used
+N3	vocabulary	1369	能	being skilled in, nicely, properly	қабілет, шеберлік	nicely and properly fit よく; のう is ability; Japanese meaning used
+N3	vocabulary	1393	はい	wear, put on (sword)	иә, жарайды	English says to wear a sword; はい is yes; Japanese meaning used
+N3	vocabulary	1426	バッグ	bag, bug	сөмке	English adds bug beside bag; Japanese meaning used (bag)
+N3	vocabulary	1503	無	nothing, naught, nil, zero	жоқ, болымсыздық	zero and nil fit む; ぶ is the negative prefix, as in 無事; Japanese meaning used
 N3	vocabulary	1528	縁	a means, e.g. of living	жиек, шет	a means of living belongs to よすが; ふち is an edge; Japanese meaning used
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	тию, әңгімеге іліктіру	English ends in a cut-off fragment; Japanese meaning used
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	өзгеріс	English gives goblin senses; reading へんか is change; Japanese meaning used
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	тию, әңгімеге іліктіру	English ends in a cut-off fragment; Japanese meaning used
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	өзгеріс	English gives goblin senses; reading へんか is change; Japanese meaning used
 N3	vocabulary	1709	素	prime	шикізат, негіз	prime does not match もと, which is a raw material or basis; Japanese meaning used
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	іздеу, сұрау	English ends with a dangling comma; Japanese meaning used
-N3	vocabulary	1788	来	,for (10 days),next (year)	келесі	English begins with a comma and is cut off; Japanese meaning used (next, as in next year)
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	іздеу, сұрау	English ends with a dangling comma; Japanese meaning used
+N3	vocabulary	1788	来	, for (10 days), next (year)	келесі	English begins with a comma and is cut off; Japanese meaning used (next, as in next year)
 N3	vocabulary	1794	陸	six (used in legal documents)	құрлық	six in legal documents is ろく; りく is land; Japanese meaning used
 N2	kanji	23	比	compare, race, ratio, Philipines	салыстыру, жарыс, арақатынас, Филиппин	Tanos spells Philippines as Philipines; country name corrected from the Japanese compare-gloss and the intended country name
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	ана жақ	English says duck (typo note for あひる); Japanese master uses this reading like あちら; Japanese meaning used
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	орнын басу, алмастыру	English contains leftover tag markup (v5r,vi); Japanese meaning used
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	қылышпен шабу, кесу	English contains leftover tag markup (v5r); Japanese meaning used
-N2	vocabulary	439	工夫	labourer,worker	тәсіл ойлау, тапқырлық	English gloss belongs to the reading こうふ, not くふう; Japanese meaning used
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	орнын басу, алмастыру	English contains leftover tag markup (v5r,vi); Japanese meaning used
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	қылышпен шабу, кесу	English contains leftover tag markup (v5r); Japanese meaning used
+N2	vocabulary	439	工夫	labourer, worker	тәсіл ойлау, тапқырлық	English gloss belongs to the reading こうふ, not くふう; Japanese meaning used
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	еңбегіңізге рахмет	English truncated mid-phrase; Japanese meaning used (thanks for your trouble)
-N2	vocabulary	918	せめて	offense,method of attack	ең болмағанда, тым болмаса	English offense and method of attack belong to 攻め手; せめて means at least; Japanese meaning used
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	қарама-қайшылық, қарсы тұру	headword 立 is truncated (対立); Japanese meaning used
+N2	vocabulary	918	せめて	offense, method of attack	ең болмағанда, тым болмаса	English offense and method of attack belong to 攻め手; せめて means at least; Japanese meaning used
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	қарама-қайшылық, қарсы тұру	headword 立 is truncated (対立); Japanese meaning used
 N2	vocabulary	1030	ダム	dumb	бөгет, дамба	English dumb is wrong for ダム (dam); Japanese meaning used
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	статистика	English glosses scattering, not 統計; Japanese meaning used
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	кері бұрылу, қайту	English is wrong for 引返す (to turn back); Japanese meaning used
-N2	vocabulary	1505	ブラシ	brushy,brush	щетка, қылшақ	brushy is garbled; Japanese meaning used (brush)
-N2	vocabulary	1509	振り仮名	,pronunciation key	оқу белгісі, фуригана	English begins with an empty first gloss; Japanese meaning used
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	статистика	English glosses scattering, not 統計; Japanese meaning used
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	кері бұрылу, қайту	English is wrong for 引返す (to turn back); Japanese meaning used
+N2	vocabulary	1505	ブラシ	brushy, brush	щетка, қылшақ	brushy is garbled; Japanese meaning used (brush)
+N2	vocabulary	1509	振り仮名	, pronunciation key	оқу белгісі, фуригана	English begins with an empty first gloss; Japanese meaning used
 N2	vocabulary	1537	隔てる	to be shut out	арасын бөлу, ажырату	English to be shut out is the wrong voice for 隔てる; Japanese meaning used
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	араластыру	English is a passive gloss copied from 混ざる; 交ぜる means to mix; Japanese meaning used
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	табу, байқау	to be familiar belongs to 見慣れる, not 見付ける; Japanese meaning used
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	суға сүңгу, астына кіру	English truncated mid-word at undergroun; Japanese meaning used
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	араластыру	English is a passive gloss copied from 混ざる; 交ぜる means to mix; Japanese meaning used
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	табу, байқау	to be familiar belongs to 見慣れる, not 見付ける; Japanese meaning used
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	суға сүңгу, астына кіру	English truncated mid-word at undergroun; Japanese meaning used
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	жаңғырық, дыбыс, шырылдау, дірілдеу	Tanos cross-reference code N5116 left in the English; Japanese meaning used
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	істеу, жасау, пайда	English cuts off after as a re; Japanese meaning used
 N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	тесіп өту, соңына дейін жеткізу	Garbled weight 8 1, 3lbs; Japanese meaning used
@@ -137,4 +137,4 @@ N5	vocabulary	57	一日	first of the month	бір күн	English says first of t
 N5	vocabulary	106	伯父/叔父	grandfather, male senior citizen	ата, қарт ер адам	headword 伯父/叔父 means uncle, but the reading おじいさん and the Japanese explainer are grandfather; Japanese meaning used
 N5	vocabulary	559	ポスト	post	пошта жәшігі	English post does not give the mailbox sense of ポスト; Japanese meaning used
 N5	vocabulary	54	忙しい	busy, irritated	бос емес	irritated does not belong to 忙しい; Japanese meaning used
-N3	vocabulary	1450	バン	bun,van (caravan),VAN (value-added network)	жүк фургоны	English lists a bun and a value-added network; Japanese meaning is a boxy cargo van
+N3	vocabulary	1450	バン	bun, van (caravan), VAN (value-added network)	жүк фургоны	English lists a bun and a value-added network; Japanese meaning is a boxy cargo van

@@ -6,61 +6,61 @@ N4	vocabulary	266	しかる	a particular	يوبخ	English says a particular; し
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	يستبعد, يزيل, يحذف	"comma in ""division (x, 3)"" stands for the slash in x/3"
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	حزين, شعور مؤلم يدعو إلى البكاء	jail cell does not belong to 悲
 N3	vocabulary	63	いえ	TODO same as いいえ?	لا	English is a TODO pointing at いいえ; translated as no
-N3	vocabulary	116	命	command,decree,life,destiny	حياة, ما يلزم للعيش	command and decree belong to めい; いのち is life
-N3	vocabulary	148	後	afterwards,since then,in the future	خلف, جهة الظهر	afterwards belongs to あと; うしろ is behind
-N3	vocabulary	205	大家	rich family,distinguished family	مالك العقار	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	116	命	command, decree, life, destiny	حياة, ما يلزم للعيش	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards, since then, in the future	خلف, جهة الظهر	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family, distinguished family	مالك العقار	rich family belongs to たいか; おおや is a landlord
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	حزام يلف على خصر الكيمونو	conduction band is not おび; the headword is a sash
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	نقود, معدن لامع	gold and the shogi piece belong to きん; かね is money or metal
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	نقش, طبع	hilt belongs to え; がら is pattern or character
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	نقود, معدن لامع	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	نقش, طبع	hilt belongs to え; がら is pattern or character
 N3	vocabulary	388	生地	birthplace	قماش, عجينة	birthplace does not match きじ, which is cloth or dough
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	قوة شديدة	herculean strength belongs to ごうりき; きょうりょく is powerful
-N3	vocabulary	442	局	court lady,lady in waiting	قسم في مؤسسة	court lady belongs to つぼね; きょく is a bureau or department
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	ملعب واسع	English lists gland, grand, and electrical ground; headword is the sports ground
-N3	vocabulary	657	盛り	helping,serving	أوج, فترة الذروة	a serving belongs to もり; さかり is the peak or prime
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	يسند من الأسفل	English gives blocked/choke senses; headword means to support from below
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	ورقة نقدية	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	قوة شديدة	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	قسم في مؤسسة	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	ملعب واسع	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping, serving	أوج, فترة الذروة	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	يسند من الأسفل	English gives blocked/choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	ورقة نقدية	token and charm belong to ふだ; さつ is a banknote
 N3	vocabulary	766	州	sandbank	ولاية, تقسيم إداري	sandbank belongs to す; しゅう is a state or province
 N3	vocabulary	925	角	horn	زاوية	English says horn; reading すみ is a corner
-N3	vocabulary	927	為る	to change,to be of use,to reach to	يفعل, يجعل في حالة ما	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	927	為る	to change, to be of use, to reach to	يفعل, يجعل في حالة ما	English repeats the kanji 為 senses; the verb means to do
 N3	vocabulary	957	生物	raw food	كائن حي	English says raw food; headword means a living thing
 N3	vocabulary	1009	そっと	face of the earth	بهدوء, دون صوت	English says face of the earth; headword means softly or quietly
-N3	vocabulary	1015	側	side,edge,third person	بقرب, بجانب	third person does not match そば, which means beside or near
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	فقط, مجرد	English repeats the gloss of ただ; たった means only or merely
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	أحيانا, نادرا	even number and couple belong to ぐう; たま means occasionally
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	والآن, لفتح موضوع	English gives senses of going out; では opens a new topic
-N3	vocabulary	1232	どう	child,servant,foolishness	كيف	English says child, servant, foolishness; どう means how
+N3	vocabulary	1015	側	side, edge, third person	بقرب, بجانب	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	فقط, مجرد	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	أحيانا, نادرا	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	والآن, لفتح موضوع	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child, servant, foolishness	كيف	English says child, servant, foolishness; どう means how
 N3	vocabulary	1235	どうか	copper coin	رجاء	English says copper coin; どうか is a plea
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	وعلاوة على ذلك, ما زال	English says straight, mischief, ordinary; なお means furthermore or still
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	يصبح	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	وعلاوة على ذلك, ما زال	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	يصبح	English repeats the kanji 為 senses; this なる means to become
 N3	vocabulary	1347	人気	sign of life	شعبية	English says sign of life; reading にんき is popularity
-N3	vocabulary	1369	能	being skilled in,nicely,properly	قدرة, مهارة	nicely and properly fit よく; のう is ability
-N3	vocabulary	1393	はい	wear,put on (sword)	نعم	English says to wear a sword; はい is yes
-N3	vocabulary	1426	バッグ	bag,bug	حقيبة	English adds bug beside bag; kept only bag
-N3	vocabulary	1503	無	nothing,naught,nil,zero	لا, بادئة نفي	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1369	能	being skilled in, nicely, properly	قدرة, مهارة	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	نعم	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag, bug	حقيبة	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing, naught, nil, zero	لا, بادئة نفي	zero and nil fit む; ぶ is the negative prefix, as in 無事
 N3	vocabulary	1528	縁	a means, e.g. of living	حافة	a means of living belongs to よすが; ふち is an edge
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	يلمس, يذكر عرضا	"English ends in a cut-off fragment "",t"""
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	تغير	English gives goblin senses; reading へんか is change
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	يلمس, يذكر عرضا	"English ends in a cut-off fragment "",t"""
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	تغير	English gives goblin senses; reading へんか is change
 N3	vocabulary	1709	素	prime	مادة أصل, أساس	prime does not match もと, which is a raw material or basis
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	يسعى, يطلب	"English ends with a dangling comma after ""to hunt (a job)"""
-N3	vocabulary	1788	来	,for (10 days),next (year)	القادم	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	يسعى, يطلب	"English ends with a dangling comma after ""to hunt (a job)"""
+N3	vocabulary	1788	来	, for (10 days), next (year)	القادم	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
 N3	vocabulary	1794	陸	six (used in legal documents)	يابسة	six in legal documents is ろく; りく is land
 N2	kanji	23	比	compare, race, ratio, Philipines	يقارن	English lists race, ratio, and misspelled Philippines; Japanese is compare only, so the gloss is compare
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	هناك	Tanos calls this a typo for duck あひる, but the Japanese master reading is あちら; gloss is there
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	يحل محل, يريح, يستبدل	English contains leftover tag markup (v5r,vi); tags dropped and the verb senses kept
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	يقطع الرأس, يقتل	English contains leftover tag markup (v5r); tag dropped
-N2	vocabulary	439	工夫	labourer,worker	تدبير, ابتكار	English labourer belongs to the reading こうふ; くふう is a device or ingenuity
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	يحل محل, يريح, يستبدل	English contains leftover tag markup (v5r,vi); tags dropped and the verb senses kept
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	يقطع الرأس, يقتل	English contains leftover tag markup (v5r); tag dropped
+N2	vocabulary	439	工夫	labourer, worker	تدبير, ابتكار	English labourer belongs to the reading こうふ; くふう is a device or ingenuity
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	شكرا على تعبك	"English is truncated after ""Thank you very much for your""; completed as thank you for your trouble"
-N2	vocabulary	918	せめて	offense,method of attack	على الأقل	"English ""offense, method of attack"" is wrong for せめて (belongs to 攻め手); translated the intended meaning ""at least"""
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	مواجهة, معارضة, عداء	headword 立 is a truncated entry (likely 対立); gloss kept as given
+N2	vocabulary	918	せめて	offense, method of attack	على الأقل	"English ""offense, method of attack"" is wrong for せめて (belongs to 攻め手); translated the intended meaning ""at least"""
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	مواجهة, معارضة, عداء	headword 立 is a truncated entry (likely 対立); gloss kept as given
 N2	vocabulary	1030	ダム	dumb	سد	English 'dumb' is wrong for ダム (dam); translated intended meaning
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	إحصاء	English glosses are wrong for 統計 (statistics); translated intended meaning
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	يعود	English wrong for 引返す (to turn back); translated intended meaning
-N2	vocabulary	1505	ブラシ	brushy,brush	فرشاة	'brushy' is garbled; translated 'brush' only
-N2	vocabulary	1509	振り仮名	,pronunciation key	دليل القراءة	English begins with an empty first gloss; translated the remaining one
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	إحصاء	English glosses are wrong for 統計 (statistics); translated intended meaning
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	يعود	English wrong for 引返す (to turn back); translated intended meaning
+N2	vocabulary	1505	ブラシ	brushy, brush	فرشاة	'brushy' is garbled; translated 'brush' only
+N2	vocabulary	1509	振り仮名	, pronunciation key	دليل القراءة	English begins with an empty first gloss; translated the remaining one
 N2	vocabulary	1537	隔てる	to be shut out	يفصل	English "to be shut out" is the wrong voice for 隔てる, which means to separate
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	يخلط, يمزج	English is a passive gloss copied from 混ざる; translated intended meaning of 交ぜる (to mix)
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	يكتشف, يلاحظ	'to be familiar' belongs to 見慣れる, not 見付ける; dropped it
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	(1) يقود, يعبر, (2) يتهرب, يختبئ, (3) يغوص (في الماء أو تحته), يذهب تحت الأرض	English truncated mid-word at 'undergroun'; completed as 'go underground'
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	يخلط, يمزج	English is a passive gloss copied from 混ざる; translated intended meaning of 交ぜる (to mix)
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	يكتشف, يلاحظ	'to be familiar' belongs to 見慣れる, not 見付ける; dropped it
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) يقود, يعبر, (2) يتهرب, يختبئ, (3) يغوص (في الماء أو تحته), يذهب تحت الأرض	English truncated mid-word at 'undergroun'; completed as 'go underground'
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	صدى, صوت, يرن, يرن, يهتز	"Tanos cross-reference ""also N5116"" dropped; echo, sound, ring, and vibrate kept"
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	يفعل, يغير, يصنع, منفعة, رفاه, يكون ذا نفع, يصل إلى, يحاول, يمارس, تكلفة, يعمل ك, جيد, ميزة, كنتيجة	"English cuts off after ""as a re""; completed as ""as a result"""
 N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	يثقب, 8 وثلث رطل, يخترق, يسند	"Garbled weight ""8 1, 3lbs""; read as 8 1/3 pounds"
@@ -133,20 +133,20 @@ N1	vocabulary	3030	召す	...to buy, to eat, to drink, to catch (a	يدعو, ي�
 N1	vocabulary	3046	申し出る	...to come forward with informati	يبلغ, يقول, يقترح, يقدم, يطلب, يقدم عرضا, يتقدم بمعلومات	"English truncated mid-word (""informati""); translated as ""information"""
 N1	vocabulary	3079	催す	...to feel (sick	يعقد (اجتماعا), يقدم (عشاء), يشعر, يظهر علامات, تظهر عليه أعراض, يشعر (بالمرض)	"English truncated mid-parenthesis ""(sick""; completed as ""(sick)"""
 N1	vocabulary	3120	遣る	...to dispatch (a letter	يفعل, يمارس الجنس, يقتل, يعطي (للأدنى أو الحيوانات إلخ), يرسل (رسالة)	"English truncated mid-parenthesis ""(a letter""; completed as ""(a letter)"""
-N2	vocabulary	15	挙げる	to raise,to fly	يرفع, يذكر	"English ""to fly"" is wrong for 挙げる; gloss is to raise, to cite"
-N2	vocabulary	269	拡張	expansion,extension,enlargement,escape (ESC)	توسيع, تمديد, تكبير	English escape (ESC) is a keyboard-key sense that does not belong; dropped
-N2	vocabulary	278	火口	a burner,origin of a fire	فوهة بركان	English burner/origin of a fire does not match 火口 read as a volcanic crater
-N2	vocabulary	319	仮名	(n) alias,pseudonym,pen name	حروف كانا	English alias/pseudonym belongs to かめい; かな is kana letters
-N2	vocabulary	348	間隔	space,interval,SPC	فراغ, فاصل	English SPC is a keyboard-key tag; dropped
-N2	vocabulary	448	くるむ	to be engulfed in,to be enveloped by,to wrap up	يلف	"English passive ""be engulfed"" is copied from 包まれる; くるむ means to wrap"
+N2	vocabulary	15	挙げる	to raise, to fly	يرفع, يذكر	"English ""to fly"" is wrong for 挙げる; gloss is to raise, to cite"
+N2	vocabulary	269	拡張	expansion, extension, enlargement, escape (ESC)	توسيع, تمديد, تكبير	English escape (ESC) is a keyboard-key sense that does not belong; dropped
+N2	vocabulary	278	火口	a burner, origin of a fire	فوهة بركان	English burner/origin of a fire does not match 火口 read as a volcanic crater
+N2	vocabulary	319	仮名	(n) alias, pseudonym, pen name	حروف كانا	English alias/pseudonym belongs to かめい; かな is kana letters
+N2	vocabulary	348	間隔	space, interval, SPC	فراغ, فاصل	English SPC is a keyboard-key tag; dropped
+N2	vocabulary	448	くるむ	to be engulfed in, to be enveloped by, to wrap up	يلف	"English passive ""be engulfed"" is copied from 包まれる; くるむ means to wrap"
 N2	vocabulary	563	ごちそうさま	feast	شكرا على الوجبة	"English ""feast"" is too narrow; ごちそうさま is thanks for the meal"
-N2	vocabulary	584	コレクション	(1) collection,(2) correction	مجموعة مقتنيات	English lists correction beside collection; correction dropped
-N2	vocabulary	591	コンセント	(1) consent,(2) concentric	مقبس كهربائي	English consent/concentric is wrong for コンセント, which is an electrical outlet
-N2	vocabulary	738	重点	important point,lay stress on,colon,emphasis	نقطة مهمة, يضع التركيز, تأكيد	English colon does not belong among the senses of 重点; dropped
-N2	vocabulary	1034	だらしない	slovenly,loose,a slut	مهمل, فضفاض	"English ""a slut"" does not belong; slovenly and loose kept"
-N2	vocabulary	1122	努める	(1) to serve,to fill a post,to serve under,to work (for)	يجتهد	"English ""to serve, to fill a post"" is copied from 務める; 努める means to endeavor"
-N2	vocabulary	1678	目下	at present,now	أدنى مرتبة	"English ""at present, now"" is もっか; めした is of lower rank"
-N2	vocabulary	1787	ランチ	launch,lunch	غداء	English launch is wrong beside lunch; gloss is lunch
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	مجموعة مقتنيات	English lists correction beside collection; correction dropped
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	مقبس كهربائي	English consent/concentric is wrong for コンセント, which is an electrical outlet
+N2	vocabulary	738	重点	important point, lay stress on, colon, emphasis	نقطة مهمة, يضع التركيز, تأكيد	English colon does not belong among the senses of 重点; dropped
+N2	vocabulary	1034	だらしない	slovenly, loose, a slut	مهمل, فضفاض	"English ""a slut"" does not belong; slovenly and loose kept"
+N2	vocabulary	1122	努める	(1) to serve, to fill a post, to serve under, to work (for)	يجتهد	"English ""to serve, to fill a post"" is copied from 務める; 努める means to endeavor"
+N2	vocabulary	1678	目下	at present, now	أدنى مرتبة	"English ""at present, now"" is もっか; めした is of lower rank"
+N2	vocabulary	1787	ランチ	launch, lunch	غداء	English launch is wrong beside lunch; gloss is lunch
 N1	kanji	52	製	made in..., manufacture	صنع في, تصنيع	"English ""made in..."" is truncated; completed as made in"
 N1	kanji	135	博	Dr., command, esteem, win acclaim, Ph.D., exposition, fair	دكتور, قيادة, تقدير, ينال الإشادة, دكتوراه, معرض, مهرجان	English Dr. and Ph.D. rendered without Latin abbreviations
 N1	kanji	186	枠	frame, framework, spindle, spool, bounding-box, (kokuji)	إطار, هيكل, مغزل, بكرة, صندوق إحاطة, حرف ياباني	English (kokuji) rendered as a Japanese-made character

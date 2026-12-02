@@ -14,9 +14,9 @@ N4	vocabulary	344	ぜんぜん	not entirely (used in a negative sentence)	сов
 N4	vocabulary	368	倒れる	to break down	падать	English says to break down; 倒れる means to fall or collapse
 N4	vocabulary	436	届ける	to reach	доставлять	English says to reach; 届ける means to deliver
 N4	vocabulary	460	入院	to hospitalise	ложиться в больницу	English is transitive; 入院する means to enter hospital
-N4	vocabulary	492	林	woods,forester	роща	English includes forester; 林 is a wood or grove, not a person
+N4	vocabulary	492	林	woods, forester	роща	English includes forester; 林 is a wood or grove, not a person
 N4	vocabulary	515	ビル	building or bill	здание	English includes bill; ビル means a building
-N4	vocabulary	594	やはり/やっぱり	as I thought,absolutely	как я и думал	English includes absolutely; やはり means as expected
+N4	vocabulary	594	やはり/やっぱり	as I thought, absolutely	как я и думал	English includes absolutely; やはり means as expected
 N5	vocabulary	57	一日	first of the month	один день	reading いちにち means one day; first of the month is the reading ついたち
 N4	kanji	22	京	capital, 10**16	столица, 10 в 16-й степени	English gloss has unrendered markup 10**16; the numeral sense is 10 to the 16th power
 N4	kanji	45	正	correct, justice, righteous, 10**40	правильный, справедливость, праведный, 10 в 40-й степени	English gloss has unrendered markup 10**40; the numeral sense is 10 to the 40th power
@@ -28,38 +28,38 @@ N2	kanji	237	貯	savings, store, lay in, keep, wear mustache	сбережени�
 N2	kanji	254	兆	portent, 10**12, trillion, sign, omen, symptoms	предзнаменование, 10 в 12-й степени, триллион, знак, знамение, симптомы	10**12 is unrendered power markup; the sense is 10 to the 12th
 N2	kanji	313	乾	drought, dry, dessicate, drink up, heaven, emperor	засуха, сухой, иссушать, выпивать до дна, небо, император	dessicate is a misspelling of desiccate
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	вон там, в той стороне	English guesses duck as a typo for あひる; the headword is used like あちら
-N2	vocabulary	269	拡張	expansion,extension,enlargement,escape (ESC)	расширение, распространение, увеличение	escape (ESC) is a control-code name, not a sense of 拡張
-N2	vocabulary	278	火口	a burner,origin of a fire	кратер, жерло вулкана	a burner and origin of a fire do not fit 火口 read かこう; it is a volcanic crater
-N2	vocabulary	319	仮名	(n) alias,pseudonym,pen name	кана, слоговая азбука	alias, pseudonym, and pen name are かめい; 仮名 read かな is kana
-N2	vocabulary	348	間隔	space,interval,SPC	пространство, промежуток	SPC is a control-code name, not a sense of 間隔
-N2	vocabulary	439	工夫	labourer,worker	выдумка, изобретательность, приём	labourer and worker are こうふ; 工夫 read くふう is a device or ingenuity
-N2	vocabulary	451	郡	country,district	уезд, район	country does not fit 郡; it is a county or district
+N2	vocabulary	269	拡張	expansion, extension, enlargement, escape (ESC)	расширение, распространение, увеличение	escape (ESC) is a control-code name, not a sense of 拡張
+N2	vocabulary	278	火口	a burner, origin of a fire	кратер, жерло вулкана	a burner and origin of a fire do not fit 火口 read かこう; it is a volcanic crater
+N2	vocabulary	319	仮名	(n) alias, pseudonym, pen name	кана, слоговая азбука	alias, pseudonym, and pen name are かめい; 仮名 read かな is kana
+N2	vocabulary	348	間隔	space, interval, SPC	пространство, промежуток	SPC is a control-code name, not a sense of 間隔
+N2	vocabulary	439	工夫	labourer, worker	выдумка, изобретательность, приём	labourer and worker are こうふ; 工夫 read くふう is a device or ingenuity
+N2	vocabulary	451	郡	country, district	уезд, район	country does not fit 郡; it is a county or district
 N2	vocabulary	536	紅葉	(1) (Japanese) maple	осенняя листва, покраснение листьев	(Japanese) maple does not fit 紅葉 read こうよう; it is autumn foliage
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	большое спасибо за ваши труды	English is cut off after your
 N2	vocabulary	563	ごちそうさま	feast	спасибо за угощение	feast is ごちそう; ごちそうさま is thanks after a meal
-N2	vocabulary	584	コレクション	(1) collection,(2) correction	(1) коллекция	correction is not a sense of コレクション
-N2	vocabulary	591	コンセント	(1) consent,(2) concentric	розетка, электрическая розетка	consent and concentric do not fit コンセント; it is an electrical outlet
-N2	vocabulary	738	重点	important point,lay stress on,colon,emphasis	важный пункт, делать упор, акцент	colon is not a sense of 重点
-N2	vocabulary	918	せめて	offense,method of attack	по крайней мере, хотя бы	offense and method of attack are 攻め; せめて means at least
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	(1) коллекция	correction is not a sense of コレクション
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	розетка, электрическая розетка	consent and concentric do not fit コンセント; it is an electrical outlet
+N2	vocabulary	738	重点	important point, lay stress on, colon, emphasis	важный пункт, делать упор, акцент	colon is not a sense of 重点
+N2	vocabulary	918	せめて	offense, method of attack	по крайней мере, хотя бы	offense and method of attack are 攻め; せめて means at least
 N2	vocabulary	1030	ダム	dumb	плотина	dumb does not fit ダム; it is a dam
-N2	vocabulary	1084	チョーク	chock,chalk	мел	chock does not fit チョーク; it is chalk
-N2	vocabulary	1122	努める	(1) to serve,to fill a post,to serve under,to work (for)	стараться, прилагать усилия	the gloss is copied from 務める; 努める means to strive
-N2	vocabulary	1187	問い合わせ	enquiry,ENQ	запрос, справка	ENQ is a control-code name, not a sense of 問い合わせ
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	статистика	scattering does not fit 統計; it is statistics
-N2	vocabulary	1210	尖る	to taper to a point,to become sharp,to be sour,to look displeased	сужаться к острию, становиться острым, выглядеть недовольным	to be sour does not fit 尖る
-N2	vocabulary	1267	何分	what minute?,how many minutes?	так или иначе, прошу вас, учитывая обстоятельства	what minute is the reading なんぷん; なにぶん means at any rate or please
-N2	vocabulary	1326	鈍い	dull (e.g. a knife),thickheaded,slow (opposite of fast),stupid	медленный, вялый	the gloss is copied from にぶい; のろい means slow
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	возвращаться, идти обратно	to repeat, to send back, and to bring back do not fit 引返す; it means to turn back
-N2	vocabulary	1505	ブラシ	brushy,brush	щётка	brushy is not a sense of ブラシ
-N2	vocabulary	1509	振り仮名	,pronunciation key	фуригана, указание чтения	the gloss starts with an empty item and is fragmentary; 振り仮名 is furigana
+N2	vocabulary	1084	チョーク	chock, chalk	мел	chock does not fit チョーク; it is chalk
+N2	vocabulary	1122	努める	(1) to serve, to fill a post, to serve under, to work (for)	стараться, прилагать усилия	the gloss is copied from 務める; 努める means to strive
+N2	vocabulary	1187	問い合わせ	enquiry, ENQ	запрос, справка	ENQ is a control-code name, not a sense of 問い合わせ
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	статистика	scattering does not fit 統計; it is statistics
+N2	vocabulary	1210	尖る	to taper to a point, to become sharp, to be sour, to look displeased	сужаться к острию, становиться острым, выглядеть недовольным	to be sour does not fit 尖る
+N2	vocabulary	1267	何分	what minute?, how many minutes?	так или иначе, прошу вас, учитывая обстоятельства	what minute is the reading なんぷん; なにぶん means at any rate or please
+N2	vocabulary	1326	鈍い	dull (e.g. a knife), thickheaded, slow (opposite of fast), stupid	медленный, вялый	the gloss is copied from にぶい; のろい means slow
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	возвращаться, идти обратно	to repeat, to send back, and to bring back do not fit 引返す; it means to turn back
+N2	vocabulary	1505	ブラシ	brushy, brush	щётка	brushy is not a sense of ブラシ
+N2	vocabulary	1509	振り仮名	, pronunciation key	фуригана, указание чтения	the gloss starts with an empty item and is fragmentary; 振り仮名 is furigana
 N2	vocabulary	1537	隔てる	to be shut out	разделять, отделять	to be shut out is the wrong voice; 隔てる means to separate
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	смешивать, перемешивать	the gloss is the intransitive 交ざる; 交ぜる means to mix
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	находить, обнаруживать, выявлять	to be familiar does not fit 見付ける; it means to find
-N2	vocabulary	1678	目下	at present,now	подчинённый, младший	at present is the reading もっか; めした means a junior
-N2	vocabulary	1681	めちゃくちゃ	absurd,unreasonable,excessive,messed up,spoiled,wreaked	абсурдный, неразумный, чрезмерный, запутанный, испорченный, разгромленный	wreaked is a misspelling of wrecked
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	(1) проезжать, проходить, (2) уклоняться, прятаться, (3) нырять (в воду или под воду), уходить под землю	English is cut off at undergroun
-N2	vocabulary	1746	浴衣	bathrobe,informal summer kimono,yukata	неформальное летнее кимоно, юката	bathrobe does not fit 浴衣; it is an informal summer kimono
-N2	vocabulary	1787	ランチ	launch,lunch	обед, ланч	launch does not fit ランチ; it is lunch
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	смешивать, перемешивать	the gloss is the intransitive 交ざる; 交ぜる means to mix
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	находить, обнаруживать, выявлять	to be familiar does not fit 見付ける; it means to find
+N2	vocabulary	1678	目下	at present, now	подчинённый, младший	at present is the reading もっか; めした means a junior
+N2	vocabulary	1681	めちゃくちゃ	absurd, unreasonable, excessive, messed up, spoiled, wreaked	абсурдный, неразумный, чрезмерный, запутанный, испорченный, разгромленный	wreaked is a misspelling of wrecked
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) проезжать, проходить, (2) уклоняться, прятаться, (3) нырять (в воду или под воду), уходить под землю	English is cut off at undergroun
+N2	vocabulary	1746	浴衣	bathrobe, informal summer kimono, yukata	неформальное летнее кимоно, юката	bathrobe does not fit 浴衣; it is an informal summer kimono
+N2	vocabulary	1787	ランチ	launch, lunch	обед, ланч	launch does not fit ランチ; it is lunch
 N2	vocabulary	1831	割と	relatively, comparitively	относительно, сравнительно	comparitively is a misspelling of comparatively
 N4	grammar	5	(period)に(frequency)	Common counters: 回, 度, 回 etc.	Частые счётные суффиксы: 回, 度 и т. п.	回 is listed twice; the duplicate was dropped.
 N3	grammar	7	～ないで	More formal/written than ～ないで in some contexts; common in instructions.	Разговорнее, чем ～ず; часто в указаниях.	The note compares the pattern to itself. ～ないで is the spoken form; the formal written counterpart is ～ず.
@@ -69,65 +69,65 @@ N2	grammar	51	それにしても	Similar to それにしても in casual speech.
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	исключать, деление (x/3), удалять, упразднять, отменять, кроме	"The comma in ""division (x, 3)"" stands for the slash in x/3"
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	скорбеть, печальный, сокрушаться, сожалеть	"""jail cell"" does not belong to 悲; kept grieve, sad, deplore and regret"
 N3	vocabulary	63	いえ	TODO same as いいえ?	нет	English is a TODO pointing at いいえ; translated as no
-N3	vocabulary	83	いずれ	where,which,who	который из, рано или поздно	where and who do not match いずれ; it means which, or sooner or later
-N3	vocabulary	116	命	command,decree,life,destiny	жизнь, судьба	command and decree belong to めい; いのち is life and destiny
-N3	vocabulary	148	後	afterwards,since then,in the future	сзади, спина	afterwards belongs to あと; うしろ is behind and the back
-N3	vocabulary	153	撃つ	to attack,to defeat,to destroy	стрелять	attack, defeat and destroy do not match 撃つ, which means to shoot
-N3	vocabulary	205	大家	rich family,distinguished family	арендодатель	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	83	いずれ	where, which, who	который из, рано или поздно	where and who do not match いずれ; it means which, or sooner or later
+N3	vocabulary	116	命	command, decree, life, destiny	жизнь, судьба	command and decree belong to めい; いのち is life and destiny
+N3	vocabulary	148	後	afterwards, since then, in the future	сзади, спина	afterwards belongs to あと; うしろ is behind and the back
+N3	vocabulary	153	撃つ	to attack, to defeat, to destroy	стрелять	attack, defeat and destroy do not match 撃つ, which means to shoot
+N3	vocabulary	205	大家	rich family, distinguished family	арендодатель	rich family belongs to たいか; おおや is a landlord
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	пояс, оби	a conduction band is not おび; the headword is a sash
-N3	vocabulary	250	カード	card,curd	карта	curd is a false sense of カード
-N3	vocabulary	284	額	forehead,brow	рама, сумма	forehead is the reading ひたい; がく is a frame or a sum of money
-N3	vocabulary	313	方々	persons,this and that,here and there,everywhere	лица (вежл.)	here and there belongs to ほうぼう; かたがた is a polite word for people
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	деньги, металл	gold and the shogi piece belong to きん; かね is money or metal
-N3	vocabulary	334	上	(1) first volume,(2) superior quality,(3) governmental	верховье, верх	first volume belongs to じょう; かみ is upstream or the upper side
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	узор, характер	hilt belongs to え; がら is pattern or character
+N3	vocabulary	250	カード	card, curd	карта	curd is a false sense of カード
+N3	vocabulary	284	額	forehead, brow	рама, сумма	forehead is the reading ひたい; がく is a frame or a sum of money
+N3	vocabulary	313	方々	persons, this and that, here and there, everywhere	лица (вежл.)	here and there belongs to ほうぼう; かたがた is a polite word for people
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	деньги, металл	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	334	上	(1) first volume, (2) superior quality, (3) governmental	верховье, верх	first volume belongs to じょう; かみ is upstream or the upper side
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	узор, характер	hilt belongs to え; がら is pattern or character
 N3	vocabulary	388	生地	birthplace	ткань, тесто	birthplace does not match きじ, which is cloth or dough
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	мощный	herculean strength belongs to ごうりき; きょうりょく is powerful
-N3	vocabulary	442	局	court lady,lady in waiting	отдел, бюро	court lady belongs to つぼね; きょく is a bureau or department
-N3	vocabulary	468	臭い	odour,scent,smell,stench	вонючий	the gloss gives nouns; くさい is the adjective smelly
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	спортивная площадка	gland, grand and electrical ground do not match the sports ground
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	мощный	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	отдел, бюро	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	468	臭い	odour, scent, smell, stench	вонючий	the gloss gives nouns; くさい is the adjective smelly
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	спортивная площадка	gland, grand and electrical ground do not match the sports ground
 N3	vocabulary	609	越す	to go over (e.g. with audience)	переходить, переезжать	"""with audience"" does not match 越す, which means to pass over or move house"
-N3	vocabulary	638	こんにちは	hello,good day (daytime greeting, id)	здравствуйте, добрый день (дневное приветствие)	"trailing fragment ""id"" is not a sense of こんにちは"
-N3	vocabulary	657	盛り	helping,serving	разгар, самый расцвет	a serving belongs to もり; さかり is the peak or prime
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	поддерживать	blocked and choke belong to つかえる; ささえる means to support
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	банкнота	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	638	こんにちは	hello, good day (daytime greeting, id)	здравствуйте, добрый день (дневное приветствие)	"trailing fragment ""id"" is not a sense of こんにちは"
+N3	vocabulary	657	盛り	helping, serving	разгар, самый расцвет	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	поддерживать	blocked and choke belong to つかえる; ささえる means to support
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	банкнота	token and charm belong to ふだ; さつ is a banknote
 N3	vocabulary	766	州	sandbank	штат	sandbank belongs to す; しゅう is a state
-N3	vocabulary	900	末	the end of,powder	конец	powder does not match すえ, which is the end
+N3	vocabulary	900	末	the end of, powder	конец	powder does not match すえ, which is the end
 N3	vocabulary	925	角	horn	угол	horn is つの; すみ is a corner
-N3	vocabulary	927	為る	to change,to be of use,to reach to	делать	the gloss is copied from なる; する means to do
+N3	vocabulary	927	為る	to change, to be of use, to reach to	делать	the gloss is copied from なる; する means to do
 N3	vocabulary	957	生物	raw food	живое существо	raw food is なまもの; せいぶつ is a living thing
-N3	vocabulary	1001	そこ	bottom,sole	там	bottom and sole belong to 底; そこ means there
+N3	vocabulary	1001	そこ	bottom, sole	там	bottom and sole belong to 底; そこ means there
 N3	vocabulary	1009	そっと	face of the earth	тихо, украдкой	face of the earth does not match そっと, which means softly or quietly
-N3	vocabulary	1015	側	side,edge,third person	рядом, поблизости	third person does not match そば, which means beside or near
-N3	vocabulary	1056	ダイヤ	(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond	диаграмма, (железнодорожное) расписание, алмаз	dyer is a false sense; kept diagram, railway schedule and diamond
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	всего лишь	the gloss is copied from ただ; たった means only or merely
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	изредка, случайно	even number and couple belong to ぐう; たま means occasionally or by chance
-N3	vocabulary	1191	で	outflow,coming (going) out,graduate (of)	в, посредством, из-за	the gloss belongs to the noun 出; で marks place, means or cause
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	итак, ну (ввод темы)	the gloss belongs to 出端; では opens a topic
-N3	vocabulary	1232	どう	child,servant,foolishness	как	child, servant and foolishness do not match どう, which means how
+N3	vocabulary	1015	側	side, edge, third person	рядом, поблизости	third person does not match そば, which means beside or near
+N3	vocabulary	1056	ダイヤ	(1) dyer, (2) diagram, (3) (railway) schedule, (4) diamond	диаграмма, (железнодорожное) расписание, алмаз	dyer is a false sense; kept diagram, railway schedule and diamond
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	всего лишь	the gloss is copied from ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	изредка, случайно	even number and couple belong to ぐう; たま means occasionally or by chance
+N3	vocabulary	1191	で	outflow, coming (going) out, graduate (of)	в, посредством, из-за	the gloss belongs to the noun 出; で marks place, means or cause
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	итак, ну (ввод темы)	the gloss belongs to 出端; では opens a topic
+N3	vocabulary	1232	どう	child, servant, foolishness	как	child, servant and foolishness do not match どう, which means how
 N3	vocabulary	1235	どうか	copper coin	пожалуйста, непременно	copper coin is 銅貨; どうか is a plea
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	кроме того, всё ещё	the gloss does not match なお, which means furthermore or still
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	становиться	the gloss does not match this なる, which means to become
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	кроме того, всё ещё	the gloss does not match なお, which means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	становиться	the gloss does not match this なる, which means to become
 N3	vocabulary	1347	人気	sign of life	популярность	sign of life is ひとけ; にんき is popularity
-N3	vocabulary	1362	熱中	nuts!,enthusiasm,zeal,mania	увлечение, рвение, мания	nuts! is not a sense of 熱中
-N3	vocabulary	1369	能	being skilled in,nicely,properly	способность	nicely and properly fit よく; のう is ability
-N3	vocabulary	1393	はい	wear,put on (sword)	да	wearing a sword does not match はい, which means yes
-N3	vocabulary	1426	バッグ	bag,bug	сумка	bug is a false sense; kept bag
-N3	vocabulary	1440	羽	counter for birds,counter for rabbits	перо, крыло	the counter reading is わ; はね is a feather or wing
-N3	vocabulary	1503	無	nothing,naught,nil,zero	не-, отсутствие	zero and nil fit む; ぶ is a negative prefix or absence
+N3	vocabulary	1362	熱中	nuts!, enthusiasm, zeal, mania	увлечение, рвение, мания	nuts! is not a sense of 熱中
+N3	vocabulary	1369	能	being skilled in, nicely, properly	способность	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	да	wearing a sword does not match はい, which means yes
+N3	vocabulary	1426	バッグ	bag, bug	сумка	bug is a false sense; kept bag
+N3	vocabulary	1440	羽	counter for birds, counter for rabbits	перо, крыло	the counter reading is わ; はね is a feather or wing
+N3	vocabulary	1503	無	nothing, naught, nil, zero	не-, отсутствие	zero and nil fit む; ぶ is a negative prefix or absence
 N3	vocabulary	1528	縁	a means, e.g. of living	край, кромка	a means of living belongs to よすが; ふち is an edge or brim
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	касаться, быть задетым, затрагивать тему, чувствовать, нарушать (закон, авторское право и т. д.), воспринимать	"English ends in a cut-off fragment ""t""; kept the touch senses"
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	изменение	goblin senses belong to へんげ; へんか is change
-N3	vocabulary	1577	方々	persons,this and that,here and there,everywhere	там и сям, повсюду	persons belongs to かたがた; ほうぼう is here and there
-N3	vocabulary	1639	円	circle,money	круг	money belongs to えん; まる is a circle
-N3	vocabulary	1644	万一	by some chance,by some possibility,if by any chance,10E4:1 odds	по какой-то случайности, по какой-то возможности, если вдруг, шансы 10000:1	10E4:1 is a garbled 10^4:1; 万一 is one chance in ten thousand
-N3	vocabulary	1679	明確	clear up,clarify,define	ясный, определённый	the gloss gives verbs; 明確 is the adjective clear or definite
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	касаться, быть задетым, затрагивать тему, чувствовать, нарушать (закон, авторское право и т. д.), воспринимать	"English ends in a cut-off fragment ""t""; kept the touch senses"
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	изменение	goblin senses belong to へんげ; へんか is change
+N3	vocabulary	1577	方々	persons, this and that, here and there, everywhere	там и сям, повсюду	persons belongs to かたがた; ほうぼう is here and there
+N3	vocabulary	1639	円	circle, money	круг	money belongs to えん; まる is a circle
+N3	vocabulary	1644	万一	by some chance, by some possibility, if by any chance, 10E4:1 odds	по какой-то случайности, по какой-то возможности, если вдруг, шансы 10000:1	10E4:1 is a garbled 10^4:1; 万一 is one chance in ten thousand
+N3	vocabulary	1679	明確	clear up, clarify, define	ясный, определённый	the gloss gives verbs; 明確 is the adjective clear or definite
 N3	vocabulary	1709	素	prime	основа, сырьё	prime does not match もと, which is a basis or raw material
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	искать, просить, требовать, хотеть, желать, разыскивать, преследовать (удовольствие), искать (работу)	English ends with a dangling comma; kept the listed senses
-N3	vocabulary	1769	横切る	to cross (e.g. arms),to traverse	пересекать, переходить	crossing the arms is the wrong example; 横切る means to cross
-N3	vocabulary	1781	余裕	surplus,composure,margin,room,time,allowance,scope, rope	излишек, хладнокровие, запас, место, время, допуск, рамки	rope is not a sense of 余裕
-N3	vocabulary	1782	より	twist,ply	чем	twist and ply do not match the particle より, which means than
-N3	vocabulary	1788	来	,for (10 days),next (year)	следующий (год, десять дней)	English begins with a comma and is fragmentary; kept next year and ten days
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	искать, просить, требовать, хотеть, желать, разыскивать, преследовать (удовольствие), искать (работу)	English ends with a dangling comma; kept the listed senses
+N3	vocabulary	1769	横切る	to cross (e.g. arms), to traverse	пересекать, переходить	crossing the arms is the wrong example; 横切る means to cross
+N3	vocabulary	1781	余裕	surplus, composure, margin, room, time, allowance, scope, rope	излишек, хладнокровие, запас, место, время, допуск, рамки	rope is not a sense of 余裕
+N3	vocabulary	1782	より	twist, ply	чем	twist and ply do not match the particle より, which means than
+N3	vocabulary	1788	来	, for (10 days), next (year)	следующий (год, десять дней)	English begins with a comma and is fragmentary; kept next year and ten days
 N3	vocabulary	1794	陸	six (used in legal documents)	суша	six in legal documents is ろく; りく is land
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	эхо, также N5116, звук, отдаваться, звенеть, вибрировать	garbled stray code N5116 kept
 N1	kanji	145	載	ride, board, get on, place, spread, 10**44	ехать, садиться, подниматься, помещать, расстилать, 10 в 44-й степени	garbled 10**44 is 10 to the 44th

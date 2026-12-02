@@ -6,61 +6,61 @@ N4	vocabulary	266	しかる	a particular	责备	English says a particular; し�
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	排除；除法（x/3）；废除；取消；除了	"comma in ""division (x, 3)"" stands for the slash in x/3"
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	悲伤；痛惜；后悔	jail cell does not belong to 悲
 N3	vocabulary	63	いえ	TODO same as いいえ?	不（与いいえ相同）	English is a TODO pointing at いいえ; translated as no
-N3	vocabulary	116	命	command,decree,life,destiny	生命；命运	command and decree belong to めい; いのち is life
-N3	vocabulary	148	後	afterwards,since then,in the future	后面；背后	afterwards belongs to あと; うしろ is behind
-N3	vocabulary	205	大家	rich family,distinguished family	房东	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	116	命	command, decree, life, destiny	生命；命运	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards, since then, in the future	后面；背后	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family, distinguished family	房东	rich family belongs to たいか; おおや is a landlord
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	腰带；衣带	conduction band is not おび; the headword is a sash
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	钱；金属	gold and the shogi piece belong to きん; かね is money or metal
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	花纹；性格	hilt belongs to え; がら is pattern or character
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	钱；金属	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	花纹；性格	hilt belongs to え; がら is pattern or character
 N3	vocabulary	388	生地	birthplace	布料；面团	birthplace does not match きじ, which is cloth or dough
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	强有力	herculean strength belongs to ごうりき; きょうりょく is powerful
-N3	vocabulary	442	局	court lady,lady in waiting	局；部门	court lady belongs to つぼね; きょく is a bureau or department
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	运动场	English lists gland, grand, and electrical ground; headword is the sports ground
-N3	vocabulary	657	盛り	helping,serving	最盛期；巅峰	a serving belongs to もり; さかり is the peak or prime
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	从下面支撑；托住	English gives blocked/choke senses; headword means to support from below
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	纸币	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	强有力	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	局；部门	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	运动场	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping, serving	最盛期；巅峰	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	从下面支撑；托住	English gives blocked/choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	纸币	token and charm belong to ふだ; さつ is a banknote
 N3	vocabulary	766	州	sandbank	州	sandbank belongs to す; しゅう is a state or province
 N3	vocabulary	925	角	horn	角落	English says horn; reading すみ is a corner
-N3	vocabulary	927	為る	to change,to be of use,to reach to	做	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	927	為る	to change, to be of use, to reach to	做	English repeats the kanji 為 senses; the verb means to do
 N3	vocabulary	957	生物	raw food	生物	English says raw food; headword means a living thing
 N3	vocabulary	1009	そっと	face of the earth	轻轻地；悄悄地	English says face of the earth; headword means softly or quietly
-N3	vocabulary	1015	側	side,edge,third person	旁边；附近	third person does not match そば, which means beside or near
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	仅仅；只	English repeats the gloss of ただ; たった means only or merely
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	偶尔；偶然	even number and couple belong to ぐう; たま means occasionally
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	那么；那么（提起话题时）	English gives senses of going out; では opens a new topic
-N3	vocabulary	1232	どう	child,servant,foolishness	怎样	English says child, servant, foolishness; どう means how
+N3	vocabulary	1015	側	side, edge, third person	旁边；附近	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	仅仅；只	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	偶尔；偶然	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	那么；那么（提起话题时）	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child, servant, foolishness	怎样	English says child, servant, foolishness; どう means how
 N3	vocabulary	1235	どうか	copper coin	请；务必	English says copper coin; どうか is a plea
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	而且；仍然	English says straight, mischief, ordinary; なお means furthermore or still
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	变成；成为	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	而且；仍然	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	变成；成为	English repeats the kanji 為 senses; this なる means to become
 N3	vocabulary	1347	人気	sign of life	人气；受欢迎	English says sign of life; reading にんき is popularity
-N3	vocabulary	1369	能	being skilled in,nicely,properly	才能；能力	nicely and properly fit よく; のう is ability
-N3	vocabulary	1393	はい	wear,put on (sword)	是；好的	English says to wear a sword; はい is yes
-N3	vocabulary	1426	バッグ	bag,bug	包	English adds bug beside bag; kept only bag
-N3	vocabulary	1503	無	nothing,naught,nil,zero	无；没有	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1369	能	being skilled in, nicely, properly	才能；能力	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	是；好的	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag, bug	包	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing, naught, nil, zero	无；没有	zero and nil fit む; ぶ is the negative prefix, as in 無事
 N3	vocabulary	1528	縁	a means, e.g. of living	边缘；边	a means of living belongs to よすが; ふち is an edge
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	触摸；被触摸；提及一个话题；感觉；违反（法律、版权等）；察觉	"English ends in a cut-off fragment "",t"""
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	变化	English gives goblin senses; reading へんか is change
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	触摸；被触摸；提及一个话题；感觉；违反（法律、版权等）；察觉	"English ends in a cut-off fragment "",t"""
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	变化	English gives goblin senses; reading へんか is change
 N3	vocabulary	1709	素	prime	原料；基础	prime does not match もと, which is a raw material or basis
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	寻求；请求；要求；想要；希望；寻找；追求（快乐）；找（工作）	"English ends with a dangling comma after ""to hunt (a job)"""
-N3	vocabulary	1788	来	,for (10 days),next (year)	下（十天）；明年	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	寻求；请求；要求；想要；希望；寻找；追求（快乐）；找（工作）	"English ends with a dangling comma after ""to hunt (a job)"""
+N3	vocabulary	1788	来	, for (10 days), next (year)	下（十天）；明年	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
 N3	vocabulary	1794	陸	six (used in legal documents)	陆地	six in legal documents is ろく; りく is land
 N2	kanji	23	比	compare, race, ratio, Philipines	比较；比赛；比率；菲律宾	Tanos spells Philippines as Philipines; gloss uses the country name
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	鸭子（可能是あひる的笔误）	Tanos note says probable typo for あひる; English reads as duck while reading column is あひら (Japanese master reads あちら) - conflict kept as given
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	（五段动词，自动词）代替，接替，被替换	English contains leftover tag markup (v5r,vi); tags rendered in Chinese
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	（五段动词）斩首，杀害	English contains leftover tag markup (v5r); tag rendered in Chinese
-N2	vocabulary	439	工夫	labourer,worker	劳工，工人	English gloss belongs to the reading こうふ, not くふう; translated as given
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	（五段动词，自动词）代替，接替，被替换	English contains leftover tag markup (v5r,vi); tags rendered in Chinese
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	（五段动词）斩首，杀害	English contains leftover tag markup (v5r); tag rendered in Chinese
+N2	vocabulary	439	工夫	labourer, worker	劳工，工人	English gloss belongs to the reading こうふ, not くふう; translated as given
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	非常感谢您的……	English truncated mid-phrase ("Thank you very much for your...."); translated as truncated (intended: ご苦労様 thank you for your trouble)
-N2	vocabulary	918	せめて	offense,method of attack	至少，起码，哪怕	English "offense, method of attack" is wrong for せめて (belongs to 攻め手); translated the intended meaning "at least"
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	对立，对抗，敌对	headword 立 is a truncated entry (likely 対立); gloss kept as given
+N2	vocabulary	918	せめて	offense, method of attack	至少，起码，哪怕	English "offense, method of attack" is wrong for せめて (belongs to 攻め手); translated the intended meaning "at least"
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	对立，对抗，敌对	headword 立 is a truncated entry (likely 対立); gloss kept as given
 N2	vocabulary	1030	ダム	dumb	水坝，大坝	English 'dumb' is wrong for ダム (dam); translated intended meaning
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	统计	English glosses are wrong for 統計 (statistics); translated intended meaning
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	折回，返回	English wrong for 引返す (to turn back); translated intended meaning
-N2	vocabulary	1505	ブラシ	brushy,brush	刷子	'brushy' is garbled; translated 'brush' only
-N2	vocabulary	1509	振り仮名	,pronunciation key	读音标注	English begins with an empty first gloss; translated the remaining one
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	统计	English glosses are wrong for 統計 (statistics); translated intended meaning
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	折回，返回	English wrong for 引返す (to turn back); translated intended meaning
+N2	vocabulary	1505	ブラシ	brushy, brush	刷子	'brushy' is garbled; translated 'brush' only
+N2	vocabulary	1509	振り仮名	, pronunciation key	读音标注	English begins with an empty first gloss; translated the remaining one
 N2	vocabulary	1537	隔てる	to be shut out	被隔绝在外	English gloss is wrong-voiced for 隔てる (to separate/partition); translated faithfully as given
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	混合，掺杂	English is a passive gloss copied from 混ざる; translated intended meaning of 交ぜる (to mix)
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	发现，察觉	'to be familiar' belongs to 見慣れる, not 見付ける; dropped it
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	（1）驾驶，穿过，（2）躲避，躲藏，（3）潜水（潜入水中），转入地下活动	English truncated mid-word at 'undergroun'; completed as 'go underground'
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	混合，掺杂	English is a passive gloss copied from 混ざる; translated intended meaning of 交ぜる (to mix)
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	发现，察觉	'to be familiar' belongs to 見慣れる, not 見付ける; dropped it
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	（1）驾驶，穿过，（2）躲避，躲藏，（3）潜水（潜入水中），转入地下活动	English truncated mid-word at 'undergroun'; completed as 'go underground'
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	回声；亦见N5116；声音；回响；鸣响；振动	Tanos cross-reference code left in the English; kept in the gloss
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	做；改变；制作；利益；福利；有用；达到；尝试；实行；费用；充当；好；优势；作为结果	"English cuts off after ""as a re""; completed as ""as a result"""
 N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	刺穿；8又1/3磅；穿透；支撑	"Garbled weight ""8 1, 3lbs""; read as 8 1/3 pounds"

@@ -6,61 +6,61 @@ N4	vocabulary	266	しかる	a particular	mắng, quở trách	English says a par
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	loại bỏ, trừ đi, bỏ	comma in "division (x, 3)" stands for a slash; Japanese explainer is to remove or exclude
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	buồn, đau thương	jail cell does not belong to 悲; Japanese explainer is sorrow
 N3	vocabulary	63	いえ	TODO same as いいえ?	không	English is a TODO pointing at いいえ; translated as no
-N3	vocabulary	116	命	command,decree,life,destiny	mạng sống, sinh mệnh	command and decree belong to めい; いのち is life
-N3	vocabulary	148	後	afterwards,since then,in the future	phía sau, đằng sau	afterwards belongs to あと; うしろ is behind
-N3	vocabulary	205	大家	rich family,distinguished family	chủ nhà	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	116	命	command, decree, life, destiny	mạng sống, sinh mệnh	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards, since then, in the future	phía sau, đằng sau	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family, distinguished family	chủ nhà	rich family belongs to たいか; おおや is a landlord
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	dải lưng, đai áo	conduction band is not おび; the headword is a sash
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	tiền, kim loại	gold and the shogi piece belong to きん; かね is money or metal
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	hoa văn, tính cách	hilt belongs to え; がら is pattern or character
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	tiền, kim loại	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	hoa văn, tính cách	hilt belongs to え; がら is pattern or character
 N3	vocabulary	388	生地	birthplace	vải, bột nhào	birthplace does not match きじ, which is cloth or dough
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	mạnh, có sức mạnh	herculean strength belongs to ごうりき; きょうりょく is powerful
-N3	vocabulary	442	局	court lady,lady in waiting	cục, phòng ban	court lady belongs to つぼね; きょく is a bureau or department
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	sân vận động	English lists gland, grand, and electrical ground; headword is the sports ground
-N3	vocabulary	657	盛り	helping,serving	lúc cực thịnh, độ rộ	a serving belongs to もり; さかり is the peak or prime
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	chống đỡ, đỡ từ bên dưới	English gives blocked or choke senses; headword means to support from below
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	tiền giấy	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	mạnh, có sức mạnh	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	cục, phòng ban	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	sân vận động	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping, serving	lúc cực thịnh, độ rộ	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	chống đỡ, đỡ từ bên dưới	English gives blocked or choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	tiền giấy	token and charm belong to ふだ; さつ is a banknote
 N3	vocabulary	766	州	sandbank	bang, tỉnh	sandbank belongs to す; しゅう is a state or province
 N3	vocabulary	925	角	horn	góc	English says horn; reading すみ is a corner
-N3	vocabulary	927	為る	to change,to be of use,to reach to	làm	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	927	為る	to change, to be of use, to reach to	làm	English repeats the kanji 為 senses; the verb means to do
 N3	vocabulary	957	生物	raw food	sinh vật	English says raw food; headword means a living thing
 N3	vocabulary	1009	そっと	face of the earth	khẽ, nhẹ nhàng	English says face of the earth; headword means softly or quietly
-N3	vocabulary	1015	側	side,edge,third person	bên cạnh, gần	third person does not match そば, which means beside or near
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	chỉ, mỗi	English repeats the gloss of ただ; たった means only or merely
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	thỉnh thoảng, đôi khi	even number and couple belong to ぐう; たま means occasionally
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	vậy thì, thế thì	English gives senses of going out; では opens a new topic
-N3	vocabulary	1232	どう	child,servant,foolishness	thế nào	English says child, servant, foolishness; どう means how
+N3	vocabulary	1015	側	side, edge, third person	bên cạnh, gần	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	chỉ, mỗi	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	thỉnh thoảng, đôi khi	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	vậy thì, thế thì	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child, servant, foolishness	thế nào	English says child, servant, foolishness; どう means how
 N3	vocabulary	1235	どうか	copper coin	xin hãy, mong rằng	English says copper coin; どうか is a plea
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	hơn nữa, vẫn	English says straight, mischief, ordinary; なお means furthermore or still
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	trở thành, trở nên	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	hơn nữa, vẫn	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	trở thành, trở nên	English repeats the kanji 為 senses; this なる means to become
 N3	vocabulary	1347	人気	sign of life	sự nổi tiếng, được ưa chuộng	English says sign of life; reading にんき is popularity
-N3	vocabulary	1369	能	being skilled in,nicely,properly	năng lực, tài năng	nicely and properly fit よく; のう is ability
-N3	vocabulary	1393	はい	wear,put on (sword)	vâng, dạ	English says to wear a sword; はい is yes
-N3	vocabulary	1426	バッグ	bag,bug	túi xách	English adds bug beside bag; kept only bag
-N3	vocabulary	1503	無	nothing,naught,nil,zero	không, không có	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1369	能	being skilled in, nicely, properly	năng lực, tài năng	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	vâng, dạ	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag, bug	túi xách	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing, naught, nil, zero	không, không có	zero and nil fit む; ぶ is the negative prefix, as in 無事
 N3	vocabulary	1528	縁	a means, e.g. of living	mép, rìa	a means of living belongs to よすが; ふち is an edge
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	chạm, đề cập	English ends in a cut-off fragment; Japanese explainer is to touch or mention
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	sự thay đổi, biến đổi	English gives goblin senses; reading へんか is change
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	chạm, đề cập	English ends in a cut-off fragment; Japanese explainer is to touch or mention
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	sự thay đổi, biến đổi	English gives goblin senses; reading へんか is change
 N3	vocabulary	1709	素	prime	nguyên liệu, cơ sở	prime does not match もと, which is a raw material or basis
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	tìm, yêu cầu	English ends with a dangling comma; Japanese explainer is to seek or request
-N3	vocabulary	1788	来	,for (10 days),next (year)	tới, sau	English begins with a comma and is cut off; Japanese explainer is the next year, month, or week
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	tìm, yêu cầu	English ends with a dangling comma; Japanese explainer is to seek or request
+N3	vocabulary	1788	来	, for (10 days), next (year)	tới, sau	English begins with a comma and is cut off; Japanese explainer is the next year, month, or week
 N3	vocabulary	1794	陸	six (used in legal documents)	đất liền	six in legal documents is ろく; りく is land
 N2	kanji	23	比	compare, race, ratio, Philipines	so sánh, thi đấu, tỉ lệ, Phi Luật Tân	Tanos spells Philippines as Philipines; gloss uses the country name
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	phía kia, đằng kia	English says duck, a probable typo for あひる; Japanese master glosses あひら as あちら
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	thay thế, làm thay	English contains leftover tag markup (v5r,vi); Japanese explainer is to take someone's place
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	chém, chặt	English contains leftover tag markup (v5r); Japanese explainer is to cut with a blade
-N2	vocabulary	439	工夫	labourer,worker	nghĩ cách, cải tiến	English gloss belongs to the reading こうふ, not くふう; Japanese explainer is devising a better way
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	thay thế, làm thay	English contains leftover tag markup (v5r,vi); Japanese explainer is to take someone's place
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	chém, chặt	English contains leftover tag markup (v5r); Japanese explainer is to cut with a blade
+N2	vocabulary	439	工夫	labourer, worker	nghĩ cách, cải tiến	English gloss belongs to the reading こうふ, not くふう; Japanese explainer is devising a better way
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	cảm ơn vì đã vất vả	English is truncated mid-phrase; ご苦労様 thanks someone for their trouble
-N2	vocabulary	918	せめて	offense,method of attack	ít nhất, chí ít	English offense and method of attack belong to 攻め手; せめて means at least
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	đối lập, đối đầu	headword 立 is a truncated entry for 対立; Japanese explainer is confrontation
+N2	vocabulary	918	せめて	offense, method of attack	ít nhất, chí ít	English offense and method of attack belong to 攻め手; せめて means at least
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	đối lập, đối đầu	headword 立 is a truncated entry for 対立; Japanese explainer is confrontation
 N2	vocabulary	1030	ダム	dumb	đập nước	English dumb is wrong for ダム; the word is a dam
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	thống kê	English glosses scattering, which is wrong for 統計
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	quay lại, đi trở về	English is wrong for 引返す, which means to turn back
-N2	vocabulary	1505	ブラシ	brushy,brush	bàn chải	brushy is garbled; the headword is a brush
-N2	vocabulary	1509	振り仮名	,pronunciation key	chữ đọc bên cạnh chữ Hán	English begins with an empty first gloss; the headword is furigana
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	thống kê	English glosses scattering, which is wrong for 統計
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	quay lại, đi trở về	English is wrong for 引返す, which means to turn back
+N2	vocabulary	1505	ブラシ	brushy, brush	bàn chải	brushy is garbled; the headword is a brush
+N2	vocabulary	1509	振り仮名	, pronunciation key	chữ đọc bên cạnh chữ Hán	English begins with an empty first gloss; the headword is furigana
 N2	vocabulary	1537	隔てる	to be shut out	ngăn cách, tách ra	English to be shut out mismatches 隔てる; Japanese explainer is to separate
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	trộn, pha vào	English is a passive gloss copied from 混ざる; 交ぜる means to mix
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	tìm thấy, phát hiện	to be familiar belongs to 見慣れる, not 見付ける
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	lặn, chui vào	English is truncated mid-word at undergroun; Japanese explainer is to dive or go under
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	trộn, pha vào	English is a passive gloss copied from 混ざる; 交ぜる means to mix
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	tìm thấy, phát hiện	to be familiar belongs to 見慣れる, not 見付ける
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	lặn, chui vào	English is truncated mid-word at undergroun; Japanese explainer is to dive or go under
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	vang, âm thanh, ngân, rung	Tanos cross-reference code N5116 is not a meaning; gloss follows the Japanese explainer
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	làm, thực hiện, lợi ích	English cuts off after "as a re"; Japanese explainer is to do, to make, or a benefit
 N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	xuyên qua, xuyên suốt	garbled weight "8 1, 3lbs" is not in the Japanese explainer, which means to pierce or carry through

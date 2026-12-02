@@ -6,61 +6,61 @@ N4	vocabulary	266	しかる	a particular	μαλώνω, επιπλήττω	Englis
 N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	αφαιρώ, αποκλείω, εξαιρώ	"comma in ""division (x, 3)"" stands for the slash in x/3; Japanese meaning is remove or exclude"
 N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	λυπάμαι, θλιμμένος, θρηνώ	jail cell does not belong to 悲
 N3	vocabulary	63	いえ	TODO same as いいえ?	όχι	English is a TODO pointing at いいえ; いえ is no
-N3	vocabulary	116	命	command,decree,life,destiny	ζωή	command and decree belong to めい; いのち is life
-N3	vocabulary	148	後	afterwards,since then,in the future	πίσω	afterwards belongs to あと; うしろ is behind
-N3	vocabulary	205	大家	rich family,distinguished family	σπιτονοικοκύρης	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	116	命	command, decree, life, destiny	ζωή	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards, since then, in the future	πίσω	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family, distinguished family	σπιτονοικοκύρης	rich family belongs to たいか; おおや is a landlord
 N3	vocabulary	225	帯	band (e.g. conduction, valence)	ζώνη κιμονό	conduction band is not おび; the headword is a sash
-N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	χρήματα, μέταλλο	gold and the shogi piece belong to きん; かね is money or metal
-N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	σχέδιο, χαρακτήρας	hilt belongs to え; がら is pattern or character
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	χρήματα, μέταλλο	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	σχέδιο, χαρακτήρας	hilt belongs to え; がら is pattern or character
 N3	vocabulary	388	生地	birthplace	ύφασμα, ζύμη	birthplace does not match きじ, which is cloth or dough
-N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	ισχυρός, δυνατός	herculean strength belongs to ごうりき; きょうりょく is powerful
-N3	vocabulary	442	局	court lady,lady in waiting	υπηρεσία, τμήμα	court lady belongs to つぼね; きょく is a bureau or department
-N3	vocabulary	488	グランド	gland,grand,(electrical) ground	γήπεδο	English lists gland, grand, and electrical ground; headword is the sports ground
-N3	vocabulary	657	盛り	helping,serving	ακμή, κορύφωση	a serving belongs to もり; さかり is the peak or prime
-N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	στηρίζω	English gives blocked or choke senses; ささえる means to support from below
-N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	χαρτονόμισμα	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	ισχυρός, δυνατός	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	υπηρεσία, τμήμα	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	γήπεδο	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping, serving	ακμή, κορύφωση	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	στηρίζω	English gives blocked or choke senses; ささえる means to support from below
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	χαρτονόμισμα	token and charm belong to ふだ; さつ is a banknote
 N3	vocabulary	766	州	sandbank	πολιτεία, επαρχία	sandbank belongs to す; しゅう is a state or province
 N3	vocabulary	925	角	horn	γωνία	English says horn; reading すみ is a corner
-N3	vocabulary	927	為る	to change,to be of use,to reach to	κάνω	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	927	為る	to change, to be of use, to reach to	κάνω	English repeats the kanji 為 senses; the verb means to do
 N3	vocabulary	957	生物	raw food	έμβιο ον	English says raw food; headword means a living thing
 N3	vocabulary	1009	そっと	face of the earth	απαλά, αθόρυβα	English says face of the earth; headword means softly or quietly
-N3	vocabulary	1015	側	side,edge,third person	δίπλα, κοντά	third person does not match そば, which means beside or near
-N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	μόνο, μόλις	English repeats the gloss of ただ; たった means only or merely
-N3	vocabulary	1098	偶	even number,couple,man and wife,friend	πότε πότε, σπάνια	even number and couple belong to ぐう; たま means occasionally
-N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	λοιπόν	English gives senses of going out; では opens a new topic
-N3	vocabulary	1232	どう	child,servant,foolishness	πώς	English says child, servant, foolishness; どう means how
+N3	vocabulary	1015	側	side, edge, third person	δίπλα, κοντά	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	μόνο, μόλις	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	πότε πότε, σπάνια	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	λοιπόν	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child, servant, foolishness	πώς	English says child, servant, foolishness; どう means how
 N3	vocabulary	1235	どうか	copper coin	παρακαλώ	English says copper coin; どうか is a plea
-N3	vocabulary	1300	なお	straight,mischief,ordinary,common	επιπλέον, ακόμη	English says straight, mischief, ordinary; なお means furthermore or still
-N3	vocabulary	1326	為る	to change,to be of use,to reach to	γίνομαι	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	επιπλέον, ακόμη	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	γίνομαι	English repeats the kanji 為 senses; this なる means to become
 N3	vocabulary	1347	人気	sign of life	δημοτικότητα	English says sign of life; reading にんき is popularity
-N3	vocabulary	1369	能	being skilled in,nicely,properly	ικανότητα	nicely and properly fit よく; のう is ability
-N3	vocabulary	1393	はい	wear,put on (sword)	ναι	English says to wear a sword; はい is yes
-N3	vocabulary	1426	バッグ	bag,bug	τσάντα	English adds bug beside bag; バッグ is a bag
-N3	vocabulary	1503	無	nothing,naught,nil,zero	χωρίς, στερητικό	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1369	能	being skilled in, nicely, properly	ικανότητα	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	ναι	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag, bug	τσάντα	English adds bug beside bag; バッグ is a bag
+N3	vocabulary	1503	無	nothing, naught, nil, zero	χωρίς, στερητικό	zero and nil fit む; ぶ is the negative prefix, as in 無事
 N3	vocabulary	1528	縁	a means, e.g. of living	άκρη, χείλος	a means of living belongs to よすが; ふち is an edge
-N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	αγγίζω, αναφέρομαι	English ends in a cut-off fragment; ふれる is to touch or to mention
-N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	αλλαγή	English gives goblin senses; reading へんか is change
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	αγγίζω, αναφέρομαι	English ends in a cut-off fragment; ふれる is to touch or to mention
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	αλλαγή	English gives goblin senses; reading へんか is change
 N3	vocabulary	1709	素	prime	πρώτη ύλη, βάση	prime does not match もと, which is a raw material or basis
-N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	ζητώ, αναζητώ	English ends with a dangling comma; 求める is to seek or request
-N3	vocabulary	1788	来	,for (10 days),next (year)	επόμενος	English begins with a comma and is cut off; 来 here means next
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	ζητώ, αναζητώ	English ends with a dangling comma; 求める is to seek or request
+N3	vocabulary	1788	来	, for (10 days), next (year)	επόμενος	English begins with a comma and is cut off; 来 here means next
 N3	vocabulary	1794	陸	six (used in legal documents)	στεριά	six in legal documents is ろく; りく is land
 N2	kanji	23	比	compare, race, ratio, Philipines	συγκρίνω, αγώνας, αναλογία, Φιλιππίνες	Tanos spells Philippines as Philipines
 N2	vocabulary	24	あひら	duck (probable typo for あひる)	εκεί	English says duck; the Japanese explainer uses this reading like あちら
-N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	αντικαθιστώ, αναπληρώνω	English contains leftover tag markup (v5r,vi); 代る is to take someone's place
-N2	vocabulary	409	斬る	(v5r) to behead,to murder	κόβω με σπαθί	English contains leftover tag markup (v5r); 斬る is to cut with a sword
-N2	vocabulary	439	工夫	labourer,worker	επινόηση	English gloss belongs to the reading こうふ, not くふう
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	αντικαθιστώ, αναπληρώνω	English contains leftover tag markup (v5r,vi); 代る is to take someone's place
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	κόβω με σπαθί	English contains leftover tag markup (v5r); 斬る is to cut with a sword
+N2	vocabulary	439	工夫	labourer, worker	επινόηση	English gloss belongs to the reading こうふ, not くふう
 N2	vocabulary	548	ごくろうさま	Thank you very much for your....	ευχαριστώ για τον κόπο	English truncated mid-phrase; ごくろうさま thanks someone for their trouble
-N2	vocabulary	918	せめて	offense,method of attack	τουλάχιστον	English offense and method of attack belong to 攻め手; せめて is at least
-N2	vocabulary	1003	立	confrontation,opposition,antagonism	αντιπαράθεση	headword 立 is a truncated entry for 対立; Japanese meaning is confrontation
+N2	vocabulary	918	せめて	offense, method of attack	τουλάχιστον	English offense and method of attack belong to 攻め手; せめて is at least
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	αντιπαράθεση	headword 立 is a truncated entry for 対立; Japanese meaning is confrontation
 N2	vocabulary	1030	ダム	dumb	φράγμα	English dumb is wrong for ダム (dam)
-N2	vocabulary	1192	統計	scattering,a scatter,dispersion	στατιστική	English glosses scattering; 統計 is statistics
-N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	γυρίζω πίσω	English is wrong for 引返す, which is to turn back
-N2	vocabulary	1505	ブラシ	brushy,brush	βούρτσα	brushy is garbled; ブラシ is a brush
-N2	vocabulary	1509	振り仮名	,pronunciation key	φουριγκάνα	English begins with an empty first gloss; 振り仮名 is furigana
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	στατιστική	English glosses scattering; 統計 is statistics
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	γυρίζω πίσω	English is wrong for 引返す, which is to turn back
+N2	vocabulary	1505	ブラシ	brushy, brush	βούρτσα	brushy is garbled; ブラシ is a brush
+N2	vocabulary	1509	振り仮名	, pronunciation key	φουριγκάνα	English begins with an empty first gloss; 振り仮名 is furigana
 N2	vocabulary	1537	隔てる	to be shut out	χωρίζω	English is passive and wrong-voiced; 隔てる is to separate
-N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	αναμειγνύω	English is a passive gloss copied from 混ざる; 交ぜる is to mix
-N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	βρίσκω	to be familiar belongs to 見慣れる, not 見付ける
-N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	βουτώ, μπαίνω από κάτω	English is truncated and mixes senses; もぐる is to dive or go under
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	αναμειγνύω	English is a passive gloss copied from 混ざる; 交ぜる is to mix
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	βρίσκω	to be familiar belongs to 見慣れる, not 見付ける
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	βουτώ, μπαίνω από κάτω	English is truncated and mixes senses; もぐる is to dive or go under
 N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	ηχώ, αντηχώ, ήχος	Tanos cross-reference code N5116 left in the English; Japanese meaning is echo or resound
 N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	κάνω, ωφελώ	"English cuts off after ""as a re""; Japanese meaning is to do or to benefit"
 N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	διαπερνώ, ολοκληρώνω	"Garbled weight ""8 1, 3lbs""; Japanese meaning is to pierce or carry through"
