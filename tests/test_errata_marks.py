@@ -56,6 +56,16 @@ class FixtureMarkTests(unittest.TestCase):
         self.assertEqual(marks.legend_marks("english"), STAR + FILLED)
         self.assertEqual(marks.legend_marks("russian"), STAR + FILLED + TRANSLATION)
 
+    def test_traditional_chinese_conversion_notes_give_no_double_dagger(self):
+        # translation-notes-chinese-traditional.tsv logs orthography and wording choices, not wrong
+        # Tanos English glosses, so the number column must not claim the latter.
+        marks = ErrataMarks(DATA)
+        for level in ("N5", "N4", "N3", "N2", "N1"):
+            for section in ("kanji", "vocabulary"):
+                self.assertNotIn(TRANSLATION, "".join(marks.marks(level, section, "chinese-traditional").values()))
+        self.assertEqual(marks.legend_marks("chinese-traditional"), STAR + FILLED)
+        self.assertEqual(marks.legend_marks("chinese"), STAR + FILLED + TRANSLATION)
+
     def test_no_errata_folder_means_no_marks(self):
         with tempfile.TemporaryDirectory() as tmp:
             marks = ErrataMarks(Path(tmp))

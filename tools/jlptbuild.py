@@ -3,7 +3,7 @@
 Japanese content lives at the section root. Other languages live in
 ``english/``, ``chinese/``, ``korean/``, ``german/``, ``latin/``,
 ``russian/``, ``vietnamese/``, ``greek/``, ``hindi/``, ``arabic/``,
-``kazakh/``, and ``mongolian/``.
+``kazakh/``, ``mongolian/``, and ``chinese-traditional/``.
 Grammar is ``grammar.json``. Kanji and vocabulary are CSVs.
 """
 
@@ -46,6 +46,7 @@ LANG_FOLDERS = (
     "arabic",
     "kazakh",
     "mongolian",
+    "chinese-traditional",
 )
 RTL_LANGS = frozenset({"arabic"})
 LANGUAGES = ("japanese",) + LANG_FOLDERS
@@ -64,6 +65,7 @@ LANG_LABEL = {
     "arabic": "Arabic",
     "kazakh": "Kazakh",
     "mongolian": "Mongolian",
+    "chinese-traditional": "Traditional Chinese (Taiwan)",
 }
 
 # Language name written in that language, for a language picker (see data/manifest.json).
@@ -81,6 +83,7 @@ LANG_NATIVE = {
     "arabic": "العربية",
     "kazakh": "Қазақша",
     "mongolian": "Монгол",
+    "chinese-traditional": "繁體中文（台灣）",
 }
 
 LANG_HTML = {
@@ -97,6 +100,7 @@ LANG_HTML = {
     "arabic": "ar",
     "kazakh": "kk",
     "mongolian": "mn",
+    "chinese-traditional": "zh-Hant-TW",
 }
 
 FONT_STACK = {
@@ -113,6 +117,8 @@ FONT_STACK = {
     "arabic": '"Noto Sans Arabic", "Noto Sans", "Noto Sans CJK JP", sans-serif',
     "kazakh": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
     "mongolian": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    # Same fonts-noto-cjk package as SC (SIL Open Font License). The font is not bundled.
+    "chinese-traditional": '"Noto Sans CJK TC", "Noto Sans CJK JP", "Noto Sans", sans-serif',
 }
 
 # The number column (digits and the marks `*` `†` `‡`) is set in this font stack for every
@@ -216,6 +222,13 @@ LEGEND = {
         "translation": "Tanos-ын англи тайлбар буруу; энэ орчуулга япон хэлний зөв утгыг баримталсан.",
         "details": "Дэлгэрэнгүй:",
     },
+    "chinese-traditional": {
+        "title": "編號欄中的符號",
+        "star": "Tanos 原始詞表中的錯誤；詳見儲存庫中的 errata 資料夾。",
+        "filled": "Tanos 中該儲存格為空或無法使用；文字由本專案補充，請核對。",
+        "translation": "Tanos 的英文釋義有誤；本譯文依據正確的日語詞義。",
+        "details": "詳情：",
+    },
 }
 
 # Japanese slug is the filename section, so one language's PDFs sort and bundle cleanly.
@@ -240,6 +253,7 @@ SECTION_TITLE = {
         "arabic": "قواعد",
         "kazakh": "Грамматика",
         "mongolian": "Дүрэм",
+        "chinese-traditional": "文法",
     },
     "kanji": {
         "japanese": "漢字",
@@ -255,6 +269,7 @@ SECTION_TITLE = {
         "arabic": "كانجي",
         "kazakh": "Кандзи",
         "mongolian": "Ханз",
+        "chinese-traditional": "漢字",
     },
     "vocabulary": {
         "japanese": "語彙",
@@ -270,6 +285,7 @@ SECTION_TITLE = {
         "arabic": "مفردات",
         "kazakh": "Лексика",
         "mongolian": "Үгийн сан",
+        "chinese-traditional": "詞彙",
     },
 }
 
@@ -287,6 +303,7 @@ TOC_HEADING = {
     "arabic": "المحتويات",
     "kazakh": "Мазмұны",
     "mongolian": "Гарчиг",
+    "chinese-traditional": "目錄",
 }
 
 # Heading of the number column in kanji and vocabulary tables (same as the grammar contents).
@@ -306,6 +323,7 @@ KANJI_HEADERS = {
     "arabic": ("كانجي", "أون", "كون", "المعنى"),
     "kazakh": ("Кандзи", "Он", "Кун", "Мағына"),
     "mongolian": ("Ханз", "Он", "Кун", "Утга"),
+    "chinese-traditional": ("漢字", "音讀", "訓讀", "釋義"),
 }
 
 VOCAB_HEADERS = {
@@ -322,6 +340,7 @@ VOCAB_HEADERS = {
     "arabic": ("الكلمة", "القراءة", "المعنى"),
     "kazakh": ("Сөз", "Оқу", "Мағына"),
     "mongolian": ("Үг", "Уншлага", "Утга"),
+    "chinese-traditional": ("詞彙", "讀音", "釋義"),
 }
 
 CSV_SPECS = {
@@ -351,6 +370,7 @@ HEADING_RE = {
     "arabic": re.compile(r"\*\*المعنى:"),
     "kazakh": re.compile(r"\*\*Мағына:"),
     "mongolian": re.compile(r"\*\*Утга:"),
+    "chinese-traditional": re.compile(r"\*\*意思[:：]"),
 }
 
 # Not a Tanos row. です is already item 01. Kept only in the English folder.
@@ -369,6 +389,7 @@ LANG_INDEX_LINKS = (
     "arabic/index.md",
     "kazakh/index.md",
     "mongolian/index.md",
+    "chinese-traditional/index.md",
 )
 
 ROW_RE = re.compile(
@@ -572,13 +593,17 @@ def require_cjk_font() -> None:
             "fontconfig (fc-list) is not installed. Install fonts-noto-cjk."
         ) from exc
     families = result.stdout
-    if REQUIRED_FONT not in families:
+    required = (REQUIRED_FONT, "Noto Sans CJK TC")
+    missing = [name for name in required if name not in families]
+    if missing:
         raise SystemExit(
             "Noto Sans CJK is required so Japanese, Chinese, and Korean render. "
             "Install it with: sudo apt-get install fonts-noto-cjk fonts-noto-core\n"
-            "The PDF uses Noto Sans CJK JP/SC/KR, Noto Sans for Latin, Vietnamese, "
+            "The PDF uses Noto Sans CJK JP/SC/TC/KR, Noto Sans for Latin, Vietnamese, "
             "Cyrillic and Greek, Noto Sans Devanagari for Hindi, and Noto Sans Arabic "
-            "for Arabic. Those faces ship in fonts-noto-cjk and fonts-noto-core."
+            "for Arabic. Traditional Chinese uses Noto Sans CJK TC. Those faces ship in "
+            "fonts-noto-cjk and fonts-noto-core (SIL Open Font License); none is bundled. "
+            f"Missing: {', '.join(missing)}."
         )
 
 
@@ -671,6 +696,7 @@ GRAMMAR_LABELS = {
     "arabic": ("المعنى", "التكوين", "ملاحظات", "أمثلة", "مرتبط"),
     "kazakh": ("Мағына", "Құрылымы", "Ескертпе", "Мысалдар", "Байланысты"),
     "mongolian": ("Утга", "Бүтэц", "Тэмдэглэл", "Жишээ", "Холбоотой"),
+    "chinese-traditional": ("意思", "接續", "注意", "例句", "相關"),
 }
 
 
@@ -708,6 +734,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "arabic": "النمط",
         "kazakh": "Үлгі",
         "mongolian": "Хэв",
+        "chinese-traditional": "句型",
     }[lang]
     meaning_by_id = {row["id"]: row.get("meaning", "") for row in entries}
     page_heading = {
@@ -724,6 +751,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "arabic": "الصفحة",
         "kazakh": "Бет",
         "mongolian": "Хуудас",
+        "chinese-traditional": "頁碼",
     }[lang]
     toc_rows = "\n".join(
         f"<tr><td class=\"num\">{escape(row['id'].split('-')[1])}</td>"

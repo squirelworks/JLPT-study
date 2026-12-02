@@ -78,6 +78,8 @@ Mechanical repairs to translations (our text, not Tanos text) are not errata row
 
 `translation-notes-<language>.tsv` records places where the Tanos English gloss was wrong or odd and the translator followed the Japanese explainer or dropped something. Columns: `level  section  row  headword  english  translated  reason`. For `kanji` and `vocabulary`, `row` is the entry number `no`; for `grammar` it is the 1-based position of the entry in `N<level>/grammar/grammar.json` (the number in its id, `n4-005` is row 5).
 
+`translation-notes-chinese-traditional.tsv` uses that same shape for a different kind of decision. `english` is the Simplified explainer (or the Simplified grammar strings, joined with ` ‖ ` when more than one field of the entry was judged) and `translated` is the Traditional text. A row is written where a person chose among OpenCC's one-to-many characters (for example 发→發/髮, 干→幹/乾/干, 钟→鍾/鐘, 划→划/劃), or where Taiwan wording differs from the mainland wording of the Simplified text (for example 软件→軟體, 质量→品質, 语法→文法, 公共汽车→公車), including phrase-list substitutions that were refused because they would change the meaning (連接 not 連線, 通過 not 透過, 文件 not 檔案). Mechanical glyph variants from OpenCC `s2tw` (為, 著, 裡, 麵, 眾, and so on) are not listed one by one. These rows are conversion choices, not wrong Tanos English glosses, so they do **not** get the `‡` mark in the PDF and the Traditional Chinese legend does not list `‡` (`NOTES_WITHOUT_MARK` in `tools/errata_marks.py`). The file is still checked by `tools/check_errata.py`. No native speaker has reviewed this conversion.
+
 ## Marks in the PDFs
 
 The number column of every kanji and vocabulary PDF marks the entries that have errata, so a reader who only holds the PDF sees where the source needs care. The marks are computed when the PDF is built (`tools/errata_marks.py`); the `no` column in the CSV files stays a plain number. An entry can carry several marks, written in this order, for example `12*†`. A legend on the last page of each PDF explains them and links to this folder (the link points to `main`, which gets `data/` when the publication branch is merged).
@@ -86,10 +88,10 @@ The number column of every kanji and vocabulary PDF marks the entries that have 
 |---|---|---|---|
 | `*` | Error in the Tanos source list | Every row with status `as-published` in `N<level>-<section>.tsv`, and every row of `review-notes-japanese.tsv` | every language, Japanese included |
 | `†` | Cell empty or unusable in Tanos; the text was supplied by this project, please check | Rows with status `filled-by-us` in `N<level>-<section>.tsv`, except the kana-only-headword convention rows (see above), which get no mark | every language |
-| `‡` | The Tanos English gloss is wrong; this translation follows the correct Japanese meaning | Rows of `translation-notes-<language>.tsv` | that language only |
+| `‡` | The Tanos English gloss is wrong; this translation follows the correct Japanese meaning | Rows of `translation-notes-<language>.tsv`, except `chinese-traditional` (its notes are conversion choices, see above) | that language only |
 | `+` | Error in our own translation | Reserved. No file marks it yet, so it never appears in a PDF or in the legend | none |
 
-No mark: `fixed-by-us` rows (line-wrap joins, already repaired), the per-level summary lines (`row` is `-`), and grammar rows (grammar is shown in numbered boxes, not in a number column; grammar rows of the translation notes are not marked). The legend of a language lists `‡` only if that language has a translation-notes file.
+No mark: `fixed-by-us` rows (line-wrap joins, already repaired), the per-level summary lines (`row` is `-`), and grammar rows (grammar is shown in numbered boxes, not in a number column; grammar rows of the translation notes are not marked). The legend of a language lists `‡` only if that language has a translation-notes file that gives the mark (not `chinese-traditional`).
 
 The whole number column (digits and marks) is set in Noto Sans, independent of the script font, so the marks look the same in every language; DejaVu Sans is the fallback. In Arabic the column stays on the right and the mark follows the digits.
 

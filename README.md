@@ -2,7 +2,7 @@ There is no official JLPT list. These pages use Jonathan Waller's non-cumulative
 
 # JLPT-study
 
-Study material for the Japanese Language Proficiency Test: grammar, kanji and vocabulary for N5 to N1, in Japanese and twelve other languages (English, Chinese, Korean, German, Latin, Russian, Vietnamese, Greek, Hindi, Arabic, Kazakh and Mongolian). The kanji and vocabulary lists and the grammar patterns come from Jonathan Waller's Tanos.co.uk lists; the explainers, grammar notes and translations are this project's own.
+Study material for the Japanese Language Proficiency Test: grammar, kanji and vocabulary for N5 to N1, in Japanese and thirteen other languages (English, Chinese, Traditional Chinese (Taiwan), Korean, German, Latin, Russian, Vietnamese, Greek, Hindi, Arabic, Kazakh and Mongolian). The kanji and vocabulary lists and the grammar patterns come from Jonathan Waller's Tanos.co.uk lists; the explainers, grammar notes and translations are this project's own.
 
 This is a standalone project. It does not feed SquirrelGo, LanguageStudentDesk or squirrel-lang-data.
 
@@ -27,7 +27,7 @@ What this project changed in the Tanos material (CC BY asks us to say so):
 - converted the published PDFs to CSV and JSON, one row per entry, and added an entry number `no` (the Tanos order within each level);
 - for kana-only words, where Tanos prints an empty headword cell, repeated the reading in the headword column; filled the few other empty or unusable cells with our own text;
 - in the English copy (the Tanos glosses), only fixed whitespace around commas and parentheses; nothing else was repaired, and every such change is logged;
-- added explainers (kanji, vocabulary) and notes with example sentences (grammar) in Japanese, and translations of them into twelve languages (our own text, not Tanos text; the English copy of kanji and vocabulary holds the Tanos glosses instead).
+- added explainers (kanji, vocabulary) and notes with example sentences (grammar) in Japanese, and translations of them into thirteen languages (our own text, not Tanos text; the English copy of kanji and vocabulary holds the Tanos glosses instead).
 
 Errors in the Tanos lists are not silently corrected: they are recorded in [`data/errata/`](data/errata/README.md) and marked in the PDFs.
 
