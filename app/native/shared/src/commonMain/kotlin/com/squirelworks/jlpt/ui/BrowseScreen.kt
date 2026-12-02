@@ -62,61 +62,48 @@ fun BrowseScreen(model: StudyAppModel, route: Route.Browse) {
             )
         },
     ) { padding ->
-        Column(Modifier.fillMaxSize().padding(padding)) {
-            Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedTextField(
-                    value = model.query,
-                    onValueChange = { model.query = it },
-                    modifier = Modifier.fillMaxWidth(),
-                    singleLine = true,
-                    placeholder = { StudyText(text.search) },
-                    textStyle = MaterialTheme.typography.bodyLarge,
+        // Search, filters, and the section actions scroll away with the rows.
+        // Only the top bar stays. A pinned block this tall left a short strip
+        // of list and the first row sat under the Flashcards button.
+        LazyColumn(
+            modifier = Modifier.fillMaxSize().padding(padding),
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            item(key = "controls") {
+                BrowseControls(
+                    text = text,
+                    query = model.query,
+                    onQuery = { model.query = it },
+                    filter = model.listFilter,
+                    onFilter = { model.listFilter = it },
+                    cumulative = route.cumulative,
+                    onCumulative = model::setCumulative,
+                    saveChoice = route.section.wire in model.settings.savedCumulative,
+                    onSaveChoice = model::setSaveChoice,
+                    showEasiest = route.cumulative,
+                    easiestFirst = model.settings.easiestFirst,
+                    onEasiest = model::toggleEasiest,
+                    knownLabel = fill(text.knownOf, known, total),
+                    showLegend = route.section != Section.Grammar && model.settings.showErrataMarks,
+                    includeTranslation = model.showsTranslationMark(),
+                    flashcards = text.flashcards,
+                    onFlashcards = model::openCards,
                 )
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(model.listFilter == ListFilter.All, { model.listFilter = ListFilter.All }, label = { StudyText(text.all) })
-                    FilterChip(model.listFilter == ListFilter.Unknown, { model.listFilter = ListFilter.Unknown }, label = { StudyText(text.unknown) })
-                    FilterChip(model.listFilter == ListFilter.Known, { model.listFilter = ListFilter.Known }, label = { StudyText(text.known) })
-                }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Switch(checked = route.cumulative, onCheckedChange = model::setCumulative)
-                    StudyText(
-                        if (route.cumulative) text.thisLevelAndLower else text.thisLevelOnly,
-                        modifier = Modifier.padding(start = 8.dp).weight(1f),
-                    )
-                }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    val saved = route.section.wire in model.settings.savedCumulative
-                    Checkbox(checked = saved, onCheckedChange = model::setSaveChoice)
-                    StudyText(text.saveMyChoice)
-                }
-                if (route.cumulative) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Switch(checked = model.settings.easiestFirst, onCheckedChange = model::toggleEasiest)
-                        StudyText(text.easiestFirst, modifier = Modifier.padding(start = 8.dp))
-                    }
-                }
-                StudyText(
-                    fill(text.knownOf, known, total),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                if (route.section != Section.Grammar && model.settings.showErrataMarks) {
-                    MarksLegend(includeTranslation = model.showsTranslationMark())
-                }
-                StudyOutlinedButton(text.flashcards, onClick = model::openCards, modifier = Modifier.fillMaxWidth())
             }
             when {
-                model.loading -> CircularProgressIndicator(Modifier.padding(24.dp))
-                model.error != null -> StudyText(model.error.orEmpty(), modifier = Modifier.padding(16.dp))
-                displayed.isEmpty() -> StudyText(text.noResults, modifier = Modifier.padding(16.dp))
-                else -> LazyColumn(
-                    contentPadding = PaddingValues(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    itemsIndexed(displayed, key = { _, entry -> entry.key }) { index, entry ->
-                        EntryRow(entry, model.settings.showErrataMarks, entry.key in model.settings.knownKeys) {
-                            model.open(Route.Entry(entry.key, index + 1, displayed.size))
-                        }
+                model.loading -> item(key = "loading") {
+                    CircularProgressIndicator(Modifier.padding(vertical = 12.dp))
+                }
+                model.error != null -> item(key = "error") {
+                    StudyText(model.error.orEmpty())
+                }
+                displayed.isEmpty() -> item(key = "empty") {
+                    StudyText(text.noResults)
+                }
+                else -> itemsIndexed(displayed, key = { _, entry -> entry.key }) { index, entry ->
+                    EntryRow(entry, model.settings.showErrataMarks, entry.key in model.settings.knownKeys) {
+                        model.open(Route.Entry(entry.key, index + 1, displayed.size))
                     }
                 }
             }
@@ -133,9 +120,70 @@ fun BrowseScreen(model: StudyAppModel, route: Route.Browse) {
 }
 
 @Composable
+private fun BrowseControls(
+    text: UiText,
+    query: String,
+    onQuery: (String) -> Unit,
+    filter: ListFilter,
+    onFilter: (ListFilter) -> Unit,
+    cumulative: Boolean,
+    onCumulative: (Boolean) -> Unit,
+    saveChoice: Boolean,
+    onSaveChoice: (Boolean) -> Unit,
+    showEasiest: Boolean,
+    easiestFirst: Boolean,
+    onEasiest: (Boolean) -> Unit,
+    knownLabel: String,
+    showLegend: Boolean,
+    includeTranslation: Boolean,
+    flashcards: String,
+    onFlashcards: () -> Unit,
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        OutlinedTextField(
+            value = query,
+            onValueChange = onQuery,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = true,
+            placeholder = { StudyText(text.search, style = MaterialTheme.typography.bodyMedium) },
+            textStyle = MaterialTheme.typography.bodyMedium,
+        )
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            FilterChip(filter == ListFilter.All, { onFilter(ListFilter.All) }, label = { StudyText(text.all) })
+            FilterChip(filter == ListFilter.Unknown, { onFilter(ListFilter.Unknown) }, label = { StudyText(text.unknown) })
+            FilterChip(filter == ListFilter.Known, { onFilter(ListFilter.Known) }, label = { StudyText(text.known) })
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Switch(checked = cumulative, onCheckedChange = onCumulative)
+            StudyText(
+                if (cumulative) text.thisLevelAndLower else text.thisLevelOnly,
+                modifier = Modifier.padding(start = 8.dp).weight(1f),
+            )
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Checkbox(checked = saveChoice, onCheckedChange = onSaveChoice)
+            StudyText(text.saveMyChoice)
+        }
+        if (showEasiest) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Switch(checked = easiestFirst, onCheckedChange = onEasiest)
+                StudyText(text.easiestFirst, modifier = Modifier.padding(start = 8.dp))
+            }
+        }
+        StudyText(
+            knownLabel,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        if (showLegend) MarksLegend(includeTranslation = includeTranslation)
+        StudyOutlinedButton(flashcards, onClick = onFlashcards, modifier = Modifier.fillMaxWidth())
+    }
+}
+
+@Composable
 private fun EntryRow(entry: StudyEntry, showMarks: Boolean, known: Boolean, onClick: () -> Unit) {
     WideCard(Modifier.clickable(onClick = onClick)) {
-        Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 10.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             NumberBadge(entry.numberLabel, if (showMarks) entry.marks else "")
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
                 LtrText(entry.title, style = MaterialTheme.typography.titleMedium, maxLines = 2, japanese = true)
