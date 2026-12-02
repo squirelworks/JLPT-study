@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "यह एक किताब है."
+      }
+    ],
+    "related": [],
+    "meaning": "विनम्र संबंधबोधक.",
+    "notes": [
+      "だ का विनम्र रूप."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "मैं भी छात्र हूँ."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "भी.",
+    "notes": [
+      "अक्सर は की जगह."
+    ]
+  }
+]

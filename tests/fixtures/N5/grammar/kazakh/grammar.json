@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "Бұл кітап."
+      }
+    ],
+    "related": [],
+    "meaning": "Сыпайы байланыс.",
+    "notes": [
+      "だ сөзінің сыпайы түрі."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "Мен де студентпін."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "Да.",
+    "notes": [
+      "Көбіне は орнына."
+    ]
+  }
+]

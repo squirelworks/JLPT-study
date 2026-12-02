@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "هذا كتاب."
+      }
+    ],
+    "related": [],
+    "meaning": "رابطة مؤدبة.",
+    "notes": [
+      "الصيغة المؤدبة من だ."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "أنا أيضًا طالب."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "أيضًا.",
+    "notes": [
+      "غالبًا بدل は."
+    ]
+  }
+]
