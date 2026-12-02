@@ -26,6 +26,18 @@ The standard community kanji lists from Jonathan Waller's Tanos.co.uk (the widel
 
 These PDFs were retrieved from the Internet Archive (Wayback Machine) captures of tanos.co.uk (original creation dates around May–June 2010). The live site was unavailable at the time of archival. They are the non-cumulative lists (N1 does not include lower levels, etc.).
 
+## Vocabulary Lists
+
+The standard community vocabulary lists from Jonathan Waller's Tanos.co.uk:
+
+- N5: VocabList.N5.pdf (archived, ~800 words)
+- N4: VocabList.N4.pdf (archived, non-cumulative)
+- N3: VocabList.N3.pdf (archived, non-cumulative)
+- N2: VocabList.N2.pdf (archived, non-cumulative)
+- N1: VocabList.N1.pdf (archived, non-cumulative, ~10,000 words)
+
+These PDFs were retrieved from the Internet Archive (Wayback Machine) captures of tanos.co.uk (original creation dates around 2010). The live site was unavailable at the time of archival. They are the non-cumulative lists.
+
 Source: https://www.tanos.co.uk/jlpt/ (via Wayback Machine).
 
 ## Source
