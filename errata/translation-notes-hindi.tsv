@@ -1,0 +1,237 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	57	一日	first of the month	एक दिन, महीने की पहली तारीख	English gives only the first of the month; reading いちにち is one day, and the Japanese explainer also notes the first of the month
+N5	vocabulary	320	せっけん	Economy	साबुन	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	आधा	English says half minute; 半分 is half
+N5	vocabulary	637	四日	four days, fouth day of the month	चार दिन, महीने की चौथी तारीख	English spells fourth as fouth
+N4	kanji	22	京	capital, 10**16	राजधानी, 10 की 16वीं घात	English gloss has unrendered markup 10**16; the numeral sense is 10 to the 16th power
+N4	kanji	45	正	correct, justice, righteous, 10**40	सही, न्याय, धार्मिक, 10 की 40वीं घात	English gloss has unrendered markup 10**40; the numeral sense is 10 to the 40th power
+N4	vocabulary	35	いじめる	to tease	सताना, तंग करना	English says to tease; いじめる means to bully
+N4	vocabulary	50	受付	receipt	स्वागत-कक्ष	English says receipt; 受付 is the reception desk
+N4	vocabulary	123	ガス	petrol	ईंधन गैस	English says petrol; ガス is fuel gas, not petrol
+N4	vocabulary	132	家内	housewife	अपनी पत्नी	English says housewife; 家内 is one's own wife
+N4	vocabulary	266	しかる	a particular	डाँटना	English says a particular; しかる means to scold
+N4	vocabulary	344	ぜんぜん	not entirely (used in a negative sentence)	बिल्कुल नहीं	English says not entirely; ぜんぜん with a negative means not at all
+N4	vocabulary	368	倒れる	to break down	गिरना, अचानक बिस्तर पकड़ना	English says to break down; 倒れる means to fall or collapse
+N4	vocabulary	436	届ける	to reach	पहुँचाना	English says to reach; 届ける means to deliver
+N4	vocabulary	460	入院	to hospitalise	अस्पताल में भर्ती होना	English is a transitive hospitalise; 入院 means to enter hospital as a patient
+N4	vocabulary	492	林	woods,forester	उपवन, झुरमुट	English includes forester; 林 is a wood or grove, not a person
+N4	vocabulary	515	ビル	building or bill	इमारत	English includes bill; ビル means a building
+N4	vocabulary	594	やはり/やっぱり	as I thought,absolutely	जैसा सोचा था	English includes absolutely; やはり means as expected
+N4	grammar	5	(period)に(frequency)	Common counters: 回, 度, 回 etc.	आम गिनती के शब्द: 回, 度 इत्यादि.	回 is listed twice; the duplicate was dropped
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	हटाना, निकालना, छोड़ना	comma in division (x, 3) is garbled; Hindi follows the Japanese meaning, to remove or exclude
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	दुख, शोक	jail cell does not belong to 悲; Hindi follows the Japanese meaning, grief
+N3	vocabulary	46	ありがとう	(conj,exp,int) Thank you	धन्यवाद	English contains leftover dictionary markup (conj, exp, int); tags were dropped
+N3	vocabulary	63	いえ	TODO same as いいえ?	नहीं	English is a TODO pointing at いいえ; いえ means no
+N3	vocabulary	116	命	command,decree,life,destiny	जीवन	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards,since then,in the future	पीछे, पीठ की ओर	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	181	エネルギー	(n) energy (de: Energie)	ऊर्जा	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	205	大家	rich family,distinguished family	मकान मालिक	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	कमरबंद	conduction band is not おび; the headword is a sash
+N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	पैसा, धातु	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	340	火曜	(abbr) Tuesday	मंगलवार	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	नमूना, स्वभाव	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	कपड़ा, गूँथा आटा	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	शक्तिशाली	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady,lady in waiting	विभाग, कार्यालय	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	448	キロ	(abbr) kilo-,kilogram,kilometre,10^3	किलो-, किलोग्राम, किलोमीटर, 10^3	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	451	金	(1) gold,(2) gold general (shogi) (abbr)	(1) सोना, (2) सोना जनरल (शोगी)	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	463	金曜	(abbr) Friday	शुक्रवार	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	488	グランド	gland,grand,(electrical) ground	खेल का मैदान	English lists gland, grand, and electrical ground; the headword is the sports ground
+N3	vocabulary	657	盛り	helping,serving	चरम, जोश भरा समय	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	नीचे से सहारा देना	English gives blocked or choke senses; the headword means to support from below
+N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	कागज़ी मुद्रा	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	राज्य, प्रांत	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	925	角	horn	कोना	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change,to be of use,to reach to	करना	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	जीव	English says raw food; the headword means a living thing
+N3	vocabulary	1003	そこで	so (conj),accordingly,now,then,thereupon	तो, तदनुसार, अब, तब, उसके बाद	English contains a leftover (conj) tag; the tag was dropped
+N3	vocabulary	1009	そっと	face of the earth	धीरे से, चुपके से	English says face of the earth; the headword means softly or quietly
+N3	vocabulary	1015	側	side,edge,third person	पास, बगल	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	केवल, बस	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number,couple,man and wife,friend	कभी-कभी, यदा-कदा	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	तो, खैर	English gives senses of going out; では opens a new topic
+N3	vocabulary	1221	デモ	(abbr) demo,demonstration	डेमो, प्रदर्शन	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	1232	どう	child,servant,foolishness	कैसे	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	कृपया	English says copper coin; どうか is a plea
+N3	vocabulary	1238	同時	simultaneous(ly),concurrent,same time,synchronous	एक साथ, समकालिक, एक ही समय, तुल्यकालिक	English has a broken (ly) fragment; translated as simultaneous
+N3	vocabulary	1286	トランプ	playing cards (lit: trump)	ताश का खेल	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	1300	なお	straight,mischief,ordinary,common	और, फिर भी	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change,to be of use,to reach to	बनना	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	लोकप्रियता	English says sign of life; reading にんき is popularity
+N3	vocabulary	1369	能	being skilled in,nicely,properly	क्षमता, योग्यता	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear,put on (sword)	हाँ	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag,bug	थैला	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing,naught,nil,zero	नहीं, अभाव का उपसर्ग	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1528	縁	a means, e.g. of living	किनारा	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	छूना, उल्लेख करना	English ends in a cut-off fragment; Hindi follows the Japanese meaning, to touch or mention
+N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	परिवर्तन	English gives goblin senses; reading へんか is change
+N3	vocabulary	1562	ペンキ	(n) paint (nl: pek)	रँगना	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N3	vocabulary	1644	万一	by some chance,by some possibility,if by any chance,10E4:1 odds	यदि ऐसा हो, शायद	Garbled odds 10E4:1; Hindi follows the Japanese meaning, if by any chance
+N3	vocabulary	1709	素	prime	कच्चा माल, आधार	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	खोजना, माँगना	English ends with a dangling comma; Hindi follows the Japanese meaning, to seek or request
+N3	vocabulary	1788	来	,for (10 days),next (year)	अगला	English begins with a comma and is cut off; Hindi follows the Japanese meaning, next
+N3	vocabulary	1794	陸	six (used in legal documents)	भूमि	six in legal documents is ろく; りく is land
+N2	kanji	23	比	compare, race, ratio, Philipines	तुलना, होड़, अनुपात, फिलीपींस	Tanos spells Philippines as Philipines
+N2	kanji	54	極	poles, settlement, conclusion, end, highest rank, electric poles, very, extremely, most, highly, 10**48	ध्रुव, चरम, अंत, सर्वोच्च, अत्यंत, 10 की 48वीं घात	10**48 is unrendered power markup; the numeral sense is 10 to the 48th
+N2	kanji	122	億	hundred million, 10**8	दस करोड़, 10 की 8वीं घात	10**8 is unrendered power markup; 億 is a hundred million
+N2	kanji	254	兆	portent, 10**12, trillion, sign, omen, symptoms	शकुन, 10 की 12वीं घात, दस खरब, संकेत, अपशकुन, लक्षण	10**12 is unrendered power markup; the numeral sense is 10 to the 12th
+N2	kanji	313	乾	drought, dry, dessicate, drink up, heaven, emperor	सूखा, शुष्क, सुखाना, पी जाना, आकाश, सम्राट	dessicate is a misspelling of desiccate
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	उधर, उस ओर	English guesses duck as a typo for あひる; the Japanese master uses this like あちら
+N2	vocabulary	61	いきなり	(uk) abruptly,suddenly,all of a sudden,without warning	अचानक, अचानक, अचानक, बिना किसी चेतावनी के	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	87	緯度	latitude (nav.)	अक्षांश	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	119	有無	yes or no,existence,flag indicator (comp),presence or absence marker	हाँ या नहीं, होने या न होने	(comp) is a computer-flag tag; Japanese means whether something exists
+N2	vocabulary	159	往復	(col) round trip,coming and going,return ticket	राउंड ट्रिप, आना और जाना, वापसी टिकट	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	208	おはよう	(abbr) Good morning	शुभ प्रभात	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	269	拡張	expansion,extension,enlargement,escape (ESC)	विस्तार, बढ़ाव	escape (ESC) is a control-code name, not a sense of 拡張
+N2	vocabulary	278	火口	a burner,origin of a fire	ज्वालामुखी का मुख	a burner and origin of a fire do not fit 火口 read かこう; it is a volcanic crater
+N2	vocabulary	319	仮名	(n) alias,pseudonym,pen name	हिरागाना, काताकाना	alias, pseudonym, and pen name are かめい; 仮名 read かな is kana
+N2	vocabulary	339	かるた	(n) playing cards (pt: carta)	ताश का खेल	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	जगह लेना	English contains leftover tag markup (v5r,vi); Hindi follows the Japanese meaning, to take someone's place
+N2	vocabulary	348	間隔	space,interval,SPC	अंतर, फ़ासला	SPC is a control-code name, not a sense of 間隔
+N2	vocabulary	409	斬る	(v5r) to behead,to murder	काटना, तलवार से मारना	English contains leftover tag markup (v5r); Hindi follows the Japanese meaning, to cut with a blade
+N2	vocabulary	439	工夫	labourer,worker	उपाय, युक्ति	labourer and worker are the reading こうふ; くふう is a device or ingenuity
+N2	vocabulary	451	郡	country,district	ज़िला, जनपद	country does not fit 郡; it is a county or district
+N2	vocabulary	536	紅葉	(1) (Japanese) maple	पतझड़ में पत्तों का रंग बदलना	maple does not fit 紅葉 read こうよう; it is autumn foliage
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	परिश्रम के लिए धन्यवाद	English is cut off after your; ごくろうさま thanks someone for their trouble
+N2	vocabulary	563	ごちそうさま	feast	भोजन के लिए धन्यवाद	feast is ごちそう; ごちそうさま is thanks after a meal
+N2	vocabulary	566	コック	(1) cook (nl:),(2) tap,spigot,faucet,cock	(1) खाना बनाना, (2) नल, टोंटी, नल, मुर्गा	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	584	コレクション	(1) collection,(2) correction	संग्रह	correction is not a sense of コレクション
+N2	vocabulary	588	コンクール	contest (fr: concours)	प्रतियोगिता	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	591	コンセント	(1) consent,(2) concentric	बिजली का सॉकेट	consent and concentric do not fit コンセント; it is an electrical outlet
+N2	vocabulary	728	じゃんけん	(n) rock-scissors-paper game	रॉक-कैंची-कागज़ का खेल	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	738	重点	important point,lay stress on,colon,emphasis	मुख्य बात, ज़ोर	colon is not a sense of 重点
+N2	vocabulary	786	小便	(col) urine,piss	मूत्र, पेशाब	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	917	ゼミ	(n) seminar	सेमिनार	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	918	せめて	offense,method of attack	कम से कम	offense and method of attack are 攻め; せめて means at least
+N2	vocabulary	1003	立	confrontation,opposition,antagonism	विरोध, टकराव	headword 立 is truncated for 対立; Hindi follows the Japanese meaning, confrontation
+N2	vocabulary	1030	ダム	dumb	बाँध	English dumb does not fit ダム; it is a dam
+N2	vocabulary	1084	チョーク	chock,chalk	खड़िया	chock does not fit チョーク; it is chalk
+N2	vocabulary	1122	努める	(1) to serve,to fill a post,to serve under,to work (for)	प्रयास करना	the gloss is copied from 務める; 努める means to strive
+N2	vocabulary	1152	テーマ	(n) theme,project,topic (de: Thema)	विषय, परियोजना, विषय	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1187	問い合わせ	enquiry,ENQ	पूछताछ	ENQ is a control-code name, not a sense of 問い合わせ
+N2	vocabulary	1192	統計	scattering,a scatter,dispersion	सांख्यिकी	scattering does not fit 統計; it is statistics
+N2	vocabulary	1210	尖る	to taper to a point,to become sharp,to be sour,to look displeased	नुकीला होना, चिड़चिड़ा होना	to be sour does not fit 尖る
+N2	vocabulary	1267	何分	what minute?,how many minutes?	खैर, किसी तरह	what minute is the reading なんぷん; なにぶん means at any rate or please
+N2	vocabulary	1324	乗換	(n) transfer (trains, buses, etc.)	स्थानांतरण (ट्रेन, बस, आदि)	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1326	鈍い	dull (e.g. a knife),thickheaded,slow (opposite of fast),stupid	धीमा, सुस्त	the gloss is copied from にぶい; のろい means slow
+N2	vocabulary	1337	剥す	(v5s) to tear off,to peel off,to rip off	उधेड़ना, उधेड़ना, उधेड़ना	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1380	はめる	(col) to get in,to insert,to put on,to make love	अंदर आना, घुसाना, पहनना, प्यार करना	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	लौटना, वापस जाना	to repeat, to send back, and to bring back do not fit 引返す; it means to turn back
+N2	vocabulary	1505	ブラシ	brushy,brush	कूची	brushy is not a sense of ブラシ; it is a brush
+N2	vocabulary	1509	振り仮名	,pronunciation key	पढ़ने के छोटे अक्षर	English begins with an empty gloss; 振り仮名 is the small reading text beside kanji
+N2	vocabulary	1511	振舞う	to behave,to conduct oneself,to entertain (vt)	व्यवहार करना, आचरण करना, मनोरंजन करना	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1537	隔てる	to be shut out	अलग करना	to be shut out is the wrong voice; 隔てる means to separate
+N2	vocabulary	1546	ペンチ	(abbr) pliers (lit: pinchers)	चिमटा	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1549	箒	(n) broom	झाड़ू	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	मिलाना	the gloss copies intransitive 混ざる; 交ぜる means to mix
+N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	पाना, ढूँढ निकालना	to be familiar does not fit 見付ける; it means to find
+N2	vocabulary	1653	向う	(v5u) to face,to go towards	सामना करना, ओर जाना	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1677	目覚し	(abbr) alarm-clock	अलार्म घड़ी	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1678	目下	at present,now	छोटा, अधीनस्थ	at present is the reading もっか; めした means a junior
+N2	vocabulary	1681	めちゃくちゃ	absurd,unreasonable,excessive,messed up,spoiled,wreaked	बेतुका, अनुचित, अत्यधिक, अस्त-व्यस्त, बिगड़ा हुआ, तबाह	wreaked is a misspelling of wrecked
+N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	गोता लगाना, भीतर घुसना	English is cut off at undergroun; Hindi follows the Japanese meaning, to dive or go under
+N2	vocabulary	1746	浴衣	bathrobe,informal summer kimono,yukata	गर्मियों का सूती किमोनो	bathrobe does not fit 浴衣; it is an informal summer kimono
+N2	vocabulary	1781	慶び	(n) (a) joy,(a) delight,rapture,pleasure,gratification,rejoicing,congratulations,felicitations	(ए) खुशी, (ए) खुशी, उत्साह, खुशी, संतुष्टि, आनंद, बधाई, अभिनंदन	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N2	vocabulary	1787	ランチ	launch,lunch	दोपहर का भोजन	launch does not fit ランチ; it is lunch
+N2	vocabulary	1831	割と	relatively, comparitively	अपेक्षाकृत, तुलनात्मक रूप से	comparitively is a misspelling of comparatively
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	गूँज, ध्वनि का फैलना	Tanos cross-reference code N5116 was left in the English; Hindi follows the Japanese meaning, echo and resound
+N1	kanji	145	載	ride, board, get on, place, spread, 10**44	ऊपर रखना, चढ़ना, प्रकाशित करना, 10 की 44वीं घात	10**44 is unrendered power markup; the numeral sense is 10 to the 44th
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	करना, बनाना, लाभ	English cuts off after as a re; Hindi follows the Japanese meaning, to do, to make, or benefit
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	बेधना, आर-पार करना	Garbled weight 8 1, 3lbs; Hindi follows the Japanese meaning, to pierce or carry through
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	उत्तम मौसम, दस दिन	English cuts off inside season (for specific products; Hindi follows the Japanese meaning, the best season and a ten-day period
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	समान, एकसमान	English cuts off after similar variety of; Hindi follows the Japanese meaning, equal and aligned
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	नगर-खंड, गिनती का शब्द, संतुलन	English cuts off after 4th calendar sig; Hindi follows the Japanese meaning, a town block, a counter, and balance
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	अनुसरण करना, पीछे चलना	English cuts off inside at the mercy of (the wave; Hindi follows the Japanese meaning, to follow
+N1	kanji	543	雷	thunder, lightening bolt	गरज, बिजली	Tanos spells lightning as lightening
+N1	kanji	556	亜	Asia, rank next, come after, -ous	एशिया, अगला, बाद में	English ends with the cut-off suffix -ous; Hindi keeps Asia and next
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	जूते पहनना, गुज़रा हुआ अनुभव	English cuts off inside put on (the feet; Hindi follows the Japanese meaning, to put on shoes and what one has been through
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	छात्रावास, सामूहिक आवास	Tanos spells pavilion as pavillion; Hindi follows the Japanese meaning, a building where people live together
+N1	kanji	725	溝	gutter, ditch, sewer, drain, 10**32	नाली, जलमार्ग, 10 की 32वीं घात	10**32 is unrendered power markup; the numeral sense is 10 to the 32nd
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	छोटी मुद्रा-इकाई, छोटी लंबाई-इकाई	Garbled fractions 1, 10sen, 1, 10bu; Hindi follows the Japanese meaning, a small unit of money or length
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	सस्ता, पवित्र	English cuts off after peacef; Hindi follows the Japanese meaning, cheap and pure-hearted
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	मायुमी वृक्ष, मंदिर का दाता	Tanos spells sandalwood as sandlewood; Hindi follows the Japanese meaning, the spindle tree and a temple donor
+N1	kanji	1122	穣	good crops, prosperity, 10**28	अच्छी फ़सल, समृद्धि, 10 की 28वीं घात	10**28 is unrendered power markup; the numeral sense is 10 to the 28th
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	ऊपर जाना, सुधरना	English is cut off after to call on; Hindi follows the Japanese meaning, to go up or improve
+N1	vocabulary	46	彼処	1. (uk) there, over there, that place, 2. (X) (col) genitals	1. उधर, उधर, वह स्थान, 2. जननेन्द्रिय	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	92	あら	oh, ah, saw-edged perch (Niphon spinosus)	अरे, ओह	English adds a Latin species name; the Japanese explainer is an interjection of surprise
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	एक करना, ठीक से मिलाना	English is cut off after a dangling to; Hindi follows the Japanese meaning, to join or make fit
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	बहुत अधिक, शेष	English is cut off at rema; Hindi follows the Japanese meaning, excessive or a remainder
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	टेढ़ा होना, मन बिगड़ना	English is cut off at perv; Hindi follows the Japanese meaning, to warp or become perverse
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	घटनाक्रम, पूरी कहानी	English is cut off at 2. c; Hindi follows the Japanese meaning, the course of events
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	भीतर गाड़ना, तन-मन से लगना	English is cut off at to cast int; Hindi follows the Japanese meaning, to drive in or devote oneself
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	नमी लेना, समृद्ध होना	English is cut off mid-word; Hindi follows the Japanese meaning, to become moist or prosperous
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	ऊपर का भाग, श्रेष्ठ	English is cut off at dexterity (on; Hindi follows the Japanese meaning, the upper side or superiority
+N1	vocabulary	336	お出でになる	to be	जाना, आना, होना	English is cut off to a bare to be; this is the honorific of 行く, 来る, and いる
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	क्षमाप्रार्थी होना, हैरान होना	English is cut off at to b; Hindi follows the Japanese meaning, to feel sorry or surprised
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	दूसरा, अनोखा	English is cut off at second sign of the; Hindi follows the Japanese meaning, second in order, or quaint
+N1	vocabulary	427	お目出度う	(ateji) (int) (uk) Congratulations!, an auspicious occasion!	बधाई!, एक शुभ अवसर!	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	439	お八	1. (uk) between meal snack, afternoon refreshment, afternoon tea, 2. mid-day snack	1. भोजन के बीच नाश्ता, दोपहर का जलपान, दोपहर की चाय, 2. मध्याह्न का नाश्ता	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	ऊँचे पर लगाना, लक्ष्य दिखाना	English is cut off at to float (a; Hindi follows the Japanese meaning, to put up high or state a goal
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	झुकना, ढलना	English is cut off after a dangling to; Hindi follows the Japanese meaning, to incline or decline
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	झुकाना, मन लगाना	English is cut off after a dangling to; Hindi follows the Japanese meaning, to tilt or devote effort
+N1	vocabulary	597	加留多	(pt:) (n) playing cards (pt: carta)	ताश का खेल	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	मुश्किल से, किसी तरह	English is cut off at st; Hindi follows the Japanese meaning, barely
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	जगह लेना, बदलना	English is cut off after to take; Hindi follows the Japanese meaning, to take the place of
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	मुकुट	English is cut off at top character ra; Hindi follows the Japanese meaning, a crown
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	विलय, एक हो जाना	English is cut off at incorpor; Hindi follows the Japanese meaning, a merger
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	संकोच, दूसरों का खयाल	English is cut off at someth; Hindi follows the Japanese meaning, restraint toward others
+N1	vocabulary	736	屹度	1. (uk) surely, undoubtedly, certainly, without fail, 2. sternly, severely	1. निश्चय ही, निःसंदेह, निश्चित रूप से, अवश्य, 2. सख्ती से, कठोरता से	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	744	気品	aroma	शालीनता, गरिमा	English aroma is wrong; 気品 is refinement and dignity
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	नीचे से निकलना, गोता लगाना	English is cut off at undergro; Hindi follows the Japanese meaning, to pass under or dive
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	लपेटना, ढकना	English is cut off at to dress i; Hindi follows the Japanese meaning, to wrap
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	10 की 32वीं घात	English gives 10^38; the Japanese explainer is a 1 followed by 32 zeros
+N1	vocabulary	1038	後退	retreat, backspace (BS)	पीछे हटना, गति घटना	backspace (BS) is a control code, not a sense of 後退
+N1	vocabulary	1070	焦げ茶	black tea	गहरा भूरा	English black tea is wrong; 焦げ茶 is dark brown
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	सहना, गहरा असर पड़ना	English is cut off at to be fit for, t; Hindi follows the Japanese meaning of こたえる, to endure or feel strongly
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	सहना, दबा कर रखना	English is cut off at to be fit for, t; Hindi follows the Japanese meaning of こらえる, to endure quietly
+N1	vocabulary	1149	強気	great, grand	आत्मविश्वासी, न झुकने वाला	English great, grand does not match 強気; the Japanese explainer is a confident, unyielding attitude
+N1	vocabulary	1154	ご苦労様	Thank you very much for your....	परिश्रम के लिए धन्यवाद	English is cut off after your; ご苦労様 thanks someone for their trouble
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	फिर चलाना, पुनर्जीवित करना, फिर उपयोग योग्य बनाना	English is cut off at reclamation, r; Hindi follows the Japanese meaning, playback, revival, or making usable again
+N1	vocabulary	1208	作物	literary work	साहित्यिक रचना	English literary work matches this entry's Japanese explainer, a written work, rather than the crop sense
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	झेल कर पार पाना, आगे निकलना	English is cut off at to defy, t; Hindi follows the Japanese meaning, to endure through or surpass
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	सुसंस्कृत, कषायला, उदास	English is cut off at a dangling 3; Hindi follows the Japanese meaning, tasteful, astringent, or sullen
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	दफ़्तर आना	English gloss is garbled; 出社 is arriving at the office
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	व्यवस्था, नियम	English is cut off at holdin; Hindi follows the Japanese meaning, a system or set of rules
+N1	vocabulary	1780	其処で	so (conj), accordingly, now, then, thereupon	इसलिए, तदनुसार, अब, तब, उसके बाद	English contains a leftover (conj) tag; the tag was dropped
+N1	vocabulary	1811	其れで	and (conj), thereupon, because of that	और, उसके बाद, इसी कारण	English contains a leftover (conj) tag; the tag was dropped
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	सहना	English is cut off at to be fit for, t; たえる means to endure
+N1	vocabulary	1873	館	1. mansion, small castle	हवेली, छोटा किला	English begins with a stray 1.; Hindi follows the Japanese meaning, a lord's residence or small castle
+N1	vocabulary	1889	他動詞	transitive verb (direct obj)	सकर्मक क्रिया	English abbreviates object as obj; Hindi is transitive verb
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	तंबाकू, सिगरेट	English contains raw dictionary markup; Hindi follows the Japanese meaning, tobacco and cigarettes
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	बनाए रखना	English is cut off at to keep we; Hindi follows the Japanese meaning, to keep a state unchanged
+N1	vocabulary	1911	誰	adjectival suffix for a person	कौन	English gloss does not fit 誰; たれ is an old form of who
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	लटकना, टपकना	English is cut off at to leave; Hindi follows the Japanese meaning, to hang down or drip
+N1	vocabulary	1993	中腹	irritated, offended	क्रोध, नाराज़गी	English matches reading ちゅうっぱら, anger, not the mountainside sense of the kanji 中腹
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	थोड़ी देर, थोड़ा	English is cut off at rath and contains dictionary markup; Hindi follows the Japanese meaning, a short while or a little
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	बनाना, निर्माण करना	English is cut off at to org; Hindi follows the Japanese meaning, to build
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	जोर से धकेलना, अड़ना	English is cut off at to in; Hindi follows the Japanese meaning, to push back or be stubborn
+N1	vocabulary	2127	鉄片	iron scraps	सबसे ऊँचा स्थान, चोटी	English iron scraps fits the kanji 鉄片, but reading てっぺん is the top
+N1	vocabulary	2171	と	1. if (conjunction), 2. promoted pawn (shogi) (abbr)	1. यदि (संयोजन), 2. पदोन्नत मोहरा (शोगी)	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	2272	副	especially, above all	विशेष रूप से, सबसे बढ़कर	English fits reading とりわけ, not the kanji 副; Hindi follows the Japanese explainer
+N1	vocabulary	2273	蕩ける	to be enchanted with	पिघलना, मुग्ध होना	English gives only enchanted; Japanese also means to melt and soften
+N1	vocabulary	2430	熱量	temperature	ऊष्मा की मात्रा	English temperature is wrong; 熱量 is quantity of heat
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	सवार होना, भीतर प्रवेश करना	English is cut off at to help (someone) int; Hindi follows the Japanese meaning, to board or enter
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	उखाड़ना, अलग करना	English is cut off at to detach, t; Hindi follows the Japanese meaning, to peel off
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	उछलना, जोश आना	English is cut off after to treat oneself to, to; Hindi follows the Japanese meaning, to bounce or gain momentum
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	ठीक से बैठना, डूबना, मग्न होना	English is cut off at to be deceived, to be; Hindi follows the Japanese meaning, to fit, fall in, or become absorbed
+N1	vocabulary	2573	倍率	diameter, magnification	आवर्धन अनुपात, प्रतिस्पर्धा दर	English diameter is not a normal meaning; Japanese gives magnification ratio and the ratio of applicants
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	अटका कर टाँगना	English is cut off at to ensnar; Hindi follows the Japanese meaning, to hook something on
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	हर्जाना, क्षतिपूर्ति	next word is a stray fragment; Japanese means repaying a loss
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	बेस्वाद, खराब	English is cut off at untime; Hindi follows the Japanese meaning, bad-tasting or in a bad state
+N1	vocabulary	2945	三	(num) three	तीन	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	2991	六	(num) six	छह	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	बुलाना, पहनना, खाना	English is cut off at to catch (a; Japanese is an honorific for call, wear, or eat
+N1	vocabulary	3032	滅茶苦茶	absurd, unreasonable, excessive, messed up, spoiled, wreaked	बेतुका, अनुचित, अत्यधिक, अस्त-व्यस्त, बिगड़ा हुआ, तबाह	wreaked is a misspelling of wrecked
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	स्वयं कहना, प्रस्ताव रखना	English is cut off at informati; Hindi follows the Japanese meaning, to offer one's own view
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	आयोजन करना, महसूस होना	English is cut off at to feel (sick; Hindi follows the Japanese meaning, to hold an event or for a feeling to arise
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	करना, जाना, देना	English is cut off at to dispatch (a letter; Hindi follows the Japanese meaning, to do, go, or give
+N1	vocabulary	3282	アンケート	(fr:) (n) questionnaire (fr: enquete), survey	प्रश्नावली, सर्वेक्षण	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3307	カルテ	(de:) (n) clinical records (de: Karte)	नैदानिक रिकार्ड	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3340	ジーパン	jeans (lit: jeans pants), dungarees	जींस, डंगरी	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3351	ストロボ	stroboscope (lit: strobo), strobe lamp, stroboscopic lamp	स्ट्रोबोस्कोप, स्ट्रोब लैंप, स्ट्रोबोस्कोपिक लैंप	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3390	デッサン	(fr:) (n) rough sketch (fr: dessin)	कच्चा स्केच	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3400	ナイター	game under lights (e.g. baseball) (lit: nighter), night game	रोशनी के नीचे खेल (जैसे बेसबॉल), रात का खेल	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3406	ノイローゼ	(de:) (n) neurosis (de: Neurose)	न्युरोसिस	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3414	パンク	1. (abbr) puncture, bursting, 2. punk	1. छेदना, फोड़ना, 2. गुंडा	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3471	レンタカー	hire car (lit: rent-a-car)	कर किराए पर लेना	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
+N1	vocabulary	3472	レントゲン	X-ray (lit: Roentgen)	एक्स-रे	English contains leftover dictionary markup; tags were dropped and the remaining gloss was translated
