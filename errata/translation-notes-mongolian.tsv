@@ -112,3 +112,78 @@ N1	kanji	841	斗	Big Dipper, 10 sho (vol), sake dipper	хэмжих сав, До
 N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	хямд, цэвэр сэтгэл	English cuts off after peacef; Japanese meaning is cheap or pure-hearted
 N1	kanji	1071	檀	cedar, sandlewood, spindle tree	эвэр мод, сүмд хандивлагч	Tanos spells sandalwood as sandlewood; Japanese meaning is the spindle tree or a temple donor
 N1	kanji	1122	穣	good crops, prosperity, 10**28	арвин ургац, элбэг	English numeral 10**28 is unrendered markup; Japanese meaning is a good harvest or abundance
+N1	vocabulary	22	上がり	1. slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish, after	өсөх, ажил дуусах	English cuts off after finish, after; Japanese meaning is a rise or the end of work
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	дээшлэх, сайжрах	English cuts off after to call on; Japanese meaning is to go up or improve
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	нэгтгэх, яг тааруулах	English ends with a dangling to; Japanese meaning is to join or fit exactly
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	хэт их, үлдэгдэл	English cuts off mid-word at rema; Japanese meaning is too much or a remainder
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	муруйх, мурийх	English cuts off mid-word; Japanese meaning is to warp or become crooked
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	нөхцөл байдал, явц	English cuts off at sense 2; Japanese meaning is the course of events
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	гүн оруулах, хичээх	English cuts off mid-word at to cast int; Japanese meaning is to drive in or devote oneself
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	чийг авах, санхүүгийн зай гарах	English cuts off mid-word; Japanese meaning is to become moist or to have financial room
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	дээд тал, нөгөөгөөс илүү	English cuts off inside dexterity; Japanese meaning is the upper part or being better than another
+N1	vocabulary	300	会	understanding	уулзах, цугларах	English understanding does not fit 会 read え; Japanese meaning is to meet or gather
+N1	vocabulary	336	お出でになる	to be	(хүндэт) явах, ирэх, байх	English is only to be; Japanese meaning is the honorific of go, come, or be
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	харамсах, гайхах	English cuts off mid-word at to b; Japanese meaning is to feel sorry or to be amazed
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	хоёр дахь, жаахан онцгой сонин	English cuts off at second sign of the; Japanese meaning is second or a little unusual
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	өндөрт гаргах, зорилгоо тодорхой харуулах	English cuts off inside to float; Japanese meaning is to raise high or state a purpose clearly
+N1	vocabulary	523	ヶ月	months (counter for months)	сарын тоолуур	English source was the spreadsheet error #NAME?; Japanese meaning is the counter for months
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	хазайх, сулрах	English ends with a dangling to; Japanese meaning is to incline or slacken
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	хазайлгах, хүчээ зориулах	English ends with a dangling to; Japanese meaning is to tilt or devote one's strength
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	бараг, яг амжиж	English cuts off at st; Japanese meaning is barely or just in time
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	орлох	English ends with a dangling to take; Japanese meaning is to take someone's place
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	титэм	English cuts off mid-word at top character ra; Japanese meaning is a crown
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	нэгдэх	English cuts off mid-word at incorpor; Japanese meaning is to merge
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	бусдад эелдэгээр санаа тавих	English cuts off mid-word at someth; Japanese meaning is to be politely considerate of others
+N1	vocabulary	744	気品	aroma	дэгжин, эрхэмсэг	English aroma does not fit 気品; Japanese meaning is refined or noble
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	шумбах, доогуур орох	English cuts off mid-word at undergro; Japanese meaning is to dive or go underneath
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	бүхэлд нь боох	English cuts off mid-word at to dress i; Japanese meaning is to wrap the whole thing
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	маш том тооны нэгж	English gives the numeral 10^38, not the ordinary sense; Japanese meaning is a very large number unit
+N1	vocabulary	1070	焦げ茶	black tea	бараан хүрэн	English black tea is wrong for 焦げ茶; Japanese meaning is dark brown
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	тэвчих, хүчтэй мэдрэх	English cuts off at to be fit for, t; Japanese meaning is to endure or feel strongly
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	тэвчих	English cuts off at to be fit for, t; Japanese meaning is to endure
+N1	vocabulary	1139	今日は	hello, good day (daytime greeting id)	өдрийн мэнд	English cuts off at greeting id; Japanese meaning is the daytime greeting
+N1	vocabulary	1149	強気	great, grand	итгэлтэй, бууж өгдөггүй	English great, grand does not fit 強気; Japanese meaning is confident or unyielding
+N1	vocabulary	1170	歳	years old, age (counter for years of age)	насны тоолуур	English source was the spreadsheet error #NAME?; Japanese meaning is the counter for years of age
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	дахин тоглуулах, амилах, дахин ашиглах	English cuts off at reclamation, r; Japanese meaning is playback, revival, or reuse
+N1	vocabulary	1208	作物	literary work	уран бүтээл	English literary work is an unusual sense; Japanese meaning of 作物 is a literary work here, kept from the Japanese explainer
+N1	vocabulary	1252	参照	reference, consultation, consultation	лавлах	English repeats consultation; Japanese meaning is to refer to
+N1	vocabulary	1323	下地	groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade	суурь, бэлтгэл	English cuts off at spade; Japanese meaning is a foundation or preparation
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	тэвчих, давах	English cuts off at to defy, t; Japanese meaning is to endure or surpass
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	амттай, агшаасан, ууртай	English ends with a dangling 3; Japanese meaning is astringent, tasteful, or cross
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	ажилдаа очих	English arrival in a country at work is garbled; Japanese meaning is to go to work
+N1	vocabulary	1549	弱	weakness, the weak, little less then	бага зэрэг дутуу, сул	English little less then is a typo, and the gloss is the wrong sense; Japanese meaning is slightly less or weakness
+N1	vocabulary	1571	畳	tatami mat, counter for tatami mats (room size)	татамигийн тоолуур	English source was the spreadsheet error #NAME?; Japanese meaning is the counter for tatami
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	дүрэм, тогтолцоо	English cuts off at holdin; Japanese meaning is a rule or system
+N1	vocabulary	1834	大金	great cost	их мөнгө	English great cost is wrong for 大金; Japanese meaning is a lot of money
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	тэвчих	English cuts off at to be fit for, t; Japanese meaning is to endure
+N1	vocabulary	1873	館	1. mansion, small castle	харш, жижиг цайз	English begins with a stray list number; Japanese meaning is a mansion or small castle
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	тамхи, янжуур	English keeps dictionary tags pt n uk; Japanese meaning is tobacco or cigarettes
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	ижил төлөвийг үргэлжлүүлэх	English cuts off at to keep we; Japanese meaning is to keep the same state
+N1	vocabulary	1911	誰	adjectival suffix for a person	хэн (хуучин)	English adjectival suffix for a person does not fit 誰; Japanese meaning is the archaic who
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	унжих, дусах	English cuts off at to leave; Japanese meaning is to hang down or drip
+N1	vocabulary	1993	中腹	irritated, offended	ууртай	English irritated matches the reading ちゅうっぱら, not 中腹; Japanese meaning of this reading is angry
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	жаахан, богино хугацаа, хаяглах үг	English cuts off at rath and keeps ateji tags; Japanese meaning is a little, a short time, or a casual address
+N1	vocabulary	2048	付き	attached to, impression, sociality, appearance, furnished with, under, to	хавсаргасан, сэтгэгдэл, гадаад байдал	English ends with a dangling to; Japanese meaning is attached, an impression, or appearance
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	том зүйл хийх	English cuts off at to org; Japanese meaning is to make something large
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	түлхэх, зөрүүд байх	English cuts off at to in; Japanese meaning is to push back or be stubborn
+N1	vocabulary	2127	鉄片	iron scraps	орой, оргил	English iron scraps fits the characters but not the reading てっぺん; Japanese meaning is the top or summit
+N1	vocabulary	2160	出来物	able man, tumour, growth, boil, ulcer, abcess, rash, pimple	хавдар, буглаа	English able man and the typo abcess do not fit; Japanese meaning is a swelling or boil
+N1	vocabulary	2272	副	especially, above all	ялангуяа	English especially fits the reading とりわけ, not the character 副; Japanese meaning of this reading is especially
+N1	vocabulary	2273	蕩ける	to be enchanted with	зөөлрөх, хайлах, татагдах	English gives only to be enchanted; Japanese meaning is to soften, melt, or be enchanted
+N1	vocabulary	2288	如何しても	by all means, at any cost, no matter what, after all, in the long run, cravingly, at any rate, surely	ямар ч байсан	English cravingly is a bad word, and the gloss is a pile of near-synonyms; Japanese meaning is no matter what
+N1	vocabulary	2430	熱量	temperature	дулааны хэмжээ	English temperature is wrong for 熱量; Japanese meaning is quantity of heat
+N1	vocabulary	2431	粘り	stickyness, viscosity	наалдамхай байдал, тэвчээр	English stickyness is a typo and omits perseverance; Japanese meaning is stickiness and perseverance
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	суух, газар руу орох	English cuts off at to help someone int; Japanese meaning is to board or enter a place
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	хальслах	English cuts off at to detach, t; Japanese meaning is to peel off
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	үсрэх, сэргэх	English cuts off at to treat oneself to; Japanese meaning is to bounce or get lively
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	таарах, автах	English cuts off at to be deceived, to be; Japanese meaning is to fit in or get absorbed
+N1	vocabulary	2573	倍率	diameter, magnification	томруулалтын харьцаа	English diameter does not fit 倍率; Japanese meaning is a magnification ratio
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	өлгөх	English cuts off at to ensnar; Japanese meaning is to hang on something
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	хохирлыг нөхөн төлөх	English starts with the stray fragment next word; Japanese meaning is to compensate for damage
+N1	vocabulary	2821	補強	compensation, reinforcement	бэхжүүлэх	English compensation does not fit 補強; Japanese meaning is to reinforce
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	амтгүй, муу нөхцөл	English cuts off at untime; Japanese meaning is bad taste or a bad situation
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	дуудах, өмсөх, идэхийг хүндэтгэн хэлэх	English cuts off inside to catch (a; Japanese meaning is the honorific of call, wear, or eat
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	өөрийн саналаа хэлэх	English cuts off at informati; Japanese meaning is to offer one's own opinion
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	хурал нээх, тийм мэдрэмж төрөх	English cuts off inside to feel (sick; Japanese meaning is to hold a meeting or to feel like
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	хийх, өгөх	English cuts off inside to dispatch (a letter; Japanese meaning is to do or to give
+N1	vocabulary	3211	流	styleof, method of, manner of	арга, урсгал	English styleof is missing a space and does not match the reading りゅう; Japanese meaning is a style or school
