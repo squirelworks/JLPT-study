@@ -1,1836 +1,1836 @@
-vocab,reading,explainer
-あっ,あっ,"ah!, o!"
-愛,あい,amor
-挨拶,あいさつ,"salutatio, salus"
-愛情,あいじょう,"amor, affectus"
-合図,あいず,"signum, nutus"
-アイスクリーム,アイスクリーム,glacies lactea (crustulum gelatum)
-愛する,あいする,amare
-相手,あいて,"socius, comes, societas"
-あいにく,あいにく,"infeliciter, ""Ignosce, sed..."""
-アイロン,アイロン,ferrum (electricum) vestiarium
-アウト,アウト,"extra, exitus"
-明かり,あかり,"lumen lucernae, lumen (generaliter), claritas"
-空き,あき,"spatium, tempus vacuum, vacuitas"
-明らか,あきらか,"manifestus, evidens, clarus"
-諦める,あきらめる,"desistere, omittere"
-飽きる,あきる,"taedio affici, studium amittere, satietatem habere"
-握手,あくしゅ,manuum iunctio
-悪魔,あくま,"diabolus, daemon, spiritus malus"
-明ける,あける,"illucescere, diescere"
-あした,あした,cras
-預ける,あずける,"in custodiam dare, committere, deponere"
-汗,あせ,sudor
-与える,あたえる,"dare, praebere, tribuere"
-暖かい,あたたか(い),"tepidus, mitis"
-辺り,あたり,"vicinia, proximum"
-当たる,あたる,"ferire, feliciter succedere, aequivalere"
-あちこち,あちこち,hic illic
-扱う,あつかう,"tractare, agere cum, curare"
-集まり,あつまり,"conventus, congregatio, coetus, collectio"
-当てる,あてる,"ferire, emplastrum imponere"
-跡,あと,"(1) vestigium, indicium, nota, signum, (2) reliquiae, ruinae, (3) cicatrix"
-あと,あと,"(1) vestigium, indicium, (2) reliquiae, ruinae, (3) cicatrix"
-穴,あな,foramen
-浴びる,あびる,"lavare se, sole frui, imbre perfundi"
-油,あぶら,oleum
-余り,あまり,"non valde (adverbialiter), non multum"
-誤り,あやまり,error
-粗,あら,"vitium, defectus, macula, locus infirmus"
-嵐,あらし,"tempestas, procella"
-新た,あらた,"novus, recens, inauditus"
-あらゆる,あらゆる,"omnis, quivis"
-表す,あらわす,"exprimere, ostendere, patefacere"
-現す,あらわす,"ostendere, indicare, exhibere"
-現れ,あらわれ,"incorporatio, materiae formatio"
-現れる,あらわれる,"(1) apparere, in conspectum venire, visibilis fieri, (2) se exprimere"
-ありがとう,ありがとう,"(coni., locutio, interi.) gratias"
-有る,ある,"esse, habere"
-或,ある,"quidam..., aliquis..."
-あるいは,あるいは,"vel, fortasse"
-アルバム,アルバム,album
-泡,あわ,"bulla, spuma, caput cervisiae"
-合わせる,あわせる,"coniungere, contra stare, obvertere, unire"
-哀れ,あわれ,"inops, miseratio, dolor, luctus"
-案,あん,"consilium, suffixum ""designatio"" significans"
-暗記,あんき,"memoria, memoriter discere"
-安定,あんてい,"stabilitas, aequilibrium"
-案内,あんない,"notitia, ductio, ductus"
-あんなに,あんなに,"eatenus, eo gradu"
-あんまり,あんまり,"non valde, non multum, residuum, reliquum"
-胃,い,stomachus
-いい,いい,bonus
-よい,よい,"bonus, iucundus, suavis, satis"
-いえ,いえ,non (idem ac いいえ?)
-委員,いいん,membrum collegii
-言う,ゆう,dicere
-意外,いがい,"inopinatus, mirabilis"
-行き,いき,itio
-行き,ゆき,itio
-息,いき,"spiritus, tonus"
-勢い,いきおい,"vis, vigor, energia, animus"
-生き物,いきもの,"animal, res animata"
-幾つ,いくつ,"quot?, quot annos natus?"
-幾ら,いくら,"quantum?, quot?"
-いけない,いけない,"non licet, malus, perperam, non bonus"
-医師,いし,medicus
-意思,いし,"propositum, consilium"
-意志,いし,"voluntas, volitio"
-維持,いじ,"conservatio, custodia"
-意識,いしき,"conscientia, sensus"
-異常,いじょう,"insolitus, abnormitas, perturbatio"
-椅子,いす,sella
-泉,いずみ,"fons, scaturigo"
-いずれ,いずれ,"ubi, quis, qui"
-以前,いぜん,"ante, abhinc, antea, prior"
-板,いた,"tabula, asser"
-偉大,いだい,magnitudo
-抱く,いだく,"(vulg.) amplecti, in sinu tenere, fovere, animo concipere"
-いたずら,いたずら,"iocus, ludibrium, dolus, iocus factus"
-いただきます,いただきます,locutio gratiarum ante cibum
-頂く,いただく,"accipere, cibum vel potum sumere (hon.)"
-痛み,いたみ,"dolor, cruciatus, aegritudo, luctus, angor"
-至る,いたる,"venire, pervenire"
-いち,いち,"forum, nundinae"
-位置,いち,"locus, situs, positio, sedes"
-一時,いちじ,"momentum, tempus"
-一度に,いちどに,"simul, uno tempore"
-市場,いちば,forum (generaliter)
-一番,いちばん,"optimus, primus, numerus unus"
-いつか,いつか,"aliquando, quondam, olim"
-一家,いっか,"domus, tectum, familia, domesticorum coetus"
-一種,いっしゅ,"species, genus, varietas"
-一瞬,いっしゅん,"momentum, instans"
-一生,いっしょう,"tota vita, aetas, per totam vitam"
-一層,いっそう,"multo magis, etiam magis, eo magis"
-一体,いったい,"(1) unum corpus, (2) quid tandem?, vere?, (3) generaliter"
-一致,いっち,"(1) concursus, consensus, (2) congruentia"
-いつでも,いつでも,"(quovis) tempore, semper, omni tempore, numquam (cum neg.)"
-一般,いっぱん,"generalis, liberalis, universalis, communis, mediocris"
-一方,いっぽう,"(1) altera ex parte, (2) interim, (3) solum, simplex, vicissim"
-いつまでも,いつまでも,"semper, in perpetuum, aeternum, quamdiu libet, sine fine"
-いつも,いつも,"semper, plerumque, omni tempore, numquam (cum verbo neg.)"
-移動,いどう,"remotio, migratio, motus"
-従兄弟,いとこ,consobrinus (masc.)
-稲,いね,oryza (planta)
-居眠り,いねむり,"dormitatio, nutatio somni"
-命,いのち,"mandatum, decretum, vita, fatum"
-違反,いはん,"violatio (legis), transgressio, infractio, ruptio"
-衣服,いふく,vestes
-居間,いま,conclave commune (more occidentali)
-今に,いまに,"brevi, etiam nunc"
-今にも,いまにも,"quovis tempore, mox"
-否,いや,"non, negationes"
-以来,いらい,"ex quo, deinceps"
-依頼,いらい,"(1) petitio, mandatum, missio, (2) dependentia, fiducia"
-いらいら,いらいら,"inquietudo, irritatio"
-いらっしゃい,いらっしゃい,salve
-医療,いりょう,"cura medica, curatio medica"
-岩,いわ,"saxum, scopulus"
-祝い,いわい,"celebratio, festum"
-祝う,いわう,"gratulari, celebrare"
-言わば,いわば,ut ita dicam
-いわゆる,いわゆる,"ut dicitur, ut ita dicam"
-インク,インク,atramentum
-印刷,いんさつ,"impressio, typographia"
-印象,いんしょう,"impressio, species"
-引退,いんたい,"secedere, abire a munere"
-引用,いんよう,"citatio, allegatio"
-ウイスキー,ウイスキー,vinum frumenti (uisce)
-上,うわ,"superior, exterior, superficies"
-魚,うお,piscis
-うがい,うがい,"gargarismus, os eluere"
-伺う,うかがう,"(hon.) visitare, rogare, quaerere"
-受け取る,うけとる,"accipere, capere, recipere, sumere"
-動かす,うごかす,"movere, transferre"
-兎,うさぎ,"lepus, cuniculus"
-牛,うし,"bos, vacca"
-失う,うしなう,"perdere, amittere, relinquere"
-後,うしろ,"postea, ex eo tempore, in futurum"
-嘘,うそ,"mendacium, falsitas, res falsa, inconveniens"
-疑う,うたがう,"dubitare, diffidere, suspicari, suspectum habere"
-内,うち,intra
-宇宙,うちゅう,"universum, cosmos, spatium"
-撃つ,うつ,"oppugnare, vincere, delere"
-移す,うつす,"removere, transferre, inficere"
-訴える,うったえる,"in ius vocare (hominem), confugere ad, appellare"
-うなる,うなる,"gemere, ingemiscere"
-奪う,うばう,"eripere, auferre"
-馬,うま,"(1) equus, (2) alfilus promotus (shogi)"
-うまい,うまい,"suavis, sapidus"
-生まれ,うまれ,"ortus, locus natalis"
-梅,うめ,"prunus, arbor pruni, infimus (ordinis trium graduum)"
-裏切る,うらぎる,"prodere, proditorem fieri, fallere"
-うるさい,うるさい,"strepitus, clamosus, molestus"
-嬉しい,うれしい,"laetus, gaudens, iucundus"
-売れる,うれる,vendi
-噂,うわさ,"rumor, fama, sermo, sermo vulgi"
-うん,うん,"fortuna, sors"
-運,うん,"fortuna, sors"
-運転,うんてん,"operatio, motus, gubernatio"
-運動,うんどう,"motus, exercitatio"
-柄,え,"manubrium, capulus"
-永遠,えいえん,"aeternitas, perpetuitas, immortalitas, constantia"
-永久,えいきゅう,"aeternitas, perpetuitas, immortalitas"
-影響,えいきょう,"auctoritas, effectus"
-営業,えいぎょう,"negotium, commercium, administratio"
-衛星,えいせい,satelles
-栄養,えいよう,"nutritio, alimentum"
-笑顔,えがお,facies ridens
-描く,えがく,"pingere, delineare, adumbrare, describere, depingere"
-餌,えさ,"pabulum, esca"
-エネルギー,エネルギー,(n.) energia (germ.: Energie)
-得る,える,"adipisci, consequi, vincere"
-得る,うる,"adipisci, consequi, vincere"
-円,えん,"circulus, pecunia"
-延期,えんき,"dilatio, prorogatio"
-演技,えんぎ,"actio scaenica, spectaculum"
-援助,えんじょ,"auxilium, ops, subsidium"
-エンジン,エンジン,"machina, motor"
-演説,えんぜつ,"oratio, contio"
-演奏,えんそう,exsecutio musica
-遠慮,えんりょ,"verecundia, moderatio, reservatio"
-御,お,honorabilis
-老い,おい,"senectus, senex, senes, aetate provecti"
-追い付く,おいつく,"assequi, consequi"
-王,おう,"rex, princeps, dominus, monarcha"
-追う,おう,"persequi, currere post"
-王様,おうさま,rex
-王子,おうじ,"regis filius, princeps"
-応じる,おうじる,"respondere, satisfacere, accipere, obsequi, petere"
-横断,おうだん,transitus
-終える,おえる,"finire, perficere"
-大いに,おおいに,"valde, multum, magnopere"
-覆う,おおう,"tegere, celare, occultare, involvere, dissimulare"
-オーバー,オーバー,"(1) paenula, (2) supra"
-大家,おおや,"familia dives, familia illustris"
-丘,おか,"collis, altitudo, tumulus, locus editus"
-沖,おき,altum mare
-奥,おく,"interior, pars interior"
-贈る,おくる,"mittere, dare, donare, conferre"
-起こる,おこる,"oriri, accidere"
-幼い,おさない,"valde parvus, puerilis"
-収める,おさめる,"adipisci, metere, solvere, praebere, accipere"
-おじいさん,おじいさん,"avus, senex"
-おしゃべり,おしゃべり,"garrulitas, sermo, sermo inanis"
-汚染,おせん,"pollutio, contaminatio"
-おそらく,おそらく,fortasse
-恐れる,おそれる,"timere, metuere"
-恐ろしい,おそろしい,"terribilis, horrendus"
-お互い,おたがい,"mutuus, reciprocus, inter se"
-穏やか,おだやか,"placidus, mitis, quietus"
-男の人,おとこのひと,vir
-劣る,おとる,"inferiorem esse, cedere"
-お腹,おなか,venter
-鬼,おに,"ogrus, daemon, ille (i.e. in ludo captandi)"
-帯,おび,"zona, fascia (e.g. conductionis, valentiae)"
-お昼,おひる,"prandium, meridies"
-オフィス,オフィス,"officium, tabularium"
-溺れる,おぼれる,"submergi, indulgere"
-おまえ,おまえ,"(fam.) tu (sing.), praesentia (magnae personae)"
-おめでとう,おめでとう,"gratulor!, occasio felix!"
-お目に掛かる,おめにかかる,"convenire (hum.), videre"
-思い出,おもいで,"memoriae, recordationes, reminiscentia"
-主に,おもに,"praecipue, maxime"
-思わず,おもわず,"invitus, sponte"
-おや,おや,parentes
-泳ぎ,およぎ,natatio
-およそ,およそ,"circiter, fere, plerumque, ad summam"
-及ぼす,およぼす,"exercere, afferre, adhibere"
-居る,おる,"esse (animatum), esse, exstare"
-下す,おろす,"demittere, deorsum ire sinere"
-降ろす,おろす,"deponere, in aquam deducere, demittere"
-終,おわり,finis
-音,おん,"sonus, nota"
-恩,おん,"beneficium, obligatio, debitum gratiae"
-温暖,おんだん,calor
-温度,おんど,temperatura
-可,か,tolerabilis
-課,か,numerale capitulorum (libri)
-カー,カー,currus
-カード,カード,"charta, lac coagulatum"
-会,かい,"conventus, coetus, convivium, societas, circulus"
-回,かい,numerale eventuum
-害,がい,"iniuria, damnum, mala influentia, detrimentum"
-会員,かいいん,"socius, sodales"
-絵画,かいが,pictura
-海外,かいがい,"externus, peregre, transmarinus"
-会計,かいけい,"ratio, res nummaria, rationarius"
-解決,かいけつ,"compositio, solutio, resolutio"
-会合,かいごう,"conventus, coetus"
-外交,がいこう,diplomatia
-開始,かいし,"initium, inceptio, principium"
-解釈,かいしゃく,"explicatio, interpretatio"
-外出,がいしゅつ,"exitus, egressus"
-改善,かいぜん,"emendatio, melioratio"
-快適,かいてき,"iucundus, gratus, commodus"
-回復,かいふく,"recuperatio (ex morbo), melioratio, restitutio, redintegratio"
-飼う,かう,"alere, nutrire, pascere"
-替える,かえる,"mutare, permutare, substituere, reponere"
-換える,かえる,"mutare, permutare, substituere, reponere"
-香り,かおり,"odor suavis, fragrantia, aroma, olfactus"
-画家,がか,"pictor, artifex"
-抱える,かかえる,in bracchiis tenere vel ferre
-価格,かかく,"pretium, valor, impensa"
-化学,かがく,chemia
-輝く,かがやく,"splendere, fulgere, micare"
-係,かかり,"officialis, officium, praepositus"
-掛かる,かかる,"durare (e.g. tempus, pecunia, etc.), pendere"
-罹る,かかる,"laborare ex, aegrotare"
-鍵,かぎ,clavis
-限る,かぎる,"limitare, circumscribere, coercere"
-描く,かく,"pingere, delineare, adumbrare, describere, depingere"
-家具,かぐ,supellex
-学,がく,"doctrina, eruditio, scientia, cognitio"
-額,がく,"frons, supercilium"
-覚悟,かくご,"constantia, resignatio, paratio, praeparatio"
-確実,かくじつ,"certitudo, fides, soliditas"
-学者,がくしゃ,"doctus, litteratus"
-学習,がくしゅう,"studium, discere"
-隠す,かくす,"abscondere, celare"
-拡大,かくだい,"amplificatio, auctio"
-確認,かくにん,"affirmatio, confirmatio"
-学問,がくもん,"eruditio, studium, doctrina"
-隠れる,かくれる,"abscondi, latere, se occultare, evanescere"
-影,かげ,"umbra, locus opacus, pars altera"
-陰,かげ,"umbra, locus opacus, pars altera"
-欠ける,かける,deficere
-加減,かげん,"additio et subtractio, indulgentia pro"
-過去,かこ,"praeteritum, dies praeteriti, prior"
-籠,かご,"corbis, cavea"
-囲む,かこむ,"circumdare, cingere"
-火災,かさい,"incendium, ignis"
-貸し,かし,"mutuum, creditio"
-菓子,かし,crustulum
-家事,かじ,"opera domestica, officia domestica"
-賢い,かしこい,"sapiens, callidus, ingeniosus"
-歌手,かしゅ,cantor
-数,かず,"numerus, figura"
-稼ぐ,かせぐ,"quaestum facere, laborare"
-数える,かぞえる,numerare
-型,かた,"forma, exemplar, stilus, figura, genus data"
-肩,かた,umerus
-硬い,かたい,"solidus, durus (praesertim metallum, lapis), stilus incultus"
-方々,かたがた,"personae, hoc et illud, hic illic, ubique"
-刀,かたな,"gladius, ensis, culter, instrumentum sculptorium"
-語る,かたる,"loqui, narrare, recitare"
-勝ち,かち,"victoria, triumphus"
-価値,かち,"valor, pretium, meritum"
-がっかり,がっかり,"decipi, animo deici, animum demittere"
-活気,かっき,"vigor, vivacitas"
-学期,がっき,trimestre (scholae)
-格好,かっこう,"forma, figura, habitus, aptitudo"
-活動,かつどう,"actio, actuositas"
-活用,かつよう,"coniugatio, usus practicus"
-悲しむ,かなしむ,"tristem esse, lugere, paenitere"
-必ずしも,かならずしも,"(non) semper, (non) necessario, (non) omnes, (non) omnino"
-かなり,かなり,"admodum, satis, perquam"
-金,かね,"(1) aurum, (2) dux aureus (shogi) (abbr.)"
-金持ち,かねもち,vir dives
-可能,かのう,"possibilis, exsecutioni aptus, faciendus"
-株,かぶ,"pars, stirps, truncus (arboris)"
-被る,かぶる,pati
-構う,かまう,"curare, attendere, sollicitum esse de"
-我慢,がまん,"patientia, tolerantia, perseverantia"
-上,かみ,"(1) primum volumen, (2) praestans qualitas, (3) gubernatorius"
-神,かみ,deus
-雷,かみなり,tonitrus
-髪の毛,かみのけ,capilli (capitis)
-科目,かもく,"disciplina (scholae), curriculum, cursus"
-かもしれない,かもしれない,"fortasse, forsitan, haud scio an, possibile est"
-火曜,かよう,(abbr.) dies Martis
-空,から,caelum
-柄,がら,"capulus (gladii), manubrium (pugionis), prehensio"
-刈る,かる,"tondere (capillos), metere (herbam), colligere"
-彼等,かれら,illi (plerumque viri)
-川,かわ,flumen
-河,かわ,"flumen, amnis"
-皮,かわ,"cutis, pellis, corium, pellis pilosa, cortex, putamen"
-革,かわ,corium
-かわいそう,かわいそう,"miser, miserandus, miserabilis"
-かわいらしい,かわいらしい,"amabilis, suavis"
-缶,かん,"vas, canistrum metallicum"
-勘,かん,"perceptio, intuitus, sensus sextus"
-考え,かんがえ,"cogitatio, cogitatum, ideae, propositum"
-感覚,かんかく,"sensus, sensatio"
-観客,かんきゃく,"auditores, spectatores"
-環境,かんきょう,"ambitus, circumstantia"
-歓迎,かんげい,"salutatio, acceptio"
-観光,かんこう,"spectatio locorum, peregrinatio spectandi causa"
-観察,かんさつ,"observatio, inspectio"
-感じ,かんじ,"sensus, sensio, impressio"
-感謝,かんしゃ,"gratiae, gratitudo"
-患者,かんじゃ,"aeger, patiens"
-勘定,かんじょう,"calculus, numeratio, consideratio"
-感情,かんじょう,"affectus, sensus, sententia"
-感じる,かんじる,"sentire, percipere, experiri"
-感心,かんしん,"admiratio, ""Bene factum!"""
-関心,かんしん,"cura, studium"
-関する,かんする,"attinere ad, pertinere"
-完成,かんせい,"(1) perfectus, perfectio, (2) absolutio, consummatio"
-完全,かんぜん,"perfectio, integritas"
-感動,かんどう,"commotio profunda, excitatio, impressio, affectus profundus"
-監督,かんとく,"inspectio, moderatio, praefectura"
-管理,かんり,"moderatio, administratio (e.g. negotii)"
-完了,かんりょう,"perfectio, conclusio"
-関連,かんれん,"relatio, nexus, pertinentia"
-議員,ぎいん,"membrum Dietae, congressus vel parlamenti"
-記憶,きおく,"memoria, recordatio, commemoratio"
-気温,きおん,temperatura
-機械,きかい,"machina, mechanismus"
-議会,ぎかい,"Dieta, congressus, parlamentum"
-期間,きかん,"periodus, tempus"
-機関,きかん,"organum, mechanismus, instrumentum, machina"
-企業,きぎょう,"inceptum, negotium"
-効く,きく,"valere, efficacem esse"
-機嫌,きげん,"humor, ingenium, animus"
-気候,きこう,clima
-岸,きし,"ripa, ora, litus"
-生地,きじ,locus natalis
-記事,きじ,"commentarius, nuntius, relatio, narratio"
-技師,ぎし,"ingeniarius, technicus"
-記者,きしゃ,"nuntius, relator"
-傷,きず,"vulnus, laesio, iniuria, incisura"
-期待,きたい,"exspectatio, spes"
-帰宅,きたく,reditus domum
-貴重,きちょう,"pretiosus, carus"
-議長,ぎちょう,praeses
-きちんと,きちんと,"accurate, diligenter"
-きつい,きつい,"artus, strictus, vehemens"
-気付く,きづく,"animadvertere, cognoscere, sibi conscium fieri"
-気に入る,きにいる,"placere, convenire"
-記入,きにゅう,"inscriptio, formularum impletio"
-記念,きねん,"commemoratio, memoria"
-機能,きのう,"functio, facultas"
-気の毒,きのどく,"miserandus, res miseranda"
-寄付,きふ,"collatio, donum"
-希望,きぼう,"spes, votum, aspiratio"
-基本,きほん,"fundamentum, basis, norma"
-決まり,きまり,"compositio, conclusio, regula, norma"
-気味,きみ,"-similis, -speciem habens, -aspectus"
-奇妙,きみょう,"mirus, novus, curiosus"
-義務,ぎむ,"officium, obligatio, responsabilitas"
-疑問,ぎもん,"quaestio, problema, dubium, coniectura"
-逆,ぎゃく,"contrarius, oppositus"
-キャプテン,キャプテン,dux
-キャンプ,キャンプ,castra
-九,きゅう,novem
-旧,きゅう,ex-
-級,きゅう,"classis, gradus, ordo, classis scholae"
-球,きゅう,"globus, sphaera, pila"
-休暇,きゅうか,"feriae, dies liber, commeatus"
-休憩,きゅうけい,"requies, intermissio, pausa, intervallum"
-急激,きゅうげき,"subitus, praeceps, radicalis"
-吸収,きゅうしゅう,"absorptio, sucitio, attractio"
-救助,きゅうじょ,"levamen, auxilium, salvatio"
-急速,きゅうそく,celer (e.g. progressus)
-急に,きゅうに,"subito, repente, ex abrupto"
-給料,きゅうりょう,"stipendium, merces"
-器用,きよう,"sollers, habilis"
-教科書,きょうかしょ,liber scholasticus
-競技,きょうぎ,"ludus, certamen, contentio"
-行儀,ぎょうぎ,mores
-供給,きょうきゅう,"copia, provisio"
-教師,きょうし,magister (in schola)
-教授,きょうじゅ,"doctrina, instructio, professor"
-強調,きょうちょう,"emphasis, pressio, locus pressus"
-共通,きょうつう,"communitas, societas"
-共同,きょうどう,"cooperatio, societas, collaboratio, communis"
-恐怖,きょうふ,"timere, horror, consternatio, terror"
-協力,きょうりょく,"cooperatio, collaboratio"
-強力,きょうりょく,"vis herculea, gerulus montanus et dux"
-許可,きょか,"permissio, approbatio"
-局,きょく,"mulier aulica, ancilla dominae"
-巨大,きょだい,"ingens, gigas, immanis"
-嫌う,きらう,"odisse, aversari, abhorrere"
-霧,きり,"nebula, caligo"
-切れ,きれ,"pannus, frustum, sectio, caesum"
-切れる,きれる,"(1) bene secare, acutum esse, (2) frangi (abrumpi)"
-キロ,キロ,"(abbr.) kilo-, kilogramma, kilometrum, 10^3"
-記録,きろく,"monumentum, acta, documentum"
-議論,ぎろん,"disputatio, discussio, controversia"
-金,きん,"(1) aurum, (2) dux aureus (shogi) (abbr.)"
-銀,ぎん,"(1) argentum, nummus argenteus, pigmentum argenteum"
-禁煙,きんえん,Fumare vetitum!
-金額,きんがく,summa pecuniae
-金庫,きんこ,"arca, thesaurus, aerarium, praebitor pecuniae"
-禁止,きんし,"prohibitio, interdictum"
-金銭,きんせん,"pecunia, nummi"
-金属,きんぞく,metallum
-近代,きんだい,aetas praesens
-緊張,きんちょう,"tensio, contentio animi, trepidatio"
-筋肉,きんにく,"musculus, nervus"
-金融,きんゆう,"circulatio pecuniae, status creditorum"
-金曜,きんよう,(abbr.) dies Veneris
-九,く,novem
-句,く,sententia
-食う,くう,(masc.) (vulg.) edere
-偶然,ぐうぜん,"(casu), forte, inopinato, subito"
-臭い,くさい,"odor, olfactus, foetor"
-鎖,くさり,catena
-腐る,くさる,"putrescere, corrumpi"
-癖,くせ,"consuetudo (saepe mala), proprietas"
-管,くだ,"tubus, fistula"
-具体,ぐたい,"concretus, tangibilis, materialis"
-下さる,くださる,"(hon.) dare, conferre"
-下り,くだり,tramen descendens (ab Tokyo abiens)
-苦痛,くつう,"dolor, cruciatus"
-ぐっすり,ぐっすり,"alte dormiens, graviter dormiens"
-区別,くべつ,"distinctio, differentia, classificatio"
-組,くみ,"classis, grex, turma, series"
-組合,くみあい,"societas, unio"
-組む,くむ,"componere, coniungere"
-曇,くもり,"nubilositas, tempus nubilum, umbra"
-位,くらい,"gradus, ordo, circiter"
-暮らし,くらし,"vita, victus, subsistentia, condicio"
-クラシック,クラシック,classica (opera)
-暮らす,くらす,"vivere, se sustentare"
-グラス,グラス,"(1) vitrum, (2) gramen"
-グランド,グランド,"glandula, magnus, (electricum) terra"
-クリーム,クリーム,cremor
-繰り返す,くりかえす,"repetere, iterum facere"
-クリスマス,クリスマス,Natalis Domini
-狂う,くるう,"insanire, ordine turbari"
-グループ,グループ,"grex, coetus"
-苦しい,くるしい,"dolorosus, difficilis"
-苦しむ,くるしむ,"pati, gemere, sollicitum esse"
-暮れ,くれ,"finis anni, solis occasus, vesper, finis"
-苦労,くろう,"molestiae, labores"
-加える,くわえる,"addere, summare, adicere"
-詳しい,くわしい,"peritissimus, accuratus, plenus, exactus"
-加わる,くわわる,"se adiungere, accedere, crescere, augeri (auctoritate)"
-訓,くん,lectio nativa Iaponica characteris Sinici
-軍,ぐん,"exercitus, vis, copiae"
-軍隊,ぐんたい,"exercitus, copiae"
-訓練,くんれん,"exercitatio, institutio"
-下,げ,"sub, infra, subtus"
-計,けい,consilium
-敬意,けいい,"reverentia, honor"
-経営,けいえい,"administratio, gubernatio"
-計画,けいかく,"consilium, propositum, ordo, machinatio, programma"
-景気,けいき,"condicio, status, (condicio) negotii"
-経験,けいけん,experientia
-傾向,けいこう,"inclinatio, tendentia, propensio"
-警告,けいこく,"monitio, admonitio"
-計算,けいさん,"calculus, computatio"
-掲示,けいじ,"nuntius publicus, tabula"
-刑事,けいじ,"causa criminalis, (publicus) investigator"
-芸術,げいじゅつ,"ars (liberalis), artes"
-契約,けいやく,"contractus, pactum, conventio"
-経由,けいゆ,"per viam, per"
-ケース,ケース,"causa, theca"
-ゲーム,ゲーム,ludus
-怪我,けが,"laesio (animati), vulnus"
-劇,げき,"drama, fabula"
-劇場,げきじょう,"theatrum, scaena"
-化粧,けしょう,cosmetica (ornatus)
-けち,けち,"avaritia, avarus, sordes"
-結果,けっか,"eventus, consequentia"
-欠陥,けっかん,"vitium, culpa, defectus"
-結局,けっきょく,"denique, tandem"
-決心,けっしん,"determinatio, decretum"
-欠席,けっせき,"absentia, non praesentia"
-決定,けってい,"decisio, determinatio"
-欠点,けってん,"vitia, defectus, infirmitas"
-月曜,げつよう,dies Lunae
-結論,けつろん,conclusio
-煙,けむり,"fumus, vapores"
-券,けん,"tessera, cautio, vinculum, testimonium"
-県,けん,praefectura
-軒,けん,suggrunda
-喧嘩,けんか,"rixa, (ebria) pugna, fallentia"
-見解,けんかい,"sententia, opinio, aspectus"
-限界,げんかい,"limes, terminus"
-現金,げんきん,"pecunia praesens, pecunia parata, mercenarius, sibi studens"
-言語,げんご,lingua
-健康,けんこう,"valetudo, sanus, salubris"
-検査,けんさ,"inspectio (e.g. teloneum, officina), examen"
-現在,げんざい,"praesens, hactenus, nunc, tempora moderna, currens"
-現実,げんじつ,"realitas, res vera"
-現象,げんしょう,phaenomenon
-現状,げんじょう,"condicio praesens, status exsistens, status quo"
-建設,けんせつ,"constructio, institutio"
-現代,げんだい,"nunc, tempora moderna, praesentis aetatis"
-建築,けんちく,"aedificatio, architectura"
-見当,けんとう,"inventum esse, scopus, aestimatio, coniectura, circiter"
-検討,けんとう,"consideratio, examen, investigatio, studium, scrutinium"
-現場,げんば,"locus ipse, scaena, locus sceleris"
-憲法,けんぽう,constitutio
-権利,けんり,"ius, privilegium"
-後,ご,"postea, ex eo tempore, in futurum"
-語,ご,"lingua, verbum"
-恋,こい,"amor, passio tenera"
-濃い,こい,"densus (ut color, liquor), spissus, fortis"
-恋人,こいびと,"amator, dilecta"
-幸運,こううん,"felicitas, fortuna secunda"
-講演,こうえん,"praelectio, oratio"
-効果,こうか,"effectus, efficacia, vis, eventus"
-硬貨,こうか,nummus
-高価,こうか,pretium altum
-豪華,ごうか,"mirabilis, splendidus, splendor, pompa, luxuria"
-合格,ごうかく,"successus, probatio (e.g. examinis), idoneitas"
-交換,こうかん,"permutatio, commutatio, reciprocitas"
-航空,こうくう,"aviatio, volatus"
-光景,こうけい,"scaena, spectaculum"
-合計,ごうけい,"summa, summa totalis"
-攻撃,こうげき,"oppugnatio, impetus, offensiva, reprehensio, censura"
-貢献,こうけん,"contributio, officia"
-広告,こうこく,"praeconium, publicitas"
-交際,こうさい,"societas, amicitia, consortium, coetus, notitia"
-後者,こうしゃ,hic posterior
-工場,こうば,"officina, fabrica, molendinum, taberna"
-構成,こうせい,"compositio, structura"
-高速,こうそく,"celeritas magna, gradus altus"
-行動,こうどう,"actio, mores, comportatio, mobilitatio"
-強盗,ごうとう,"latrocinium, effractio"
-幸福,こうふく,"felicitas, beatitudo"
-公平,こうへい,"aequitas, imparcialis, iustitia"
-候補,こうほ,candidatura
-考慮,こうりょ,"consideratio, ratio habita"
-越える,こえる,"excedere, transgredi, transire"
-コーチ,コーチ,exercitator
-コード,コード,"codex, funis, chorda"
-氷,こおり,"glacies, grando"
-凍る,こおる,"gelari, congelari, concrescere"
-ゴール,ゴール,meta
-誤解,ごかい,malintellectus
-語学,ごがく,studium linguarum
-呼吸,こきゅう,"spiritus, respiratio"
-故郷,こきょう,"patria, locus natalis, vicus vetus, vicus historicus"
-極,ごく,"admodum, valde"
-国語,こくご,lingua nationalis
-黒板,こくばん,tabula nigra
-克服,こくふく,"subiugatio, conquisitio"
-国民,こくみん,"nationalis, populus, civis"
-穀物,こくもつ,"frumentum, cereale, granum"
-ここ,ここ,hic
-腰,こし,coxa
-故障,こしょう,"defectus, fallacia, casus, non functionans"
-個人,こじん,"individuum, homo privatus, personalis, privatus"
-越す,こす,transire (e.g. cum audientia)
-国家,こっか,"civitas, regio, natio"
-国会,こっかい,"Dieta Nationalis, parlamentum, congressus"
-国境,こっきょう,limes nationalis vel civitatis
-骨折,こっせつ,fractura ossis
-小包,こづつみ,"fasciculus, sarcina"
-事,こと,"res, negotium, factum, circumstantiae"
-異なる,ことなる,"differre, variare, dissentire"
-諺,ことわざ,"proverbium, sententia"
-断る,ことわる,"recusare, negare, dimittere"
-粉,こな,"farina, pulvis"
-この,この,hic
-好み,このみ,"gratia, gustus, electio"
-好む,このむ,"amare, praeferre"
-コピー,コピー,"(1) exemplar (photographicum), (2) elogium in tegumento libri"
-塵,ごみ,"pulvis, sordes"
-小麦,こむぎ,triticum
-ごめんなさい,ごめんなさい,"ignosce, veniam peto"
-小屋,こや,"casa, tugurium, tegimen, (animalium) saepimentum"
-これら,これら,haec
-頃,ころ,"tempus, circiter, versus, ad summam (de tempore)"
-殺す,ころす,occidere
-転ぶ,ころぶ,"cadere, procidere"
-今回,こんかい,"nunc, hoc tempore, nuper"
-今後,こんご,"posthac, in posterum"
-混雑,こんざつ,"confusio, congestio"
-こんなに,こんなに,"sic, ita, hoc modo"
-困難,こんなん,"difficultas, angustia"
-今日,こんにち,"hodie, hic dies"
-こんにちは,こんにちは,"salve, bonum diem (salutatio diurna, id.)"
-コンピューター,コンピューター,computatrum
-婚約,こんやく,"sponsalia, desponsio"
-混乱,こんらん,"perturbatio, chaos, confusio, tumultus"
-差,さ,"differentia, variatio"
-サービス,サービス,"(1) servitium, ratio auxilii, (2) bona vel officia gratuita"
-際,さい,"occasione, circumstantiae"
-最高,さいこう,"summus, supremus, maximus"
-財産,ざいさん,"proprietas, fortuna, bona"
-最終,さいしゅう,"ultimus, finalis, extremus"
-最中,さいちゅう,in medio
-最低,さいてい,"minimus, infimus, pessimus"
-才能,さいのう,"ingenium, facultas"
-裁判,さいばん,"iudicium, sententia"
-材料,ざいりょう,"ingredientia, materia"
-幸い,さいわい,"felicitas, beatitudo"
-サイン,サイン,"(1) subscriptio manu, (2) signum, (3) sinus"
-境,さかい,"limes, terminus, status animi"
-逆らう,さからう,"repugnare, opponere, non oboedire, spernere"
-盛り,さかり,"portio, ferculum"
-作業,さぎょう,"opus, operatio, fabricatio, munus laboriosum"
-昨,さく,"proximus (annus), heri"
-作品,さくひん,"opus, opus (musicum), actio, productio"
-作物,さくもつ,"fructus (e.g. agricolae), frumenta"
-桜,さくら,"flos cerasi, arbor cerasi"
-酒,さけ,"alcohol, sake"
-叫ぶ,さけぶ,"clamare, exclamare"
-避ける,さける,"(1) vitare (contactum corporalem), (2) arcere, avertere"
-支える,ささえる,"impediri, suffocari, obstrui"
-指す,さす,"monstrare, umbellam erigere, ludere"
-座席,ざせき,sedes
-誘う,さそう,"(1) invitare, rogare, (2) allicere, illecebris adducere, inducere"
-札,さつ,"(1) tessera, titulus, (2) tessera, (3) amuletum"
-作家,さっか,"auctor, scriptor, fabulator, artifex"
-作曲,さっきょく,"compositio, musica componere"
-ざっと,ざっと,"fere, numeris rotundis"
-さっぱり,さっぱり,"recreatus, relevatus, nitidus, tonsus"
-さて,さて,"ergo, nunc, tum"
-砂漠,さばく,desertum
-差別,さべつ,"discriminatio, distinctio, differentia"
-作法,さほう,"mores, urbanitas, decorum"
-様々,さまざま,"varius, diversus"
-覚ます,さます,excitare
-覚める,さめる,"expergisci, evigilare"
-左右,さゆう,"(1) sinistra et dextra, (2) influentia, imperium, dominatio"
-皿,さら,"patina, lanx"
-更に,さらに,"praeterea, iterum, tamen, magis magisque, insuper"
-去る,さる,"discedere, abire"
-猿,さる,simia
-騒ぎ,さわぎ,"tumultus, perturbatio"
-参加,さんか,participatio
-参考,さんこう,"relatio, consultatio"
-賛成,さんせい,"approbatio, consensus, sustentatio, favor"
-酸素,さんそ,oxygenium
-散歩,さんぽ,"ambulatio, deambulatio"
-四,し,quattuor
-氏,し,"nomen familiae, genus, ortus"
-詩,し,"carmen, versus poeticus"
-幸せ,しあわせ,"felicitas, fortuna bona, sors, benedictio"
-ジーンズ,ジーンズ,bracae Gallicae (jeans)
-ジェット機,ジェットき,aeroplanum iaculatorium
-直に,じかに,"statim, prompte, directe"
-しかも,しかも,"insuper, praeterea, nihilominus, et tamen"
-叱る,しかる,obiurgare
-式,しき,"aequatio, formula, caerimonia"
-直,じき,"serio, statim, exacte"
-時期,じき,"tempus, tempestas, periodus"
-支給,しきゅう,"solutio, stipendium"
-しきりに,しきりに,"frequenter, saepe, assidue, avide"
-刺激,しげき,"stimulus, impetus, incitamentum"
-資源,しげん,"opes, facultates"
-事件,じけん,"eventus, res, casus"
-時刻,じこく,"momentum, tempus, instans"
-自殺,じさつ,suicidium
-事実,じじつ,"factum, veritas, realitas"
-支出,ししゅつ,"impensa, sumptus"
-事情,じじょう,"circumstantiae, consideratio, condiciones, situs, causae"
-詩人,しじん,poeta
-自身,じしん,"ipse, personaliter"
-沈む,しずむ,"mergi, animo demitti"
-自然,しぜん,"natura, spontaneus"
-思想,しそう,"cogitatio, idea"
-舌,した,lingua
-次第,しだい,"(1) ordo, praecedentia, (2) circumstantiae, (3) statim"
-事態,じたい,"situs, status rerum praesens"
-従う,したがう,"obsequi (regulis), parere, sequi, comitari"
-したがって,したがって,"ergo, itaque, secundum"
-支度,したく,praeparatio
-親しい,したしい,"familiaris, intimus (e.g. amicus)"
-七,しち,septem
-質,しつ,"qualitas, natura (hominis)"
-失業,しつぎょう,inopia laboris
-実験,じっけん,experimentum
-実現,じつげん,"exsecutio, materialisatio, realisatio"
-実行,じっこう,"praxis, exsecutio, effectus (e.g. programmatis), realisatio"
-実際,じっさい,"practicus, status actualis, status quo"
-実施,じっし,"exsecutio, lex ferre, in usum ponere, perficere, operatio"
-じっと,じっと,"fixe, firmiter, patienter, quiete"
-実に,じつに,"vere, revera, certe"
-実は,じつは,"re vera, ceterum"
-失望,しつぼう,"desperatio, frustratio"
-支店,してん,"succursalis (taberna), officium secundarium"
-指導,しどう,"ductus, directio, institutio"
-自動,じどう,"automaticus, motus sui"
-品,しな,"res, articulus, merces, dignitas, articulus (mercis), numerale ferculorum"
-支配,しはい,"imperium, moderatio, directio"
-芝居,しばい,"fabula, drama"
-しばしば,しばしば,"saepe, iterum atque iterum, frequenter"
-芝生,しばふ,caespes
-支払,しはらい,solutio
-支払う,しはらう,solvere
-死亡,しぼう,"mors, mortalitas"
-資本,しほん,"pecunia, capitale"
-しまい,しまい,sorores
-姉妹,しまい,sorores
-しまう,しまう,"finire, claudere, omnino perficere"
-しまった,しまった,Mehercule!
-自慢,じまん,"superbia, iactatio"
-事務,じむ,"negotium, opus officiale"
-示す,しめす,"significare, monstrare, indicare, demonstrare"
-占める,しめる,"(1) constituere, efficere, complecti, (2) tenere, occupare"
-下,しも,"sub, infra, subtus"
-霜,しも,pruina
-じゃあ,じゃあ,"age, ergo"
-借金,しゃっきん,"debitum, mutuum, obligationes"
-しゃべる,しゃべる,"loqui, garrire, nugari"
-邪魔,じゃま,"impedimentum, intrusio"
-週,しゅう,hebdomas
-州,しゅう,syrtis
-十,じゅう,"10, decem"
-銃,じゅう,sclopetum
-周囲,しゅうい,"ambitus, circuitus, vicinia"
-収穫,しゅうかく,"messis, fruges, collectio"
-週間,しゅうかん,"hebdomas, hebdomadalis"
-宗教,しゅうきょう,religio
-重視,じゅうし,"momentum, pressio, gravis consideratio"
-就職,しゅうしょく,"inventio muneris, inauguratio"
-ジュース,ジュース,"sucus, potus levis, deuce"
-修正,しゅうせい,"emendatio, correctio, recensio, modificatio"
-渋滞,じゅうたい,"congestio (e.g. viae), mora, stagnatio"
-重大,じゅうだい,"gravis, magni momenti, serius, ponderosus"
-住宅,じゅうたく,"habitator, habitatio"
-集団,しゅうだん,"grex, massa"
-集中,しゅうちゅう,"concentratio, animi intentio"
-収入,しゅうにゅう,"reditus, acceptum, vectigal"
-住民,じゅうみん,"cives, incolae, habitatores, populus"
-重要,じゅうよう,"magni momenti, gravissimus, essentialis, principalis, maior"
-修理,しゅうり,"reparatio, sarcitio"
-主義,しゅぎ,"doctrina, regula, principium"
-宿泊,しゅくはく,hospitium
-手術,しゅじゅつ,operatio chirurgica
-首相,しゅしょう,Primus Minister
-手段,しゅだん,"medium, via, ratio"
-主張,しゅちょう,"assertio, petitio, instantia, adfirmatio"
-出身,しゅっしん,"graduatus ex, oriundus ex"
-出席,しゅっせき,"praesentia, adsistentia"
-出発,しゅっぱつ,profectio
-出版,しゅっぱん,"editio, publicatio"
-首都,しゅと,caput (urbs)
-主婦,しゅふ,"materfamilias, domina"
-主要,しゅよう,"principalis, praecipuus, maior"
-需要,じゅよう,"postulatio, petitio"
-種類,しゅるい,"genus, species, varietas"
-順,じゅん,"ordo, vices"
-瞬間,しゅんかん,"momentum, instans"
-順調,じゅんちょう,"prosper, bene procedens, recte, in ordine"
-順番,じゅんばん,"vices (in ordine), ordo rerum"
-準備,じゅんび,"praeparatio, dispositiones, provisio, subsidium"
-使用,しよう,"usus, applicatio, adhibitio, utilizatio"
-小,しょう,"parvus, exiguus, minor"
-章,しょう,"(1) caput, sectio, (2) numisma honorarium"
-賞,しょう,"praemium, donum"
-上,じょう,"(1) primum volumen, (2) praestans qualitas, (3) gubernatorius"
-障害,しょうがい,"obstaculum, impedimentum (vitium), damnum"
-奨学金,しょうがくきん,stipendium studiorum
-乗客,じょうきゃく,viator
-上京,じょうきょう,profectio ad caput (Tokyo)
-状況,じょうきょう,"status rerum, situs, circumstantiae"
-条件,じょうけん,"condiciones, termini"
-正午,しょうご,"meridies, medius dies"
-正直,しょうじき,"honestas, integritas, sinceritas"
-常識,じょうしき,sensus communis
-少女,しょうじょ,"filia, domina iuvenis, virgo, puella, puella parva"
-少々,しょうしょう,"paulisper, parva quantitas"
-症状,しょうじょう,"symptomata, condicio"
-生じる,しょうじる,"producere, afferre, oriri ex, nasci, generari"
-招待,しょうたい,invitatio
-状態,じょうたい,"condicio, situs, circumstantiae, status"
-上達,じょうたつ,"melioratio, progressus, profectus"
-冗談,じょうだん,"iocus, ludus verborum"
-承知,しょうち,"consensus, acceptio, assensus, confessio"
-上等,じょうとう,"praestantia, primae classis, optimus"
-衝突,しょうとつ,"collisio, conflictus"
-商人,しょうにん,"mercator, tabernarius, negotiator"
-承認,しょうにん,"agnitio, recognitio, approbatio, consensus, concordia"
-少年,しょうねん,"pueri, iuvenes"
-商売,しょうばい,"mercatura, negotium, commercium, transactio, professio"
-消費,しょうひ,"consumptio, impensa"
-商品,しょうひん,"merx, res venalis, bona, copia, mercimonium"
-消防,しょうぼう,"extinctio incendiorum, vigiles"
-情報,じょうほう,"informatio, (militaris) notitia"
-証明,しょうめい,"probatio, verificatio"
-女王,じょおう,regina
-職,しょく,officium
-職業,しょくぎょう,"professio, negotium"
-食事,しょくじ,"cibus, epulae"
-食卓,しょくたく,mensa cenatoria
-食品,しょくひん,"merx, alimentum"
-植物,しょくぶつ,"planta, vegetatio"
-食物,しょくもつ,"cibus, alimentum"
-食欲,しょくよく,appetitus (cibi)
-食料,しょくりょう,cibus
-食糧,しょくりょう,"commeatus, demensum"
-書斎,しょさい,studiolum
-女子,じょし,"femina, puella"
-助手,じょしゅ,"adiutor, comes, adiutor, praeceptor"
-徐々に,じょじょに,"lente, paulatim, gradatim, constanter, quiete"
-署名,しょめい,subscriptio
-書物,しょもつ,libri
-女優,じょゆう,actrix
-処理,しょり,"tractatio, agere cum, curatio, dispositio, remotio"
-書類,しょるい,"documenta, acta officialia"
-知らせ,しらせ,nuntius
-尻,しり,"nates, pars ima"
-印,しるし,"(1) nota, (2) symbolum, (3) testimonium"
-城,しろ,"castellum, arx"
-進学,しんがく,transitus ad universitatem
-神経,しんけい,"nervus, sensibilitas"
-真剣,しんけん,"gravitas, studium"
-信仰,しんこう,"fides (religiosa), credulitas, symbolum"
-信号,しんごう,"lumina viaria, signum, semaphorum"
-人工,じんこう,"artificialis, ab homine factus, opus humanum, ars humana, artificiositas"
-深刻,しんこく,gravis
-診察,しんさつ,examen medicum
-人種,じんしゅ,gens (hominum)
-信じる,しんじる,"credere, fidem habere"
-人生,じんせい,vita (humana) (i.e. a conceptione ad mortem)
-親戚,しんせき,cognatus
-新鮮,しんせん,recens
-心臓,しんぞう,cor
-身体,しんたい,corpus
-身長,しんちょう,"longitudo (corporis), statura"
-慎重,しんちょう,"prudentia, cautio"
-心配,しんぱい,"sollicitudo, cura, anxietas, angor"
-審判,しんぱん,"arbitratio, iudicium, sententia, arbiter, iudex"
-人物,じんぶつ,"indoles, personalitas, persona, homo, vir illustris, vir ingeniosus"
-進歩,しんぽ,"progressus, evolutio"
-親友,しんゆう,"amicus intimus, sodalis"
-信用,しんよう,"fiducia, dependentia, credibilitas, fides"
-信頼,しんらい,"fiducia, confidentia, fides"
-心理,しんり,"mens, ingenium"
-人類,じんるい,"genus humanum, humanitas"
-巣,す,"nidus, colonia (avium), locus nidificationis, alvearium, tela aranea"
-図,ず,"figura (e.g. Fig. 1), delineatio, pictura, illustratio"
-水準,すいじゅん,"(1) altitudo aquae, (2) gradus, norma"
-推薦,すいせん,commendatio
-スイッチ,スイッチ,interruptor
-随分,ずいぶん,valde
-睡眠,すいみん,somnus
-数,すう,"numerus, figura"
-数字,すうじ,"numerale, figura"
-スープ,スープ,(occidentalis) iusculum
-末,すえ,"finis, pulvis"
-姿,すがた,"figura, forma, species"
-スキー,スキー,"ski, lapsus nivalis"
-空く,すく,"(1) aperiri, vacuum fieri, (2) minus frequentari"
-救う,すくう,"servare ex, eripere ex"
-優れる,すぐれる,"superare, praestare, excellere"
-スケート,スケート,"patinae, patinatio"
-すごい,すごい,"terribilis, horrendus, mirabilis, stupendus, magnus"
-少しも,すこしも,"quidquam, ne tantulum quidem"
-過ごす,すごす,"agere (tempus), consumere, transire, superare"
-筋,すじ,"musculus, filum, linea"
-進める,すすめる,"promovere, provehere, accelerare"
-勧める,すすめる,"commendare, suadere, hortari, offerre (vinum)"
-スター,スター,stella
-スタイル,スタイル,stilus
-スタンド,スタンド,"statio, suggestus"
-頭痛,ずつう,dolor capitis
-ずっと,ずっと,"continuo, per totum, multo"
-すてき,すてき,"amoenus, mirificus, pulcher, magnificus"
-既に,すでに,"iam, serius"
-すなわち,すなわち,"scilicet, id est, nempe"
-素晴らしい,すばらしい,"mirabilis, splendidus, magnificus"
-スピーチ,スピーチ,"oratio, contio"
-全て,すべて,"omnis, totus, penitus, in universum, omnino"
-済ませる,すませる,"absolvi, perfici"
-角,すみ,cornu
-すみません,すみません,"ignosce, pace tua"
-為る,する,"mutari, usui esse, pervenire ad"
-すると,すると,"tum, ergo"
-鋭い,するどい,"acutus, acer"
-背,せい,"statura, proceritas"
-正,せい,"(logice) verus, regularis"
-生,せい,"(1) cerevisia de dolio, (2) crudus, impolitus"
-性,せい,"sexus, genus"
-所為,せい,"causa, ratio, culpa"
-税,ぜい,"tributum, vectigal"
-性格,せいかく,"indoles, ingenium"
-正確,せいかく,"accuratus, diligentia temporis, exactitudo, fides, veritas"
-世紀,せいき,"saeculum, aetas"
-請求,せいきゅう,"postulatio, flagitatio, petitio, rogatio"
-税金,ぜいきん,"tributum, vectigal"
-清潔,せいけつ,"purus, mundus"
-制限,せいげん,"restrictio, coercitio, limitatio"
-成功,せいこう,"successus, eventus felix"
-生産,せいさん,"productio, fabricatio"
-正式,せいしき,"forma debita, officialis, sollemnitas"
-精神,せいしん,"mens, anima, cor, spiritus, propositum"
-成人,せいじん,adultus
-精々,せいぜい,"summum, ad summum, quam maxime, quantum fieri potest"
-成績,せいせき,"eventus, memoria rerum gestarum"
-製造,せいぞう,"fabricatio, productio"
-贅沢,ぜいたく,"luxus, sumptus immodicus"
-成長,せいちょう,"incrementum, ad aetatem adultam crescere"
-制度,せいど,"ratio, institutum, ordo"
-青年,せいねん,"iuvenis, adulescens"
-製品,せいひん,"merces fabricatae, merces perfectae"
-政府,せいふ,"imperium, administratio"
-生物,せいぶつ,cibus crudus
-生命,せいめい,"vita, exsistentia"
-整理,せいり,"dispositio, ordinatio, accommodatio, moderatio"
-咳,せき,tussis
-石炭,せきたん,carbo fossilis
-責任,せきにん,"officium, responsabilitas"
-石油,せきゆ,"oleum, petroleum, kerosenum"
-世間,せけん,"mundus, societas"
-説,せつ,"doctrina, theoria"
-積極的,せっきょくてき,"positivus, activus, strenuus"
-設計,せっけい,"consilium, designatio"
-絶対,ぜったい,"absolutus, incondicionatus, absolutio"
-セット,セット,"copia, series"
-設備,せつび,"instrumenta, apparatus, facultates, instructio"
-絶滅,ぜつめつ,"exstinctio, interitus"
-節約,せつやく,"parsimonia, frugalitas"
-是非,ぜひ,"certe, sine ulla mora"
-責める,せめる,"damnare, culpare, reprehendere"
-世話,せわ,"cura, auxilium, ops, adiumentum"
-善,ぜん,"bonum, bonitas, rectum, virtus"
-全,ぜん,"omnis, totus, integer, perfectus, universus, pan-"
-全員,ぜんいん,"omnes socii (unanimitas), omnes operarii, tota turba"
-専攻,せんこう,"studium praecipuum, studium speciale"
-全国,ぜんこく,"per totam patriam, per totam gentem, tota patria, nationalis"
-先日,せんじつ,"nuper, ante paucos dies"
-前者,ぜんしゃ,prior
-選手,せんしゅ,"(1) lusor (in certamine), (2) manus"
-前進,ぜんしん,"progressus, processus"
-全然,ぜんぜん,"(1) prorsus, penitus, omnino, (2) minime (cum verbo negativo)"
-センター,センター,centrum
-全体,ぜんたい,"totum, integritas, quicquid (est)"
-選択,せんたく,"selectio, delectus"
-そう,そう,sic
-象,ぞう,elephantus
-騒音,そうおん,strepitus
-増加,ぞうか,"incrementum, additio"
-操作,そうさ,"operatio, administratio, tractatio"
-掃除,そうじ,"purgatio, verrendo"
-想像,そうぞう,"imaginatio, coniectura"
-相続,そうぞく,"successio, hereditas"
-相談,そうだん,"consultatio, disceptatio"
-装置,そうち,"instrumentum, apparatus, machina"
-相当,そうとう,"aptus, idoneus, tolerabilis, decens"
-速度,そくど,"celeritas, velocitas, modus"
-そこ,そこ,"fundus, solea"
-底,そこ,"fundus, solea"
-そこで,そこで,"itaque, ergo, nunc, tum, tum vero"
-組織,そしき,"(1) ordo, (2) structura, (3) textus, (4) ratio"
-そして,そして,et
-注ぐ,そそぐ,"effundere (in), irrigare, solvere, implere, alere (e.g. ignem)"
-育つ,そだつ,"educare (puerum), educari, crescere"
-そっくり,そっくり,"omnia, prorsus, penitus, simillimus esse, imago ipsa"
-そっと,そっと,facies terrae
-袖,そで,manica
-備える,そなえる,"instruere, providere, comparare, instituere"
-その,その,"ille, is"
-そのうち,そのうち,"tandem, mox aliquando, ex iis quae antea dicta sunt"
-そのまま,そのまま,"sine mutatione, ut est (id est nunc)"
-側,そば,"latus, margo, tertia persona"
-ソファー,ソファー,"sella longa, lectulus"
-粗末,そまつ,"rudis, asper, simplex, humilis"
-それ,それ,"id, illud"
-それぞれ,それぞれ,"quisque, omnis, uterque, respective, singillatim"
-それでも,それでも,"tamen (adhuc), et tamen, nihilominus, etiamsi, nonobstante"
-それと,それと,"et, praeterea, etiam"
-それとも,それとも,"an, aut"
-損,そん,"damnum, incommodum"
-損害,そんがい,"detrimentum, iniuria, damnum"
-尊敬,そんけい,"reverentia, aestimatio, veneratio, honor"
-存在,そんざい,"exsistentia, esse"
-尊重,そんちょう,"reverentia, aestimatio, respectus"
-田,た,ager oryzae
-他,た,alius (praesertim loci et rei)
-対,たい,"par, duo, series"
-大,だい,"magnus, grandis, ingens"
-台,だい,"basis, repositorium, mensa, fulcrum"
-題,だい,"titulus, argumentum, thema, materia"
-体育,たいいく,"educatio corporis, gymnastica, athletica"
-体温,たいおん,temperatura (corporis)
-大会,たいかい,"conventus, certamen, contio magna, concursus"
-大気,たいき,"aer, atmosphaera"
-代金,だいきん,"pretium, solutio, sumptus, mercedes"
-退屈,たいくつ,"taedium, fastidium"
-滞在,たいざい,"mora, commoratio"
-大使,たいし,legatus
-大した,たいした,"considerabilis, magnus, gravis, significans, res magna"
-対象,たいしょう,"scopus, obiectum (venerationis, studii, etc.), subiectum (tributi, etc.)"
-大臣,だいじん,minister regius
-対する,たいする,"obvium esse, affrontare, opponere"
-大戦,たいせん,"bellum magnum, proelium magnum"
-大抵,たいてい,"plerumque, vulgo"
-態度,たいど,"habitus, modus"
-大統領,だいとうりょう,"praeses, summus magistratus"
-大半,たいはん,"maior pars, plerumque, vulgo"
-代表,だいひょう,"repraesentans, repraesentatio, legatio, typus, exemplum, exemplar"
-大部分,だいぶぶん,"maxima pars, maior pars, plurimi"
-タイプライター,タイプライター,machina scriptoria
-大変,たいへん,"terribilis, horrendus, atrox, valde"
-逮捕,たいほ,"comprehensio, captio, captura"
-ダイヤ,ダイヤ,"(1) tinctor, (2) diagramma, (3) horarium (viae ferratae), (4) adamas"
-太陽,たいよう,"sol, solaris"
-平ら,たいら,"planities, aequalitas, planus, tranquillus, simplex"
-代理,だいり,"repraesentatio, procuratio, vicarius, vices, procurator"
-大陸,たいりく,continens
-倒す,たおす,"deicere, vincere, proicere, evertere"
-タオル,タオル,mantele (manuum)
-だが,だが,"sed, tamen, et tamen"
-互い,たがい,"mutuus, reciprocus"
-宝,たから,thesaurus
-だから,だから,"itaque, ergo"
-宅,たく,"domus, tectum, maritus"
-だけど,だけど,tamen
-確かめる,たしかめる,explorare
-多少,たしょう,"plus minusve, aliquantum, paulum, aliquid"
-助ける,たすける,"adiuvare, servare, eripere"
-ただ,ただ,"gratis, merus, solum"
-唯,ただ,"gratis, merus, solus, solum, usitatus, communis"
-戦い,たたかい,"proelium, pugna, certamen, conflictus"
-戦う,たたかう,"pugnare, proeliari, certare"
-叩く,たたく,"ferire, plaudere, expulverare, verberare"
-直ちに,ただちに,"statim, protinus, recta, ipse"
-立ち上がる,たちあがる,surgere
-立場,たちば,"locus standi, positio, condicio"
-経つ,たつ,"transire, elabi"
-達する,たっする,"pervenire, attingere"
-唯,たった,"gratis, merus, solus, solum, usitatus, communis"
-だって,だって,"sed, quia, etiam, quoque"
-たっぷり,たっぷり,"plene, abunde, amplus"
-縦,たて,"longitudo, altitudo"
-たとえ,たとえ,"similitudo, translatio, allegoria"
-谷,たに,vallis
-他人,たにん,"alius homo, homo alienus, extraneus, ignotus"
-種,たね,"(1) semen, (2) materia, (3) causa, origo"
-束,たば,"palmus, fascis"
-度,たび,numerale vicium
-旅,たび,"iter, peregrinatio, via"
-たびたび,たびたび,"saepe, iterum iterumque, frequenter"
-多分,たぶん,"fortasse, probabiliter"
-玉,たま,"globus, sphaera, nummus"
-球,たま,"globus, sphaera, pila"
-弾,たま,"glans, ictus, proiectile"
-偶,たま,"par numerus, par, coniuges, amicus"
-偶々,たまたま,"forte, inopinato, casu, fortuito"
-たまらない,たまらない,"intolerabilis, intolerandus, non sustinendus"
-黙る,だまる,tacere
-駄目,だめ,"inutilis, nihil boni, desperatus"
-試し,ためし,"experimentum, probatio"
-試す,ためす,"conari, probare"
-便り,たより,"nuntius, rumores, informatio, epistularum commercium, epistula"
-頼る,たよる,"niti, confugere ad, pendere ex"
-誰か,だれか,"aliquis, quispiam"
-段,だん,"gradus, scala, series graduum, classis, ordo, status"
-単位,たんい,"unitas, denominatio, pensum (in schola)"
-単語,たんご,"verbum, vocabularium, (plerumque) verbum ex uno charactere"
-男子,だんし,"iuvenis, adulescens"
-単純,たんじゅん,simplicitas
-誕生,たんじょう,"natalis, ortus"
-ダンス,ダンス,saltatio
-団体,だんたい,"organizatio, societas"
-担当,たんとう,"cura, officium (in)"
-単なる,たんなる,"merus, simplex, mera"
-単に,たんに,"simpliciter, tantum, solum, solummodo"
-地,ち,terra
-地位,ちい,"(socialis) locus, status"
-地域,ちいき,"regio, area"
-チーズ,チーズ,caseus
-チーム,チーム,"turma, manus"
-知恵,ちえ,"sapientia, ingenium, sagacitas, sensus, intellegentia, consilium"
-地下,ちか,"sentina, subterraneum"
-違い,ちがい,"differentia, discrepantia"
-違いない,ちがいない,"(locutio) certum, non dubium, certe"
-近頃,ちかごろ,"nuper, recens, hodie"
-地球,ちきゅう,terra
-地区,ちく,"districtus, pars, sector"
-遅刻,ちこく,"serum adventus, mora"
-知事,ちじ,praefectus provinciae
-知識,ちしき,"scientia, informatio"
-父親,ちちおや,pater
-知能,ちのう,"intellegentia, ingenium"
-地平線,ちへいせん,horizon
-地方,ちほう,"regio, locus, districtus, tractus, ora"
-茶,ちゃ,tea
-チャンス,チャンス,"occasio, opportunitas"
-ちゃんと,ちゃんと,"recte, bene, accurate"
-中,ちゅう,"intra, medium, inter"
-注,ちゅう,"annotatio, nota explicativa"
-中央,ちゅうおう,"centrum, centralis, centrum, medium"
-中学,ちゅうがく,"schola media, schola iunioris gradus"
-中古,ちゅうこ,"(1) usu tritus, de secunda manu, vetus"
-中止,ちゅうし,"suspensio, cessatio, intermissio, interruptio"
-駐車,ちゅうしゃ,stationatio (e.g. autoraedae)
-昼食,ちゅうしょく,"prandium, cibus meridianus"
-中心,ちゅうしん,"centrum, nucleus, cor, cardo, accentus, aequilibrium"
-注目,ちゅうもく,"animadversio, attentio, observatio"
-注文,ちゅうもん,"mandatum, petitio"
-長期,ちょうき,longum tempus
-調査,ちょうさ,"investigatio, examinatio, inquisitio, conspectus"
-調子,ちょうし,"melodia, tonus, clavis"
-頂上,ちょうじょう,"vertex, culmen, apex"
-ちょうだい,ちょうだい,"(1) quaeso, fac pro me (post formam -te), (2) acceptio, donatio, accipere"
-貯金,ちょきん,pecunia deposita (in argentaria)
-直接,ちょくせつ,"directus, immediatus, personalis, ex ipso"
-著者,ちょしゃ,"auctor, scriptor"
-遂に,ついに,"tandem, denique"
-通過,つうか,"transitus, praeteritio"
-通学,つうがく,iter ad scholam cotidianum
-通行,つうこう,"transitus, praeteritio"
-通じる,つうじる,"pertinere ad, ducere ad, communicare, intellegere"
-通信,つうしん,"epistularum commercium, communicatio, nuntii, signum"
-捕まる,つかまる,"capi, comprehendi"
-掴む,つかむ,"arripere, capere, comprehendere"
-疲れ,つかれ,"lassitudo, fatigatio"
-月,つき,"luna, mensis"
-付き合い,つきあい,"consuetudo, sodalicium, societas"
-次々,つぎつぎ,"continuo, alius post alium"
-就く,つく,"considere (in loco), capere (sedem, locum), discere (apud magistrum)"
-注ぐ,つぐ,"effundere (in), irrigare, solvere"
-付ける,つける,"adnectere, iungere, addere, appendere"
-土,つち,"terra, humus"
-続き,つづき,"continuatio, pars sequens"
-包み,つつみ,"fasciculus, sarcina, involucrum, fascis"
-勤め,つとめ,"(1) servitium, officium, negotium, responsabilitas, munus, (2) officia religiosa Buddhica"
-務め,つとめ,"(1) servitium, officium, (2) officia religiosa Buddhica"
-繋ぐ,つなぐ,"ligare, vincire, coniungere, transferre (vocationem telephonicam)"
-常に,つねに,"semper, assidue"
-翼,つばさ,alae
-つまり,つまり,"id est, breviter, aliis verbis"
-罪,つみ,"crimen, culpa, error"
-詰める,つめる,"stipare, contrahere, perficere (singula)"
-積もる,つもる,cumulari
-梅雨,つゆ,"tempus pluviale, pluvia in tempore pluviali"
-辛い,つらい,"dolorosus, cor frangens"
-釣,つり,"piscatio, hamatio, pecunia reddita"
-連れ,つれ,"comes, societas"
-で,で,"effluxus, exitus, absolvens (scholae)"
-出会い,であい,"congressus, locus conveniendi, occursus"
-出会う,であう,"obviam venire, casu occurrere, forte incidere in"
-提案,ていあん,"propositio, suggestio, consilium"
-定期,ていき,terminus fixus
-抵抗,ていこう,"resistentia electrica, resistentia, oppositio"
-提出,ていしゅつ,"praesentatio, exhibitio, depositio"
-程度,ていど,"gradus, quantitas, ordo, norma, circiter (post numerum)"
-停留所,ていりゅうじょ,statio autoraedae publicae vel tramis
-デート,デート,"congressus amatorius, ire ad congressum amatorium"
-敵,てき,"inimicus, aemulus"
-出来事,できごと,"casus, res, eventus, accidens"
-適する,てきする,"aptari, convenire"
-適切,てきせつ,"pertinens, aptus, idoneus, pertinentia"
-適度,てきど,moderatus
-適用,てきよう,applicatio
-できる,できる,"posse, paratum esse, fieri"
-出来るだけ,できるだけ,si fieri potest
-できれば,できれば,"si fieri potest, si potes"
-手品,てじな,"praestigiae, ars magica, ludi manuum"
-ですから,ですから,itaque
-鉄,てつ,ferrum
-哲学,てつがく,philosophia
-手伝い,てつだい,"auxilium, adiutor, assistens"
-徹底,てってい,"perfectio, integritas"
-鉄道,てつどう,via ferrata
-徹夜,てつや,"tota nocte, vigilia tota nocte, nox insomnis"
-では,では,"facultas exeundi, opportunitas (successus), momentum discessus, initium operis"
-手間,てま,"tempus, labor"
-でも,でも,"sed, tamen"
-デモ,デモ,"(abbr.) demonstratio, manifestatio"
-典型,てんけい,"typus, exemplar, archetypalis"
-天候,てんこう,"tempestas, caelum"
-電子,でんし,electronum
-テント,テント,tentorium
-伝統,でんとう,"traditio, consuetudo"
-天然,てんねん,"natura, spontaneitas"
-度,ど,numerale vicium
-問い,とい,"quaestio, interrogatio"
-党,とう,factio (politica)
-塔,とう,"turris, pagoda"
-どう,どう,"puer, servus, stultitia"
-答案,とうあん,"charta examinis, scriptum examinis"
-同一,どういつ,"identitas, eadem res, similitudo"
-どうか,どうか,nummus cupreus
-当時,とうじ,"illo tempore, illis diebus"
-動詞,どうし,verbum
-同時,どうじ,"simul, concurrens, idem tempus, synchronus"
-どうしても,どうしても,"omnino, quavis ratione, quidquid fiat"
-到着,とうちゃく,adventus
-道徳,どうとく,mores
-投票,とうひょう,"suffragium, comitia"
-同様,どうよう,"idem, par, similis (generis), sicut"
-同僚,どうりょう,"collega, socius, sodalis"
-道路,どうろ,"via, via publica"
-十,とお,"decem, 10"
-通す,とおす,"transmittere, praetermittere, continuare"
-通り,とおり,"secundum ~, sequens ~, via ~, platea ~"
-通り過ぎる,とおりすぎる,"praeterire, transire"
-都会,とかい,urbs
-時,とき,"(1) tempus, hora, (2) occasio, momentum"
-解く,とく,solvere
-毒,どく,"venenum, toxicum"
-得意,とくい,"superbia, triumphus, prosperitas"
-読書,どくしょ,lectio
-独身,どくしん,"caelibatus, solus, innuptus, castus"
-特徴,とくちょう,"nota, proprietas"
-独特,どくとく,"proprietas, singularitas, nota propria"
-独立,どくりつ,"independentia (e.g. dies independentiae), sibi sufficientia"
-解ける,とける,"solvi, dissolvi"
-どこか,どこか,"alicubi, usquam"
-ところが,ところが,"tamen, dum, etiamsi"
-ところで,ところで,"a propos, etiamsi, quidquid fiat"
-登山,とざん,montis ascensus
-都市,とし,"oppidum, urbs, municipalis, urbanus"
-年月,としつき,menses et anni
-図書,としょ,libri
-年寄,としより,"senes, aetate provecti"
-閉じる,とじる,"claudere (e.g. librum, oculos), occludere"
-途端,とたん,"ipso momento (nunc, in ipso momento, etc.)"
-土地,とち,"agri pars, area, solum"
-突然,とつぜん,"subito, repente, inopinato, uno ictu"
-トップ,トップ,summum
-届く,とどく,pertingere
-とにかく,とにかく,"utcumque, quoquo modo, in omnem eventum, aliqua ratione, in universum, in omni casu"
-飛ばす,とばす,"omittere, praetermittere"
-飛び出す,とびだす,"exsilire, prorumpere, evolare"
-留める,とめる,"affigere, claudere, detinere"
-友,とも,"amicus, comes, sodalis"
-共に,ともに,"una cum, participare in"
-土曜,どよう,dies Saturni
-虎,とら,tigris
-ドライブ,ドライブ,"iter autoraeda, vectio autoraeda, aurigatio"
-トラック,トラック,"(1) plaustrum, (2) (cursus) stadium"
-ドラマ,ドラマ,drama
-トランプ,トランプ,chartae lusoriae (lit.: triumphus)
-取り上げる,とりあげる,"suscipere, tollere, excludere, confiscare, privare"
-努力,どりょく,"magnus conatus, labor, contentio, conatus"
-どれ,どれ,"age, nunc, videamus, quis (ex tribus vel pluribus)"
-ドレス,ドレス,vestis
-取れる,とれる,"removeri, detrahi, tolli"
-泥,どろ,lutum
-とん,とん,tonna
-とんでもない,とんでもない,"inopinatus, offensivus, Quid dicis!, Nullo modo!"
-どんな,どんな,"qualis, quale genus"
-どんなに,どんなに,"quam, quantum"
-トンネル,トンネル,cuniculus
-名,な,"nomen, fama"
-内容,ないよう,"argumentum, contenta, materia, substantia, singula, significatio"
-なお,なお,"rectus, malitia, ordinarius, communis"
-仲,なか,"relatio, necessitudo"
-流す,ながす,"effundere, fluitare, fundere (sanguinem, lacrimas), vagari (e.g. taxi)"
-なかなか,なかなか,"valde, admodum, facile"
-半ば,なかば,"medium, dimidium, semi-, medio itinere, ex parte"
-仲間,なかま,"sodalitas, socius, collega, sodalis"
-眺め,ながめ,"prospectus, conspectus, spes, prospectus"
-眺める,ながめる,"spectare, intueri"
-流れ,ながれ,"rivus, cursus"
-流れる,ながれる,"fluere, manare, diffundi (atramentum), abluendo auferri"
-無し,なし,sine
-なぜなら,なぜなら,quia
-謎,なぞ,"aenigma, griphus, mysterium"
-納得,なっとく,"consensus, assensus, intellegentia"
-等,など,"et cetera, etc., et similia"
-七,なな,septem
-何,なに,quid
-何,なん,quid
-何か,なにか,aliquid
-なにも,なにも,nihil
-鍋,なべ,"ahenum, olla"
-生,なま,"(1) cerevisia de dolio, (2) crudus, impolitus"
-怠ける,なまける,"segnem esse, neglegere"
-波,なみ,"unda, fluctus"
-涙,なみだ,lacrima
-悩む,なやむ,"angi, vexari"
-為る,なる,"mutari, usui esse, pervenire ad"
-成る,なる,fieri
-縄,なわ,"funis, cannabis"
-何で,なんで,"Cur?, Quam ob rem?"
-何でも,なんでも,"omnino, omnia"
-何とか,なんとか,"utcumque, quoquo modo, aliqua ratione"
-似合う,にあう,"convenire, congruere, decere, similem esse"
-匂い,におい,"odor, olfactus, nidor, foetor"
-苦手,にがて,"infirmus (in), debilis (in), aversio (a)"
-握る,にぎる,"tenere, arripere, formare sushi"
-日,にち,"sol, lux solis, dies"
-日常,にちじょう,"ordinarius, regularis, cotidianus, usitatus"
-日曜,にちよう,dies Solis
-日光,にっこう,lux solis
-日中,にっちゅう,"interdiu, plena lux"
-にっこり,にっこり,"suaviter ridere, ridere, subridere"
-日本,にっぽん,Iaponia
-日本,にほん,Iaponia
-入院,にゅういん,hospitalizatio
-入学,にゅうがく,"ingressus in scholam vel universitatem, inscriptio"
-入場,にゅうじょう,"ingressus, admissio, intratio"
-人気,にんき,signum vitae
-人間,にんげん,"homo, vir, persona"
-抜く,ぬく,"extrahere, omittere, superare, educere, deconnectere"
-抜ける,ぬける,"exire, excidere, omitti"
-布,ぬの,pannus
-濡れる,ぬれる,madefieri
-ね,ね,"valor, pretium, sumptus, dignitas, meritum"
-根,ね,radix
-値,ね,"valor, pretium, sumptus"
-願い,ねがい,"desiderium, votum, petitio"
-願う,ねがう,"cupere, optare, petere"
-鼠,ねずみ,"(1) mus, rattus, (2) cinereus obscurus, color lapidis"
-値段,ねだん,"pretium, sumptus"
-熱心,ねっしん,"studium, ardor"
-熱帯,ねったい,zona tropica
-熱中,ねっちゅう,"amentia!, studium, ardor, mania"
-年間,ねんかん,annus
-年月,ねんげつ,menses et anni
-年中,ねんじゅう,"totus annus, semper, cotidie"
-年代,ねんだい,"aetas, saeculum, tempus, dies"
-年齢,ねんれい,"aetas, anni"
-野,の,campus
-能,のう,"peritum esse in, belle, recte"
-農家,のうか,"agricola, familia rustica"
-農業,のうぎょう,agricultura
-農民,のうみん,"agricolae, rustici"
-能力,のうりょく,"facultas, potentia"
-ノー,ノー,non
-軒,のき,stillicidium
-残す,のこす,"relinquere (post, reliquum), legare, servare, reservare"
-残り,のこり,"reliquiae, residuum, reliquus, relictum"
-乗せる,のせる,"imponere (in aliquid), recipere in navem, vehere"
-除く,のぞく,"removere, excludere, excipere"
-望み,のぞみ,"votum, desiderium, (una) spes"
-望む,のぞむ,"cupere, optare, videre, prospectum habere (in)"
-後,のち,"postea, ex eo tempore, in futurum"
-ノック,ノック,"(1) pulsatio, (2) pilae exercitium (baseball)"
-喉,のど,guttur
-伸ばす,のばす,"prolongare, extendere, porrigere, alere (barbam)"
-伸びる,のびる,"extendi, porrigi, progredi, crescere (barba, statura corporis)"
-述べる,のべる,"declarare, exprimere, commemorare"
-昇る,のぼる,"surgere, ascendere, sursum ire"
-のんびり,のんびり,"securus, otiosus"
-場,ば,"locus, campus (physica)"
-はあ,はあ,"ah, intellego, quid? (responsio haesitationis vel admirationis)"
-パーセント,パーセント,centesima pars
-はい,はい,"induere, gerere (gladium)"
-灰,はい,cinis
-梅雨,ばいう,"tempus pluviale, pluvia in tempore pluviali"
-バイオリン,バイオリン,violina
-ハイキング,ハイキング,iter pedestre
-配達,はいたつ,"traditio, distributio"
-パイプ,パイプ,"(1) fistula, tubus, (2) canales, officiales vel aliter"
-俳優,はいゆう,"actor, actrix, histrio, lusor"
-パイロット,パイロット,gubernator aeronavis
-墓,はか,"sepulcrum, tumulus"
-馬鹿,ばか,"stultus, fatuus, res levis, stultitia"
-博士,はかせ,"doctoratus, doctor philosophiae"
-計る,はかる,"metiri, ponderare, perlustrare"
-履く,はく,"gerere, induere (partem inferiorem corporis)"
-吐く,はく,"(1) spirare, (2) dicere (mendacia), (3) vomere, evomere"
-拍手,はくしゅ,"plausus manuum, applausus"
-莫大,ばくだい,"ingens, vastus"
-爆発,ばくはつ,"explosio, detonatio, eruptio"
-博物館,はくぶつかん,museum
-激しい,はげしい,"violentus, vehemens, intensus"
-はさみ,はさみ,forfices
-破産,はさん,"(personalis) bonorum cessio, decoctio"
-端,はし,"finis (e.g. viae), margo, apex, ora, punctum"
-始まり,はじまり,"origo, initium"
-パス,パス,"semita, transitus (in ludis)"
-外す,はずす,"solvere, removere"
-パスポート,パスポート,"diploma itineris, passaportum"
-旗,はた,vexillum
-肌,はだ,cutis
-裸,はだか,nudus
-畑,はたけ,ager (hortensis)
-二十,はたち,"viginti, viginti annos natus, vicesimus annus"
-働き,はたらき,"opus, labor"
-バッグ,バッグ,"saccus, cimex"
-発見,はっけん,"inventio, detectio, repertio"
-発行,はっこう,editio (librorum)
-発車,はっしゃ,discessus vehiculi
-罰する,ばっする,"punire, plectere"
-発達,はったつ,"progressus, incrementum"
-ばったり,ばったり,"cum fragore (tonitru), cum strepitu, subito, cum casu"
-発展,はってん,"progressus, incrementum"
-発表,はっぴょう,"nuntiatio, publicatio"
-発明,はつめい,inventio
-話し合う,はなしあう,"conferre, simul colloqui"
-離す,はなす,"separare, dividere, disiungere"
-放す,はなす,"dimittere, liberare"
-離れる,はなれる,"separari ab, discedere, abire, longe abesse"
-羽,はね,"numerale avium, numerale leporum"
-幅,はば,"latitudo, amplitudo"
-母親,ははおや,mater
-省く,はぶく,"omittere, tollere, minuere, parcere"
-場面,ばめん,"scaena, locus (e.g. fabulae)"
-腹,はら,"abdomen, venter, stomachus"
-原,はら,"campus, planities, pratum, tundra, ericetum, solitudo"
-針,はり,"acus, index (e.g. horologii)"
-張る,はる,"affigere, glutinare"
-番,ばん,"numerus (in serie), vicis, vigilia, custodia"
-バン,バン,"panis parvus, vehiculum (carruca), rete valoris additi"
-範囲,はんい,"ambitus, spatium, sphaera, series"
-反抗,はんこう,"oppositio, resistentia"
-犯罪,はんざい,crimen
-ハンサム,ハンサム,formosus
-判断,はんだん,"iudicium, decisio"
-犯人,はんにん,"reus, nocens, criminosus"
-販売,はんばい,"venditio, vendere, mercatura"
-灯,ひ,lumen
-ビール,ビール,cerevisia
-被害,ひがい,damnum
-比較,ひかく,comparatio
-轢く,ひく,"obterere (vehiculo), prosternere"
-ピクニック,ピクニック,convivium rurale
-悲劇,ひげき,tragoedia
-飛行,ひこう,"volatus, aviatio"
-膝,ひざ,"genu, gremium"
-非常,ひじょう,"necessitas, extraordinarius, insolitus"
-美人,びじん,formosa persona (mulier)
-額,ひたい,"frons, supercilium"
-びっくり,びっくり,"obstupefieri, admirari, terreri, stupor"
-日付,ひづけ,"dies (in epistula), datio dies"
-必死,ひっし,"mors inevitabilis, desperatio, furiosus, eventus inevitabilis"
-ぴったり,ぴったり,"exacte, concinne, acute"
-引っ張る,ひっぱる,"(1) trahere, ducere, extendere, protrahere, (2) pilam trahere (baseball)"
-否定,ひてい,"negatio, abnegatio, repudiatio"
-ビデオ,ビデオ,video
-一言,ひとこと,unum verbum
-人込み,ひとごみ,turba hominum
-等しい,ひとしい,aequalis
-独り,ひとり,"solus, caelebs"
-一人一人,ひとりひとり,"singuli, quisque, unus post alterum"
-批判,ひはん,"critica, iudicium, commentarium"
-批評,ひひょう,"critica, recensio, commentarius"
-秘密,ひみつ,"secretum, secretio"
-微妙,びみょう,"subtilis, tenuis"
-紐,ひも,"(1) funis, filum, (2) leno"
-費用,ひよう,"sumptus, impensa"
-表,ひょう,"tabula (e.g. Tab. 1), diagramma, index"
-秒,びょう,secunda (pars sexagesima minuti)
-評価,ひょうか,"aestimatio, taxatio, existimatio, evaluatio"
-表現,ひょうげん,"expressio, praesentatio, repraesentatio (mathematica)"
-表情,ひょうじょう,"vultus, expressio faciei"
-平等,びょうどう,"aequalitas, aequitas, aequabilitas"
-評判,ひょうばん,"fama, existimatio, popularitas, insignis"
-表面,ひょうめん,"superficies, exterior pars, facies, species"
-広がる,ひろがる,"diffundi, extendi, protendi, pertingere ad, divulgari"
-品,ひん,"res, merx, bona, dignitas, merx, numerale ferculorum"
-瓶,びん,lagena
-便,びん,"via, modus"
-ピン,ピン,acus
-不,ふ,"in-, non-, praefixum negativum"
-不,ぶ,"in-, non-, praefixum negativum"
-無,ぶ,"nihil, nulla res, nil, nullus"
-分,ぶ,"divisio, pars"
-不安,ふあん,"anxietas, inquietudo, insecuritas, suspensio"
-風景,ふうけい,"prospectus, regio (pulchra)"
-夫婦,ふうふ,"coniuges, vir et uxor"
-笛,ふえ,"tibia, fistula"
-不可,ふか,"iniquum, malum, indecens, iniustificabile, non expediens"
-武器,ぶき,"telum, arma, armamentum"
-服装,ふくそう,vestimenta
-含む,ふくむ,"in ore tenere, in animo habere"
-袋,ふくろ,"saccus, sacculus"
-不幸,ふこう,"infelicitas, dolor, infortunium, calamitas, casus, mors"
-節,ふし,"modus, tonus, nodus, tuber, punctum"
-無事,ぶじ,"salus, pax, quies"
-不思議,ふしぎ,"mysterium, curiositas"
-不自由,ふじゆう,"incommodum, impedimentum, molestia, inopia"
-夫人,ふじん,"uxor, domina, matrona"
-婦人,ふじん,"mulier, femina"
-不正,ふせい,"iniustitia, iniquitas"
-防ぐ,ふせぐ,"defendere (contra), protegere, prohibere"
-不足,ふそく,"insufficientia, penuria, defectus, inopia, raritas"
-舞台,ぶたい,scaena (theatri)
-双子,ふたご,"gemini, geminus"
-再び,ふたたび,"iterum, rursus, secundo"
-普段,ふだん,"plerumque, ex more, ordinarie, semper"
-縁,ふち,"via, ratio (e.g. vivendi)"
-打つ,ぶつ,"ferire, percutere"
-物価,ぶっか,"pretia mercium, pretia (in universum)"
-物質,ぶっしつ,"materia, substantia"
-物理,ぶつり,physica
-筆,ふで,penicillum scriptorium
-ふと,ふと,"subito, forte, casu, per incidentiam, inopinato, non consulto"
-船,ふね,"navis, scapha, navigium, navigatio, vas, navis vaporaria"
-部分,ぶぶん,"portio, sectio, pars"
-不平,ふへい,"querela, offensio, insatisfactio"
-不満,ふまん,"insatisfactio, displicentia, offensio, querelae, infelicitas"
-プラス,プラス,plus
-プラン,プラン,consilium
-不利,ふり,"incommodum, impedimentum, adversus, detrimentum"
-振る,ふる,"(1) agitare, quatere, vibrare, (2) spargere, (3) partes distribuere (histrioni), assignare (opus)"
-震える,ふるえる,"tremere, quatere, concuti"
-ブレーキ,ブレーキ,frenum
-触れる,ふれる,"tangere, tangi, de re tacta loqui, sentire, violare (legem, ius auctoris, etc.), percipere"
-風呂,ふろ,balneum
-プロ,プロ,professionalis
-分,ぶん,"divisio, pars, segmentum"
-文,ぶん,sententia
-雰囲気,ふんいき,"atmosphaera (e.g. musica), animus, ambiens"
-分析,ぶんせき,analysis
-文明,ぶんめい,"civilisatio, cultus"
-分野,ぶんや,"campus, sphaera, regnum, divisio, ramus"
-塀,へい,"murus, saepes"
-平均,へいきん,"aequilibrium, libra, medium, mediocritas"
-平和,へいわ,"pax, concordia"
-別に,べつに,"(non) praecipue, nihil"
-減らす,へらす,"minuere, imminuere, diminuere, abbreviare"
-減る,へる,"minui (magnitudine vel numero), imminui, decrescere"
-ベルト,ベルト,cingulum vestium occidentalium
-変化,へんか,"larva, spectrum, phantasma, terriculum"
-ペンキ,ペンキ,(subst.) pigmentum (nl: pek)
-勉強,べんきょう,"studium, diligentia, pretium remissum, deminutio"
-変更,へんこう,"mutatio, modificatio, alteratio"
-ベンチ,ベンチ,subsellium
-弁当,べんとう,"cibus in capsa, prandium portabile"
-方,ほう,latus
-法,ほう,Lex (lex: Lex X)
-棒,ぼう,"pertica, virga, baculum"
-冒険,ぼうけん,"periculum, ausum, aventura"
-方向,ほうこう,"directio, cursus, via"
-報告,ほうこく,"relatio, informatio"
-宝石,ほうせき,"gemma, lapis pretiosus"
-放送,ほうそう,"emissio radiophonica, diffusio"
-豊富,ほうふ,"abundantia, divitiae, copia, largitas"
-方法,ほうほう,"methodus, modus, via, ratio, ars"
-方々,ほうぼう,"personae, hoc et illud, hinc inde, ubique"
-訪問,ほうもん,"visitatio, salutatio"
-吠える,ほえる,"latrare, ululare, rugire, mugire, clamare"
-ボーイ,ボーイ,puer
-ボート,ボート,linter remis acta
-ホーム,ホーム,"(1) crepido, (2) domus"
-ボール,ボール,"pila, patera"
-他,ほか,alius (praesertim loci et rei)
-外,ほか,"alius locus, reliquum"
-誇り,ほこり,"superbia, gloria"
-埃,ほこり,pulvis
-保証,ほしょう,"cautio, securitas, fiducia, pignus, garantia"
-保存,ほぞん,"conservatio, servatio, repositio, cura"
-程,ほど,"gradus, modus, fines, terminus"
-歩道,ほどう,"via pedestris, ambulacrum, trames"
-仏,ほとけ,"Buddha, misericors persona, imago Buddhica, defuncti"
-骨,ほね,os
-炎,ほのお,flamma
-頬,ほほ,gena
-頬,ほお,gena
-ほぼ,ほぼ,"fere, paene, circiter"
-微笑む,ほほえむ,subridere
-褒める,ほめる,"laudare, admirari, bene loqui de"
-濠,ほり,fossa
-本当,ほんと,"veritas, realitas"
-本当,ほんとう,"veritas, realitas"
-本人,ほんにん,"ipse homo, ipsa persona"
-本物,ほんもの,"res vera, exemplar verum"
-ぼんやり,ぼんやり,"somniculosus, stolidus, obscurus, languidus, vagus"
-間,ま,"spatium, cubiculum, tempus, intervallum"
-まあ,まあ,(femineum) ut ita dicam
-マーケット,マーケット,"forum, mercatus"
-マイク,マイク,microphonum
-迷子,まいご,puer deperditus (erro)
-任せる,まかせる,"committere alii, relinquere"
-幕,まく,"velum, vexillum, actus (in fabula)"
-負け,まけ,"clades, damnum, victus (in certamine)"
-孫,まご,"nepos, neptis"
-まさか,まさか,nequaquam
-まさに,まさに,"recte, certe"
-真面目,まじめ,"diligens, gravis, honestus"
-増す,ます,"augere, crescere"
-先ず,まず,"primum (omnium), initio, circiter, fere, vix (cum verbo negativo)"
-貧しい,まずしい,"pauper, egens"
-マスター,マスター,"dominus, procurator, caupo, magister (e.g. artium, scientiae)"
-ますます,ますます,"magis magisque, in dies"
-又,また,"iterum, et"
-未だ,まだ,"adhuc, etiam, amplius, praeterea"
-街,まち,"(1) oppidum, (2) via, platea"
-間違い,まちがい,error
-松,まつ,"(1) pinus, (2) summus (in ordine trium graduum)"
-真っ赤,まっか,"rubicundus, rubens (de facie)"
-真っ直ぐ,まっすぐ,"rectus (porro), directus, erectus"
-全く,まったく,"vere, revera, omnino, penitus"
-祭,まつり,"festum, convivium"
-学ぶ,まなぶ,"discere (penitus), addiscere, lectiones capere in"
-真似,まね,"imitatio, simulatio, mos, fictio"
-招く,まねく,invitare
-ママ,ママ,mater (infantiliter)
-豆,まめ,"fabae, pisa"
-守る,まもる,"protegere, obedire, custodire, servare (regulas)"
-丸,まる,"circulus, plenus (luna), perfectio, puritas, suffixum nominum navium"
-円,まる,"circulus, pecunia"
-丸い,まるい,"rotundus, circularis, sphaericus"
-まるで,まるで,"prorsus, omnino, penitus"
-回す,まわす,"vertere, circumagere"
-回り,まわり,"circuitus, circumiacentia, circulatio"
-万一,まんいち,"forte, si forte, si quo casu, 10E4:1 probabilitas"
-満足,まんぞく,satisfactio
-身,み,"corpus, pars principalis, ipse, gladius"
-実,み,"fructus, nux, semen, contentum, bonus eventus"
-見送り,みおくり,"prosecutio, valedictio, comitatus"
-味方,みかた,"amicus, socius, fautor"
-見事,みごと,"splendidus, magnificus, pulcher, admirabilis"
-ミス,ミス,"error (culpa, defectus, fallacia), Domina (virgo)"
-満ちる,みちる,"plenum esse, ascendere (aestus), maturescere, exspirare"
-密,みつ,"densus, crassus, secretus, propinquus (intimus)"
-認める,みとめる,"agnoscere, aestimare, probare, fateri, animadvertere"
-皆,みんな,"omnes, quisque, omnis"
-見舞い,みまい,"inquisitio, expressio sympathiae, expressio sollicitudinis"
-土産,みやげ,"donum, memoriale"
-都,みやこ,caput (urbs principalis)
-妙,みょう,"mirus, insolitus"
-明後日,みょうごにち,perendie
-未来,みらい,"futurum (vita, tempus)"
-魅力,みりょく,"venustas, illecebra, gratia"
-見る,みる,"videre, spectare"
-ミルク,ミルク,lac
-無,む,"nihil, nulla res, nil, nullus"
-向かい,むかい,"adversus, oppositus, trans viam, altera pars"
-迎え,むかえ,"occursus, persona missa ad advenientem excipiendum"
-向く,むく,"spectare ad, obvertere se ad"
-向ける,むける,"vertere ad, dirigere"
-無視,むし,"neglectio, ignoratio"
-虫歯,むしば,"caries, putredo dentis, dens cariosus, caries"
-寧ろ,むしろ,"potius, melius, immo"
-結ぶ,むすぶ,"ligare, vincire, connectere"
-無駄,むだ,"vanitas, inutilitas"
-夢中,むちゅう,"stupor, (in) trance, exstasis, delirium, absorptio"
-胸,むね,"pectus, thorax"
-無料,むりょう,"gratis, sine pretio"
-芽,め,germen
-明確,めいかく,"clarificare, explicare, definire"
-命じる,めいじる,"iubere, imperare, nominare"
-名人,めいじん,"magister, peritus"
-命令,めいれい,"iussum, mandatum, decretum, praeceptum, (programmatis) instructio"
-迷惑,めいわく,"molestia, incommodum, taedium"
-飯,めし,"(vulg.) cibi, victus"
-滅多に,めったに,"raro (cum verbo negativo), vix umquam"
-メモ,メモ,"commentarium, memoriale"
-面,めん,"facies, os, superficies, lineamenta faciei, persona, tegumentum faciei, latus vel facies, angulus, pagina"
-綿,めん,"gossypium, fartura"
-免許,めんきょ,"licentia, permissio, diploma"
-面倒,めんどう,"molestia, difficultas, cura, attentio"
-メンバー,メンバー,socius
-申し込む,もうしこむ,"postulare, petitionem facere"
-申し訳,もうしわけ,"excusatio, apologia"
-毛布,もうふ,lodix
-燃える,もえる,ardere
-目的,もくてき,"propositum, finis, scopus, obiectum, intentio"
-目標,もくひょう,"signum, obiectum, scopus"
-木曜,もくよう,dies Iovis
-文字,もじ,"littera (alphabeti), signum scripturae"
-文字,もんじ,"littera (alphabeti), signum scripturae"
-もしも,もしも,si
-持ち上げる,もちあげる,"tollere, sublevare, adulari"
-用いる,もちいる,"uti, usurpare"
-勿論,もちろん,"certe, sane, naturaliter"
-最も,もっとも,"maxime, valde"
-尤も,もっとも,"recte, probabilis, naturalis, sed tamen, quamquam"
-元,もと,"(1) origo, originalis, (2) pristinus"
-基,もと,basis
-素,もと,primus
-戻す,もどす,"restituere, reponere, reddere"
-基づく,もとづく,"niti in, fundari in, deberi, oriri ex"
-求める,もとめる,"quaerere, petere, postulare, velle, optare, indagare, persequi (voluptatem), venari (officium)"
-者,もの,persona
-物音,ものおと,soni
-物語,ものがたり,"fabula, narratio, fama"
-物事,ものごと,"res, omnia"
-模様,もよう,"pictura, forma, figura, exemplar"
-貰う,もらう,accipere
-文句,もんく,"verba, querela"
-やがて,やがて,"mox, brevi, tandem"
-役,やく,"usus, servitium, partes, locus"
-約,やく,"circiter, fere, quidam"
-訳,やく,"sensus, ratio, condiciones, deduci posse, condicio"
-役割,やくわり,"pars, partium assignatio, partes, officia"
-家賃,やちん,merces habitationis
-厄介,やっかい,"molestia, onus, cura, incommodum"
-宿,やど,"deversorium, hospitium"
-雇う,やとう,"conducere, mercede habere"
-屋根,やね,tectum
-やはり,やはり,"etiam, ut putabam, tamen, quamvis, omnino, scilicet"
-破る,やぶる,"rumpere, violare, vincere, frangere, destruere"
-辞める,やめる,"se recipere, munere abire"
-やや,やや,"paulum, ex parte, aliquantum, breve tempus, aliquantisper"
-唯一,ゆいいつ,"unicus, solus, singularis"
-勇気,ゆうき,"animus, fortitudo, virtus, audacia, temeritas"
-有効,ゆうこう,"validitas, copia, efficacia"
-優秀,ゆうしゅう,"praestantia, excellentia"
-優勝,ゆうしょう,"victoria in universum, palma"
-友情,ゆうじょう,"amicitia, sodalitas"
-友人,ゆうじん,amicus
-有能,ゆうのう,"capax, idoneus, efficax, peritia"
-郵便,ゆうびん,"tabellaria, servitium postale"
-夕べ,ゆうべ,vesper
-ユーモア,ユーモア,humor
-有利,ゆうり,"utilis, melior, lucrosus, quaestuosus"
-床,ゆか,pavimentum
-愉快,ゆかい,"iucundus, laetus"
-輸出,ゆしゅつ,exportatio
-譲る,ゆずる,"tradere, cedere, mancipare"
-豊か,ゆたか,"abundans, dives, copiosus, opulentus"
-ゆっくり,ゆっくり,"lente, otiose"
-輸入,ゆにゅう,"importatio, importare, introductio"
-許す,ゆるす,"permittere, sinere, probare"
-夜,よ,"vesper, nox"
-夜明け,よあけ,"aurora, prima lux"
-様,よう,"modus, ratio, genus"
-酔う,よう,"inebriari, vino madere"
-容易,ようい,"facilis, simplex, planus"
-陽気,ようき,"tempestas, caelum, hilaritas"
-要求,ようきゅう,"petitio, postulatio, requisitio"
-用心,ようじん,"cura, cautio, custodia, prudentia"
-様子,ようす,"aspectus, status, species"
-要するに,ようするに,"uno verbo, denique, summa est .., breviter .."
-要素,ようそ,elementum
-要点,ようてん,"caput rei, summa"
-曜日,ようび,dies hebdomadis
-ヨーロッパ,ヨーロッパ,Europa
-予期,よき,"exspectatio, putare eventurum, praedictio"
-横切る,よこぎる,"transire (e.g. brachia), transversare"
-予算,よさん,"aestimatio, ratio sumptuum"
-止す,よす,"desinere, abolere, abdicare, omittere"
-予測,よそく,"praedictio, aestimatio"
-ヨット,ヨット,navigium velis instructum (iacht)
-夜中,よなか,"media nox, nox profunda"
-世の中,よのなか,"societas, mundus, tempora"
-余分,よぶん,"supervacuus, excessus, superfluum"
-予報,よほう,"praedictio, praenuntiatio"
-予防,よぼう,"praecautio, prohibitio, tutela contra"
-読み,よみ,lectio
-嫁,よめ,"nurus, sponsa"
-余裕,よゆう,"superfluum, tranquillitas animi, margo, spatium, tempus, concessio, ambitus, funis"
-より,より,"torsio, filum"
-よると,よると,secundum
-喜び,よろこび,"(a) gaudium, (a) laetitia, exsultatio, voluptas, satisfactio, gratulatio, felicitationes"
-宜しい,よろしい,"(hon.) bonus, bene, recte, satis, optime, fiet, licet, potest"
-よろしく,よろしく,"bene, recte, apte, salutem plurimam, memento mei"
-四,よん,quattuor
-来,らい,",per (10 dies), proximus (annus)"
-ライター,ライター,"accensorium, eques, scriptor"
-楽,らく,"commoditas, quies"
-ラケット,ラケット,"reticulum (pilae), raquetta"
-利益,りえき,"lucra, emolumenta, (politica, oeconomica) utilitas"
-理解,りかい,"intellectus, comprehensio"
-陸,りく,sex (in documentis iuridicis usitatum)
-利口,りこう,"sollers, callidus, perspicax, acutus, sapiens, intellegens"
-離婚,りこん,divortium
-理想,りそう,"exemplar, idea perfecta"
-率,りつ,"ratio, proportio, pars centesima"
-立派,りっぱ,"splendidus, egregius, formosus, elegans, imponens, eminens, legalis, legitimus"
-留学,りゅうがく,studium in terra aliena
-流行,りゅうこう,"in more, novitas, in usu, praevalens"
-量,りょう,"quantitas, copia, volumen, portio (cibi)"
-両替,りょうがえ,"commutatio, nummorum permutatio"
-料金,りょうきん,"pretium, merces, vectura"
-例,れい,"exemplum, specimen, casus"
-礼,れい,gratiarum actio
-礼儀,れいぎ,"mores, urbanitas, ritus"
-冷静,れいせい,"tranquillitas, aequanimitas, frigus, serenitas"
-列,れつ,"ordo, series, linea"
-列車,れっしゃ,tramen (ordinarium)
-レポート,レポート,"relatio, dissertatio"
-練習,れんしゅう,exercitatio
-連想,れんそう,"associatio (idearum), suggestio"
-連続,れんぞく,"continuus, consecutivus, continuitas, perseverans"
-老人,ろうじん,"senes, senex"
-労働,ろうどう,"labor manualis, labor, opus"
-ロケット,ロケット,"loculus, missile"
-論じる,ろんじる,"disputare, disserere, disceptare"
-論争,ろんそう,"controversia, disputatio"
-論文,ろんぶん,"thesis, commentatio, tractatus, dissertatio"
-輪,わ,"anulus, circulus, orbis"
-ワイン,ワイン,vinum
-わがまま,わがまま,"arbitrium, egoismus, contumacia, inoboedientia, libido"
-別れ,わかれ,"discessus, separatio, vale"
-脇,わき,latus
-分ける,わける,"dividere, separare"
-わざと,わざと,de industria
-僅か,わずか,"tantum, solum, paulum, exigua quantitas"
-綿,わた,"gossypium, fartura"
-話題,わだい,"argumentum, materia"
-笑い,わらい,"risus, subrisus"
-割る,わる,"dividere, secare, frangere, bifariam dividere"
-悪口,わるくち,"convicium, iniuria, calumnia, maledictio"
-我々,われわれ,nos
-湾,わん,"sinus, ostium maris"
+no,vocab,reading,explainer
+1,あっ,あっ,"ah!, o!"
+2,愛,あい,amor
+3,挨拶,あいさつ,"salutatio, salus"
+4,愛情,あいじょう,"amor, affectus"
+5,合図,あいず,"signum, nutus"
+6,アイスクリーム,アイスクリーム,glacies lactea (crustulum gelatum)
+7,愛する,あいする,amare
+8,相手,あいて,"socius, comes, societas"
+9,あいにく,あいにく,"infeliciter, ""Ignosce, sed..."""
+10,アイロン,アイロン,ferrum (electricum) vestiarium
+11,アウト,アウト,"extra, exitus"
+12,明かり,あかり,"lumen lucernae, lumen (generaliter), claritas"
+13,空き,あき,"spatium, tempus vacuum, vacuitas"
+14,明らか,あきらか,"manifestus, evidens, clarus"
+15,諦める,あきらめる,"desistere, omittere"
+16,飽きる,あきる,"taedio affici, studium amittere, satietatem habere"
+17,握手,あくしゅ,manuum iunctio
+18,悪魔,あくま,"diabolus, daemon, spiritus malus"
+19,明ける,あける,"illucescere, diescere"
+20,あした,あした,cras
+21,預ける,あずける,"in custodiam dare, committere, deponere"
+22,汗,あせ,sudor
+23,与える,あたえる,"dare, praebere, tribuere"
+24,暖かい,あたたか(い),"tepidus, mitis"
+25,辺り,あたり,"vicinia, proximum"
+26,当たる,あたる,"ferire, feliciter succedere, aequivalere"
+27,あちこち,あちこち,hic illic
+28,扱う,あつかう,"tractare, agere cum, curare"
+29,集まり,あつまり,"conventus, congregatio, coetus, collectio"
+30,当てる,あてる,"ferire, emplastrum imponere"
+31,跡,あと,"(1) vestigium, indicium, nota, signum, (2) reliquiae, ruinae, (3) cicatrix"
+32,あと,あと,"(1) vestigium, indicium, (2) reliquiae, ruinae, (3) cicatrix"
+33,穴,あな,foramen
+34,浴びる,あびる,"lavare se, sole frui, imbre perfundi"
+35,油,あぶら,oleum
+36,余り,あまり,"non valde (adverbialiter), non multum"
+37,誤り,あやまり,error
+38,粗,あら,"vitium, defectus, macula, locus infirmus"
+39,嵐,あらし,"tempestas, procella"
+40,新た,あらた,"novus, recens, inauditus"
+41,あらゆる,あらゆる,"omnis, quivis"
+42,表す,あらわす,"exprimere, ostendere, patefacere"
+43,現す,あらわす,"ostendere, indicare, exhibere"
+44,現れ,あらわれ,"incorporatio, materiae formatio"
+45,現れる,あらわれる,"(1) apparere, in conspectum venire, visibilis fieri, (2) se exprimere"
+46,ありがとう,ありがとう,"(coni., locutio, interi.) gratias"
+47,有る,ある,"esse, habere"
+48,或,ある,"quidam..., aliquis..."
+49,あるいは,あるいは,"vel, fortasse"
+50,アルバム,アルバム,album
+51,泡,あわ,"bulla, spuma, caput cervisiae"
+52,合わせる,あわせる,"coniungere, contra stare, obvertere, unire"
+53,哀れ,あわれ,"inops, miseratio, dolor, luctus"
+54,案,あん,"consilium, suffixum ""designatio"" significans"
+55,暗記,あんき,"memoria, memoriter discere"
+56,安定,あんてい,"stabilitas, aequilibrium"
+57,案内,あんない,"notitia, ductio, ductus"
+58,あんなに,あんなに,"eatenus, eo gradu"
+59,あんまり,あんまり,"non valde, non multum, residuum, reliquum"
+60,胃,い,stomachus
+61,いい,いい,bonus
+62,よい,よい,"bonus, iucundus, suavis, satis"
+63,いえ,いえ,non (idem ac いいえ?)
+64,委員,いいん,membrum collegii
+65,言う,ゆう,dicere
+66,意外,いがい,"inopinatus, mirabilis"
+67,行き,いき,itio
+68,行き,ゆき,itio
+69,息,いき,"spiritus, tonus"
+70,勢い,いきおい,"vis, vigor, energia, animus"
+71,生き物,いきもの,"animal, res animata"
+72,幾つ,いくつ,"quot?, quot annos natus?"
+73,幾ら,いくら,"quantum?, quot?"
+74,いけない,いけない,"non licet, malus, perperam, non bonus"
+75,医師,いし,medicus
+76,意思,いし,"propositum, consilium"
+77,意志,いし,"voluntas, volitio"
+78,維持,いじ,"conservatio, custodia"
+79,意識,いしき,"conscientia, sensus"
+80,異常,いじょう,"insolitus, abnormitas, perturbatio"
+81,椅子,いす,sella
+82,泉,いずみ,"fons, scaturigo"
+83,いずれ,いずれ,"ubi, quis, qui"
+84,以前,いぜん,"ante, abhinc, antea, prior"
+85,板,いた,"tabula, asser"
+86,偉大,いだい,magnitudo
+87,抱く,いだく,"(vulg.) amplecti, in sinu tenere, fovere, animo concipere"
+88,いたずら,いたずら,"iocus, ludibrium, dolus, iocus factus"
+89,いただきます,いただきます,locutio gratiarum ante cibum
+90,頂く,いただく,"accipere, cibum vel potum sumere (hon.)"
+91,痛み,いたみ,"dolor, cruciatus, aegritudo, luctus, angor"
+92,至る,いたる,"venire, pervenire"
+93,いち,いち,"forum, nundinae"
+94,位置,いち,"locus, situs, positio, sedes"
+95,一時,いちじ,"momentum, tempus"
+96,一度に,いちどに,"simul, uno tempore"
+97,市場,いちば,forum (generaliter)
+98,一番,いちばん,"optimus, primus, numerus unus"
+99,いつか,いつか,"aliquando, quondam, olim"
+100,一家,いっか,"domus, tectum, familia, domesticorum coetus"
+101,一種,いっしゅ,"species, genus, varietas"
+102,一瞬,いっしゅん,"momentum, instans"
+103,一生,いっしょう,"tota vita, aetas, per totam vitam"
+104,一層,いっそう,"multo magis, etiam magis, eo magis"
+105,一体,いったい,"(1) unum corpus, (2) quid tandem?, vere?, (3) generaliter"
+106,一致,いっち,"(1) concursus, consensus, (2) congruentia"
+107,いつでも,いつでも,"(quovis) tempore, semper, omni tempore, numquam (cum neg.)"
+108,一般,いっぱん,"generalis, liberalis, universalis, communis, mediocris"
+109,一方,いっぽう,"(1) altera ex parte, (2) interim, (3) solum, simplex, vicissim"
+110,いつまでも,いつまでも,"semper, in perpetuum, aeternum, quamdiu libet, sine fine"
+111,いつも,いつも,"semper, plerumque, omni tempore, numquam (cum verbo neg.)"
+112,移動,いどう,"remotio, migratio, motus"
+113,従兄弟,いとこ,consobrinus (masc.)
+114,稲,いね,oryza (planta)
+115,居眠り,いねむり,"dormitatio, nutatio somni"
+116,命,いのち,"mandatum, decretum, vita, fatum"
+117,違反,いはん,"violatio (legis), transgressio, infractio, ruptio"
+118,衣服,いふく,vestes
+119,居間,いま,conclave commune (more occidentali)
+120,今に,いまに,"brevi, etiam nunc"
+121,今にも,いまにも,"quovis tempore, mox"
+122,否,いや,"non, negationes"
+123,以来,いらい,"ex quo, deinceps"
+124,依頼,いらい,"(1) petitio, mandatum, missio, (2) dependentia, fiducia"
+125,いらいら,いらいら,"inquietudo, irritatio"
+126,いらっしゃい,いらっしゃい,salve
+127,医療,いりょう,"cura medica, curatio medica"
+128,岩,いわ,"saxum, scopulus"
+129,祝い,いわい,"celebratio, festum"
+130,祝う,いわう,"gratulari, celebrare"
+131,言わば,いわば,ut ita dicam
+132,いわゆる,いわゆる,"ut dicitur, ut ita dicam"
+133,インク,インク,atramentum
+134,印刷,いんさつ,"impressio, typographia"
+135,印象,いんしょう,"impressio, species"
+136,引退,いんたい,"secedere, abire a munere"
+137,引用,いんよう,"citatio, allegatio"
+138,ウイスキー,ウイスキー,vinum frumenti (uisce)
+139,上,うわ,"superior, exterior, superficies"
+140,魚,うお,piscis
+141,うがい,うがい,"gargarismus, os eluere"
+142,伺う,うかがう,"(hon.) visitare, rogare, quaerere"
+143,受け取る,うけとる,"accipere, capere, recipere, sumere"
+144,動かす,うごかす,"movere, transferre"
+145,兎,うさぎ,"lepus, cuniculus"
+146,牛,うし,"bos, vacca"
+147,失う,うしなう,"perdere, amittere, relinquere"
+148,後,うしろ,"postea, ex eo tempore, in futurum"
+149,嘘,うそ,"mendacium, falsitas, res falsa, inconveniens"
+150,疑う,うたがう,"dubitare, diffidere, suspicari, suspectum habere"
+151,内,うち,intra
+152,宇宙,うちゅう,"universum, cosmos, spatium"
+153,撃つ,うつ,"oppugnare, vincere, delere"
+154,移す,うつす,"removere, transferre, inficere"
+155,訴える,うったえる,"in ius vocare (hominem), confugere ad, appellare"
+156,うなる,うなる,"gemere, ingemiscere"
+157,奪う,うばう,"eripere, auferre"
+158,馬,うま,"(1) equus, (2) alfilus promotus (shogi)"
+159,うまい,うまい,"suavis, sapidus"
+160,生まれ,うまれ,"ortus, locus natalis"
+161,梅,うめ,"prunus, arbor pruni, infimus (ordinis trium graduum)"
+162,裏切る,うらぎる,"prodere, proditorem fieri, fallere"
+163,うるさい,うるさい,"strepitus, clamosus, molestus"
+164,嬉しい,うれしい,"laetus, gaudens, iucundus"
+165,売れる,うれる,vendi
+166,噂,うわさ,"rumor, fama, sermo, sermo vulgi"
+167,うん,うん,"fortuna, sors"
+168,運,うん,"fortuna, sors"
+169,運転,うんてん,"operatio, motus, gubernatio"
+170,運動,うんどう,"motus, exercitatio"
+171,柄,え,"manubrium, capulus"
+172,永遠,えいえん,"aeternitas, perpetuitas, immortalitas, constantia"
+173,永久,えいきゅう,"aeternitas, perpetuitas, immortalitas"
+174,影響,えいきょう,"auctoritas, effectus"
+175,営業,えいぎょう,"negotium, commercium, administratio"
+176,衛星,えいせい,satelles
+177,栄養,えいよう,"nutritio, alimentum"
+178,笑顔,えがお,facies ridens
+179,描く,えがく,"pingere, delineare, adumbrare, describere, depingere"
+180,餌,えさ,"pabulum, esca"
+181,エネルギー,エネルギー,(n.) energia (germ.: Energie)
+182,得る,える,"adipisci, consequi, vincere"
+183,得る,うる,"adipisci, consequi, vincere"
+184,円,えん,"circulus, pecunia"
+185,延期,えんき,"dilatio, prorogatio"
+186,演技,えんぎ,"actio scaenica, spectaculum"
+187,援助,えんじょ,"auxilium, ops, subsidium"
+188,エンジン,エンジン,"machina, motor"
+189,演説,えんぜつ,"oratio, contio"
+190,演奏,えんそう,exsecutio musica
+191,遠慮,えんりょ,"verecundia, moderatio, reservatio"
+192,御,お,honorabilis
+193,老い,おい,"senectus, senex, senes, aetate provecti"
+194,追い付く,おいつく,"assequi, consequi"
+195,王,おう,"rex, princeps, dominus, monarcha"
+196,追う,おう,"persequi, currere post"
+197,王様,おうさま,rex
+198,王子,おうじ,"regis filius, princeps"
+199,応じる,おうじる,"respondere, satisfacere, accipere, obsequi, petere"
+200,横断,おうだん,transitus
+201,終える,おえる,"finire, perficere"
+202,大いに,おおいに,"valde, multum, magnopere"
+203,覆う,おおう,"tegere, celare, occultare, involvere, dissimulare"
+204,オーバー,オーバー,"(1) paenula, (2) supra"
+205,大家,おおや,"familia dives, familia illustris"
+206,丘,おか,"collis, altitudo, tumulus, locus editus"
+207,沖,おき,altum mare
+208,奥,おく,"interior, pars interior"
+209,贈る,おくる,"mittere, dare, donare, conferre"
+210,起こる,おこる,"oriri, accidere"
+211,幼い,おさない,"valde parvus, puerilis"
+212,収める,おさめる,"adipisci, metere, solvere, praebere, accipere"
+213,おじいさん,おじいさん,"avus, senex"
+214,おしゃべり,おしゃべり,"garrulitas, sermo, sermo inanis"
+215,汚染,おせん,"pollutio, contaminatio"
+216,おそらく,おそらく,fortasse
+217,恐れる,おそれる,"timere, metuere"
+218,恐ろしい,おそろしい,"terribilis, horrendus"
+219,お互い,おたがい,"mutuus, reciprocus, inter se"
+220,穏やか,おだやか,"placidus, mitis, quietus"
+221,男の人,おとこのひと,vir
+222,劣る,おとる,"inferiorem esse, cedere"
+223,お腹,おなか,venter
+224,鬼,おに,"ogrus, daemon, ille (i.e. in ludo captandi)"
+225,帯,おび,"zona, fascia (e.g. conductionis, valentiae)"
+226,お昼,おひる,"prandium, meridies"
+227,オフィス,オフィス,"officium, tabularium"
+228,溺れる,おぼれる,"submergi, indulgere"
+229,おまえ,おまえ,"(fam.) tu (sing.), praesentia (magnae personae)"
+230,おめでとう,おめでとう,"gratulor!, occasio felix!"
+231,お目に掛かる,おめにかかる,"convenire (hum.), videre"
+232,思い出,おもいで,"memoriae, recordationes, reminiscentia"
+233,主に,おもに,"praecipue, maxime"
+234,思わず,おもわず,"invitus, sponte"
+235,おや,おや,parentes
+236,泳ぎ,およぎ,natatio
+237,およそ,およそ,"circiter, fere, plerumque, ad summam"
+238,及ぼす,およぼす,"exercere, afferre, adhibere"
+239,居る,おる,"esse (animatum), esse, exstare"
+240,下す,おろす,"demittere, deorsum ire sinere"
+241,降ろす,おろす,"deponere, in aquam deducere, demittere"
+242,終,おわり,finis
+243,音,おん,"sonus, nota"
+244,恩,おん,"beneficium, obligatio, debitum gratiae"
+245,温暖,おんだん,calor
+246,温度,おんど,temperatura
+247,可,か,tolerabilis
+248,課,か,numerale capitulorum (libri)
+249,カー,カー,currus
+250,カード,カード,"charta, lac coagulatum"
+251,会,かい,"conventus, coetus, convivium, societas, circulus"
+252,回,かい,numerale eventuum
+253,害,がい,"iniuria, damnum, mala influentia, detrimentum"
+254,会員,かいいん,"socius, sodales"
+255,絵画,かいが,pictura
+256,海外,かいがい,"externus, peregre, transmarinus"
+257,会計,かいけい,"ratio, res nummaria, rationarius"
+258,解決,かいけつ,"compositio, solutio, resolutio"
+259,会合,かいごう,"conventus, coetus"
+260,外交,がいこう,diplomatia
+261,開始,かいし,"initium, inceptio, principium"
+262,解釈,かいしゃく,"explicatio, interpretatio"
+263,外出,がいしゅつ,"exitus, egressus"
+264,改善,かいぜん,"emendatio, melioratio"
+265,快適,かいてき,"iucundus, gratus, commodus"
+266,回復,かいふく,"recuperatio (ex morbo), melioratio, restitutio, redintegratio"
+267,飼う,かう,"alere, nutrire, pascere"
+268,替える,かえる,"mutare, permutare, substituere, reponere"
+269,換える,かえる,"mutare, permutare, substituere, reponere"
+270,香り,かおり,"odor suavis, fragrantia, aroma, olfactus"
+271,画家,がか,"pictor, artifex"
+272,抱える,かかえる,in bracchiis tenere vel ferre
+273,価格,かかく,"pretium, valor, impensa"
+274,化学,かがく,chemia
+275,輝く,かがやく,"splendere, fulgere, micare"
+276,係,かかり,"officialis, officium, praepositus"
+277,掛かる,かかる,"durare (e.g. tempus, pecunia, etc.), pendere"
+278,罹る,かかる,"laborare ex, aegrotare"
+279,鍵,かぎ,clavis
+280,限る,かぎる,"limitare, circumscribere, coercere"
+281,描く,かく,"pingere, delineare, adumbrare, describere, depingere"
+282,家具,かぐ,supellex
+283,学,がく,"doctrina, eruditio, scientia, cognitio"
+284,額,がく,"frons, supercilium"
+285,覚悟,かくご,"constantia, resignatio, paratio, praeparatio"
+286,確実,かくじつ,"certitudo, fides, soliditas"
+287,学者,がくしゃ,"doctus, litteratus"
+288,学習,がくしゅう,"studium, discere"
+289,隠す,かくす,"abscondere, celare"
+290,拡大,かくだい,"amplificatio, auctio"
+291,確認,かくにん,"affirmatio, confirmatio"
+292,学問,がくもん,"eruditio, studium, doctrina"
+293,隠れる,かくれる,"abscondi, latere, se occultare, evanescere"
+294,影,かげ,"umbra, locus opacus, pars altera"
+295,陰,かげ,"umbra, locus opacus, pars altera"
+296,欠ける,かける,deficere
+297,加減,かげん,"additio et subtractio, indulgentia pro"
+298,過去,かこ,"praeteritum, dies praeteriti, prior"
+299,籠,かご,"corbis, cavea"
+300,囲む,かこむ,"circumdare, cingere"
+301,火災,かさい,"incendium, ignis"
+302,貸し,かし,"mutuum, creditio"
+303,菓子,かし,crustulum
+304,家事,かじ,"opera domestica, officia domestica"
+305,賢い,かしこい,"sapiens, callidus, ingeniosus"
+306,歌手,かしゅ,cantor
+307,数,かず,"numerus, figura"
+308,稼ぐ,かせぐ,"quaestum facere, laborare"
+309,数える,かぞえる,numerare
+310,型,かた,"forma, exemplar, stilus, figura, genus data"
+311,肩,かた,umerus
+312,硬い,かたい,"solidus, durus (praesertim metallum, lapis), stilus incultus"
+313,方々,かたがた,"personae, hoc et illud, hic illic, ubique"
+314,刀,かたな,"gladius, ensis, culter, instrumentum sculptorium"
+315,語る,かたる,"loqui, narrare, recitare"
+316,勝ち,かち,"victoria, triumphus"
+317,価値,かち,"valor, pretium, meritum"
+318,がっかり,がっかり,"decipi, animo deici, animum demittere"
+319,活気,かっき,"vigor, vivacitas"
+320,学期,がっき,trimestre (scholae)
+321,格好,かっこう,"forma, figura, habitus, aptitudo"
+322,活動,かつどう,"actio, actuositas"
+323,活用,かつよう,"coniugatio, usus practicus"
+324,悲しむ,かなしむ,"tristem esse, lugere, paenitere"
+325,必ずしも,かならずしも,"(non) semper, (non) necessario, (non) omnes, (non) omnino"
+326,かなり,かなり,"admodum, satis, perquam"
+327,金,かね,"(1) aurum, (2) dux aureus (shogi) (abbr.)"
+328,金持ち,かねもち,vir dives
+329,可能,かのう,"possibilis, exsecutioni aptus, faciendus"
+330,株,かぶ,"pars, stirps, truncus (arboris)"
+331,被る,かぶる,pati
+332,構う,かまう,"curare, attendere, sollicitum esse de"
+333,我慢,がまん,"patientia, tolerantia, perseverantia"
+334,上,かみ,"(1) primum volumen, (2) praestans qualitas, (3) gubernatorius"
+335,神,かみ,deus
+336,雷,かみなり,tonitrus
+337,髪の毛,かみのけ,capilli (capitis)
+338,科目,かもく,"disciplina (scholae), curriculum, cursus"
+339,かもしれない,かもしれない,"fortasse, forsitan, haud scio an, possibile est"
+340,火曜,かよう,(abbr.) dies Martis
+341,空,から,caelum
+342,柄,がら,"capulus (gladii), manubrium (pugionis), prehensio"
+343,刈る,かる,"tondere (capillos), metere (herbam), colligere"
+344,彼等,かれら,illi (plerumque viri)
+345,川,かわ,flumen
+346,河,かわ,"flumen, amnis"
+347,皮,かわ,"cutis, pellis, corium, pellis pilosa, cortex, putamen"
+348,革,かわ,corium
+349,かわいそう,かわいそう,"miser, miserandus, miserabilis"
+350,かわいらしい,かわいらしい,"amabilis, suavis"
+351,缶,かん,"vas, canistrum metallicum"
+352,勘,かん,"perceptio, intuitus, sensus sextus"
+353,考え,かんがえ,"cogitatio, cogitatum, ideae, propositum"
+354,感覚,かんかく,"sensus, sensatio"
+355,観客,かんきゃく,"auditores, spectatores"
+356,環境,かんきょう,"ambitus, circumstantia"
+357,歓迎,かんげい,"salutatio, acceptio"
+358,観光,かんこう,"spectatio locorum, peregrinatio spectandi causa"
+359,観察,かんさつ,"observatio, inspectio"
+360,感じ,かんじ,"sensus, sensio, impressio"
+361,感謝,かんしゃ,"gratiae, gratitudo"
+362,患者,かんじゃ,"aeger, patiens"
+363,勘定,かんじょう,"calculus, numeratio, consideratio"
+364,感情,かんじょう,"affectus, sensus, sententia"
+365,感じる,かんじる,"sentire, percipere, experiri"
+366,感心,かんしん,"admiratio, ""Bene factum!"""
+367,関心,かんしん,"cura, studium"
+368,関する,かんする,"attinere ad, pertinere"
+369,完成,かんせい,"(1) perfectus, perfectio, (2) absolutio, consummatio"
+370,完全,かんぜん,"perfectio, integritas"
+371,感動,かんどう,"commotio profunda, excitatio, impressio, affectus profundus"
+372,監督,かんとく,"inspectio, moderatio, praefectura"
+373,管理,かんり,"moderatio, administratio (e.g. negotii)"
+374,完了,かんりょう,"perfectio, conclusio"
+375,関連,かんれん,"relatio, nexus, pertinentia"
+376,議員,ぎいん,"membrum Dietae, congressus vel parlamenti"
+377,記憶,きおく,"memoria, recordatio, commemoratio"
+378,気温,きおん,temperatura
+379,機械,きかい,"machina, mechanismus"
+380,議会,ぎかい,"Dieta, congressus, parlamentum"
+381,期間,きかん,"periodus, tempus"
+382,機関,きかん,"organum, mechanismus, instrumentum, machina"
+383,企業,きぎょう,"inceptum, negotium"
+384,効く,きく,"valere, efficacem esse"
+385,機嫌,きげん,"humor, ingenium, animus"
+386,気候,きこう,clima
+387,岸,きし,"ripa, ora, litus"
+388,生地,きじ,locus natalis
+389,記事,きじ,"commentarius, nuntius, relatio, narratio"
+390,技師,ぎし,"ingeniarius, technicus"
+391,記者,きしゃ,"nuntius, relator"
+392,傷,きず,"vulnus, laesio, iniuria, incisura"
+393,期待,きたい,"exspectatio, spes"
+394,帰宅,きたく,reditus domum
+395,貴重,きちょう,"pretiosus, carus"
+396,議長,ぎちょう,praeses
+397,きちんと,きちんと,"accurate, diligenter"
+398,きつい,きつい,"artus, strictus, vehemens"
+399,気付く,きづく,"animadvertere, cognoscere, sibi conscium fieri"
+400,気に入る,きにいる,"placere, convenire"
+401,記入,きにゅう,"inscriptio, formularum impletio"
+402,記念,きねん,"commemoratio, memoria"
+403,機能,きのう,"functio, facultas"
+404,気の毒,きのどく,"miserandus, res miseranda"
+405,寄付,きふ,"collatio, donum"
+406,希望,きぼう,"spes, votum, aspiratio"
+407,基本,きほん,"fundamentum, basis, norma"
+408,決まり,きまり,"compositio, conclusio, regula, norma"
+409,気味,きみ,"-similis, -speciem habens, -aspectus"
+410,奇妙,きみょう,"mirus, novus, curiosus"
+411,義務,ぎむ,"officium, obligatio, responsabilitas"
+412,疑問,ぎもん,"quaestio, problema, dubium, coniectura"
+413,逆,ぎゃく,"contrarius, oppositus"
+414,キャプテン,キャプテン,dux
+415,キャンプ,キャンプ,castra
+416,九,きゅう,novem
+417,旧,きゅう,ex-
+418,級,きゅう,"classis, gradus, ordo, classis scholae"
+419,球,きゅう,"globus, sphaera, pila"
+420,休暇,きゅうか,"feriae, dies liber, commeatus"
+421,休憩,きゅうけい,"requies, intermissio, pausa, intervallum"
+422,急激,きゅうげき,"subitus, praeceps, radicalis"
+423,吸収,きゅうしゅう,"absorptio, sucitio, attractio"
+424,救助,きゅうじょ,"levamen, auxilium, salvatio"
+425,急速,きゅうそく,celer (e.g. progressus)
+426,急に,きゅうに,"subito, repente, ex abrupto"
+427,給料,きゅうりょう,"stipendium, merces"
+428,器用,きよう,"sollers, habilis"
+429,教科書,きょうかしょ,liber scholasticus
+430,競技,きょうぎ,"ludus, certamen, contentio"
+431,行儀,ぎょうぎ,mores
+432,供給,きょうきゅう,"copia, provisio"
+433,教師,きょうし,magister (in schola)
+434,教授,きょうじゅ,"doctrina, instructio, professor"
+435,強調,きょうちょう,"emphasis, pressio, locus pressus"
+436,共通,きょうつう,"communitas, societas"
+437,共同,きょうどう,"cooperatio, societas, collaboratio, communis"
+438,恐怖,きょうふ,"timere, horror, consternatio, terror"
+439,協力,きょうりょく,"cooperatio, collaboratio"
+440,強力,きょうりょく,"vis herculea, gerulus montanus et dux"
+441,許可,きょか,"permissio, approbatio"
+442,局,きょく,"mulier aulica, ancilla dominae"
+443,巨大,きょだい,"ingens, gigas, immanis"
+444,嫌う,きらう,"odisse, aversari, abhorrere"
+445,霧,きり,"nebula, caligo"
+446,切れ,きれ,"pannus, frustum, sectio, caesum"
+447,切れる,きれる,"(1) bene secare, acutum esse, (2) frangi (abrumpi)"
+448,キロ,キロ,"(abbr.) kilo-, kilogramma, kilometrum, 10^3"
+449,記録,きろく,"monumentum, acta, documentum"
+450,議論,ぎろん,"disputatio, discussio, controversia"
+451,金,きん,"(1) aurum, (2) dux aureus (shogi) (abbr.)"
+452,銀,ぎん,"(1) argentum, nummus argenteus, pigmentum argenteum"
+453,禁煙,きんえん,Fumare vetitum!
+454,金額,きんがく,summa pecuniae
+455,金庫,きんこ,"arca, thesaurus, aerarium, praebitor pecuniae"
+456,禁止,きんし,"prohibitio, interdictum"
+457,金銭,きんせん,"pecunia, nummi"
+458,金属,きんぞく,metallum
+459,近代,きんだい,aetas praesens
+460,緊張,きんちょう,"tensio, contentio animi, trepidatio"
+461,筋肉,きんにく,"musculus, nervus"
+462,金融,きんゆう,"circulatio pecuniae, status creditorum"
+463,金曜,きんよう,(abbr.) dies Veneris
+464,九,く,novem
+465,句,く,sententia
+466,食う,くう,(masc.) (vulg.) edere
+467,偶然,ぐうぜん,"(casu), forte, inopinato, subito"
+468,臭い,くさい,"odor, olfactus, foetor"
+469,鎖,くさり,catena
+470,腐る,くさる,"putrescere, corrumpi"
+471,癖,くせ,"consuetudo (saepe mala), proprietas"
+472,管,くだ,"tubus, fistula"
+473,具体,ぐたい,"concretus, tangibilis, materialis"
+474,下さる,くださる,"(hon.) dare, conferre"
+475,下り,くだり,tramen descendens (ab Tokyo abiens)
+476,苦痛,くつう,"dolor, cruciatus"
+477,ぐっすり,ぐっすり,"alte dormiens, graviter dormiens"
+478,区別,くべつ,"distinctio, differentia, classificatio"
+479,組,くみ,"classis, grex, turma, series"
+480,組合,くみあい,"societas, unio"
+481,組む,くむ,"componere, coniungere"
+482,曇,くもり,"nubilositas, tempus nubilum, umbra"
+483,位,くらい,"gradus, ordo, circiter"
+484,暮らし,くらし,"vita, victus, subsistentia, condicio"
+485,クラシック,クラシック,classica (opera)
+486,暮らす,くらす,"vivere, se sustentare"
+487,グラス,グラス,"(1) vitrum, (2) gramen"
+488,グランド,グランド,"glandula, magnus, (electricum) terra"
+489,クリーム,クリーム,cremor
+490,繰り返す,くりかえす,"repetere, iterum facere"
+491,クリスマス,クリスマス,Natalis Domini
+492,狂う,くるう,"insanire, ordine turbari"
+493,グループ,グループ,"grex, coetus"
+494,苦しい,くるしい,"dolorosus, difficilis"
+495,苦しむ,くるしむ,"pati, gemere, sollicitum esse"
+496,暮れ,くれ,"finis anni, solis occasus, vesper, finis"
+497,苦労,くろう,"molestiae, labores"
+498,加える,くわえる,"addere, summare, adicere"
+499,詳しい,くわしい,"peritissimus, accuratus, plenus, exactus"
+500,加わる,くわわる,"se adiungere, accedere, crescere, augeri (auctoritate)"
+501,訓,くん,lectio nativa Iaponica characteris Sinici
+502,軍,ぐん,"exercitus, vis, copiae"
+503,軍隊,ぐんたい,"exercitus, copiae"
+504,訓練,くんれん,"exercitatio, institutio"
+505,下,げ,"sub, infra, subtus"
+506,計,けい,consilium
+507,敬意,けいい,"reverentia, honor"
+508,経営,けいえい,"administratio, gubernatio"
+509,計画,けいかく,"consilium, propositum, ordo, machinatio, programma"
+510,景気,けいき,"condicio, status, (condicio) negotii"
+511,経験,けいけん,experientia
+512,傾向,けいこう,"inclinatio, tendentia, propensio"
+513,警告,けいこく,"monitio, admonitio"
+514,計算,けいさん,"calculus, computatio"
+515,掲示,けいじ,"nuntius publicus, tabula"
+516,刑事,けいじ,"causa criminalis, (publicus) investigator"
+517,芸術,げいじゅつ,"ars (liberalis), artes"
+518,契約,けいやく,"contractus, pactum, conventio"
+519,経由,けいゆ,"per viam, per"
+520,ケース,ケース,"causa, theca"
+521,ゲーム,ゲーム,ludus
+522,怪我,けが,"laesio (animati), vulnus"
+523,劇,げき,"drama, fabula"
+524,劇場,げきじょう,"theatrum, scaena"
+525,化粧,けしょう,cosmetica (ornatus)
+526,けち,けち,"avaritia, avarus, sordes"
+527,結果,けっか,"eventus, consequentia"
+528,欠陥,けっかん,"vitium, culpa, defectus"
+529,結局,けっきょく,"denique, tandem"
+530,決心,けっしん,"determinatio, decretum"
+531,欠席,けっせき,"absentia, non praesentia"
+532,決定,けってい,"decisio, determinatio"
+533,欠点,けってん,"vitia, defectus, infirmitas"
+534,月曜,げつよう,dies Lunae
+535,結論,けつろん,conclusio
+536,煙,けむり,"fumus, vapores"
+537,券,けん,"tessera, cautio, vinculum, testimonium"
+538,県,けん,praefectura
+539,軒,けん,suggrunda
+540,喧嘩,けんか,"rixa, (ebria) pugna, fallentia"
+541,見解,けんかい,"sententia, opinio, aspectus"
+542,限界,げんかい,"limes, terminus"
+543,現金,げんきん,"pecunia praesens, pecunia parata, mercenarius, sibi studens"
+544,言語,げんご,lingua
+545,健康,けんこう,"valetudo, sanus, salubris"
+546,検査,けんさ,"inspectio (e.g. teloneum, officina), examen"
+547,現在,げんざい,"praesens, hactenus, nunc, tempora moderna, currens"
+548,現実,げんじつ,"realitas, res vera"
+549,現象,げんしょう,phaenomenon
+550,現状,げんじょう,"condicio praesens, status exsistens, status quo"
+551,建設,けんせつ,"constructio, institutio"
+552,現代,げんだい,"nunc, tempora moderna, praesentis aetatis"
+553,建築,けんちく,"aedificatio, architectura"
+554,見当,けんとう,"inventum esse, scopus, aestimatio, coniectura, circiter"
+555,検討,けんとう,"consideratio, examen, investigatio, studium, scrutinium"
+556,現場,げんば,"locus ipse, scaena, locus sceleris"
+557,憲法,けんぽう,constitutio
+558,権利,けんり,"ius, privilegium"
+559,後,ご,"postea, ex eo tempore, in futurum"
+560,語,ご,"lingua, verbum"
+561,恋,こい,"amor, passio tenera"
+562,濃い,こい,"densus (ut color, liquor), spissus, fortis"
+563,恋人,こいびと,"amator, dilecta"
+564,幸運,こううん,"felicitas, fortuna secunda"
+565,講演,こうえん,"praelectio, oratio"
+566,効果,こうか,"effectus, efficacia, vis, eventus"
+567,硬貨,こうか,nummus
+568,高価,こうか,pretium altum
+569,豪華,ごうか,"mirabilis, splendidus, splendor, pompa, luxuria"
+570,合格,ごうかく,"successus, probatio (e.g. examinis), idoneitas"
+571,交換,こうかん,"permutatio, commutatio, reciprocitas"
+572,航空,こうくう,"aviatio, volatus"
+573,光景,こうけい,"scaena, spectaculum"
+574,合計,ごうけい,"summa, summa totalis"
+575,攻撃,こうげき,"oppugnatio, impetus, offensiva, reprehensio, censura"
+576,貢献,こうけん,"contributio, officia"
+577,広告,こうこく,"praeconium, publicitas"
+578,交際,こうさい,"societas, amicitia, consortium, coetus, notitia"
+579,後者,こうしゃ,hic posterior
+580,工場,こうば,"officina, fabrica, molendinum, taberna"
+581,構成,こうせい,"compositio, structura"
+582,高速,こうそく,"celeritas magna, gradus altus"
+583,行動,こうどう,"actio, mores, comportatio, mobilitatio"
+584,強盗,ごうとう,"latrocinium, effractio"
+585,幸福,こうふく,"felicitas, beatitudo"
+586,公平,こうへい,"aequitas, imparcialis, iustitia"
+587,候補,こうほ,candidatura
+588,考慮,こうりょ,"consideratio, ratio habita"
+589,越える,こえる,"excedere, transgredi, transire"
+590,コーチ,コーチ,exercitator
+591,コード,コード,"codex, funis, chorda"
+592,氷,こおり,"glacies, grando"
+593,凍る,こおる,"gelari, congelari, concrescere"
+594,ゴール,ゴール,meta
+595,誤解,ごかい,malintellectus
+596,語学,ごがく,studium linguarum
+597,呼吸,こきゅう,"spiritus, respiratio"
+598,故郷,こきょう,"patria, locus natalis, vicus vetus, vicus historicus"
+599,極,ごく,"admodum, valde"
+600,国語,こくご,lingua nationalis
+601,黒板,こくばん,tabula nigra
+602,克服,こくふく,"subiugatio, conquisitio"
+603,国民,こくみん,"nationalis, populus, civis"
+604,穀物,こくもつ,"frumentum, cereale, granum"
+605,ここ,ここ,hic
+606,腰,こし,coxa
+607,故障,こしょう,"defectus, fallacia, casus, non functionans"
+608,個人,こじん,"individuum, homo privatus, personalis, privatus"
+609,越す,こす,transire (e.g. cum audientia)
+610,国家,こっか,"civitas, regio, natio"
+611,国会,こっかい,"Dieta Nationalis, parlamentum, congressus"
+612,国境,こっきょう,limes nationalis vel civitatis
+613,骨折,こっせつ,fractura ossis
+614,小包,こづつみ,"fasciculus, sarcina"
+615,事,こと,"res, negotium, factum, circumstantiae"
+616,異なる,ことなる,"differre, variare, dissentire"
+617,諺,ことわざ,"proverbium, sententia"
+618,断る,ことわる,"recusare, negare, dimittere"
+619,粉,こな,"farina, pulvis"
+620,この,この,hic
+621,好み,このみ,"gratia, gustus, electio"
+622,好む,このむ,"amare, praeferre"
+623,コピー,コピー,"(1) exemplar (photographicum), (2) elogium in tegumento libri"
+624,塵,ごみ,"pulvis, sordes"
+625,小麦,こむぎ,triticum
+626,ごめんなさい,ごめんなさい,"ignosce, veniam peto"
+627,小屋,こや,"casa, tugurium, tegimen, (animalium) saepimentum"
+628,これら,これら,haec
+629,頃,ころ,"tempus, circiter, versus, ad summam (de tempore)"
+630,殺す,ころす,occidere
+631,転ぶ,ころぶ,"cadere, procidere"
+632,今回,こんかい,"nunc, hoc tempore, nuper"
+633,今後,こんご,"posthac, in posterum"
+634,混雑,こんざつ,"confusio, congestio"
+635,こんなに,こんなに,"sic, ita, hoc modo"
+636,困難,こんなん,"difficultas, angustia"
+637,今日,こんにち,"hodie, hic dies"
+638,こんにちは,こんにちは,"salve, bonum diem (salutatio diurna, id.)"
+639,コンピューター,コンピューター,computatrum
+640,婚約,こんやく,"sponsalia, desponsio"
+641,混乱,こんらん,"perturbatio, chaos, confusio, tumultus"
+642,差,さ,"differentia, variatio"
+643,サービス,サービス,"(1) servitium, ratio auxilii, (2) bona vel officia gratuita"
+644,際,さい,"occasione, circumstantiae"
+645,最高,さいこう,"summus, supremus, maximus"
+646,財産,ざいさん,"proprietas, fortuna, bona"
+647,最終,さいしゅう,"ultimus, finalis, extremus"
+648,最中,さいちゅう,in medio
+649,最低,さいてい,"minimus, infimus, pessimus"
+650,才能,さいのう,"ingenium, facultas"
+651,裁判,さいばん,"iudicium, sententia"
+652,材料,ざいりょう,"ingredientia, materia"
+653,幸い,さいわい,"felicitas, beatitudo"
+654,サイン,サイン,"(1) subscriptio manu, (2) signum, (3) sinus"
+655,境,さかい,"limes, terminus, status animi"
+656,逆らう,さからう,"repugnare, opponere, non oboedire, spernere"
+657,盛り,さかり,"portio, ferculum"
+658,作業,さぎょう,"opus, operatio, fabricatio, munus laboriosum"
+659,昨,さく,"proximus (annus), heri"
+660,作品,さくひん,"opus, opus (musicum), actio, productio"
+661,作物,さくもつ,"fructus (e.g. agricolae), frumenta"
+662,桜,さくら,"flos cerasi, arbor cerasi"
+663,酒,さけ,"alcohol, sake"
+664,叫ぶ,さけぶ,"clamare, exclamare"
+665,避ける,さける,"(1) vitare (contactum corporalem), (2) arcere, avertere"
+666,支える,ささえる,"impediri, suffocari, obstrui"
+667,指す,さす,"monstrare, umbellam erigere, ludere"
+668,座席,ざせき,sedes
+669,誘う,さそう,"(1) invitare, rogare, (2) allicere, illecebris adducere, inducere"
+670,札,さつ,"(1) tessera, titulus, (2) tessera, (3) amuletum"
+671,作家,さっか,"auctor, scriptor, fabulator, artifex"
+672,作曲,さっきょく,"compositio, musica componere"
+673,ざっと,ざっと,"fere, numeris rotundis"
+674,さっぱり,さっぱり,"recreatus, relevatus, nitidus, tonsus"
+675,さて,さて,"ergo, nunc, tum"
+676,砂漠,さばく,desertum
+677,差別,さべつ,"discriminatio, distinctio, differentia"
+678,作法,さほう,"mores, urbanitas, decorum"
+679,様々,さまざま,"varius, diversus"
+680,覚ます,さます,excitare
+681,覚める,さめる,"expergisci, evigilare"
+682,左右,さゆう,"(1) sinistra et dextra, (2) influentia, imperium, dominatio"
+683,皿,さら,"patina, lanx"
+684,更に,さらに,"praeterea, iterum, tamen, magis magisque, insuper"
+685,去る,さる,"discedere, abire"
+686,猿,さる,simia
+687,騒ぎ,さわぎ,"tumultus, perturbatio"
+688,参加,さんか,participatio
+689,参考,さんこう,"relatio, consultatio"
+690,賛成,さんせい,"approbatio, consensus, sustentatio, favor"
+691,酸素,さんそ,oxygenium
+692,散歩,さんぽ,"ambulatio, deambulatio"
+693,四,し,quattuor
+694,氏,し,"nomen familiae, genus, ortus"
+695,詩,し,"carmen, versus poeticus"
+696,幸せ,しあわせ,"felicitas, fortuna bona, sors, benedictio"
+697,ジーンズ,ジーンズ,bracae Gallicae (jeans)
+698,ジェット機,ジェットき,aeroplanum iaculatorium
+699,直に,じかに,"statim, prompte, directe"
+700,しかも,しかも,"insuper, praeterea, nihilominus, et tamen"
+701,叱る,しかる,obiurgare
+702,式,しき,"aequatio, formula, caerimonia"
+703,直,じき,"serio, statim, exacte"
+704,時期,じき,"tempus, tempestas, periodus"
+705,支給,しきゅう,"solutio, stipendium"
+706,しきりに,しきりに,"frequenter, saepe, assidue, avide"
+707,刺激,しげき,"stimulus, impetus, incitamentum"
+708,資源,しげん,"opes, facultates"
+709,事件,じけん,"eventus, res, casus"
+710,時刻,じこく,"momentum, tempus, instans"
+711,自殺,じさつ,suicidium
+712,事実,じじつ,"factum, veritas, realitas"
+713,支出,ししゅつ,"impensa, sumptus"
+714,事情,じじょう,"circumstantiae, consideratio, condiciones, situs, causae"
+715,詩人,しじん,poeta
+716,自身,じしん,"ipse, personaliter"
+717,沈む,しずむ,"mergi, animo demitti"
+718,自然,しぜん,"natura, spontaneus"
+719,思想,しそう,"cogitatio, idea"
+720,舌,した,lingua
+721,次第,しだい,"(1) ordo, praecedentia, (2) circumstantiae, (3) statim"
+722,事態,じたい,"situs, status rerum praesens"
+723,従う,したがう,"obsequi (regulis), parere, sequi, comitari"
+724,したがって,したがって,"ergo, itaque, secundum"
+725,支度,したく,praeparatio
+726,親しい,したしい,"familiaris, intimus (e.g. amicus)"
+727,七,しち,septem
+728,質,しつ,"qualitas, natura (hominis)"
+729,失業,しつぎょう,inopia laboris
+730,実験,じっけん,experimentum
+731,実現,じつげん,"exsecutio, materialisatio, realisatio"
+732,実行,じっこう,"praxis, exsecutio, effectus (e.g. programmatis), realisatio"
+733,実際,じっさい,"practicus, status actualis, status quo"
+734,実施,じっし,"exsecutio, lex ferre, in usum ponere, perficere, operatio"
+735,じっと,じっと,"fixe, firmiter, patienter, quiete"
+736,実に,じつに,"vere, revera, certe"
+737,実は,じつは,"re vera, ceterum"
+738,失望,しつぼう,"desperatio, frustratio"
+739,支店,してん,"succursalis (taberna), officium secundarium"
+740,指導,しどう,"ductus, directio, institutio"
+741,自動,じどう,"automaticus, motus sui"
+742,品,しな,"res, articulus, merces, dignitas, articulus (mercis), numerale ferculorum"
+743,支配,しはい,"imperium, moderatio, directio"
+744,芝居,しばい,"fabula, drama"
+745,しばしば,しばしば,"saepe, iterum atque iterum, frequenter"
+746,芝生,しばふ,caespes
+747,支払,しはらい,solutio
+748,支払う,しはらう,solvere
+749,死亡,しぼう,"mors, mortalitas"
+750,資本,しほん,"pecunia, capitale"
+751,しまい,しまい,sorores
+752,姉妹,しまい,sorores
+753,しまう,しまう,"finire, claudere, omnino perficere"
+754,しまった,しまった,Mehercule!
+755,自慢,じまん,"superbia, iactatio"
+756,事務,じむ,"negotium, opus officiale"
+757,示す,しめす,"significare, monstrare, indicare, demonstrare"
+758,占める,しめる,"(1) constituere, efficere, complecti, (2) tenere, occupare"
+759,下,しも,"sub, infra, subtus"
+760,霜,しも,pruina
+761,じゃあ,じゃあ,"age, ergo"
+762,借金,しゃっきん,"debitum, mutuum, obligationes"
+763,しゃべる,しゃべる,"loqui, garrire, nugari"
+764,邪魔,じゃま,"impedimentum, intrusio"
+765,週,しゅう,hebdomas
+766,州,しゅう,syrtis
+767,十,じゅう,"10, decem"
+768,銃,じゅう,sclopetum
+769,周囲,しゅうい,"ambitus, circuitus, vicinia"
+770,収穫,しゅうかく,"messis, fruges, collectio"
+771,週間,しゅうかん,"hebdomas, hebdomadalis"
+772,宗教,しゅうきょう,religio
+773,重視,じゅうし,"momentum, pressio, gravis consideratio"
+774,就職,しゅうしょく,"inventio muneris, inauguratio"
+775,ジュース,ジュース,"sucus, potus levis, deuce"
+776,修正,しゅうせい,"emendatio, correctio, recensio, modificatio"
+777,渋滞,じゅうたい,"congestio (e.g. viae), mora, stagnatio"
+778,重大,じゅうだい,"gravis, magni momenti, serius, ponderosus"
+779,住宅,じゅうたく,"habitator, habitatio"
+780,集団,しゅうだん,"grex, massa"
+781,集中,しゅうちゅう,"concentratio, animi intentio"
+782,収入,しゅうにゅう,"reditus, acceptum, vectigal"
+783,住民,じゅうみん,"cives, incolae, habitatores, populus"
+784,重要,じゅうよう,"magni momenti, gravissimus, essentialis, principalis, maior"
+785,修理,しゅうり,"reparatio, sarcitio"
+786,主義,しゅぎ,"doctrina, regula, principium"
+787,宿泊,しゅくはく,hospitium
+788,手術,しゅじゅつ,operatio chirurgica
+789,首相,しゅしょう,Primus Minister
+790,手段,しゅだん,"medium, via, ratio"
+791,主張,しゅちょう,"assertio, petitio, instantia, adfirmatio"
+792,出身,しゅっしん,"graduatus ex, oriundus ex"
+793,出席,しゅっせき,"praesentia, adsistentia"
+794,出発,しゅっぱつ,profectio
+795,出版,しゅっぱん,"editio, publicatio"
+796,首都,しゅと,caput (urbs)
+797,主婦,しゅふ,"materfamilias, domina"
+798,主要,しゅよう,"principalis, praecipuus, maior"
+799,需要,じゅよう,"postulatio, petitio"
+800,種類,しゅるい,"genus, species, varietas"
+801,順,じゅん,"ordo, vices"
+802,瞬間,しゅんかん,"momentum, instans"
+803,順調,じゅんちょう,"prosper, bene procedens, recte, in ordine"
+804,順番,じゅんばん,"vices (in ordine), ordo rerum"
+805,準備,じゅんび,"praeparatio, dispositiones, provisio, subsidium"
+806,使用,しよう,"usus, applicatio, adhibitio, utilizatio"
+807,小,しょう,"parvus, exiguus, minor"
+808,章,しょう,"(1) caput, sectio, (2) numisma honorarium"
+809,賞,しょう,"praemium, donum"
+810,上,じょう,"(1) primum volumen, (2) praestans qualitas, (3) gubernatorius"
+811,障害,しょうがい,"obstaculum, impedimentum (vitium), damnum"
+812,奨学金,しょうがくきん,stipendium studiorum
+813,乗客,じょうきゃく,viator
+814,上京,じょうきょう,profectio ad caput (Tokyo)
+815,状況,じょうきょう,"status rerum, situs, circumstantiae"
+816,条件,じょうけん,"condiciones, termini"
+817,正午,しょうご,"meridies, medius dies"
+818,正直,しょうじき,"honestas, integritas, sinceritas"
+819,常識,じょうしき,sensus communis
+820,少女,しょうじょ,"filia, domina iuvenis, virgo, puella, puella parva"
+821,少々,しょうしょう,"paulisper, parva quantitas"
+822,症状,しょうじょう,"symptomata, condicio"
+823,生じる,しょうじる,"producere, afferre, oriri ex, nasci, generari"
+824,招待,しょうたい,invitatio
+825,状態,じょうたい,"condicio, situs, circumstantiae, status"
+826,上達,じょうたつ,"melioratio, progressus, profectus"
+827,冗談,じょうだん,"iocus, ludus verborum"
+828,承知,しょうち,"consensus, acceptio, assensus, confessio"
+829,上等,じょうとう,"praestantia, primae classis, optimus"
+830,衝突,しょうとつ,"collisio, conflictus"
+831,商人,しょうにん,"mercator, tabernarius, negotiator"
+832,承認,しょうにん,"agnitio, recognitio, approbatio, consensus, concordia"
+833,少年,しょうねん,"pueri, iuvenes"
+834,商売,しょうばい,"mercatura, negotium, commercium, transactio, professio"
+835,消費,しょうひ,"consumptio, impensa"
+836,商品,しょうひん,"merx, res venalis, bona, copia, mercimonium"
+837,消防,しょうぼう,"extinctio incendiorum, vigiles"
+838,情報,じょうほう,"informatio, (militaris) notitia"
+839,証明,しょうめい,"probatio, verificatio"
+840,女王,じょおう,regina
+841,職,しょく,officium
+842,職業,しょくぎょう,"professio, negotium"
+843,食事,しょくじ,"cibus, epulae"
+844,食卓,しょくたく,mensa cenatoria
+845,食品,しょくひん,"merx, alimentum"
+846,植物,しょくぶつ,"planta, vegetatio"
+847,食物,しょくもつ,"cibus, alimentum"
+848,食欲,しょくよく,appetitus (cibi)
+849,食料,しょくりょう,cibus
+850,食糧,しょくりょう,"commeatus, demensum"
+851,書斎,しょさい,studiolum
+852,女子,じょし,"femina, puella"
+853,助手,じょしゅ,"adiutor, comes, adiutor, praeceptor"
+854,徐々に,じょじょに,"lente, paulatim, gradatim, constanter, quiete"
+855,署名,しょめい,subscriptio
+856,書物,しょもつ,libri
+857,女優,じょゆう,actrix
+858,処理,しょり,"tractatio, agere cum, curatio, dispositio, remotio"
+859,書類,しょるい,"documenta, acta officialia"
+860,知らせ,しらせ,nuntius
+861,尻,しり,"nates, pars ima"
+862,印,しるし,"(1) nota, (2) symbolum, (3) testimonium"
+863,城,しろ,"castellum, arx"
+864,進学,しんがく,transitus ad universitatem
+865,神経,しんけい,"nervus, sensibilitas"
+866,真剣,しんけん,"gravitas, studium"
+867,信仰,しんこう,"fides (religiosa), credulitas, symbolum"
+868,信号,しんごう,"lumina viaria, signum, semaphorum"
+869,人工,じんこう,"artificialis, ab homine factus, opus humanum, ars humana, artificiositas"
+870,深刻,しんこく,gravis
+871,診察,しんさつ,examen medicum
+872,人種,じんしゅ,gens (hominum)
+873,信じる,しんじる,"credere, fidem habere"
+874,人生,じんせい,vita (humana) (i.e. a conceptione ad mortem)
+875,親戚,しんせき,cognatus
+876,新鮮,しんせん,recens
+877,心臓,しんぞう,cor
+878,身体,しんたい,corpus
+879,身長,しんちょう,"longitudo (corporis), statura"
+880,慎重,しんちょう,"prudentia, cautio"
+881,心配,しんぱい,"sollicitudo, cura, anxietas, angor"
+882,審判,しんぱん,"arbitratio, iudicium, sententia, arbiter, iudex"
+883,人物,じんぶつ,"indoles, personalitas, persona, homo, vir illustris, vir ingeniosus"
+884,進歩,しんぽ,"progressus, evolutio"
+885,親友,しんゆう,"amicus intimus, sodalis"
+886,信用,しんよう,"fiducia, dependentia, credibilitas, fides"
+887,信頼,しんらい,"fiducia, confidentia, fides"
+888,心理,しんり,"mens, ingenium"
+889,人類,じんるい,"genus humanum, humanitas"
+890,巣,す,"nidus, colonia (avium), locus nidificationis, alvearium, tela aranea"
+891,図,ず,"figura (e.g. Fig. 1), delineatio, pictura, illustratio"
+892,水準,すいじゅん,"(1) altitudo aquae, (2) gradus, norma"
+893,推薦,すいせん,commendatio
+894,スイッチ,スイッチ,interruptor
+895,随分,ずいぶん,valde
+896,睡眠,すいみん,somnus
+897,数,すう,"numerus, figura"
+898,数字,すうじ,"numerale, figura"
+899,スープ,スープ,(occidentalis) iusculum
+900,末,すえ,"finis, pulvis"
+901,姿,すがた,"figura, forma, species"
+902,スキー,スキー,"ski, lapsus nivalis"
+903,空く,すく,"(1) aperiri, vacuum fieri, (2) minus frequentari"
+904,救う,すくう,"servare ex, eripere ex"
+905,優れる,すぐれる,"superare, praestare, excellere"
+906,スケート,スケート,"patinae, patinatio"
+907,すごい,すごい,"terribilis, horrendus, mirabilis, stupendus, magnus"
+908,少しも,すこしも,"quidquam, ne tantulum quidem"
+909,過ごす,すごす,"agere (tempus), consumere, transire, superare"
+910,筋,すじ,"musculus, filum, linea"
+911,進める,すすめる,"promovere, provehere, accelerare"
+912,勧める,すすめる,"commendare, suadere, hortari, offerre (vinum)"
+913,スター,スター,stella
+914,スタイル,スタイル,stilus
+915,スタンド,スタンド,"statio, suggestus"
+916,頭痛,ずつう,dolor capitis
+917,ずっと,ずっと,"continuo, per totum, multo"
+918,すてき,すてき,"amoenus, mirificus, pulcher, magnificus"
+919,既に,すでに,"iam, serius"
+920,すなわち,すなわち,"scilicet, id est, nempe"
+921,素晴らしい,すばらしい,"mirabilis, splendidus, magnificus"
+922,スピーチ,スピーチ,"oratio, contio"
+923,全て,すべて,"omnis, totus, penitus, in universum, omnino"
+924,済ませる,すませる,"absolvi, perfici"
+925,角,すみ,cornu
+926,すみません,すみません,"ignosce, pace tua"
+927,為る,する,"mutari, usui esse, pervenire ad"
+928,すると,すると,"tum, ergo"
+929,鋭い,するどい,"acutus, acer"
+930,背,せい,"statura, proceritas"
+931,正,せい,"(logice) verus, regularis"
+932,生,せい,"(1) cerevisia de dolio, (2) crudus, impolitus"
+933,性,せい,"sexus, genus"
+934,所為,せい,"causa, ratio, culpa"
+935,税,ぜい,"tributum, vectigal"
+936,性格,せいかく,"indoles, ingenium"
+937,正確,せいかく,"accuratus, diligentia temporis, exactitudo, fides, veritas"
+938,世紀,せいき,"saeculum, aetas"
+939,請求,せいきゅう,"postulatio, flagitatio, petitio, rogatio"
+940,税金,ぜいきん,"tributum, vectigal"
+941,清潔,せいけつ,"purus, mundus"
+942,制限,せいげん,"restrictio, coercitio, limitatio"
+943,成功,せいこう,"successus, eventus felix"
+944,生産,せいさん,"productio, fabricatio"
+945,正式,せいしき,"forma debita, officialis, sollemnitas"
+946,精神,せいしん,"mens, anima, cor, spiritus, propositum"
+947,成人,せいじん,adultus
+948,精々,せいぜい,"summum, ad summum, quam maxime, quantum fieri potest"
+949,成績,せいせき,"eventus, memoria rerum gestarum"
+950,製造,せいぞう,"fabricatio, productio"
+951,贅沢,ぜいたく,"luxus, sumptus immodicus"
+952,成長,せいちょう,"incrementum, ad aetatem adultam crescere"
+953,制度,せいど,"ratio, institutum, ordo"
+954,青年,せいねん,"iuvenis, adulescens"
+955,製品,せいひん,"merces fabricatae, merces perfectae"
+956,政府,せいふ,"imperium, administratio"
+957,生物,せいぶつ,cibus crudus
+958,生命,せいめい,"vita, exsistentia"
+959,整理,せいり,"dispositio, ordinatio, accommodatio, moderatio"
+960,咳,せき,tussis
+961,石炭,せきたん,carbo fossilis
+962,責任,せきにん,"officium, responsabilitas"
+963,石油,せきゆ,"oleum, petroleum, kerosenum"
+964,世間,せけん,"mundus, societas"
+965,説,せつ,"doctrina, theoria"
+966,積極的,せっきょくてき,"positivus, activus, strenuus"
+967,設計,せっけい,"consilium, designatio"
+968,絶対,ぜったい,"absolutus, incondicionatus, absolutio"
+969,セット,セット,"copia, series"
+970,設備,せつび,"instrumenta, apparatus, facultates, instructio"
+971,絶滅,ぜつめつ,"exstinctio, interitus"
+972,節約,せつやく,"parsimonia, frugalitas"
+973,是非,ぜひ,"certe, sine ulla mora"
+974,責める,せめる,"damnare, culpare, reprehendere"
+975,世話,せわ,"cura, auxilium, ops, adiumentum"
+976,善,ぜん,"bonum, bonitas, rectum, virtus"
+977,全,ぜん,"omnis, totus, integer, perfectus, universus, pan-"
+978,全員,ぜんいん,"omnes socii (unanimitas), omnes operarii, tota turba"
+979,専攻,せんこう,"studium praecipuum, studium speciale"
+980,全国,ぜんこく,"per totam patriam, per totam gentem, tota patria, nationalis"
+981,先日,せんじつ,"nuper, ante paucos dies"
+982,前者,ぜんしゃ,prior
+983,選手,せんしゅ,"(1) lusor (in certamine), (2) manus"
+984,前進,ぜんしん,"progressus, processus"
+985,全然,ぜんぜん,"(1) prorsus, penitus, omnino, (2) minime (cum verbo negativo)"
+986,センター,センター,centrum
+987,全体,ぜんたい,"totum, integritas, quicquid (est)"
+988,選択,せんたく,"selectio, delectus"
+989,そう,そう,sic
+990,象,ぞう,elephantus
+991,騒音,そうおん,strepitus
+992,増加,ぞうか,"incrementum, additio"
+993,操作,そうさ,"operatio, administratio, tractatio"
+994,掃除,そうじ,"purgatio, verrendo"
+995,想像,そうぞう,"imaginatio, coniectura"
+996,相続,そうぞく,"successio, hereditas"
+997,相談,そうだん,"consultatio, disceptatio"
+998,装置,そうち,"instrumentum, apparatus, machina"
+999,相当,そうとう,"aptus, idoneus, tolerabilis, decens"
+1000,速度,そくど,"celeritas, velocitas, modus"
+1001,そこ,そこ,"fundus, solea"
+1002,底,そこ,"fundus, solea"
+1003,そこで,そこで,"itaque, ergo, nunc, tum, tum vero"
+1004,組織,そしき,"(1) ordo, (2) structura, (3) textus, (4) ratio"
+1005,そして,そして,et
+1006,注ぐ,そそぐ,"effundere (in), irrigare, solvere, implere, alere (e.g. ignem)"
+1007,育つ,そだつ,"educare (puerum), educari, crescere"
+1008,そっくり,そっくり,"omnia, prorsus, penitus, simillimus esse, imago ipsa"
+1009,そっと,そっと,facies terrae
+1010,袖,そで,manica
+1011,備える,そなえる,"instruere, providere, comparare, instituere"
+1012,その,その,"ille, is"
+1013,そのうち,そのうち,"tandem, mox aliquando, ex iis quae antea dicta sunt"
+1014,そのまま,そのまま,"sine mutatione, ut est (id est nunc)"
+1015,側,そば,"latus, margo, tertia persona"
+1016,ソファー,ソファー,"sella longa, lectulus"
+1017,粗末,そまつ,"rudis, asper, simplex, humilis"
+1018,それ,それ,"id, illud"
+1019,それぞれ,それぞれ,"quisque, omnis, uterque, respective, singillatim"
+1020,それでも,それでも,"tamen (adhuc), et tamen, nihilominus, etiamsi, nonobstante"
+1021,それと,それと,"et, praeterea, etiam"
+1022,それとも,それとも,"an, aut"
+1023,損,そん,"damnum, incommodum"
+1024,損害,そんがい,"detrimentum, iniuria, damnum"
+1025,尊敬,そんけい,"reverentia, aestimatio, veneratio, honor"
+1026,存在,そんざい,"exsistentia, esse"
+1027,尊重,そんちょう,"reverentia, aestimatio, respectus"
+1028,田,た,ager oryzae
+1029,他,た,alius (praesertim loci et rei)
+1030,対,たい,"par, duo, series"
+1031,大,だい,"magnus, grandis, ingens"
+1032,台,だい,"basis, repositorium, mensa, fulcrum"
+1033,題,だい,"titulus, argumentum, thema, materia"
+1034,体育,たいいく,"educatio corporis, gymnastica, athletica"
+1035,体温,たいおん,temperatura (corporis)
+1036,大会,たいかい,"conventus, certamen, contio magna, concursus"
+1037,大気,たいき,"aer, atmosphaera"
+1038,代金,だいきん,"pretium, solutio, sumptus, mercedes"
+1039,退屈,たいくつ,"taedium, fastidium"
+1040,滞在,たいざい,"mora, commoratio"
+1041,大使,たいし,legatus
+1042,大した,たいした,"considerabilis, magnus, gravis, significans, res magna"
+1043,対象,たいしょう,"scopus, obiectum (venerationis, studii, etc.), subiectum (tributi, etc.)"
+1044,大臣,だいじん,minister regius
+1045,対する,たいする,"obvium esse, affrontare, opponere"
+1046,大戦,たいせん,"bellum magnum, proelium magnum"
+1047,大抵,たいてい,"plerumque, vulgo"
+1048,態度,たいど,"habitus, modus"
+1049,大統領,だいとうりょう,"praeses, summus magistratus"
+1050,大半,たいはん,"maior pars, plerumque, vulgo"
+1051,代表,だいひょう,"repraesentans, repraesentatio, legatio, typus, exemplum, exemplar"
+1052,大部分,だいぶぶん,"maxima pars, maior pars, plurimi"
+1053,タイプライター,タイプライター,machina scriptoria
+1054,大変,たいへん,"terribilis, horrendus, atrox, valde"
+1055,逮捕,たいほ,"comprehensio, captio, captura"
+1056,ダイヤ,ダイヤ,"(1) tinctor, (2) diagramma, (3) horarium (viae ferratae), (4) adamas"
+1057,太陽,たいよう,"sol, solaris"
+1058,平ら,たいら,"planities, aequalitas, planus, tranquillus, simplex"
+1059,代理,だいり,"repraesentatio, procuratio, vicarius, vices, procurator"
+1060,大陸,たいりく,continens
+1061,倒す,たおす,"deicere, vincere, proicere, evertere"
+1062,タオル,タオル,mantele (manuum)
+1063,だが,だが,"sed, tamen, et tamen"
+1064,互い,たがい,"mutuus, reciprocus"
+1065,宝,たから,thesaurus
+1066,だから,だから,"itaque, ergo"
+1067,宅,たく,"domus, tectum, maritus"
+1068,だけど,だけど,tamen
+1069,確かめる,たしかめる,explorare
+1070,多少,たしょう,"plus minusve, aliquantum, paulum, aliquid"
+1071,助ける,たすける,"adiuvare, servare, eripere"
+1072,ただ,ただ,"gratis, merus, solum"
+1073,唯,ただ,"gratis, merus, solus, solum, usitatus, communis"
+1074,戦い,たたかい,"proelium, pugna, certamen, conflictus"
+1075,戦う,たたかう,"pugnare, proeliari, certare"
+1076,叩く,たたく,"ferire, plaudere, expulverare, verberare"
+1077,直ちに,ただちに,"statim, protinus, recta, ipse"
+1078,立ち上がる,たちあがる,surgere
+1079,立場,たちば,"locus standi, positio, condicio"
+1080,経つ,たつ,"transire, elabi"
+1081,達する,たっする,"pervenire, attingere"
+1082,唯,たった,"gratis, merus, solus, solum, usitatus, communis"
+1083,だって,だって,"sed, quia, etiam, quoque"
+1084,たっぷり,たっぷり,"plene, abunde, amplus"
+1085,縦,たて,"longitudo, altitudo"
+1086,たとえ,たとえ,"similitudo, translatio, allegoria"
+1087,谷,たに,vallis
+1088,他人,たにん,"alius homo, homo alienus, extraneus, ignotus"
+1089,種,たね,"(1) semen, (2) materia, (3) causa, origo"
+1090,束,たば,"palmus, fascis"
+1091,度,たび,numerale vicium
+1092,旅,たび,"iter, peregrinatio, via"
+1093,たびたび,たびたび,"saepe, iterum iterumque, frequenter"
+1094,多分,たぶん,"fortasse, probabiliter"
+1095,玉,たま,"globus, sphaera, nummus"
+1096,球,たま,"globus, sphaera, pila"
+1097,弾,たま,"glans, ictus, proiectile"
+1098,偶,たま,"par numerus, par, coniuges, amicus"
+1099,偶々,たまたま,"forte, inopinato, casu, fortuito"
+1100,たまらない,たまらない,"intolerabilis, intolerandus, non sustinendus"
+1101,黙る,だまる,tacere
+1102,駄目,だめ,"inutilis, nihil boni, desperatus"
+1103,試し,ためし,"experimentum, probatio"
+1104,試す,ためす,"conari, probare"
+1105,便り,たより,"nuntius, rumores, informatio, epistularum commercium, epistula"
+1106,頼る,たよる,"niti, confugere ad, pendere ex"
+1107,誰か,だれか,"aliquis, quispiam"
+1108,段,だん,"gradus, scala, series graduum, classis, ordo, status"
+1109,単位,たんい,"unitas, denominatio, pensum (in schola)"
+1110,単語,たんご,"verbum, vocabularium, (plerumque) verbum ex uno charactere"
+1111,男子,だんし,"iuvenis, adulescens"
+1112,単純,たんじゅん,simplicitas
+1113,誕生,たんじょう,"natalis, ortus"
+1114,ダンス,ダンス,saltatio
+1115,団体,だんたい,"organizatio, societas"
+1116,担当,たんとう,"cura, officium (in)"
+1117,単なる,たんなる,"merus, simplex, mera"
+1118,単に,たんに,"simpliciter, tantum, solum, solummodo"
+1119,地,ち,terra
+1120,地位,ちい,"(socialis) locus, status"
+1121,地域,ちいき,"regio, area"
+1122,チーズ,チーズ,caseus
+1123,チーム,チーム,"turma, manus"
+1124,知恵,ちえ,"sapientia, ingenium, sagacitas, sensus, intellegentia, consilium"
+1125,地下,ちか,"sentina, subterraneum"
+1126,違い,ちがい,"differentia, discrepantia"
+1127,違いない,ちがいない,"(locutio) certum, non dubium, certe"
+1128,近頃,ちかごろ,"nuper, recens, hodie"
+1129,地球,ちきゅう,terra
+1130,地区,ちく,"districtus, pars, sector"
+1131,遅刻,ちこく,"serum adventus, mora"
+1132,知事,ちじ,praefectus provinciae
+1133,知識,ちしき,"scientia, informatio"
+1134,父親,ちちおや,pater
+1135,知能,ちのう,"intellegentia, ingenium"
+1136,地平線,ちへいせん,horizon
+1137,地方,ちほう,"regio, locus, districtus, tractus, ora"
+1138,茶,ちゃ,tea
+1139,チャンス,チャンス,"occasio, opportunitas"
+1140,ちゃんと,ちゃんと,"recte, bene, accurate"
+1141,中,ちゅう,"intra, medium, inter"
+1142,注,ちゅう,"annotatio, nota explicativa"
+1143,中央,ちゅうおう,"centrum, centralis, centrum, medium"
+1144,中学,ちゅうがく,"schola media, schola iunioris gradus"
+1145,中古,ちゅうこ,"(1) usu tritus, de secunda manu, vetus"
+1146,中止,ちゅうし,"suspensio, cessatio, intermissio, interruptio"
+1147,駐車,ちゅうしゃ,stationatio (e.g. autoraedae)
+1148,昼食,ちゅうしょく,"prandium, cibus meridianus"
+1149,中心,ちゅうしん,"centrum, nucleus, cor, cardo, accentus, aequilibrium"
+1150,注目,ちゅうもく,"animadversio, attentio, observatio"
+1151,注文,ちゅうもん,"mandatum, petitio"
+1152,長期,ちょうき,longum tempus
+1153,調査,ちょうさ,"investigatio, examinatio, inquisitio, conspectus"
+1154,調子,ちょうし,"melodia, tonus, clavis"
+1155,頂上,ちょうじょう,"vertex, culmen, apex"
+1156,ちょうだい,ちょうだい,"(1) quaeso, fac pro me (post formam -te), (2) acceptio, donatio, accipere"
+1157,貯金,ちょきん,pecunia deposita (in argentaria)
+1158,直接,ちょくせつ,"directus, immediatus, personalis, ex ipso"
+1159,著者,ちょしゃ,"auctor, scriptor"
+1160,遂に,ついに,"tandem, denique"
+1161,通過,つうか,"transitus, praeteritio"
+1162,通学,つうがく,iter ad scholam cotidianum
+1163,通行,つうこう,"transitus, praeteritio"
+1164,通じる,つうじる,"pertinere ad, ducere ad, communicare, intellegere"
+1165,通信,つうしん,"epistularum commercium, communicatio, nuntii, signum"
+1166,捕まる,つかまる,"capi, comprehendi"
+1167,掴む,つかむ,"arripere, capere, comprehendere"
+1168,疲れ,つかれ,"lassitudo, fatigatio"
+1169,月,つき,"luna, mensis"
+1170,付き合い,つきあい,"consuetudo, sodalicium, societas"
+1171,次々,つぎつぎ,"continuo, alius post alium"
+1172,就く,つく,"considere (in loco), capere (sedem, locum), discere (apud magistrum)"
+1173,注ぐ,つぐ,"effundere (in), irrigare, solvere"
+1174,付ける,つける,"adnectere, iungere, addere, appendere"
+1175,土,つち,"terra, humus"
+1176,続き,つづき,"continuatio, pars sequens"
+1177,包み,つつみ,"fasciculus, sarcina, involucrum, fascis"
+1178,勤め,つとめ,"(1) servitium, officium, negotium, responsabilitas, munus, (2) officia religiosa Buddhica"
+1179,務め,つとめ,"(1) servitium, officium, (2) officia religiosa Buddhica"
+1180,繋ぐ,つなぐ,"ligare, vincire, coniungere, transferre (vocationem telephonicam)"
+1181,常に,つねに,"semper, assidue"
+1182,翼,つばさ,alae
+1183,つまり,つまり,"id est, breviter, aliis verbis"
+1184,罪,つみ,"crimen, culpa, error"
+1185,詰める,つめる,"stipare, contrahere, perficere (singula)"
+1186,積もる,つもる,cumulari
+1187,梅雨,つゆ,"tempus pluviale, pluvia in tempore pluviali"
+1188,辛い,つらい,"dolorosus, cor frangens"
+1189,釣,つり,"piscatio, hamatio, pecunia reddita"
+1190,連れ,つれ,"comes, societas"
+1191,で,で,"effluxus, exitus, absolvens (scholae)"
+1192,出会い,であい,"congressus, locus conveniendi, occursus"
+1193,出会う,であう,"obviam venire, casu occurrere, forte incidere in"
+1194,提案,ていあん,"propositio, suggestio, consilium"
+1195,定期,ていき,terminus fixus
+1196,抵抗,ていこう,"resistentia electrica, resistentia, oppositio"
+1197,提出,ていしゅつ,"praesentatio, exhibitio, depositio"
+1198,程度,ていど,"gradus, quantitas, ordo, norma, circiter (post numerum)"
+1199,停留所,ていりゅうじょ,statio autoraedae publicae vel tramis
+1200,デート,デート,"congressus amatorius, ire ad congressum amatorium"
+1201,敵,てき,"inimicus, aemulus"
+1202,出来事,できごと,"casus, res, eventus, accidens"
+1203,適する,てきする,"aptari, convenire"
+1204,適切,てきせつ,"pertinens, aptus, idoneus, pertinentia"
+1205,適度,てきど,moderatus
+1206,適用,てきよう,applicatio
+1207,できる,できる,"posse, paratum esse, fieri"
+1208,出来るだけ,できるだけ,si fieri potest
+1209,できれば,できれば,"si fieri potest, si potes"
+1210,手品,てじな,"praestigiae, ars magica, ludi manuum"
+1211,ですから,ですから,itaque
+1212,鉄,てつ,ferrum
+1213,哲学,てつがく,philosophia
+1214,手伝い,てつだい,"auxilium, adiutor, assistens"
+1215,徹底,てってい,"perfectio, integritas"
+1216,鉄道,てつどう,via ferrata
+1217,徹夜,てつや,"tota nocte, vigilia tota nocte, nox insomnis"
+1218,では,では,"facultas exeundi, opportunitas (successus), momentum discessus, initium operis"
+1219,手間,てま,"tempus, labor"
+1220,でも,でも,"sed, tamen"
+1221,デモ,デモ,"(abbr.) demonstratio, manifestatio"
+1222,典型,てんけい,"typus, exemplar, archetypalis"
+1223,天候,てんこう,"tempestas, caelum"
+1224,電子,でんし,electronum
+1225,テント,テント,tentorium
+1226,伝統,でんとう,"traditio, consuetudo"
+1227,天然,てんねん,"natura, spontaneitas"
+1228,度,ど,numerale vicium
+1229,問い,とい,"quaestio, interrogatio"
+1230,党,とう,factio (politica)
+1231,塔,とう,"turris, pagoda"
+1232,どう,どう,"puer, servus, stultitia"
+1233,答案,とうあん,"charta examinis, scriptum examinis"
+1234,同一,どういつ,"identitas, eadem res, similitudo"
+1235,どうか,どうか,nummus cupreus
+1236,当時,とうじ,"illo tempore, illis diebus"
+1237,動詞,どうし,verbum
+1238,同時,どうじ,"simul, concurrens, idem tempus, synchronus"
+1239,どうしても,どうしても,"omnino, quavis ratione, quidquid fiat"
+1240,到着,とうちゃく,adventus
+1241,道徳,どうとく,mores
+1242,投票,とうひょう,"suffragium, comitia"
+1243,同様,どうよう,"idem, par, similis (generis), sicut"
+1244,同僚,どうりょう,"collega, socius, sodalis"
+1245,道路,どうろ,"via, via publica"
+1246,十,とお,"decem, 10"
+1247,通す,とおす,"transmittere, praetermittere, continuare"
+1248,通り,とおり,"secundum ~, sequens ~, via ~, platea ~"
+1249,通り過ぎる,とおりすぎる,"praeterire, transire"
+1250,都会,とかい,urbs
+1251,時,とき,"(1) tempus, hora, (2) occasio, momentum"
+1252,解く,とく,solvere
+1253,毒,どく,"venenum, toxicum"
+1254,得意,とくい,"superbia, triumphus, prosperitas"
+1255,読書,どくしょ,lectio
+1256,独身,どくしん,"caelibatus, solus, innuptus, castus"
+1257,特徴,とくちょう,"nota, proprietas"
+1258,独特,どくとく,"proprietas, singularitas, nota propria"
+1259,独立,どくりつ,"independentia (e.g. dies independentiae), sibi sufficientia"
+1260,解ける,とける,"solvi, dissolvi"
+1261,どこか,どこか,"alicubi, usquam"
+1262,ところが,ところが,"tamen, dum, etiamsi"
+1263,ところで,ところで,"a propos, etiamsi, quidquid fiat"
+1264,登山,とざん,montis ascensus
+1265,都市,とし,"oppidum, urbs, municipalis, urbanus"
+1266,年月,としつき,menses et anni
+1267,図書,としょ,libri
+1268,年寄,としより,"senes, aetate provecti"
+1269,閉じる,とじる,"claudere (e.g. librum, oculos), occludere"
+1270,途端,とたん,"ipso momento (nunc, in ipso momento, etc.)"
+1271,土地,とち,"agri pars, area, solum"
+1272,突然,とつぜん,"subito, repente, inopinato, uno ictu"
+1273,トップ,トップ,summum
+1274,届く,とどく,pertingere
+1275,とにかく,とにかく,"utcumque, quoquo modo, in omnem eventum, aliqua ratione, in universum, in omni casu"
+1276,飛ばす,とばす,"omittere, praetermittere"
+1277,飛び出す,とびだす,"exsilire, prorumpere, evolare"
+1278,留める,とめる,"affigere, claudere, detinere"
+1279,友,とも,"amicus, comes, sodalis"
+1280,共に,ともに,"una cum, participare in"
+1281,土曜,どよう,dies Saturni
+1282,虎,とら,tigris
+1283,ドライブ,ドライブ,"iter autoraeda, vectio autoraeda, aurigatio"
+1284,トラック,トラック,"(1) plaustrum, (2) (cursus) stadium"
+1285,ドラマ,ドラマ,drama
+1286,トランプ,トランプ,chartae lusoriae (lit.: triumphus)
+1287,取り上げる,とりあげる,"suscipere, tollere, excludere, confiscare, privare"
+1288,努力,どりょく,"magnus conatus, labor, contentio, conatus"
+1289,どれ,どれ,"age, nunc, videamus, quis (ex tribus vel pluribus)"
+1290,ドレス,ドレス,vestis
+1291,取れる,とれる,"removeri, detrahi, tolli"
+1292,泥,どろ,lutum
+1293,とん,とん,tonna
+1294,とんでもない,とんでもない,"inopinatus, offensivus, Quid dicis!, Nullo modo!"
+1295,どんな,どんな,"qualis, quale genus"
+1296,どんなに,どんなに,"quam, quantum"
+1297,トンネル,トンネル,cuniculus
+1298,名,な,"nomen, fama"
+1299,内容,ないよう,"argumentum, contenta, materia, substantia, singula, significatio"
+1300,なお,なお,"rectus, malitia, ordinarius, communis"
+1301,仲,なか,"relatio, necessitudo"
+1302,流す,ながす,"effundere, fluitare, fundere (sanguinem, lacrimas), vagari (e.g. taxi)"
+1303,なかなか,なかなか,"valde, admodum, facile"
+1304,半ば,なかば,"medium, dimidium, semi-, medio itinere, ex parte"
+1305,仲間,なかま,"sodalitas, socius, collega, sodalis"
+1306,眺め,ながめ,"prospectus, conspectus, spes, prospectus"
+1307,眺める,ながめる,"spectare, intueri"
+1308,流れ,ながれ,"rivus, cursus"
+1309,流れる,ながれる,"fluere, manare, diffundi (atramentum), abluendo auferri"
+1310,無し,なし,sine
+1311,なぜなら,なぜなら,quia
+1312,謎,なぞ,"aenigma, griphus, mysterium"
+1313,納得,なっとく,"consensus, assensus, intellegentia"
+1314,等,など,"et cetera, etc., et similia"
+1315,七,なな,septem
+1316,何,なに,quid
+1317,何,なん,quid
+1318,何か,なにか,aliquid
+1319,なにも,なにも,nihil
+1320,鍋,なべ,"ahenum, olla"
+1321,生,なま,"(1) cerevisia de dolio, (2) crudus, impolitus"
+1322,怠ける,なまける,"segnem esse, neglegere"
+1323,波,なみ,"unda, fluctus"
+1324,涙,なみだ,lacrima
+1325,悩む,なやむ,"angi, vexari"
+1326,為る,なる,"mutari, usui esse, pervenire ad"
+1327,成る,なる,fieri
+1328,縄,なわ,"funis, cannabis"
+1329,何で,なんで,"Cur?, Quam ob rem?"
+1330,何でも,なんでも,"omnino, omnia"
+1331,何とか,なんとか,"utcumque, quoquo modo, aliqua ratione"
+1332,似合う,にあう,"convenire, congruere, decere, similem esse"
+1333,匂い,におい,"odor, olfactus, nidor, foetor"
+1334,苦手,にがて,"infirmus (in), debilis (in), aversio (a)"
+1335,握る,にぎる,"tenere, arripere, formare sushi"
+1336,日,にち,"sol, lux solis, dies"
+1337,日常,にちじょう,"ordinarius, regularis, cotidianus, usitatus"
+1338,日曜,にちよう,dies Solis
+1339,日光,にっこう,lux solis
+1340,日中,にっちゅう,"interdiu, plena lux"
+1341,にっこり,にっこり,"suaviter ridere, ridere, subridere"
+1342,日本,にっぽん,Iaponia
+1343,日本,にほん,Iaponia
+1344,入院,にゅういん,hospitalizatio
+1345,入学,にゅうがく,"ingressus in scholam vel universitatem, inscriptio"
+1346,入場,にゅうじょう,"ingressus, admissio, intratio"
+1347,人気,にんき,signum vitae
+1348,人間,にんげん,"homo, vir, persona"
+1349,抜く,ぬく,"extrahere, omittere, superare, educere, deconnectere"
+1350,抜ける,ぬける,"exire, excidere, omitti"
+1351,布,ぬの,pannus
+1352,濡れる,ぬれる,madefieri
+1353,ね,ね,"valor, pretium, sumptus, dignitas, meritum"
+1354,根,ね,radix
+1355,値,ね,"valor, pretium, sumptus"
+1356,願い,ねがい,"desiderium, votum, petitio"
+1357,願う,ねがう,"cupere, optare, petere"
+1358,鼠,ねずみ,"(1) mus, rattus, (2) cinereus obscurus, color lapidis"
+1359,値段,ねだん,"pretium, sumptus"
+1360,熱心,ねっしん,"studium, ardor"
+1361,熱帯,ねったい,zona tropica
+1362,熱中,ねっちゅう,"amentia!, studium, ardor, mania"
+1363,年間,ねんかん,annus
+1364,年月,ねんげつ,menses et anni
+1365,年中,ねんじゅう,"totus annus, semper, cotidie"
+1366,年代,ねんだい,"aetas, saeculum, tempus, dies"
+1367,年齢,ねんれい,"aetas, anni"
+1368,野,の,campus
+1369,能,のう,"peritum esse in, belle, recte"
+1370,農家,のうか,"agricola, familia rustica"
+1371,農業,のうぎょう,agricultura
+1372,農民,のうみん,"agricolae, rustici"
+1373,能力,のうりょく,"facultas, potentia"
+1374,ノー,ノー,non
+1375,軒,のき,stillicidium
+1376,残す,のこす,"relinquere (post, reliquum), legare, servare, reservare"
+1377,残り,のこり,"reliquiae, residuum, reliquus, relictum"
+1378,乗せる,のせる,"imponere (in aliquid), recipere in navem, vehere"
+1379,除く,のぞく,"removere, excludere, excipere"
+1380,望み,のぞみ,"votum, desiderium, (una) spes"
+1381,望む,のぞむ,"cupere, optare, videre, prospectum habere (in)"
+1382,後,のち,"postea, ex eo tempore, in futurum"
+1383,ノック,ノック,"(1) pulsatio, (2) pilae exercitium (baseball)"
+1384,喉,のど,guttur
+1385,伸ばす,のばす,"prolongare, extendere, porrigere, alere (barbam)"
+1386,伸びる,のびる,"extendi, porrigi, progredi, crescere (barba, statura corporis)"
+1387,述べる,のべる,"declarare, exprimere, commemorare"
+1388,昇る,のぼる,"surgere, ascendere, sursum ire"
+1389,のんびり,のんびり,"securus, otiosus"
+1390,場,ば,"locus, campus (physica)"
+1391,はあ,はあ,"ah, intellego, quid? (responsio haesitationis vel admirationis)"
+1392,パーセント,パーセント,centesima pars
+1393,はい,はい,"induere, gerere (gladium)"
+1394,灰,はい,cinis
+1395,梅雨,ばいう,"tempus pluviale, pluvia in tempore pluviali"
+1396,バイオリン,バイオリン,violina
+1397,ハイキング,ハイキング,iter pedestre
+1398,配達,はいたつ,"traditio, distributio"
+1399,パイプ,パイプ,"(1) fistula, tubus, (2) canales, officiales vel aliter"
+1400,俳優,はいゆう,"actor, actrix, histrio, lusor"
+1401,パイロット,パイロット,gubernator aeronavis
+1402,墓,はか,"sepulcrum, tumulus"
+1403,馬鹿,ばか,"stultus, fatuus, res levis, stultitia"
+1404,博士,はかせ,"doctoratus, doctor philosophiae"
+1405,計る,はかる,"metiri, ponderare, perlustrare"
+1406,履く,はく,"gerere, induere (partem inferiorem corporis)"
+1407,吐く,はく,"(1) spirare, (2) dicere (mendacia), (3) vomere, evomere"
+1408,拍手,はくしゅ,"plausus manuum, applausus"
+1409,莫大,ばくだい,"ingens, vastus"
+1410,爆発,ばくはつ,"explosio, detonatio, eruptio"
+1411,博物館,はくぶつかん,museum
+1412,激しい,はげしい,"violentus, vehemens, intensus"
+1413,はさみ,はさみ,forfices
+1414,破産,はさん,"(personalis) bonorum cessio, decoctio"
+1415,端,はし,"finis (e.g. viae), margo, apex, ora, punctum"
+1416,始まり,はじまり,"origo, initium"
+1417,パス,パス,"semita, transitus (in ludis)"
+1418,外す,はずす,"solvere, removere"
+1419,パスポート,パスポート,"diploma itineris, passaportum"
+1420,旗,はた,vexillum
+1421,肌,はだ,cutis
+1422,裸,はだか,nudus
+1423,畑,はたけ,ager (hortensis)
+1424,二十,はたち,"viginti, viginti annos natus, vicesimus annus"
+1425,働き,はたらき,"opus, labor"
+1426,バッグ,バッグ,"saccus, cimex"
+1427,発見,はっけん,"inventio, detectio, repertio"
+1428,発行,はっこう,editio (librorum)
+1429,発車,はっしゃ,discessus vehiculi
+1430,罰する,ばっする,"punire, plectere"
+1431,発達,はったつ,"progressus, incrementum"
+1432,ばったり,ばったり,"cum fragore (tonitru), cum strepitu, subito, cum casu"
+1433,発展,はってん,"progressus, incrementum"
+1434,発表,はっぴょう,"nuntiatio, publicatio"
+1435,発明,はつめい,inventio
+1436,話し合う,はなしあう,"conferre, simul colloqui"
+1437,離す,はなす,"separare, dividere, disiungere"
+1438,放す,はなす,"dimittere, liberare"
+1439,離れる,はなれる,"separari ab, discedere, abire, longe abesse"
+1440,羽,はね,"numerale avium, numerale leporum"
+1441,幅,はば,"latitudo, amplitudo"
+1442,母親,ははおや,mater
+1443,省く,はぶく,"omittere, tollere, minuere, parcere"
+1444,場面,ばめん,"scaena, locus (e.g. fabulae)"
+1445,腹,はら,"abdomen, venter, stomachus"
+1446,原,はら,"campus, planities, pratum, tundra, ericetum, solitudo"
+1447,針,はり,"acus, index (e.g. horologii)"
+1448,張る,はる,"affigere, glutinare"
+1449,番,ばん,"numerus (in serie), vicis, vigilia, custodia"
+1450,バン,バン,"panis parvus, vehiculum (carruca), rete valoris additi"
+1451,範囲,はんい,"ambitus, spatium, sphaera, series"
+1452,反抗,はんこう,"oppositio, resistentia"
+1453,犯罪,はんざい,crimen
+1454,ハンサム,ハンサム,formosus
+1455,判断,はんだん,"iudicium, decisio"
+1456,犯人,はんにん,"reus, nocens, criminosus"
+1457,販売,はんばい,"venditio, vendere, mercatura"
+1458,灯,ひ,lumen
+1459,ビール,ビール,cerevisia
+1460,被害,ひがい,damnum
+1461,比較,ひかく,comparatio
+1462,轢く,ひく,"obterere (vehiculo), prosternere"
+1463,ピクニック,ピクニック,convivium rurale
+1464,悲劇,ひげき,tragoedia
+1465,飛行,ひこう,"volatus, aviatio"
+1466,膝,ひざ,"genu, gremium"
+1467,非常,ひじょう,"necessitas, extraordinarius, insolitus"
+1468,美人,びじん,formosa persona (mulier)
+1469,額,ひたい,"frons, supercilium"
+1470,びっくり,びっくり,"obstupefieri, admirari, terreri, stupor"
+1471,日付,ひづけ,"dies (in epistula), datio dies"
+1472,必死,ひっし,"mors inevitabilis, desperatio, furiosus, eventus inevitabilis"
+1473,ぴったり,ぴったり,"exacte, concinne, acute"
+1474,引っ張る,ひっぱる,"(1) trahere, ducere, extendere, protrahere, (2) pilam trahere (baseball)"
+1475,否定,ひてい,"negatio, abnegatio, repudiatio"
+1476,ビデオ,ビデオ,video
+1477,一言,ひとこと,unum verbum
+1478,人込み,ひとごみ,turba hominum
+1479,等しい,ひとしい,aequalis
+1480,独り,ひとり,"solus, caelebs"
+1481,一人一人,ひとりひとり,"singuli, quisque, unus post alterum"
+1482,批判,ひはん,"critica, iudicium, commentarium"
+1483,批評,ひひょう,"critica, recensio, commentarius"
+1484,秘密,ひみつ,"secretum, secretio"
+1485,微妙,びみょう,"subtilis, tenuis"
+1486,紐,ひも,"(1) funis, filum, (2) leno"
+1487,費用,ひよう,"sumptus, impensa"
+1488,表,ひょう,"tabula (e.g. Tab. 1), diagramma, index"
+1489,秒,びょう,secunda (pars sexagesima minuti)
+1490,評価,ひょうか,"aestimatio, taxatio, existimatio, evaluatio"
+1491,表現,ひょうげん,"expressio, praesentatio, repraesentatio (mathematica)"
+1492,表情,ひょうじょう,"vultus, expressio faciei"
+1493,平等,びょうどう,"aequalitas, aequitas, aequabilitas"
+1494,評判,ひょうばん,"fama, existimatio, popularitas, insignis"
+1495,表面,ひょうめん,"superficies, exterior pars, facies, species"
+1496,広がる,ひろがる,"diffundi, extendi, protendi, pertingere ad, divulgari"
+1497,品,ひん,"res, merx, bona, dignitas, merx, numerale ferculorum"
+1498,瓶,びん,lagena
+1499,便,びん,"via, modus"
+1500,ピン,ピン,acus
+1501,不,ふ,"in-, non-, praefixum negativum"
+1502,不,ぶ,"in-, non-, praefixum negativum"
+1503,無,ぶ,"nihil, nulla res, nil, nullus"
+1504,分,ぶ,"divisio, pars"
+1505,不安,ふあん,"anxietas, inquietudo, insecuritas, suspensio"
+1506,風景,ふうけい,"prospectus, regio (pulchra)"
+1507,夫婦,ふうふ,"coniuges, vir et uxor"
+1508,笛,ふえ,"tibia, fistula"
+1509,不可,ふか,"iniquum, malum, indecens, iniustificabile, non expediens"
+1510,武器,ぶき,"telum, arma, armamentum"
+1511,服装,ふくそう,vestimenta
+1512,含む,ふくむ,"in ore tenere, in animo habere"
+1513,袋,ふくろ,"saccus, sacculus"
+1514,不幸,ふこう,"infelicitas, dolor, infortunium, calamitas, casus, mors"
+1515,節,ふし,"modus, tonus, nodus, tuber, punctum"
+1516,無事,ぶじ,"salus, pax, quies"
+1517,不思議,ふしぎ,"mysterium, curiositas"
+1518,不自由,ふじゆう,"incommodum, impedimentum, molestia, inopia"
+1519,夫人,ふじん,"uxor, domina, matrona"
+1520,婦人,ふじん,"mulier, femina"
+1521,不正,ふせい,"iniustitia, iniquitas"
+1522,防ぐ,ふせぐ,"defendere (contra), protegere, prohibere"
+1523,不足,ふそく,"insufficientia, penuria, defectus, inopia, raritas"
+1524,舞台,ぶたい,scaena (theatri)
+1525,双子,ふたご,"gemini, geminus"
+1526,再び,ふたたび,"iterum, rursus, secundo"
+1527,普段,ふだん,"plerumque, ex more, ordinarie, semper"
+1528,縁,ふち,"via, ratio (e.g. vivendi)"
+1529,打つ,ぶつ,"ferire, percutere"
+1530,物価,ぶっか,"pretia mercium, pretia (in universum)"
+1531,物質,ぶっしつ,"materia, substantia"
+1532,物理,ぶつり,physica
+1533,筆,ふで,penicillum scriptorium
+1534,ふと,ふと,"subito, forte, casu, per incidentiam, inopinato, non consulto"
+1535,船,ふね,"navis, scapha, navigium, navigatio, vas, navis vaporaria"
+1536,部分,ぶぶん,"portio, sectio, pars"
+1537,不平,ふへい,"querela, offensio, insatisfactio"
+1538,不満,ふまん,"insatisfactio, displicentia, offensio, querelae, infelicitas"
+1539,プラス,プラス,plus
+1540,プラン,プラン,consilium
+1541,不利,ふり,"incommodum, impedimentum, adversus, detrimentum"
+1542,振る,ふる,"(1) agitare, quatere, vibrare, (2) spargere, (3) partes distribuere (histrioni), assignare (opus)"
+1543,震える,ふるえる,"tremere, quatere, concuti"
+1544,ブレーキ,ブレーキ,frenum
+1545,触れる,ふれる,"tangere, tangi, de re tacta loqui, sentire, violare (legem, ius auctoris, etc.), percipere"
+1546,風呂,ふろ,balneum
+1547,プロ,プロ,professionalis
+1548,分,ぶん,"divisio, pars, segmentum"
+1549,文,ぶん,sententia
+1550,雰囲気,ふんいき,"atmosphaera (e.g. musica), animus, ambiens"
+1551,分析,ぶんせき,analysis
+1552,文明,ぶんめい,"civilisatio, cultus"
+1553,分野,ぶんや,"campus, sphaera, regnum, divisio, ramus"
+1554,塀,へい,"murus, saepes"
+1555,平均,へいきん,"aequilibrium, libra, medium, mediocritas"
+1556,平和,へいわ,"pax, concordia"
+1557,別に,べつに,"(non) praecipue, nihil"
+1558,減らす,へらす,"minuere, imminuere, diminuere, abbreviare"
+1559,減る,へる,"minui (magnitudine vel numero), imminui, decrescere"
+1560,ベルト,ベルト,cingulum vestium occidentalium
+1561,変化,へんか,"larva, spectrum, phantasma, terriculum"
+1562,ペンキ,ペンキ,(subst.) pigmentum (nl: pek)
+1563,勉強,べんきょう,"studium, diligentia, pretium remissum, deminutio"
+1564,変更,へんこう,"mutatio, modificatio, alteratio"
+1565,ベンチ,ベンチ,subsellium
+1566,弁当,べんとう,"cibus in capsa, prandium portabile"
+1567,方,ほう,latus
+1568,法,ほう,Lex (lex: Lex X)
+1569,棒,ぼう,"pertica, virga, baculum"
+1570,冒険,ぼうけん,"periculum, ausum, aventura"
+1571,方向,ほうこう,"directio, cursus, via"
+1572,報告,ほうこく,"relatio, informatio"
+1573,宝石,ほうせき,"gemma, lapis pretiosus"
+1574,放送,ほうそう,"emissio radiophonica, diffusio"
+1575,豊富,ほうふ,"abundantia, divitiae, copia, largitas"
+1576,方法,ほうほう,"methodus, modus, via, ratio, ars"
+1577,方々,ほうぼう,"personae, hoc et illud, hinc inde, ubique"
+1578,訪問,ほうもん,"visitatio, salutatio"
+1579,吠える,ほえる,"latrare, ululare, rugire, mugire, clamare"
+1580,ボーイ,ボーイ,puer
+1581,ボート,ボート,linter remis acta
+1582,ホーム,ホーム,"(1) crepido, (2) domus"
+1583,ボール,ボール,"pila, patera"
+1584,他,ほか,alius (praesertim loci et rei)
+1585,外,ほか,"alius locus, reliquum"
+1586,誇り,ほこり,"superbia, gloria"
+1587,埃,ほこり,pulvis
+1588,保証,ほしょう,"cautio, securitas, fiducia, pignus, garantia"
+1589,保存,ほぞん,"conservatio, servatio, repositio, cura"
+1590,程,ほど,"gradus, modus, fines, terminus"
+1591,歩道,ほどう,"via pedestris, ambulacrum, trames"
+1592,仏,ほとけ,"Buddha, misericors persona, imago Buddhica, defuncti"
+1593,骨,ほね,os
+1594,炎,ほのお,flamma
+1595,頬,ほほ,gena
+1596,頬,ほお,gena
+1597,ほぼ,ほぼ,"fere, paene, circiter"
+1598,微笑む,ほほえむ,subridere
+1599,褒める,ほめる,"laudare, admirari, bene loqui de"
+1600,濠,ほり,fossa
+1601,本当,ほんと,"veritas, realitas"
+1602,本当,ほんとう,"veritas, realitas"
+1603,本人,ほんにん,"ipse homo, ipsa persona"
+1604,本物,ほんもの,"res vera, exemplar verum"
+1605,ぼんやり,ぼんやり,"somniculosus, stolidus, obscurus, languidus, vagus"
+1606,間,ま,"spatium, cubiculum, tempus, intervallum"
+1607,まあ,まあ,(femineum) ut ita dicam
+1608,マーケット,マーケット,"forum, mercatus"
+1609,マイク,マイク,microphonum
+1610,迷子,まいご,puer deperditus (erro)
+1611,任せる,まかせる,"committere alii, relinquere"
+1612,幕,まく,"velum, vexillum, actus (in fabula)"
+1613,負け,まけ,"clades, damnum, victus (in certamine)"
+1614,孫,まご,"nepos, neptis"
+1615,まさか,まさか,nequaquam
+1616,まさに,まさに,"recte, certe"
+1617,真面目,まじめ,"diligens, gravis, honestus"
+1618,増す,ます,"augere, crescere"
+1619,先ず,まず,"primum (omnium), initio, circiter, fere, vix (cum verbo negativo)"
+1620,貧しい,まずしい,"pauper, egens"
+1621,マスター,マスター,"dominus, procurator, caupo, magister (e.g. artium, scientiae)"
+1622,ますます,ますます,"magis magisque, in dies"
+1623,又,また,"iterum, et"
+1624,未だ,まだ,"adhuc, etiam, amplius, praeterea"
+1625,街,まち,"(1) oppidum, (2) via, platea"
+1626,間違い,まちがい,error
+1627,松,まつ,"(1) pinus, (2) summus (in ordine trium graduum)"
+1628,真っ赤,まっか,"rubicundus, rubens (de facie)"
+1629,真っ直ぐ,まっすぐ,"rectus (porro), directus, erectus"
+1630,全く,まったく,"vere, revera, omnino, penitus"
+1631,祭,まつり,"festum, convivium"
+1632,学ぶ,まなぶ,"discere (penitus), addiscere, lectiones capere in"
+1633,真似,まね,"imitatio, simulatio, mos, fictio"
+1634,招く,まねく,invitare
+1635,ママ,ママ,mater (infantiliter)
+1636,豆,まめ,"fabae, pisa"
+1637,守る,まもる,"protegere, obedire, custodire, servare (regulas)"
+1638,丸,まる,"circulus, plenus (luna), perfectio, puritas, suffixum nominum navium"
+1639,円,まる,"circulus, pecunia"
+1640,丸い,まるい,"rotundus, circularis, sphaericus"
+1641,まるで,まるで,"prorsus, omnino, penitus"
+1642,回す,まわす,"vertere, circumagere"
+1643,回り,まわり,"circuitus, circumiacentia, circulatio"
+1644,万一,まんいち,"forte, si forte, si quo casu, 10E4:1 probabilitas"
+1645,満足,まんぞく,satisfactio
+1646,身,み,"corpus, pars principalis, ipse, gladius"
+1647,実,み,"fructus, nux, semen, contentum, bonus eventus"
+1648,見送り,みおくり,"prosecutio, valedictio, comitatus"
+1649,味方,みかた,"amicus, socius, fautor"
+1650,見事,みごと,"splendidus, magnificus, pulcher, admirabilis"
+1651,ミス,ミス,"error (culpa, defectus, fallacia), Domina (virgo)"
+1652,満ちる,みちる,"plenum esse, ascendere (aestus), maturescere, exspirare"
+1653,密,みつ,"densus, crassus, secretus, propinquus (intimus)"
+1654,認める,みとめる,"agnoscere, aestimare, probare, fateri, animadvertere"
+1655,皆,みんな,"omnes, quisque, omnis"
+1656,見舞い,みまい,"inquisitio, expressio sympathiae, expressio sollicitudinis"
+1657,土産,みやげ,"donum, memoriale"
+1658,都,みやこ,caput (urbs principalis)
+1659,妙,みょう,"mirus, insolitus"
+1660,明後日,みょうごにち,perendie
+1661,未来,みらい,"futurum (vita, tempus)"
+1662,魅力,みりょく,"venustas, illecebra, gratia"
+1663,見る,みる,"videre, spectare"
+1664,ミルク,ミルク,lac
+1665,無,む,"nihil, nulla res, nil, nullus"
+1666,向かい,むかい,"adversus, oppositus, trans viam, altera pars"
+1667,迎え,むかえ,"occursus, persona missa ad advenientem excipiendum"
+1668,向く,むく,"spectare ad, obvertere se ad"
+1669,向ける,むける,"vertere ad, dirigere"
+1670,無視,むし,"neglectio, ignoratio"
+1671,虫歯,むしば,"caries, putredo dentis, dens cariosus, caries"
+1672,寧ろ,むしろ,"potius, melius, immo"
+1673,結ぶ,むすぶ,"ligare, vincire, connectere"
+1674,無駄,むだ,"vanitas, inutilitas"
+1675,夢中,むちゅう,"stupor, (in) trance, exstasis, delirium, absorptio"
+1676,胸,むね,"pectus, thorax"
+1677,無料,むりょう,"gratis, sine pretio"
+1678,芽,め,germen
+1679,明確,めいかく,"clarificare, explicare, definire"
+1680,命じる,めいじる,"iubere, imperare, nominare"
+1681,名人,めいじん,"magister, peritus"
+1682,命令,めいれい,"iussum, mandatum, decretum, praeceptum, (programmatis) instructio"
+1683,迷惑,めいわく,"molestia, incommodum, taedium"
+1684,飯,めし,"(vulg.) cibi, victus"
+1685,滅多に,めったに,"raro (cum verbo negativo), vix umquam"
+1686,メモ,メモ,"commentarium, memoriale"
+1687,面,めん,"facies, os, superficies, lineamenta faciei, persona, tegumentum faciei, latus vel facies, angulus, pagina"
+1688,綿,めん,"gossypium, fartura"
+1689,免許,めんきょ,"licentia, permissio, diploma"
+1690,面倒,めんどう,"molestia, difficultas, cura, attentio"
+1691,メンバー,メンバー,socius
+1692,申し込む,もうしこむ,"postulare, petitionem facere"
+1693,申し訳,もうしわけ,"excusatio, apologia"
+1694,毛布,もうふ,lodix
+1695,燃える,もえる,ardere
+1696,目的,もくてき,"propositum, finis, scopus, obiectum, intentio"
+1697,目標,もくひょう,"signum, obiectum, scopus"
+1698,木曜,もくよう,dies Iovis
+1699,文字,もじ,"littera (alphabeti), signum scripturae"
+1700,文字,もんじ,"littera (alphabeti), signum scripturae"
+1701,もしも,もしも,si
+1702,持ち上げる,もちあげる,"tollere, sublevare, adulari"
+1703,用いる,もちいる,"uti, usurpare"
+1704,勿論,もちろん,"certe, sane, naturaliter"
+1705,最も,もっとも,"maxime, valde"
+1706,尤も,もっとも,"recte, probabilis, naturalis, sed tamen, quamquam"
+1707,元,もと,"(1) origo, originalis, (2) pristinus"
+1708,基,もと,basis
+1709,素,もと,primus
+1710,戻す,もどす,"restituere, reponere, reddere"
+1711,基づく,もとづく,"niti in, fundari in, deberi, oriri ex"
+1712,求める,もとめる,"quaerere, petere, postulare, velle, optare, indagare, persequi (voluptatem), venari (officium)"
+1713,者,もの,persona
+1714,物音,ものおと,soni
+1715,物語,ものがたり,"fabula, narratio, fama"
+1716,物事,ものごと,"res, omnia"
+1717,模様,もよう,"pictura, forma, figura, exemplar"
+1718,貰う,もらう,accipere
+1719,文句,もんく,"verba, querela"
+1720,やがて,やがて,"mox, brevi, tandem"
+1721,役,やく,"usus, servitium, partes, locus"
+1722,約,やく,"circiter, fere, quidam"
+1723,訳,やく,"sensus, ratio, condiciones, deduci posse, condicio"
+1724,役割,やくわり,"pars, partium assignatio, partes, officia"
+1725,家賃,やちん,merces habitationis
+1726,厄介,やっかい,"molestia, onus, cura, incommodum"
+1727,宿,やど,"deversorium, hospitium"
+1728,雇う,やとう,"conducere, mercede habere"
+1729,屋根,やね,tectum
+1730,やはり,やはり,"etiam, ut putabam, tamen, quamvis, omnino, scilicet"
+1731,破る,やぶる,"rumpere, violare, vincere, frangere, destruere"
+1732,辞める,やめる,"se recipere, munere abire"
+1733,やや,やや,"paulum, ex parte, aliquantum, breve tempus, aliquantisper"
+1734,唯一,ゆいいつ,"unicus, solus, singularis"
+1735,勇気,ゆうき,"animus, fortitudo, virtus, audacia, temeritas"
+1736,有効,ゆうこう,"validitas, copia, efficacia"
+1737,優秀,ゆうしゅう,"praestantia, excellentia"
+1738,優勝,ゆうしょう,"victoria in universum, palma"
+1739,友情,ゆうじょう,"amicitia, sodalitas"
+1740,友人,ゆうじん,amicus
+1741,有能,ゆうのう,"capax, idoneus, efficax, peritia"
+1742,郵便,ゆうびん,"tabellaria, servitium postale"
+1743,夕べ,ゆうべ,vesper
+1744,ユーモア,ユーモア,humor
+1745,有利,ゆうり,"utilis, melior, lucrosus, quaestuosus"
+1746,床,ゆか,pavimentum
+1747,愉快,ゆかい,"iucundus, laetus"
+1748,輸出,ゆしゅつ,exportatio
+1749,譲る,ゆずる,"tradere, cedere, mancipare"
+1750,豊か,ゆたか,"abundans, dives, copiosus, opulentus"
+1751,ゆっくり,ゆっくり,"lente, otiose"
+1752,輸入,ゆにゅう,"importatio, importare, introductio"
+1753,許す,ゆるす,"permittere, sinere, probare"
+1754,夜,よ,"vesper, nox"
+1755,夜明け,よあけ,"aurora, prima lux"
+1756,様,よう,"modus, ratio, genus"
+1757,酔う,よう,"inebriari, vino madere"
+1758,容易,ようい,"facilis, simplex, planus"
+1759,陽気,ようき,"tempestas, caelum, hilaritas"
+1760,要求,ようきゅう,"petitio, postulatio, requisitio"
+1761,用心,ようじん,"cura, cautio, custodia, prudentia"
+1762,様子,ようす,"aspectus, status, species"
+1763,要するに,ようするに,"uno verbo, denique, summa est .., breviter .."
+1764,要素,ようそ,elementum
+1765,要点,ようてん,"caput rei, summa"
+1766,曜日,ようび,dies hebdomadis
+1767,ヨーロッパ,ヨーロッパ,Europa
+1768,予期,よき,"exspectatio, putare eventurum, praedictio"
+1769,横切る,よこぎる,"transire (e.g. brachia), transversare"
+1770,予算,よさん,"aestimatio, ratio sumptuum"
+1771,止す,よす,"desinere, abolere, abdicare, omittere"
+1772,予測,よそく,"praedictio, aestimatio"
+1773,ヨット,ヨット,navigium velis instructum (iacht)
+1774,夜中,よなか,"media nox, nox profunda"
+1775,世の中,よのなか,"societas, mundus, tempora"
+1776,余分,よぶん,"supervacuus, excessus, superfluum"
+1777,予報,よほう,"praedictio, praenuntiatio"
+1778,予防,よぼう,"praecautio, prohibitio, tutela contra"
+1779,読み,よみ,lectio
+1780,嫁,よめ,"nurus, sponsa"
+1781,余裕,よゆう,"superfluum, tranquillitas animi, margo, spatium, tempus, concessio, ambitus, funis"
+1782,より,より,"torsio, filum"
+1783,よると,よると,secundum
+1784,喜び,よろこび,"(a) gaudium, (a) laetitia, exsultatio, voluptas, satisfactio, gratulatio, felicitationes"
+1785,宜しい,よろしい,"(hon.) bonus, bene, recte, satis, optime, fiet, licet, potest"
+1786,よろしく,よろしく,"bene, recte, apte, salutem plurimam, memento mei"
+1787,四,よん,quattuor
+1788,来,らい,",per (10 dies), proximus (annus)"
+1789,ライター,ライター,"accensorium, eques, scriptor"
+1790,楽,らく,"commoditas, quies"
+1791,ラケット,ラケット,"reticulum (pilae), raquetta"
+1792,利益,りえき,"lucra, emolumenta, (politica, oeconomica) utilitas"
+1793,理解,りかい,"intellectus, comprehensio"
+1794,陸,りく,sex (in documentis iuridicis usitatum)
+1795,利口,りこう,"sollers, callidus, perspicax, acutus, sapiens, intellegens"
+1796,離婚,りこん,divortium
+1797,理想,りそう,"exemplar, idea perfecta"
+1798,率,りつ,"ratio, proportio, pars centesima"
+1799,立派,りっぱ,"splendidus, egregius, formosus, elegans, imponens, eminens, legalis, legitimus"
+1800,留学,りゅうがく,studium in terra aliena
+1801,流行,りゅうこう,"in more, novitas, in usu, praevalens"
+1802,量,りょう,"quantitas, copia, volumen, portio (cibi)"
+1803,両替,りょうがえ,"commutatio, nummorum permutatio"
+1804,料金,りょうきん,"pretium, merces, vectura"
+1805,例,れい,"exemplum, specimen, casus"
+1806,礼,れい,gratiarum actio
+1807,礼儀,れいぎ,"mores, urbanitas, ritus"
+1808,冷静,れいせい,"tranquillitas, aequanimitas, frigus, serenitas"
+1809,列,れつ,"ordo, series, linea"
+1810,列車,れっしゃ,tramen (ordinarium)
+1811,レポート,レポート,"relatio, dissertatio"
+1812,練習,れんしゅう,exercitatio
+1813,連想,れんそう,"associatio (idearum), suggestio"
+1814,連続,れんぞく,"continuus, consecutivus, continuitas, perseverans"
+1815,老人,ろうじん,"senes, senex"
+1816,労働,ろうどう,"labor manualis, labor, opus"
+1817,ロケット,ロケット,"loculus, missile"
+1818,論じる,ろんじる,"disputare, disserere, disceptare"
+1819,論争,ろんそう,"controversia, disputatio"
+1820,論文,ろんぶん,"thesis, commentatio, tractatus, dissertatio"
+1821,輪,わ,"anulus, circulus, orbis"
+1822,ワイン,ワイン,vinum
+1823,わがまま,わがまま,"arbitrium, egoismus, contumacia, inoboedientia, libido"
+1824,別れ,わかれ,"discessus, separatio, vale"
+1825,脇,わき,latus
+1826,分ける,わける,"dividere, separare"
+1827,わざと,わざと,de industria
+1828,僅か,わずか,"tantum, solum, paulum, exigua quantitas"
+1829,綿,わた,"gossypium, fartura"
+1830,話題,わだい,"argumentum, materia"
+1831,笑い,わらい,"risus, subrisus"
+1832,割る,わる,"dividere, secare, frangere, bifariam dividere"
+1833,悪口,わるくち,"convicium, iniuria, calumnia, maledictio"
+1834,我々,われわれ,nos
+1835,湾,わん,"sinus, ostium maris"

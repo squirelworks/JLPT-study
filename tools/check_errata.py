@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Check that the errata files point at real rows of the master CSVs.
+
+Every errata row carries the entry number `no` (the 1-based Tanos position in
+its level; the `row` column in `N#-<section>.tsv` and `review-notes-japanese.tsv`,
+`row` in `translation-notes-<lang>.tsv`).  This script verifies that the number
+exists in `N#/<section>/<section>.csv` and that the quoted headword is the
+headword of that row.  Lines whose row is `-` (per-level summary lines) are skipped.
+
+usage: check_errata.py [REPO_ROOT]
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+LEVELS = ("N5", "N4", "N3", "N2", "N1")
+SECTIONS = {"kanji": "kanji", "vocabulary": "vocab"}
+# Grammar notes (translation notes only) use the 1-based position of the entry in
+# N#/grammar/grammar.json, which is also the numeric part of its id (n5-001).
+
+
+def load_master(root: Path, level: str, section: str) -> dict[str, str]:
+    path = root / level / section / f"{section}.csv"
+    with path.open(encoding="utf-8", newline="") as handle:
+        return {row["no"]: row[SECTIONS[section]] for row in csv.DictReader(handle)}
+
+
+def read_tsv(path: Path) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE))
+
+
+def check(root: Path) -> list[str]:
+    errors: list[str] = []
+    masters = {
+        (level, section): load_master(root, level, section)
+        for level in LEVELS
+        for section in SECTIONS
+        if (root / level / section / f"{section}.csv").is_file()
+    }
+    for level in LEVELS:
+        grammar = root / level / "grammar" / "grammar.json"
+        if grammar.is_file():
+            entries = json.loads(grammar.read_text(encoding="utf-8"))
+            masters[(level, "grammar")] = {
+                str(index): entry["pattern"] for index, entry in enumerate(entries, start=1)
+            }
+    errata = root / "errata"
+
+    def verify(source: Path, level: str, section: str, row: str, headword: str, line: int) -> None:
+        if row.strip() == "-":
+            return
+        master = masters.get((level, section))
+        if master is None:
+            errors.append(f"{source.name}:{line}: no master for {level} {section}")
+        elif row not in master:
+            errors.append(f"{source.name}:{line}: {level} {section} has no entry no={row}")
+        elif master[row] != headword:
+            errors.append(
+                f"{source.name}:{line}: {level} {section} no={row} is {master[row]!r}, errata say {headword!r}"
+            )
+
+    for level in LEVELS:
+        for section in SECTIONS:
+            path = errata / f"{level}-{section}.tsv"
+            if path.is_file():
+                for line, row in enumerate(read_tsv(path), start=2):
+                    verify(path, level, section, row["row"], row["headword"], line)
+    notes = errata / "review-notes-japanese.tsv"
+    if notes.is_file():
+        for line, row in enumerate(read_tsv(notes), start=2):
+            verify(notes, row["level"], row["section"], row["row"], row["headword"], line)
+    for path in sorted(errata.glob("translation-notes-*.tsv")):
+        for line, row in enumerate(read_tsv(path), start=2):
+            verify(path, row["level"], row["section"], row["row"], row["headword"], line)
+    return errors
+
+
+def main(argv: list[str] | None = None) -> int:
+    root = Path(argv[0] if argv else Path(__file__).resolve().parents[1])
+    errors = check(root)
+    for error in errors[:50]:
+        print(f"error: {error}", file=sys.stderr)
+    if len(errors) > 50:
+        print(f"... {len(errors) - 50} more", file=sys.stderr)
+    if errors:
+        return 1
+    print(f"{root}: errata rows match the master entry numbers")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

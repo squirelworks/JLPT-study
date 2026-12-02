@@ -163,6 +163,9 @@ TOC_HEADING = {
     "mongolian": "Гарчиг",
 }
 
+# Heading of the number column in kanji and vocabulary tables (same as the grammar contents).
+NUMBER_HEADER = "#"
+
 KANJI_HEADERS = {
     "japanese": ("漢字", "音読み", "訓読み", "説明"),
     "english": ("Kanji", "On-yomi", "Kun-yomi", "Explainer"),
@@ -198,13 +201,13 @@ VOCAB_HEADERS = {
 CSV_SPECS = {
     "vocabulary": {
         "filename": "vocabulary.csv",
-        "columns": ["vocab", "reading", "explainer"],
-        "keys": ["vocab", "reading"],
+        "columns": ["no", "vocab", "reading", "explainer"],
+        "keys": ["no", "vocab", "reading"],
     },
     "kanji": {
         "filename": "kanji.csv",
-        "columns": ["kanji", "on-yomi", "kun-yomi", "explainer"],
-        "keys": ["kanji", "on-yomi", "kun-yomi"],
+        "columns": ["no", "kanji", "on-yomi", "kun-yomi", "explainer"],
+        "keys": ["no", "kanji", "on-yomi", "kun-yomi"],
     },
 }
 
@@ -313,6 +316,12 @@ def validate_tree(root: Path, strict: bool) -> tuple[list[str], list[str]]:
                     f"{master_path}: columns {master_fields} != {spec['columns']}"
                 )
                 continue
+            for index, master_row in enumerate(master_rows, start=1):
+                if master_row.get("no", "") != str(index):
+                    errors.append(
+                        f"{master_path}:{index + 1}: no {master_row.get('no', '')!r}, expected {index}"
+                    )
+                    break
             missing = [lang for lang, path in copies.items() if not path.is_file()]
             if missing:
                 message = f"{level}/{section}: no CSV for {', '.join(missing)}"
@@ -484,6 +493,7 @@ article header {{ background: #eef1f6; border-bottom: 1px solid #888; padding: 5
 .lab {{ flex: 0 0 6.4em; font-weight: bold; color: #345; font-size: 10pt; padding-inline-end: 6px; }}
 .val {{ flex: 1; }}
 ul {{ margin: 0; padding-inline-start: 1.1em; }}
+th.no, td.no {{ width: 2.6em; text-align: center; white-space: nowrap; color: #444; }}
 .tocTable td, .tocTable th {{ white-space: nowrap; overflow: hidden; padding: 2px 6px; font-size: 10pt; }}
 .tocTable td.num, .tocTable th.num {{ width: 2.2em; text-align: center; }}
 .tocTable td.pat, .tocTable th.pat {{ width: 30%; max-width: 30%; }}
@@ -631,13 +641,21 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
 
 
 def table_html(title: str, headers: tuple[str, ...], records: list[list[str]], lang: str) -> str:
-    head = "".join(f"<th>{escape(header)}</th>" for header in headers)
-    # Headword and reading columns stay left to right; the explainer follows the page.
+    # The first column is the Tanos list number (`no`), a narrow column of its own.
+    head = "".join(
+        f'<th class="no">{escape(header)}</th>' if index == 0 else f"<th>{escape(header)}</th>"
+        for index, header in enumerate(headers)
+    )
+    # Number, headword and reading columns stay left to right; the explainer follows the page.
     ltr_cells = len(headers) - 1
     body_rows = []
     for record in records:
         cells = "".join(
-            f"<td>{ltr(cell) if index < ltr_cells else escape(cell)}</td>"
+            (
+                f'<td class="no">{escape(cell)}</td>'
+                if index == 0
+                else f"<td>{ltr(cell) if index < ltr_cells else escape(cell)}</td>"
+            )
             for index, cell in enumerate(record)
         )
         body_rows.append(f"<tr>{cells}</tr>")
@@ -659,13 +677,14 @@ def csv_html(root: Path, level: str, lang: str, section: str) -> str | None:
     _fields, rows = read_csv(path)
     title = f"{level} {SECTION_TITLE[section][lang]}"
     if section == "kanji":
-        headers = KANJI_HEADERS[lang]
+        headers = (NUMBER_HEADER, *KANJI_HEADERS[lang])
         records = [
-            [row["kanji"], row["on-yomi"], row["kun-yomi"], row["explainer"]] for row in rows
+            [row["no"], row["kanji"], row["on-yomi"], row["kun-yomi"], row["explainer"]]
+            for row in rows
         ]
     else:
-        headers = VOCAB_HEADERS[lang]
-        records = [[row["vocab"], row["reading"], row["explainer"]] for row in rows]
+        headers = (NUMBER_HEADER, *VOCAB_HEADERS[lang])
+        records = [[row["no"], row["vocab"], row["reading"], row["explainer"]] for row in rows]
     return table_html(title, headers, records, lang)
 
 

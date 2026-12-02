@@ -2,10 +2,13 @@
 """Validate the master and language CSVs.
 
 For every level N5..N1 and section (kanji, vocabulary):
-  * the Japanese master (N#/<section>/<section>.csv) has the right header, no
-    empty key columns (kanji / vocab and, for vocabulary, reading) and no ragged rows;
+  * the Japanese master (N#/<section>/<section>.csv) has the right header, a
+    `no` column numbering the rows 1..N in order (the Tanos position in the
+    level), no empty key columns (kanji / vocab and, for vocabulary, reading)
+    and no ragged rows;
   * every language copy (N#/<section>/<lang>/<section>.csv) has the same header,
-    the same number of rows and identical non-explainer columns, in order.
+    the same number of rows, the same `no` on every row, and identical
+    non-explainer columns, in order.
 Prints explainer completion (non-empty explainers / rows) per file.
 Exit status 1 on any structural problem; incomplete explainers are only
 reported, unless --strict is given.
@@ -20,8 +23,8 @@ LANGS = [
     'russian', 'vietnamese', 'greek', 'hindi', 'arabic', 'kazakh', 'mongolian',
 ]
 SECTIONS = {
-    'kanji': ['kanji', 'on-yomi', 'kun-yomi', 'explainer'],
-    'vocabulary': ['vocab', 'reading', 'explainer'],
+    'kanji': ['no', 'kanji', 'on-yomi', 'kun-yomi', 'explainer'],
+    'vocabulary': ['no', 'vocab', 'reading', 'explainer'],
 }
 
 def load(path):
@@ -42,6 +45,9 @@ def main():
         for n, r in enumerate(body, 2):
             if len(r) != len(header):
                 errors.append(f'{path}:{n}: {len(r)} columns, expected {len(header)}')
+        for n, r in enumerate(body, 2):
+            if len(r) == len(header) and r[0] != str(n - 1):
+                errors.append(f'{path}:{n}: no is {r[0]!r}, expected {n - 1} (numbers run 1..N in order)')
         return body
 
     for lv in LEVELS:
@@ -53,7 +59,7 @@ def main():
             master = check(load(mpath), header, mpath)
             if master is None:
                 continue
-            keycols = 1 if sec == 'kanji' else 2
+            keycols = 2 if sec == 'kanji' else 3  # no + kanji / no + vocab + reading
             for n, r in enumerate(master, 2):
                 if len(r) == len(header) and any(not r[c].strip() for c in range(keycols)):
                     errors.append(f'{mpath}:{n}: empty key column in {r}')

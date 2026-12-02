@@ -7,6 +7,10 @@ With --lang, writes the language copy N#/<section>/<lang>/<section>.csv instead
 of the master: same rows and non-explainer columns, explainers from DIR.  A
 section is only written when DIR has an explainer for every row.
 
+Every CSV starts with a `no` column: the row's 1-based position in the Tanos
+list for its level (restarting at 1 per level).  It is the same in every
+language copy and is what the errata files call `row`.
+
 SRC_DIR holds vocab.N#.tsv (tools/extract_tanos.py output: vocab, kana, English)
 and kanji.N#.tsv (kanji, onyomi, kunyomi, English).  The Tanos English gloss is
 NOT written to the repo; it is only a reference for writing the Japanese
@@ -57,11 +61,11 @@ def main():
             ex = read_expl(expl, kind, lv)
             if kind == 'vocab':
                 rows = clean_vocab(rows)
-                header, name, sec = ['vocab', 'reading', 'explainer'], 'vocabulary', 'vocabulary'
-                data = [[v, r, ex.get(i, '')] for i, (v, r, _) in enumerate(rows, 1)]
+                header, name, sec = ['no', 'vocab', 'reading', 'explainer'], 'vocabulary', 'vocabulary'
+                data = [[str(i), v, r, ex.get(i, '')] for i, (v, r, _) in enumerate(rows, 1)]
             else:
-                header, name, sec = ['kanji', 'on-yomi', 'kun-yomi', 'explainer'], 'kanji', 'kanji'
-                data = [[k, on, kun, ex.get(i, '')] for i, (k, on, kun, _) in enumerate(rows, 1)]
+                header, name, sec = ['no', 'kanji', 'on-yomi', 'kun-yomi', 'explainer'], 'kanji', 'kanji'
+                data = [[str(i), k, on, kun, ex.get(i, '')] for i, (k, on, kun, _) in enumerate(rows, 1)]
             if lang and any(not r[-1] for r in data):
                 continue
             d = os.path.join(ROOT, f'N{lv}', sec, lang) if lang else os.path.join(ROOT, f'N{lv}', sec)
