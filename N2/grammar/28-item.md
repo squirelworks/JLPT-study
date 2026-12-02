@@ -1,15 +1,18 @@
 # いよいよ
 
-**Meaning:** Finally / at last.
+**Meaning:** At last; finally; more and more.
 
-**Formation:** いよいよ
+**Formation:** いよいよ + Verb
 
 **Notes:**
-- Culmination of a long process.
+- Used when something long-awaited is about to happen.
+- Can also mean “increasingly.”
 
 **Examples:**
-- いよいよ春が来ました。 — Spring has finally come.
+- いよいよ試合が始まる。 — The match is finally starting.
+- いよいよ卒業だ。 — It’s finally graduation.
+- いよいよ寒くなってきた。 — It’s getting colder and colder.
 
-**Related:** 
+**Related:** とうとう, ついに.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

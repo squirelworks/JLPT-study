@@ -1,15 +1,18 @@
 # いつのまにか
 
-**Meaning:** Before one realizes / unnoticed.
+**Meaning:** Before one knows it; unnoticed; without realizing.
 
-**Formation:** いつのまにか
+**Formation:** いつのまにか + Sentence
 
 **Notes:**
-- Something happens without awareness.
+- Indicates that something happened gradually without the speaker noticing.
+- Often used for the passage of time or subtle changes.
 
 **Examples:**
-- いつのまにか年が明けていました。 — Before I knew it, the year had ended.
+- いつのまにか春になっていた。 — Before I knew it, it was spring.
+- いつのまにか眠ってしまった。 — I fell asleep without realizing it.
+- いつのまにか彼は帰っていた。 — He had left before I noticed.
 
-**Related:** 
+**Related:** 知らないうちに, いつしか.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
