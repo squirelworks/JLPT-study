@@ -12,3 +12,53 @@ N4	vocabulary	266	しかる	a particular	зэмлэх	English says a particular;
 N4	vocabulary	492	林	woods,forester	төгөл	"forester" does not belong to 林; Japanese meaning is a grove
 N4	vocabulary	515	ビル	building or bill	өндөр том барилга	English adds "bill"; Japanese meaning is a tall building
 N4	vocabulary	529	舟	ship	завь	English says ship; Japanese explainer is a small boat
+N3	kanji	7	合	fit, suit, join, 0.1	таарах, нийлүүлэх, хэд хэдийг нэг болгох	English ends with a stray "0.1"; Japanese meaning is to fit or join
+N3	kanji	72	参	nonplussed, three, going, coming, visiting, visit, be defeated, die, be madly in love	ирэх, оролцох, цуглаанд нэгдэх	English mixes senses that do not fit 参; Japanese meaning is to come and join a gathering
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	хасах, зайлуулах, хаях	"division (x, 3)" is a garbled formula; Japanese meaning is to remove
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	гунигтай, уйлахыг хүссэн мэдрэмж	jail cell does not belong to 悲; Japanese meaning is sad
+N3	vocabulary	63	いえ	TODO same as いいえ?	үгүй	English is a TODO pointing at いいえ; Japanese meaning is no
+N3	vocabulary	116	命	command,decree,life,destiny	амьдрал, амьдрахад хэрэгтэй зүйл	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards,since then,in the future	ард, нурууны зүг	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family,distinguished family	байрны эзэн	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	бүс	conduction band is not おび; the headword is a sash
+N3	vocabulary	250	カード	card,curd	карт	English adds curd beside card; Japanese meaning is a card
+N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	мөнгө, шар гялалзсан металл	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	хээ, зан чанар	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	даавуу, зуурмаг	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	хүчтэй	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady,lady in waiting	хэлтэс	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland,grand,(electrical) ground	спортын талбай	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping,serving	хамгийн эрчтэй үе	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	дороос нь тулах	English gives blocked/choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	мөнгө, цаасан мөнгө	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	муж, аймаг	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	925	角	horn	булан	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change,to be of use,to reach to	хийх, (「～にする」 хэлбэрээр) төлөв болгох	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	амьд амьтан	English says raw food; headword means a living thing
+N3	vocabulary	1009	そっと	face of the earth	чимээгүй, аяархан	English says face of the earth; headword means softly or quietly
+N3	vocabulary	1015	側	side,edge,third person	ойрхон, яг хажууд	third person does not match そば, which means beside or near
+N3	vocabulary	1056	ダイヤ	(1) dyer,(2) diagram,(3) (railway) schedule,(4) diamond	алмаз, галт тэрэгний хуваарь	English sense dyer is wrong; Japanese meaning is diamond and a railway schedule
+N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	зөвхөн, багахан	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number,couple,man and wife,friend	хааяа, ховор	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1191	で	outflow,coming (going) out,graduate (of)	газар, хэрэгсэл, шалтгааны туслах үг	English gives senses of the noun 出; で is a particle
+N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	сэдэв гаргах үг	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child,servant,foolishness	яаж	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	гуйя	English says copper coin; どうか is a plea
+N3	vocabulary	1300	なお	straight,mischief,ordinary,common	цаашлаад, тэгсэн ч	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change,to be of use,to reach to	болох	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	олон хүнд таалагдах байдал	English says sign of life; reading にんき is popularity
+N3	vocabulary	1353	ね	value,price,cost,worth,merit	үнэ	English gives the gloss of 値; the particle ね is not that noun
+N3	vocabulary	1362	熱中	nuts!,enthusiasm,zeal,mania	нэг зүйлд бүрэн автах	English starts with nuts!, which is not a sense of 熱中
+N3	vocabulary	1369	能	being skilled in,nicely,properly	чаддаг зүйл, ур чадвар	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear,put on (sword)	тийм	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag,bug	цүнх	English adds bug beside bag; Japanese meaning is a bag
+N3	vocabulary	1503	無	nothing,naught,nil,zero	үгүй, 「無」-тэй үг	zero and nil fit む; ぶ is the negative prefix
+N3	vocabulary	1528	縁	a means, e.g. of living	ирмэг	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	хүрэх, жаахан ярианд гаргах	English ends in a cut-off fragment; Japanese meaning used
+N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	хэлбэр, төрх өөрчлөгдөх	English gives goblin senses; reading へんか is change
+N3	vocabulary	1679	明確	clear up,clarify,define	тод, эргэлзээгүй	English gives verb senses; 明確 is clear and definite
+N3	vocabulary	1709	素	prime	зүйл хийх үндэс	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	хүсэж хайх, гуйх	English ends with a dangling comma; Japanese meaning used
+N3	vocabulary	1782	より	twist,ply	бусадтай харьцуулах суурийг илэрхийлэх үг	twist and ply do not fit the particle より
+N3	vocabulary	1788	来	,for (10 days),next (year)	дараагийн	English begins with a comma and is cut off; Japanese meaning is next
+N3	vocabulary	1794	陸	six (used in legal documents)	газар	six in legal documents is ろく; りく is land
