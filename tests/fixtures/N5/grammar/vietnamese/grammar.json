@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "Đây là một quyển sách."
+      }
+    ],
+    "related": [],
+    "meaning": "Hệ từ lịch sự.",
+    "notes": [
+      "Dạng lịch sự của だ."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "Tôi cũng là học sinh."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "Cũng.",
+    "notes": [
+      "Thường thay は."
+    ]
+  }
+]

@@ -1,7 +1,9 @@
 """Build JLPT study PDFs and check language copies against the master CSVs.
 
 Japanese content lives at the section root. Other languages live in
-``english/``, ``chinese/``, ``korean/``, ``german/``, and ``latin/``.
+``english/``, ``chinese/``, ``korean/``, ``german/``, ``latin/``,
+``russian/``, ``vietnamese/``, ``greek/``, ``hindi/``, ``arabic/``,
+``kazakh/``, and ``mongolian/``.
 Grammar is ``grammar.json``. Kanji and vocabulary are CSVs.
 """
 
@@ -25,7 +27,21 @@ from html import escape
 from pathlib import Path
 
 LEVELS = ("N5", "N4", "N3", "N2", "N1")
-LANG_FOLDERS = ("english", "chinese", "korean", "german", "latin")
+LANG_FOLDERS = (
+    "english",
+    "chinese",
+    "korean",
+    "german",
+    "latin",
+    "russian",
+    "vietnamese",
+    "greek",
+    "hindi",
+    "arabic",
+    "kazakh",
+    "mongolian",
+)
+RTL_LANGS = frozenset({"arabic"})
 LANGUAGES = ("japanese",) + LANG_FOLDERS
 
 LANG_LABEL = {
@@ -35,6 +51,13 @@ LANG_LABEL = {
     "korean": "Korean",
     "german": "German",
     "latin": "Latin",
+    "russian": "Russian",
+    "vietnamese": "Vietnamese",
+    "greek": "Greek",
+    "hindi": "Hindi",
+    "arabic": "Arabic",
+    "kazakh": "Kazakh",
+    "mongolian": "Mongolian",
 }
 
 LANG_HTML = {
@@ -44,6 +67,13 @@ LANG_HTML = {
     "korean": "ko",
     "german": "de",
     "latin": "la",
+    "russian": "ru",
+    "vietnamese": "vi",
+    "greek": "el",
+    "hindi": "hi",
+    "arabic": "ar",
+    "kazakh": "kk",
+    "mongolian": "mn",
 }
 
 FONT_STACK = {
@@ -53,6 +83,13 @@ FONT_STACK = {
     "korean": '"Noto Sans CJK KR", "Noto Sans CJK JP", "Noto Sans", sans-serif',
     "german": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
     "latin": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "russian": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "vietnamese": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "greek": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "hindi": '"Noto Sans Devanagari", "Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "arabic": '"Noto Sans Arabic", "Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "kazakh": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "mongolian": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
 }
 
 # Japanese slug is the filename section, so one language's PDFs sort and bundle cleanly.
@@ -70,6 +107,13 @@ SECTION_TITLE = {
         "korean": "문법",
         "german": "Grammatik",
         "latin": "Grammatica",
+        "russian": "Грамматика",
+        "vietnamese": "Ngữ pháp",
+        "greek": "Γραμματική",
+        "hindi": "व्याकरण",
+        "arabic": "قواعد",
+        "kazakh": "Грамматика",
+        "mongolian": "Дүрэм",
     },
     "kanji": {
         "japanese": "漢字",
@@ -78,6 +122,13 @@ SECTION_TITLE = {
         "korean": "한자",
         "german": "Kanji",
         "latin": "Kanji",
+        "russian": "Кандзи",
+        "vietnamese": "Hán tự",
+        "greek": "Κάντζι",
+        "hindi": "कांजी",
+        "arabic": "كانجي",
+        "kazakh": "Кандзи",
+        "mongolian": "Ханз",
     },
     "vocabulary": {
         "japanese": "語彙",
@@ -86,6 +137,13 @@ SECTION_TITLE = {
         "korean": "어휘",
         "german": "Wortschatz",
         "latin": "Vocabula",
+        "russian": "Лексика",
+        "vietnamese": "Từ vựng",
+        "greek": "Λεξιλόγιο",
+        "hindi": "शब्दावली",
+        "arabic": "مفردات",
+        "kazakh": "Лексика",
+        "mongolian": "Үгийн сан",
     },
 }
 
@@ -96,6 +154,13 @@ TOC_HEADING = {
     "korean": "차례",
     "german": "Inhalt",
     "latin": "Index",
+    "russian": "Содержание",
+    "vietnamese": "Mục lục",
+    "greek": "Περιεχόμενα",
+    "hindi": "अनुक्रम",
+    "arabic": "المحتويات",
+    "kazakh": "Мазмұны",
+    "mongolian": "Гарчиг",
 }
 
 KANJI_HEADERS = {
@@ -105,6 +170,13 @@ KANJI_HEADERS = {
     "korean": ("한자", "음독", "훈독", "설명"),
     "german": ("Kanji", "On-Lesung", "Kun-Lesung", "Erklärung"),
     "latin": ("Kanji", "Lectio Sinica", "Lectio Iaponica", "Explicatio"),
+    "russian": ("Кандзи", "Он", "Кун", "Значение"),
+    "vietnamese": ("Hán tự", "Âm Hán", "Âm Nhật", "Nghĩa"),
+    "greek": ("Κάντζι", "Ον", "Κουν", "Σημασία"),
+    "hindi": ("कांजी", "ऑन", "कुन", "अर्थ"),
+    "arabic": ("كانجي", "أون", "كون", "المعنى"),
+    "kazakh": ("Кандзи", "Он", "Кун", "Мағына"),
+    "mongolian": ("Ханз", "Он", "Кун", "Утга"),
 }
 
 VOCAB_HEADERS = {
@@ -114,6 +186,13 @@ VOCAB_HEADERS = {
     "korean": ("어휘", "읽기", "설명"),
     "german": ("Wort", "Lesung", "Erklärung"),
     "latin": ("Vocabulum", "Lectio", "Explicatio"),
+    "russian": ("Слово", "Чтение", "Значение"),
+    "vietnamese": ("Từ", "Cách đọc", "Nghĩa"),
+    "greek": ("Λέξη", "Ανάγνωση", "Σημασία"),
+    "hindi": ("शब्द", "पढ़ना", "अर्थ"),
+    "arabic": ("الكلمة", "القراءة", "المعنى"),
+    "kazakh": ("Сөз", "Оқу", "Мағына"),
+    "mongolian": ("Үг", "Уншлага", "Утга"),
 }
 
 CSV_SPECS = {
@@ -136,6 +215,13 @@ HEADING_RE = {
     "korean": re.compile(r"\*\*의미[:：]"),
     "german": re.compile(r"\*\*Bedeutung:"),
     "latin": re.compile(r"\*\*Significatio:"),
+    "russian": re.compile(r"\*\*Значение:"),
+    "vietnamese": re.compile(r"\*\*Nghĩa:"),
+    "greek": re.compile(r"\*\*Σημασία:"),
+    "hindi": re.compile(r"\*\*अर्थ:"),
+    "arabic": re.compile(r"\*\*المعنى:"),
+    "kazakh": re.compile(r"\*\*Мағына:"),
+    "mongolian": re.compile(r"\*\*Утга:"),
 }
 
 # Not a Tanos row. です is already item 01. Kept only in the English folder.
@@ -147,6 +233,13 @@ LANG_INDEX_LINKS = (
     "korean/index.md",
     "german/index.md",
     "latin/index.md",
+    "russian/index.md",
+    "vietnamese/index.md",
+    "greek/index.md",
+    "hindi/index.md",
+    "arabic/index.md",
+    "kazakh/index.md",
+    "mongolian/index.md",
 )
 
 ROW_RE = re.compile(
@@ -307,7 +400,12 @@ def check_grammar_json(root: Path) -> list[str]:
         if validator:
             for err in validator.iter_errors(master):
                 errors.append(f"{master_path}: {err.message}")
-        for lang in LANG_FOLDERS:
+        started = [
+            lang
+            for lang in LANG_FOLDERS
+            if any((root / level / "grammar" / lang / "grammar.json").is_file() for level in levels)
+        ]
+        for lang in started:
             path = root / level / "grammar" / lang / "grammar.json"
             if not path.is_file():
                 errors.append(f"missing {path}")
@@ -343,7 +441,9 @@ def require_cjk_font() -> None:
         raise SystemExit(
             "Noto Sans CJK is required so Japanese, Chinese, and Korean render. "
             "Install it with: sudo apt-get install fonts-noto-cjk fonts-noto-core\n"
-            "The PDF uses Noto Sans CJK JP/SC/KR, and Noto Sans for German and Latin."
+            "The PDF uses Noto Sans CJK JP/SC/KR, Noto Sans for Latin, Vietnamese, "
+            "Cyrillic and Greek, Noto Sans Devanagari for Hindi, and Noto Sans Arabic "
+            "for Arabic. Those faces ship in fonts-noto-cjk and fonts-noto-core."
         )
 
 
@@ -351,10 +451,16 @@ def pdf_filename(level: str, section: str, lang: str) -> str:
     return f"{level}-{SECTION_SLUG[section]}-{LANG_LABEL[lang]}.pdf"
 
 
+def ltr(text: str) -> str:
+    """Keep Japanese patterns, readings and example sentences left to right."""
+    return f'<bdi dir="ltr">{escape(text)}</bdi>'
+
+
 def html_document(title: str, body: str, lang: str) -> str:
     stack = FONT_STACK[lang]
+    direction = "rtl" if lang in RTL_LANGS else "ltr"
     return f"""<!DOCTYPE html>
-<html lang="{LANG_HTML[lang]}">
+<html lang="{LANG_HTML[lang]}" dir="{direction}">
 <head>
 <meta charset="utf-8">
 <title>{escape(title)}</title>
@@ -364,27 +470,28 @@ body {{ font-family: {stack}; font-size: 11pt; line-height: 1.45; color: #111; }
 h1 {{ font-size: 18pt; margin: 0 0 0.4em; }}
 h2 {{ font-size: 13pt; margin: 0.8em 0 0.3em; }}
 table {{ width: 100%; border-collapse: collapse; margin: 0.4em 0 0.8em; }}
-th, td {{ border: 1px solid #444; padding: 3px 6px; vertical-align: top; text-align: left; }}
+th, td {{ border: 1px solid #444; padding: 3px 6px; vertical-align: top; text-align: start; }}
 th {{ background: #f0f0f0; }}
 thead {{ display: table-header-group; }}
 tr {{ page-break-inside: avoid; }}
 .toc {{ page-break-after: always; }}
-article {{ margin: 0 0 1em; border: 1px solid #888; border-radius: 4px; page-break-inside: avoid; overflow: hidden; }}
+article {{ margin: 0 0 1em; border: 1px solid #888; border-radius: 4px; page-break-inside: avoid; }}
 article header {{ background: #eef1f6; border-bottom: 1px solid #888; padding: 5px 8px; page-break-after: avoid; }}
-.numbox {{ display: inline-block; min-width: 2.2em; text-align: center; border: 1.5px solid #222; border-radius: 3px; background: #fff; font-weight: bold; font-size: 11pt; padding: 1px 4px; margin-right: 8px; }}
+.numbox {{ display: inline-block; min-width: 2.2em; text-align: center; border: 1.5px solid #222; border-radius: 3px; background: #fff; font-weight: bold; font-size: 11pt; padding: 1px 4px; margin-inline-end: 8px; }}
 .pattern {{ font-size: 15pt; font-weight: bold; }}
 .blk {{ display: flex; padding: 4px 8px; border-top: 1px solid #ddd; }}
 .blk:first-of-type {{ border-top: none; }}
-.lab {{ flex: 0 0 6.4em; font-weight: bold; color: #345; font-size: 10pt; padding-right: 6px; }}
+.lab {{ flex: 0 0 6.4em; font-weight: bold; color: #345; font-size: 10pt; padding-inline-end: 6px; }}
 .val {{ flex: 1; }}
-ul {{ margin: 0; padding-left: 1.1em; }}
+ul {{ margin: 0; padding-inline-start: 1.1em; }}
 .tocTable td, .tocTable th {{ white-space: nowrap; overflow: hidden; padding: 2px 6px; font-size: 10pt; }}
 .tocTable td.num, .tocTable th.num {{ width: 2.2em; text-align: center; }}
 .tocTable td.pat, .tocTable th.pat {{ width: 30%; max-width: 30%; }}
 .tocTable td.lbl {{ width: 55%; max-width: 0; text-overflow: ellipsis; }}
-.tocTable td.pg, .tocTable th.pg {{ width: 3em; text-align: right; }}
+.tocTable td.pg, .tocTable th.pg {{ width: 3em; text-align: end; }}
 .tocTable a {{ color: #111; text-decoration: none; }}
 a.pgref::after {{ content: target-counter(attr(href), page); }}
+bdi[dir="ltr"] {{ unicode-bidi: isolate; }}
 </style>
 </head>
 <body>
@@ -408,6 +515,13 @@ GRAMMAR_LABELS = {
     "korean": ("의미", "접속", "주의", "예문", "관련"),
     "german": ("Bedeutung", "Bildung", "Hinweise", "Beispiele", "Verwandtes"),
     "latin": ("Significatio", "Formatio", "Notae", "Exempla", "Cognata"),
+    "russian": ("Значение", "Образование", "Примечания", "Примеры", "Связанное"),
+    "vietnamese": ("Nghĩa", "Cấu tạo", "Lưu ý", "Ví dụ", "Liên quan"),
+    "greek": ("Σημασία", "Σχηματισμός", "Σημειώσεις", "Παραδείγματα", "Σχετικά"),
+    "hindi": ("अर्थ", "रचना", "टिप्पणी", "उदाहरण", "संबंधित"),
+    "arabic": ("المعنى", "التكوين", "ملاحظات", "أمثلة", "مرتبط"),
+    "kazakh": ("Мағына", "Құрылымы", "Ескертпе", "Мысалдар", "Байланысты"),
+    "mongolian": ("Утга", "Бүтэц", "Тэмдэглэл", "Жишээ", "Холбоотой"),
 }
 
 
@@ -438,6 +552,13 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "korean": "문형",
         "german": "Muster",
         "latin": "Forma",
+        "russian": "Модель",
+        "vietnamese": "Mẫu",
+        "greek": "Τύπος",
+        "hindi": "रूप",
+        "arabic": "النمط",
+        "kazakh": "Үлгі",
+        "mongolian": "Хэв",
     }[lang]
     meaning_by_id = {row["id"]: row.get("meaning", "") for row in entries}
     page_heading = {
@@ -447,10 +568,17 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         "korean": "쪽",
         "german": "Seite",
         "latin": "Pagina",
+        "russian": "Страница",
+        "vietnamese": "Trang",
+        "greek": "Σελίδα",
+        "hindi": "पृष्ठ",
+        "arabic": "الصفحة",
+        "kazakh": "Бет",
+        "mongolian": "Хуудас",
     }[lang]
     toc_rows = "\n".join(
         f"<tr><td class=\"num\">{escape(row['id'].split('-')[1])}</td>"
-        f'<td class="pat"><a href="#{escape(row["id"])}">{escape(row["pattern"])}</a></td>'
+        f'<td class="pat"><a href="#{escape(row["id"])}">{ltr(row["pattern"])}</a></td>'
         f'<td class="lbl">{escape(meaning_by_id.get(row["id"], ""))}</td>'
         f'<td class="pg"><a class="pgref" href="#{escape(row["id"])}"></a></td></tr>'
         for row in master
@@ -461,7 +589,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         notes = "".join(f"<li>{escape(note)}</li>" for note in entry.get("notes") or [])
         examples = []
         for example in entry.get("examples") or []:
-            line = escape(example.get("ja", ""))
+            line = ltr(example.get("ja", ""))
             gloss = example.get("translation") or ""
             if gloss:
                 line += " — " + escape(gloss)
@@ -470,7 +598,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         for rel_id in entry.get("related") or []:
             target = by_id.get(rel_id)
             label = target["pattern"] if target else rel_id
-            related.append(escape(label))
+            related.append(ltr(label) if target else escape(rel_id))
         def block(label: str, inner: str) -> str:
             return f'<div class="blk"><div class="lab">{escape(label)}</div><div class="val">{inner}</div></div>'
 
@@ -478,9 +606,9 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         parts = [
             f'<article id="{escape(entry["id"])}">'
             f'<header><span class="numbox">{escape(number)}</span>'
-            f'<span class="pattern">{escape(entry["pattern"])}</span></header>',
+            f'<span class="pattern">{ltr(entry["pattern"])}</span></header>',
             block(meaning_l, escape(entry.get("meaning", ""))),
-            block(formation_l, escape(entry.get("formation", ""))),
+            block(formation_l, ltr(entry.get("formation", ""))),
         ]
         if notes:
             parts.append(block(notes_l, f"<ul>{notes}</ul>"))
@@ -504,9 +632,14 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
 
 def table_html(title: str, headers: tuple[str, ...], records: list[list[str]], lang: str) -> str:
     head = "".join(f"<th>{escape(header)}</th>" for header in headers)
+    # Headword and reading columns stay left to right; the explainer follows the page.
+    ltr_cells = len(headers) - 1
     body_rows = []
     for record in records:
-        cells = "".join(f"<td>{escape(cell)}</td>" for cell in record)
+        cells = "".join(
+            f"<td>{ltr(cell) if index < ltr_cells else escape(cell)}</td>"
+            for index, cell in enumerate(record)
+        )
         body_rows.append(f"<tr>{cells}</tr>")
     body = (
         f'<p class="intro">{escape(PDF_INTRO)}</p>'

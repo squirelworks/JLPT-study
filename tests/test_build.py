@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 from check_disclaimer import scan
 from check_grammar_names import check as check_names
-from jlptbuild import PDF_INTRO, build_tree, check_grammar_json
+from jlptbuild import PDF_INTRO, build_tree, check_grammar_json, html_document
 
 
 class GrammarTests(unittest.TestCase):
@@ -60,6 +60,13 @@ class GrammarTests(unittest.TestCase):
                 ("korean", "정중"),
                 ("german", "Höflich"),
                 ("latin", "urbana"),
+                ("russian", "Вежлив"),
+                ("vietnamese", "lịch sự"),
+                ("greek", "Ευγεν"),
+                ("hindi", "विनम्र"),
+                ("arabic", "مؤدب"),
+                ("kazakh", "Сыпайы"),
+                ("mongolian", "Эелдэг"),
             ):
                 path = output / lang / f"N5-ぶんぽう-{lang_label(lang)}.pdf"
                 text = flat(pdf_text(path))
@@ -77,6 +84,14 @@ class GrammarTests(unittest.TestCase):
             archive = output / "english.zip"
             self.assertTrue(archive.is_file())
 
+    def test_arabic_document_is_right_to_left(self):
+        arabic = html_document("عنوان", "<p>نص</p>", "arabic")
+        russian = html_document("Заголовок", "<p>текст</p>", "russian")
+        self.assertIn('dir="rtl"', arabic)
+        self.assertIn("Noto Sans Arabic", arabic)
+        self.assertIn('dir="ltr"', russian)
+        self.assertNotIn('dir="rtl"', russian)
+
     def test_csv_validator_flags_a_changed_reading(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -85,7 +100,21 @@ class GrammarTests(unittest.TestCase):
                     ("kanji", ["kanji", "on-yomi", "kun-yomi", "explainer"], ["日", "ニチ", "ひ", "x"]),
                     ("vocabulary", ["vocab", "reading", "explainer"], ["水", "みず", "x"]),
                 ):
-                    for lang in (None, "english", "chinese", "korean", "german", "latin"):
+                    for lang in (
+                        None,
+                        "english",
+                        "chinese",
+                        "korean",
+                        "german",
+                        "latin",
+                        "russian",
+                        "vietnamese",
+                        "greek",
+                        "hindi",
+                        "arabic",
+                        "kazakh",
+                        "mongolian",
+                    ):
                         folder = root / level / section if lang is None else root / level / section / lang
                         folder.mkdir(parents=True, exist_ok=True)
                         with (folder / f"{section}.csv").open("w", encoding="utf-8", newline="") as handle:
@@ -110,6 +139,13 @@ def lang_label(lang: str) -> str:
         "korean": "Korean",
         "german": "German",
         "latin": "Latin",
+        "russian": "Russian",
+        "vietnamese": "Vietnamese",
+        "greek": "Greek",
+        "hindi": "Hindi",
+        "arabic": "Arabic",
+        "kazakh": "Kazakh",
+        "mongolian": "Mongolian",
     }[lang]
 
 
