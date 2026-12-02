@@ -1,5 +1,6 @@
 package com.squirelworks.jlpt.data
 
+import kotlinx.coroutines.runBlocking
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -142,20 +143,20 @@ class ErrataTest {
     @Test
     fun marksFollowThePdfRules() {
         val repo = fixtureRepository()
-        val japanese = repo.page(Section.Vocabulary, Level.N5, "ja", cumulative = false, easiestFirst = false)
+        val japanese = repo.loaded(Section.Vocabulary, Level.N5, "ja", cumulative = false, easiestFirst = false)
         assertEquals("*", japanese.entries[0].marks)
         assertEquals("", japanese.entries[1].marks)
-        val arabic = repo.page(Section.Vocabulary, Level.N5, "ar", cumulative = false, easiestFirst = false)
+        val arabic = repo.loaded(Section.Vocabulary, Level.N5, "ar", cumulative = false, easiestFirst = false)
         assertEquals("*\u2021", arabic.entries[0].marks)
-        val kanjiJa = repo.page(Section.Kanji, Level.N5, "ja", cumulative = false, easiestFirst = false)
+        val kanjiJa = repo.loaded(Section.Kanji, Level.N5, "ja", cumulative = false, easiestFirst = false)
         assertEquals("*", kanjiJa.entries[0].marks)
         assertEquals("\u2020", kanjiJa.entries[1].marks)
         assertEquals("ニチ ジツ -", kanjiJa.entries[0].onYomi)
         assertEquals("ひと-", kanjiJa.entries[1].kunYomi)
-        val kanjiAr = repo.page(Section.Kanji, Level.N5, "ar", cumulative = false, easiestFirst = false)
+        val kanjiAr = repo.loaded(Section.Kanji, Level.N5, "ar", cumulative = false, easiestFirst = false)
         assertEquals("\u2020\u2021", kanjiAr.entries[1].marks)
         assertEquals("واحد", kanjiAr.entries[1].body)
-        val grammar = repo.page(Section.Grammar, Level.N5, "ar", cumulative = true, easiestFirst = false)
+        val grammar = repo.loaded(Section.Grammar, Level.N5, "ar", cumulative = true, easiestFirst = false)
         assertTrue(grammar.entries.all { it.marks.isEmpty() })
     }
 }
@@ -164,15 +165,15 @@ class RepositoryTest {
     @Test
     fun cumulativeVocabularyKeepsTanosNumbers() {
         val repo = fixtureRepository()
-        val page = repo.page(Section.Vocabulary, Level.N3, "en", cumulative = true, easiestFirst = false)
+        val page = repo.loaded(Section.Vocabulary, Level.N3, "en", cumulative = true, easiestFirst = false)
         assertEquals(listOf("N3 · 1", "N4 · 1", "N4 · 2", "N5 · 1", "N5 · 2"), page.entries.map { it.numberLabel })
         assertEquals(listOf(1, 1, 2, 1, 2), page.entries.map { it.no })
         assertEquals(listOf(Level.N3, Level.N4, Level.N4, Level.N5, Level.N5), page.entries.map { it.level })
         assertEquals("to handle", page.entries[0].body)
         assertEquals("あつかう", page.entries[0].reading)
-        val easiest = repo.page(Section.Vocabulary, Level.N3, "en", cumulative = true, easiestFirst = true)
+        val easiest = repo.loaded(Section.Vocabulary, Level.N3, "en", cumulative = true, easiestFirst = true)
         assertEquals(listOf(Level.N5, Level.N5, Level.N4, Level.N4, Level.N3), easiest.entries.map { it.level })
-        val only = repo.page(Section.Vocabulary, Level.N4, "en", cumulative = false, easiestFirst = true)
+        val only = repo.loaded(Section.Vocabulary, Level.N4, "en", cumulative = false, easiestFirst = true)
         assertEquals(listOf("1", "2"), only.entries.map { it.numberLabel })
         assertEquals(listOf(2), only.matching("give").map { it.no })
         assertEquals(only.entries, only.matching("  "))
@@ -181,13 +182,13 @@ class RepositoryTest {
     @Test
     fun blankExplainerFallsBackAndSearchKeepsReadings() {
         val repo = fixtureRepository()
-        val arabic = repo.page(Section.Vocabulary, Level.N5, "ar", cumulative = false, easiestFirst = false)
+        val arabic = repo.loaded(Section.Vocabulary, Level.N5, "ar", cumulative = false, easiestFirst = false)
         assertEquals("يقابل", arabic.entries[0].body)
         assertEquals("one item", arabic.entries[1].body)
         assertEquals("ひとつ", arabic.entries[1].reading)
-        val japanese = repo.page(Section.Vocabulary, Level.N5, "ja", cumulative = false, easiestFirst = false)
+        val japanese = repo.loaded(Section.Vocabulary, Level.N5, "ja", cumulative = false, easiestFirst = false)
         assertEquals("", japanese.entries[1].body)
-        val grammar = repo.page(Section.Grammar, Level.N5, "ar", cumulative = false, easiestFirst = false)
+        val grammar = repo.loaded(Section.Grammar, Level.N5, "ar", cumulative = false, easiestFirst = false)
         assertEquals("n5-001", grammar.entries[0].numberLabel)
         assertEquals("n5-002", grammar.entries[1].numberLabel)
         assertEquals("Also.", grammar.entries[1].body)
@@ -233,9 +234,38 @@ class BundledDataTest {
         assertTrue(kanji.any { "." in it.onYomi || "." in it.kunYomi || "-" in it.onYomi || "-" in it.kunYomi })
         assertEquals(1, kanji.first().no)
     }
+
+    @Test
+    fun repositoryReadsTheCopiedFiles() = runBlocking {
+        val repo = StudyRepository(com.squirelworks.jlpt.platform.ClasspathStudySource())
+        val japanese = repo.manifest.language("ja")!!
+        val kanji = repo.page(Section.Kanji, Level.N5, "ja", cumulative = false, easiestFirst = false)
+        assertEquals(japanese.count(Section.Kanji, Level.N5), kanji.entries.size)
+        assertTrue(kanji.entries.any { "." in it.onYomi || "." in it.kunYomi || "-" in it.onYomi || "-" in it.kunYomi })
+        val cumulative = repo.page(Section.Vocabulary, Level.N3, "en", cumulative = true, easiestFirst = false)
+        val expected = listOf(Level.N3, Level.N4, Level.N5).sumOf { japanese.count(Section.Vocabulary, it) }
+        assertEquals(expected, cumulative.entries.size)
+        assertEquals(Level.N3, cumulative.entries.first().level)
+        assertEquals(Level.N5, cumulative.entries.last().level)
+        assertEquals("N3 · ${cumulative.entries.first().no}", cumulative.entries.first().numberLabel)
+        assertTrue(cumulative.entries.zipWithNext().any { it.first.no > it.second.no })
+        val grammar = repo.page(Section.Grammar, Level.N5, "ar", cumulative = false, easiestFirst = false)
+        assertEquals(japanese.count(Section.Grammar, Level.N5), grammar.entries.size)
+        assertTrue(grammar.entries.all { it.numberLabel == it.grammarId })
+    }
 }
 
 private fun fixtureRepository(): StudyRepository = StudyRepository(ResourceStudySource("fixtures/mini"))
+
+private fun StudyRepository.loaded(
+    section: Section,
+    level: Level,
+    language: String,
+    cumulative: Boolean,
+    easiestFirst: Boolean,
+): StudyPage = runBlocking {
+    page(section, level, language, cumulative, easiestFirst)
+}
 
 private class ResourceStudySource(private val root: String) : StudySource {
     override fun read(path: String): ByteArray? =

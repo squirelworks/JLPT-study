@@ -1,5 +1,8 @@
 package com.squirelworks.jlpt.data
 
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+
 /**
  * Reads the study files for one language and builds a section page.
  *
@@ -10,6 +13,7 @@ package com.squirelworks.jlpt.data
  * is missing or blank.
  */
 class StudyRepository(private val source: StudySource) {
+    private val gate = Mutex()
     val manifest: Manifest = ManifestParser.parse(source.requireText("manifest.json"))
     private val errata: ErrataIndex = ErrataIndex.load(
         source,
@@ -26,13 +30,13 @@ class StudyRepository(private val source: StudySource) {
     fun language(code: String): Language =
         manifest.language(code) ?: error("Unknown language '$code'")
 
-    fun page(
+    suspend fun page(
         section: Section,
         chosen: Level,
         languageCode: String,
         cumulative: Boolean,
         easiestFirst: Boolean,
-    ): StudyPage {
+    ): StudyPage = gate.withLock {
         val language = language(languageCode)
         val levels = levelsFor(chosen, cumulative, easiestFirst)
         val entries = when (section) {
@@ -49,7 +53,7 @@ class StudyRepository(private val source: StudySource) {
         )
     }
 
-    fun entry(languageCode: String, key: String): StudyEntry? {
+    suspend fun entry(languageCode: String, key: String): StudyEntry? = gate.withLock {
         val language = language(languageCode)
         val parts = key.split('/')
         return when (parts.firstOrNull()) {
@@ -241,8 +245,10 @@ class StudyRepository(private val source: StudySource) {
     }
 }
 
-fun StudyPage.matching(query: String): List<StudyEntry> {
+fun List<StudyEntry>.matchingQuery(query: String): List<StudyEntry> {
     val needle = query.trim()
-    if (needle.isEmpty()) return entries
-    return entries.filter { it.searchText.contains(needle, ignoreCase = true) }
+    if (needle.isEmpty()) return this
+    return filter { it.searchText.contains(needle, ignoreCase = true) }
 }
+
+fun StudyPage.matching(query: String): List<StudyEntry> = entries.matchingQuery(query)

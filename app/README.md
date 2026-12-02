@@ -1,10 +1,39 @@
 # app
 
-A native study app for JLPT grammar, kanji and vocabulary, built only on the material in [`data/`](../data/README.md). It is **not built yet**: it is the last stage of the project, after the data is finished and published.
+The native study app for the material in [`data/`](../data/README.md). It is a Kotlin and Compose Multiplatform project: a shared module, plus a thin Android app and a thin desktop app (Linux, Windows, macOS). It is not a WebView. It works offline, with no account and no network.
 
-- **Native, not a WebView app**, in line with the SquirrelGo and Squirrelsoft apps. Works fully offline, no server and no account.
-- Flow: choose a language (default Japanese; the choice is saved), then the levels N5 to N1, then Grammar, Kanji or Vocabulary, with a non-cumulative or cumulative choice (cumulative pulls in the lower levels) that can be saved.
-- The app reads the files under `data/` as they are. The entry numbers (`no`), the grammar ids and, later, `data/manifest.json` are what it will use.
-- Standalone: it does not feed SquirrelGo or squirrel-lang-data.
+There is no CI workflow and no release for this app. Packaging is configured and is not run from a normal build.
 
-The plan, open questions and checklist are in [issue #34](https://github.com/squirelworks/JLPT-study/issues/34); the folder layout is in [issue #36](https://github.com/squirelworks/JLPT-study/issues/36). App source and build files will go in this folder, and app builds will be published as Releases, not committed.
+## Layout
+
+```
+app/native/          Gradle project (Kotlin DSL)
+  shared/            parsers, settings, Compose UI
+  android/           Android activity
+  desktop/           desktop window
+  licenses/          SIL Open Font License for the bundled fonts
+```
+
+`shared` is the program. `android` and `desktop` only open a window and hand the shared UI a place to read the study files and a place to save settings.
+
+## Data
+
+The study files stay in [`data/`](../data/README.md). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `errata/`, and `N5`–`N1` into `shared/build/generated/jlpt-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
+
+The app uses `data/manifest.json` for the languages (including right-to-left), the native names, and the entry counts. Vocabulary and kanji keep the Tanos `no`, which restarts at 1 in each level. Cumulative mode lists the chosen level first, then the easier levels, each still in Tanos order. Grammar text comes from the selected language and falls back to Japanese, then English, when a field is blank. On-yomi and kun-yomi are shown as written, including the dots and dashes. Errata marks (`*`, `†`, `‡`) can be turned off in Settings. `+` is reserved and does not appear.
+
+## Build
+
+JDK 17 or newer. The Android module also needs an Android SDK (compile SDK 37, minimum 24). Desktop run and the unit tests do not need the SDK, but configuring the project does, because the Android plugin is applied.
+
+```bash
+cd app/native
+./gradlew :shared:jvmTest
+./gradlew :desktop:run
+```
+
+`:desktop:run` opens the app on this computer. `packageDistributionForCurrentOS` is set up for a dmg, msi, or deb and is not part of the commands above. Do not commit anything under `build/`.
+
+Settings are saved on desktop in `~/.jlpt-study/settings.json`, and on Android in the app's private preferences.
+
+Fonts and their licence are listed in [`THIRD-PARTY.md`](THIRD-PARTY.md).
