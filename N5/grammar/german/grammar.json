@@ -1,0 +1,686 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "meaning": "Höfliche Kopula (sein).",
+    "formation": "Noun / な-adj + です",
+    "notes": [
+      "Grundlegende höfliche Form von だ."
+    ],
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "Das ist ein Buch."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "meaning": "Auch / ebenfalls.",
+    "formation": "Noun + も",
+    "notes": [
+      "Ersetzt は/が für „auch“."
+    ],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "Ich bin auch Student."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n5-003",
+    "pattern": "で",
+    "meaning": "Ort der Handlung / Mittel / Material.",
+    "formation": "Noun + で",
+    "notes": [
+      "Handlungsort, Werkzeug, Material."
+    ],
+    "examples": [
+      {
+        "ja": "図書館で勉強します。",
+        "translation": "Ich lerne in der Bibliothek."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-004",
+    "pattern": "に/へ",
+    "meaning": "Richtungs- und Zielpartikel (nach / in Richtung).",
+    "formation": "Noun + に or へ",
+    "notes": [
+      "に ist für Ziele üblicher; へ betont die Richtung."
+    ],
+    "examples": [
+      {
+        "ja": "東京に行きます。",
+        "translation": "Ich gehe nach Tokio."
+      },
+      {
+        "ja": "東京へ行きます。",
+        "translation": "Ich gehe Richtung Tokio."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-005",
+    "pattern": "に",
+    "meaning": "Ziel / Zeitpunkt / Zweck.",
+    "formation": "Noun + に",
+    "notes": [
+      "Richtung, Zeitpunkt, Zweck."
+    ],
+    "examples": [
+      {
+        "ja": "学校に行きます。",
+        "translation": "Ich gehe zur Schule."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-006",
+    "pattern": "を",
+    "meaning": "Objektpartikel.",
+    "formation": "Noun + を",
+    "notes": [
+      "Direktes Objekt transitiver Verben."
+    ],
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "translation": "Ich lese ein Buch."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-007",
+    "pattern": "～ませんか",
+    "meaning": "Sollen wir / willst du nicht?",
+    "formation": "Verb (ます-stem) + ませんか",
+    "notes": [
+      "Einladung."
+    ],
+    "examples": [
+      {
+        "ja": "一緒に行きませんか。",
+        "translation": "Gehen Sie nicht mit mir?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-008",
+    "pattern": "は",
+    "meaning": "Topikpartikel.",
+    "formation": "Noun + は",
+    "notes": [
+      "Markiert das Thema des Satzes."
+    ],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "translation": "Ich bin Student."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-009",
+    "pattern": "～があります",
+    "meaning": "Es gibt / existiert (unbelebt).",
+    "formation": "Noun + があります",
+    "notes": [
+      "Für Dinge, nicht für Menschen oder Tiere."
+    ],
+    "examples": [
+      {
+        "ja": "デスクの上に本があります。",
+        "translation": "Auf dem Schreibtisch ist ein Buch."
+      }
+    ],
+    "related": [
+      "n5-010"
+    ]
+  },
+  {
+    "id": "n5-010",
+    "pattern": "～がいます",
+    "meaning": "Es gibt / existiert (belebt).",
+    "formation": "Noun + がいます",
+    "notes": [
+      "Für Menschen und Tiere."
+    ],
+    "examples": [
+      {
+        "ja": "部屋に犬がいます。",
+        "translation": "Im Zimmer ist ein Hund."
+      }
+    ],
+    "related": [
+      "n5-009"
+    ]
+  },
+  {
+    "id": "n5-011",
+    "pattern": "と",
+    "meaning": "Und / mit / Zitat.",
+    "formation": "Noun + と",
+    "notes": [
+      "Verbindet Nomen; markiert auch das Zitat."
+    ],
+    "examples": [
+      {
+        "ja": "果物と野菜を買います。",
+        "translation": "Ich kaufe Obst und Gemüse."
+      }
+    ],
+    "related": [
+      "n5-032"
+    ]
+  },
+  {
+    "id": "n5-012",
+    "pattern": "～ましょう",
+    "meaning": "Lass uns.",
+    "formation": "Verb (ます-stem) + ましょう",
+    "notes": [
+      "Vorschlag, etwas gemeinsam zu tun."
+    ],
+    "examples": [
+      {
+        "ja": "行きましょう。",
+        "translation": "Gehen wir."
+      }
+    ],
+    "related": [
+      "n5-007"
+    ]
+  },
+  {
+    "id": "n5-013",
+    "pattern": "～ましょうか",
+    "meaning": "Sollen wir / soll ich?",
+    "formation": "Verb (ます-stem) + ましょうか",
+    "notes": [
+      "Bietet Hilfe an oder schlägt eine Handlung vor."
+    ],
+    "examples": [
+      {
+        "ja": "手伝いましょうか。",
+        "translation": "Soll ich helfen?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-014",
+    "pattern": "～てください",
+    "meaning": "Bitte tun Sie.",
+    "formation": "Verb (て-form) + ください",
+    "notes": [
+      "Höfliche Bitte."
+    ],
+    "examples": [
+      {
+        "ja": "座ってください。",
+        "translation": "Bitte setzen Sie sich."
+      }
+    ],
+    "related": [
+      "n4-023"
+    ]
+  },
+  {
+    "id": "n5-015",
+    "pattern": "～てもいいです",
+    "meaning": "Darf / es ist erlaubt.",
+    "formation": "Verb (て-form) + もいいです",
+    "notes": [
+      "Erlaubnis."
+    ],
+    "examples": [
+      {
+        "ja": "写真を撮ってもいいです。",
+        "translation": "Sie dürfen ein Foto machen."
+      }
+    ],
+    "related": [
+      "n5-016"
+    ]
+  },
+  {
+    "id": "n5-016",
+    "pattern": "～てはいけません",
+    "meaning": "Darf nicht.",
+    "formation": "Verb (て-form) + はいけません",
+    "notes": [
+      "Verbot."
+    ],
+    "examples": [
+      {
+        "ja": "ここで泳いではいけません。",
+        "translation": "Hier dürfen Sie nicht schwimmen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-017",
+    "pattern": "～から",
+    "meaning": "Weil / ab.",
+    "formation": "Clause + から",
+    "notes": [
+      "Grund oder Ausgangspunkt."
+    ],
+    "examples": [
+      {
+        "ja": "忙しいから行きません。",
+        "translation": "Ich gehe nicht, weil ich beschäftigt bin."
+      }
+    ],
+    "related": [
+      "n5-036"
+    ]
+  },
+  {
+    "id": "n5-018",
+    "pattern": "～ている",
+    "meaning": "Verlauf / Zustand.",
+    "formation": "Verb (て-form) + いる",
+    "notes": [
+      "Verlaufsform oder Resultativ."
+    ],
+    "examples": [
+      {
+        "ja": "今勉強しています。",
+        "translation": "Ich lerne gerade."
+      }
+    ],
+    "related": [
+      "n4-042"
+    ]
+  },
+  {
+    "id": "n5-019",
+    "pattern": "～にいく",
+    "meaning": "Gehen, um zu tun.",
+    "formation": "Verb (ます-stem) + に行く",
+    "notes": [
+      "Zweck des Gehens."
+    ],
+    "examples": [
+      {
+        "ja": "ショッピングしに行きます。",
+        "translation": "Ich gehe einkaufen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-020",
+    "pattern": "ないでください",
+    "meaning": "Bitte nicht.",
+    "formation": "Verb (ない-form) + でください",
+    "notes": [
+      "Verneinte Bitte."
+    ],
+    "examples": [
+      {
+        "ja": "ここで食べないでください。",
+        "translation": "Bitte essen Sie hier nicht."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n5-021",
+    "pattern": "～のがすきです",
+    "meaning": "Etwas gern tun.",
+    "formation": "Verb (辞書-form) + のがすきです",
+    "notes": [
+      "Drückt die Vorliebe für eine Handlung aus."
+    ],
+    "examples": [
+      {
+        "ja": "泳ぐのがすきです。",
+        "translation": "Ich schwimme gern."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-022",
+    "pattern": "～のがじょうずです",
+    "meaning": "Gut darin.",
+    "formation": "Verb (辞書-form) + のがじょうずです",
+    "notes": [
+      "Können oder Fertigkeit."
+    ],
+    "examples": [
+      {
+        "ja": "歌うのがじょうずです。",
+        "translation": "Ich kann gut singen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-023",
+    "pattern": "～のがへたです",
+    "meaning": "Schlecht darin.",
+    "formation": "Verb (辞書-form) + のがへたです",
+    "notes": [
+      "Mangel an Können."
+    ],
+    "examples": [
+      {
+        "ja": "料理するのがへたです。",
+        "translation": "Ich kann schlecht kochen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-024",
+    "pattern": "まだ～ていません",
+    "meaning": "Noch nicht getan.",
+    "formation": "まだ + Verb (て-form) + いません",
+    "notes": [
+      "Bisher noch nicht erfolgt."
+    ],
+    "examples": [
+      {
+        "ja": "まだ朝ご飯を食べていません。",
+        "translation": "Ich habe noch nicht gefrühstückt."
+      }
+    ],
+    "related": [
+      "n5-031"
+    ]
+  },
+  {
+    "id": "n5-025",
+    "pattern": "～のほうが～より",
+    "meaning": "Mehr … als.",
+    "formation": "Noun/動詞 + のほうが + Noun/動詞 + より",
+    "notes": [
+      "Komparativ."
+    ],
+    "examples": [
+      {
+        "ja": "バスのほうが電車より便利です。",
+        "translation": "Der Bus ist praktischer als der Zug."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-026",
+    "pattern": "～のなかで～がいちばん～",
+    "meaning": "Am meisten … unter.",
+    "formation": "Noun + のなかで + Noun + がいちばん",
+    "notes": [
+      "Superlativ innerhalb einer Gruppe."
+    ],
+    "examples": [
+      {
+        "ja": "この中でこの本がいちばん面白いです。",
+        "translation": "Von diesen ist dieses Buch am interessantesten."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-027",
+    "pattern": "つもりです",
+    "meaning": "Beabsichtigen / vorhaben.",
+    "formation": "Verb (辞書-form) + つもりです",
+    "notes": [
+      "Zukünftige Absicht."
+    ],
+    "examples": [
+      {
+        "ja": "明日東京に行くつもりです。",
+        "translation": "Ich habe vor, morgen nach Tokio zu gehen."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n5-028",
+    "pattern": "～く/ ～になる",
+    "meaning": "Werden.",
+    "formation": "い-adj (く) / な-adj/名詞 + に + なる",
+    "notes": [
+      "Zustandsänderung."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりました。",
+        "translation": "Mein Japanisch ist besser geworden."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-029",
+    "pattern": "stem +たいです",
+    "meaning": "Möchten.",
+    "formation": "Verb (ます-stem) + たいです",
+    "notes": [
+      "Wunsch."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行きたいです。",
+        "translation": "Ich möchte nach Japan gehen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-030",
+    "pattern": "～たり …～たりする",
+    "meaning": "Dinge wie … tun.",
+    "formation": "Verb (た-form) + り + Verb (た-form) + りする",
+    "notes": [
+      "Aufzählung beispielhafter Handlungen."
+    ],
+    "examples": [
+      {
+        "ja": "週末は映画を見たり買い物したりします。",
+        "translation": "Am Wochenende sehe ich zum Beispiel Filme und gehe einkaufen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-031",
+    "pattern": "～たことがある",
+    "meaning": "Schon einmal getan haben.",
+    "formation": "Verb (た-form) + ことがある",
+    "notes": [
+      "Erfahrung."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行ったことがあります。",
+        "translation": "Ich war schon einmal in Japan."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n5-032",
+    "pattern": "や",
+    "meaning": "Und (unvollständige Liste).",
+    "formation": "Noun + や + Noun",
+    "notes": [
+      "Deutet weitere Punkte an."
+    ],
+    "examples": [
+      {
+        "ja": "果物や野菜を買いました。",
+        "translation": "Ich habe Obst, Gemüse und so weiter gekauft."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n5-033",
+    "pattern": "～んです",
+    "meaning": "Erklärend.",
+    "formation": "Plain form + んです",
+    "notes": [
+      "Erklärt oder mildert."
+    ],
+    "examples": [
+      {
+        "ja": "どうしたんですか。",
+        "translation": "Was ist los?"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-034",
+    "pattern": "～すぎる",
+    "meaning": "Zu viel.",
+    "formation": "Verb/adj stem + すぎる",
+    "notes": [
+      "Übermaß."
+    ],
+    "examples": [
+      {
+        "ja": "食べすぎました。",
+        "translation": "Ich habe zu viel gegessen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-035",
+    "pattern": "～ほうがいい",
+    "meaning": "Besser …",
+    "formation": "Verb (た-form) / ない + ほうがいい",
+    "notes": [
+      "Rat."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝たほうがいい。",
+        "translation": "Du solltest früh schlafen gehen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-036",
+    "pattern": "ので",
+    "meaning": "Weil (milder).",
+    "formation": "Plain form + ので",
+    "notes": [
+      "Grund, formeller und milder als から."
+    ],
+    "examples": [
+      {
+        "ja": "雨なので行きません。",
+        "translation": "Weil es regnet, gehe ich nicht."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n5-037",
+    "pattern": "～なくちゃいけない",
+    "meaning": "Müssen (umgangssprachlich).",
+    "formation": "Verb (ない-stem) + なくちゃいけない",
+    "notes": [
+      "Verpflichtung (umgangssprachlich)."
+    ],
+    "examples": [
+      {
+        "ja": "行かなくちゃいけない。",
+        "translation": "Ich muss gehen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-038",
+    "pattern": "でしょう",
+    "meaning": "Wahrscheinlich / nicht wahr?",
+    "formation": "Plain form + でしょう",
+    "notes": [
+      "Vermutung oder Bestätigung."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨でしょう。",
+        "translation": "Morgen regnet es wahrscheinlich."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n5-039",
+    "pattern": "～まえに",
+    "meaning": "Bevor.",
+    "formation": "Verb (辞書-form) + まえに",
+    "notes": [
+      "Vorherige Handlung."
+    ],
+    "examples": [
+      {
+        "ja": "食べるまえに手を洗います。",
+        "translation": "Ich wasche mir die Hände, bevor ich esse."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-040",
+    "pattern": "～てから",
+    "meaning": "Nachdem man etwas getan hat.",
+    "formation": "Verb (て-form) + から",
+    "notes": [
+      "Aufeinanderfolgende Handlung."
+    ],
+    "examples": [
+      {
+        "ja": "家に帰ってから食べます。",
+        "translation": "Ich esse, nachdem ich nach Hause gekommen bin."
+      }
+    ],
+    "related": []
+  }
+]
