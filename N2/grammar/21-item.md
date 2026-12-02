@@ -1,15 +1,18 @@
 # ゆえに
 
-**Meaning:** Because of / due to (formal).
+**Meaning:** Therefore; hence; for that reason.
 
-**Formation:** Noun/形容詞 + ゆえに
+**Formation:** Plain form + ゆえに
 
 **Notes:**
-- Formal cause.
+- Formal / written style.
+- Similar to だから but more literary.
 
 **Examples:**
-- 病気のゆえに欠席した。 — I was absent due to illness.
+- 彼は優秀ゆえに選ばれた。 — He was chosen because he is excellent.
+- 雨が降っているゆえに試合は中止になった。 — The match was canceled because it was raining.
+- 努力したゆえに成功した。 — He succeeded because he worked hard.
 
-**Related:** ため
+**Related:** ～ゆえ, だから, そのため.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
