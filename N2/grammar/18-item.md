@@ -1,15 +1,18 @@
 # せいか
 
-**Meaning:** Because of / due to (often negative).
+**Meaning:** Perhaps because of; maybe due to.
 
-**Formation:** Noun/形容詞 + せいか
+**Formation:** Plain form + せいか
 
 **Notes:**
-- Cause, often with a negative nuance.
+- Expresses a possible or uncertain cause.
+- Softer than せい.
 
 **Examples:**
-- 雨のせいか遅れた。 — I was late because of the rain.
+- 疲れたせいか、すぐに寝てしまった。 — Perhaps because I was tired, I fell asleep right away.
+- 雨のせいか、人が少ない。 — Maybe because of the rain, there are few people.
+- 年のせいか、物忘れがひどい。 — Perhaps because of my age, I forget things a lot.
 
-**Related:** ため
+**Related:** ～せい, ～おかげで.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

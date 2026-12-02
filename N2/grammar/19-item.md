@@ -1,15 +1,18 @@
 # ～に越したことはない
 
-**Meaning:** Nothing better than / the best.
+**Meaning:** The more… the better; there’s no harm in…; better if…
 
-**Formation:** Verb (辞書-form) + に越したことはない
+**Formation:** Verb-dictionary / Noun + に越したことはない
 
 **Notes:**
-- Strong preference or recommendation.
+- Suggests that doing something is preferable, even if not strictly necessary.
+- Often used for advice.
 
 **Examples:**
-- 早く寝るに越したことはない。 — There's nothing better than going to bed early.
+- 早いに越したことはない。 — The sooner the better.
+- 保険に入るに越したことはない。 — There’s no harm in getting insurance.
+- 確認するに越したことはない。 — It’s better to check.
 
-**Related:** に限る
+**Related:** ～方がいい, できるだけ.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
