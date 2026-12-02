@@ -1,15 +1,18 @@
 # ～にあたる
 
-**Meaning:** Correspond to / be equivalent to.
+**Meaning:** Corresponds to; is equivalent to; is responsible for.
 
 **Formation:** Noun + にあたる
 
 **Notes:**
-- Matching or corresponding.
+- Used for equivalence, correspondence, or duty/responsibility.
+- Can also mean “to hit” or “to strike” in literal senses, but here more abstract.
 
 **Examples:**
-- この言葉は英語の「A」にあたります。 — This word corresponds to English "A".
+- 1ドルは約150円にあたる。 — One dollar is equivalent to about 150 yen.
+- これは日本の「おにぎり」にあたる。 — This corresponds to Japan’s onigiri.
+- その仕事は彼にあたる。 — That job falls to him.
 
-**Related:** 
+**Related:** ～に相当する, ～に該当する.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

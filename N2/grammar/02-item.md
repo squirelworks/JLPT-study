@@ -1,15 +1,19 @@
 # ～ばいいのに
 
-**Meaning:** It would be better if / I wish.
+**Meaning:** I wish…; if only… (regret or mild complaint about something that didn’t happen).
 
-**Formation:** Verb ba-form + いいのに
+**Formation:** Verb ば-form + いいのに
 
 **Notes:**
-- Soft suggestion or regret about current state.
+- Expresses regret or a wish that something were different.
+- Can sound a bit soft or complaining.
+- Often used about past situations.
 
 **Examples:**
-- もう少し勉強すればいいのに。 — It would be better if you studied a bit more.
+- もっと早く来ればいいのに。 — I wish you had come earlier.
+- 雨がやめばいいのに。 — I wish the rain would stop.
+- 彼がいてくれればいいのに。 — I wish he were here.
 
-**Related:** ばよかった
+**Related:** ～たらいいのに, ～ばよかった.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
