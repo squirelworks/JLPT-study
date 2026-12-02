@@ -1,15 +1,18 @@
 # ～に（は）あたらない
 
-**Meaning:** Not worth / unnecessary.
+**Meaning:** Not worth; no need to; doesn’t warrant.
 
-**Formation:** Verb (辞書-form) + にはあたらない
+**Formation:** Verb-dictionary + にはあたらない
 
 **Notes:**
-- Something is not worth doing.
+- Indicates that something is not necessary or not worth doing.
+- Formal.
 
 **Examples:**
-- 説明するにはあたらない。 — It's not worth explaining.
+- 驚くにはあたらない。 — There’s no need to be surprised.
+- 褒めるにはあたらない。 — It’s not worth praising.
+- 心配するにはあたらない。 — There’s no need to worry.
 
-**Related:** 
+**Related:** ～には及ばない, ～までもない.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

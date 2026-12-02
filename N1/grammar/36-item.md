@@ -1,15 +1,18 @@
 # ～てもさしつかえない
 
-**Meaning:** It's fine even if / no problem even if.
+**Meaning:** It’s fine even if; no problem even if; may.
 
-**Formation:** Verb (て-form) + もさしつかえない
+**Formation:** Verb-te + もさしつかえない
 
 **Notes:**
-- Permission or lack of issue.
+- Gives permission or says something is acceptable.
+- Formal / polite.
 
 **Examples:**
-- 遅れてもさしつかえません。 — It's fine even if you're late.
+- 明日来てもさしつかえありません。 — It’s fine if you come tomorrow.
+- 質問してもさしつかえないです。 — It’s okay to ask questions.
+- 少し遅れてもさしつかえない。 — It’s no problem even if you’re a little late.
 
-**Related:** てもいい
+**Related:** ～てもいい, ～ても構わない, N2 さしつかえない.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
