@@ -1,15 +1,18 @@
 # ～ながらに
 
-**Meaning:** While / in the state of.
+**Meaning:** While; in the state of; as is.
 
-**Formation:** Verb (ます-stem) + ながらに
+**Formation:** Verb-stem / Noun + ながらに
 
 **Notes:**
-- Simultaneous state (formal).
+- Indicates doing something while in a certain state.
+- Formal / literary.
 
 **Examples:**
-- 涙ながらに語った。 — He spoke while in tears.
+- 生まれながらに才能があった。 — He had talent from birth.
+- 涙ながらに訴えた。 — He appealed while in tears.
+- 昔ながらの方法で作っている。 — It’s made in the traditional way.
 
-**Related:** ながら
+**Related:** ～ながら, ～つつ.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

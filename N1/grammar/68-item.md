@@ -1,15 +1,18 @@
 # ～にもまして
 
-**Meaning:** More than / even more than.
+**Meaning:** Even more than; above all; more than ever.
 
 **Formation:** Noun + にもまして
 
 **Notes:**
-- Superior degree.
+- Emphasizes that something is greater than another thing.
+- Formal.
 
 **Examples:**
-- 今年は去年にもまして寒い。 — This year is even colder than last year.
+- 去年にもまして今年は暑い。 — This year is even hotter than last year.
+- 何にもまして健康が大事だ。 — Above all, health is important.
+- 以前にもまして忙しくなった。 — I’ve become busier than ever before.
 
-**Related:** より
+**Related:** ～以上に, ～より.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

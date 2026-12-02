@@ -1,15 +1,18 @@
 # ～にひきかえ
 
-**Meaning:** In contrast to / unlike.
+**Meaning:** In contrast to; whereas; compared to.
 
 **Formation:** Noun + にひきかえ
 
 **Notes:**
-- Sharp contrast.
+- Used to contrast two things.
+- Formal.
 
 **Examples:**
-- 弟にひきかえ、兄は真面目だ。 — In contrast to his younger brother, the older brother is serious.
+- 兄にひきかえ、弟は勉強が嫌いだ。 — In contrast to the older brother, the younger brother hates studying.
+- 去年にひきかえ、今年は客が多い。 — Compared to last year, there are more customers this year.
+- 彼にひきかえ、私は何もできない。 — In contrast to him, I can’t do anything.
 
-**Related:** 
+**Related:** ～に対して, ～とは対照的に.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
