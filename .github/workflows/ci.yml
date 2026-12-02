@@ -1,0 +1,35 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: System packages for CJK PDFs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-noto-core libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libharfbuzz0b
+      - name: Python dependencies
+        run: python -m pip install -r tools/requirements.txt
+      - name: Validate kanji and vocabulary CSVs
+        run: python tools/validate_csv.py
+      - name: Validate grammar JSON
+        run: python tools/validate_grammar.py
+      - name: Reject placeholder grammar names
+        run: python tools/check_grammar_names.py
+      - name: Disclaimer stays in the README and the PDF intro
+        run: python tools/check_disclaimer.py
+      - name: Build fixture PDFs
+        run: python tools/generate_pdfs.py --root tests/fixtures --output dist/fixtures --strict
+      - name: Unit tests
+        run: python -m unittest tests/test_build.py

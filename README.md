@@ -1,22 +1,51 @@
+There is no official JLPT list. These pages use Jonathan Waller's non-cumulative lists from Tanos.co.uk (CC BY).
+
 # JLPT-study
 
-Study materials for the Japanese Language Proficiency Test (JLPT).
+Study notes for the Japanese Language Proficiency Test. The pattern lists are Jonathan Waller's Tanos.co.uk lists. Explainers in this repository are original study notes.
 
-## Structure
+This repository is licensed under [CC BY 4.0](LICENSE). Attribute Jonathan Waller / Tanos.co.uk for the lists and this repository for the explainers.
 
-- `N5/grammar/` — N5 grammar points (Tanos non-cumulative list).
-- `N4/grammar/` — N4 grammar points (Tanos non-cumulative list).
-- `N3/grammar/` — N3 grammar points (Tanos non-cumulative list, fully explained).
-- `N2/grammar/` — N2 grammar points (Tanos non-cumulative list).
-- `N1/grammar/` — N1 grammar points (Tanos non-cumulative list).
+## Grammar
 
-Each grammar point is a numbered Markdown file named with the number and romaji (e.g. `01-ta-bakari.md`) containing a simple explainer (Meaning, Formation, Notes, Examples, Related).
+Japanese is the grammar root. Each level has one JSON array, in Tanos order:
 
-This repo is designed to be expanded for other topics (vocab, kanji, etc.) in the future.
+- `N5/grammar/grammar.json` through `N1/grammar/grammar.json`
 
-## Kanji Lists
+Other languages use the same ids, order, patterns, formation, example sentences and `related` ids. Only `meaning`, `notes` and example `translation` change:
 
-The standard community kanji lists from Jonathan Waller's Tanos.co.uk (the widely used non-official lists matching the pre-2010 content and post-2010 estimates):
+- `N#/grammar/english/grammar.json`
+- `N#/grammar/chinese/grammar.json`
+- `N#/grammar/korean/grammar.json`
+- `N#/grammar/german/grammar.json`
+- `N#/grammar/latin/grammar.json`
+
+There is no `japanese/` folder. The schema is `schema/grammar.schema.json`.
+
+Each object has `id` (stable, shared, `n5-001` style), `pattern`, optional `reading`, `meaning`, `formation`, `notes`, `examples` (`ja`, optional `reading`, optional `translation`) and `related` (ids). The id follows the two-digit prefix of the archived filename, so `historical/N1/grammar/02-katawara.md` is `n1-002`.
+
+| Level | Patterns |
+| --- | --- |
+| N5 | 40 |
+| N4 | 50 |
+| N3 | 63 |
+| N2 | 63 |
+| N1 | 70 |
+
+`historical/N#/grammar/` keeps the earlier per-pattern Markdown, including its repeated list notes, as the conversion source. `historical/N5/grammar/01-desu-da.md` is an unlisted duplicate of です and is not a JSON entry. N5, N4 and N3 were checked for placeholder names; the only blunt slug was N3 どうしても, now `54-dou-shite-mo.md`.
+
+## Kanji and vocabulary
+
+Japanese masters, written by the kanji/vocabulary work on `language-branches`:
+
+- `N#/kanji/kanji.csv` with columns `kanji`, `on-yomi`, `kun-yomi`, `explainer`
+- `N#/vocabulary/vocabulary.csv` with columns `vocab`, `reading`, `explainer`
+
+Language copies live in `english/`, `chinese/`, `korean/`, `german/` and `latin/` under the same section. They must keep the same row count and the same non-explainer columns, in order. Only `explainer` changes. `tools/validate_csv.py` checks that and reports empty explainers without failing on them.
+
+## Kanji lists
+
+The community kanji lists from Jonathan Waller's Tanos.co.uk (the lists that match the pre-2010 content and the post-2010 estimates):
 
 - N5: KanjiList.N5.pdf (archived)
 - N4: KanjiList.N4.pdf (archived)
@@ -24,11 +53,11 @@ The standard community kanji lists from Jonathan Waller's Tanos.co.uk (the widel
 - N2: KanjiList.N2.pdf (archived)
 - N1: KanjiList.N1.pdf (archived)
 
-These PDFs were retrieved from the Internet Archive (Wayback Machine) captures of tanos.co.uk (original creation dates around May–June 2010). The live site was unavailable at the time of archival. They are the non-cumulative lists (N1 does not include lower levels, etc.).
+These PDFs were retrieved from the Internet Archive (Wayback Machine) captures of tanos.co.uk (original creation dates around May–June 2010). The live site was unavailable at the time of archival. They are the non-cumulative lists (N1 does not include lower levels, etc.). One capture of the N5 file is [KanjiList.N5.pdf on the Wayback Machine](https://web.archive.org/web/20101214080324/https://www.tanos.co.uk/jlpt/jlpt5/kanji/KanjiList.N5.pdf).
 
-## Vocabulary Lists
+## Vocabulary lists
 
-The standard community vocabulary lists from Jonathan Waller's Tanos.co.uk:
+The community vocabulary lists from Jonathan Waller's Tanos.co.uk:
 
 - N5: VocabList.N5.pdf (archived, ~800 words)
 - N4: VocabList.N4.pdf (archived, non-cumulative)
@@ -42,8 +71,22 @@ Source: https://www.tanos.co.uk/jlpt/ (via Wayback Machine).
 
 ## Source
 
-Grammar lists compiled from the latest available Tanos.co.uk GrammarList.N*.pdf files (Wayback Machine captures from 2025–2026). There is no official JLPT grammar list published by the test makers.
+Grammar lists compiled from the latest available Tanos.co.uk GrammarList.N*.pdf files (Wayback Machine captures from 2025–2026). A capture of the N5 grammar list is [GrammarList.N5.pdf on the Wayback Machine](https://web.archive.org/web/20250621051542/https://www.tanos.co.uk/jlpt/jlpt5/grammar/GrammarList.N5.pdf).
 
-## Usage
+## Regenerating the PDFs
 
-Browse the level directories for individual points. Each file includes meaning, formation notes, and example usage.
+PDFs are a build product. They go to `dist/` (gitignored) and are not committed. Continuous integration compiles and validates only; it does not publish a release.
+
+The generator needs Python 3 and a CJK font so Japanese, Chinese and Korean render. German umlauts and Latin macrons use Noto Sans, which ships with `fonts-noto-core`. On Debian or Ubuntu:
+
+```bash
+sudo apt-get install fonts-noto-cjk fonts-noto-core
+python3 -m pip install -r tools/requirements.txt
+python3 tools/generate_pdfs.py --output dist
+```
+
+Noto Sans CJK JP is the default face for Japanese, Noto Sans CJK SC for Chinese and Noto Sans CJK KR for Korean. The package `fonts-noto-cjk` provides all three.
+
+One PDF per language, level and section. Japanese counts as a language. Filenames look like `N5-ぶんぽう-English.pdf`, `N5-かんじ-Korean.pdf` and `N5-ごい-Latin.pdf` (`ぶんぽう` grammar, `かんじ` kanji, `ごい` vocabulary). Grammar PDFs open with one cover note, then a Tanos-style table of contents taken from the Japanese master, then that language's explainers. Kanji and vocabulary PDFs have the same cover note and then rows only: kanji, on-yomi, kun-yomi, explainer, or vocab, reading, explainer.
+
+Files land in `dist/<language>/`. The same command also writes `dist/<language>.zip` containing that language's N5–N1 PDFs plus `ATTRIBUTION.txt`, which is the shape of a per-language release bundle. This repository does not create the release.

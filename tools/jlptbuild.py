@@ -1,0 +1,633 @@
+"""Build JLPT study PDFs and check language copies against the master CSVs.
+
+Japanese content lives at the section root. Other languages live in
+``english/``, ``chinese/``, ``korean/``, ``german/``, and ``latin/``.
+Grammar is ``grammar.json``. Kanji and vocabulary are CSVs.
+"""
+
+from __future__ import annotations
+
+# One cover sentence for every PDF. The disclaimer check allows this file
+# to contain that sentence once.
+PDF_INTRO = (
+    "There is no official JLPT list. "
+    "These pages use Jonathan Waller's non-cumulative lists from Tanos.co.uk (CC BY)."
+)
+
+import argparse
+import csv
+import re
+import subprocess
+import sys
+import zipfile
+from dataclasses import dataclass, field
+from html import escape
+from pathlib import Path
+
+LEVELS = ("N5", "N4", "N3", "N2", "N1")
+LANG_FOLDERS = ("english", "chinese", "korean", "german", "latin")
+LANGUAGES = ("japanese",) + LANG_FOLDERS
+
+LANG_LABEL = {
+    "japanese": "Japanese",
+    "english": "English",
+    "chinese": "Chinese",
+    "korean": "Korean",
+    "german": "German",
+    "latin": "Latin",
+}
+
+LANG_HTML = {
+    "japanese": "ja",
+    "english": "en",
+    "chinese": "zh-Hans",
+    "korean": "ko",
+    "german": "de",
+    "latin": "la",
+}
+
+FONT_STACK = {
+    "japanese": '"Noto Sans CJK JP", "Noto Sans", sans-serif',
+    "english": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "chinese": '"Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans", sans-serif',
+    "korean": '"Noto Sans CJK KR", "Noto Sans CJK JP", "Noto Sans", sans-serif',
+    "german": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+    "latin": '"Noto Sans", "Noto Sans CJK JP", sans-serif',
+}
+
+# Japanese slug is the filename section, so one language's PDFs sort and bundle cleanly.
+SECTION_SLUG = {
+    "grammar": "ぶんぽう",
+    "kanji": "かんじ",
+    "vocabulary": "ごい",
+}
+
+SECTION_TITLE = {
+    "grammar": {
+        "japanese": "文法",
+        "english": "Grammar",
+        "chinese": "语法",
+        "korean": "문법",
+        "german": "Grammatik",
+        "latin": "Grammatica",
+    },
+    "kanji": {
+        "japanese": "漢字",
+        "english": "Kanji",
+        "chinese": "汉字",
+        "korean": "한자",
+        "german": "Kanji",
+        "latin": "Kanji",
+    },
+    "vocabulary": {
+        "japanese": "語彙",
+        "english": "Vocabulary",
+        "chinese": "词汇",
+        "korean": "어휘",
+        "german": "Wortschatz",
+        "latin": "Vocabula",
+    },
+}
+
+TOC_HEADING = {
+    "japanese": "目次",
+    "english": "Contents",
+    "chinese": "目录",
+    "korean": "차례",
+    "german": "Inhalt",
+    "latin": "Index",
+}
+
+KANJI_HEADERS = {
+    "japanese": ("漢字", "音読み", "訓読み", "説明"),
+    "english": ("Kanji", "On-yomi", "Kun-yomi", "Explainer"),
+    "chinese": ("汉字", "音读", "训读", "释义"),
+    "korean": ("한자", "음독", "훈독", "설명"),
+    "german": ("Kanji", "On-Lesung", "Kun-Lesung", "Erklärung"),
+    "latin": ("Kanji", "Lectio Sinica", "Lectio Iaponica", "Explicatio"),
+}
+
+VOCAB_HEADERS = {
+    "japanese": ("語", "読み", "説明"),
+    "english": ("Vocabulary", "Reading", "Explainer"),
+    "chinese": ("词汇", "读音", "释义"),
+    "korean": ("어휘", "읽기", "설명"),
+    "german": ("Wort", "Lesung", "Erklärung"),
+    "latin": ("Vocabulum", "Lectio", "Explicatio"),
+}
+
+CSV_SPECS = {
+    "vocabulary": {
+        "filename": "vocabulary.csv",
+        "columns": ["vocab", "reading", "explainer"],
+        "keys": ["vocab", "reading"],
+    },
+    "kanji": {
+        "filename": "kanji.csv",
+        "columns": ["kanji", "on-yomi", "kun-yomi", "explainer"],
+        "keys": ["kanji", "on-yomi", "kun-yomi"],
+    },
+}
+
+HEADING_RE = {
+    "japanese": re.compile(r"\*\*意味[:：]"),
+    "english": re.compile(r"\*\*Meaning:"),
+    "chinese": re.compile(r"\*\*意思[:：]"),
+    "korean": re.compile(r"\*\*의미[:：]"),
+    "german": re.compile(r"\*\*Bedeutung:"),
+    "latin": re.compile(r"\*\*Significatio:"),
+}
+
+# Not a Tanos row. です is already item 01. Kept only in the English folder.
+ALLOWED_EXTRA = {Path("N5/grammar/english/01-desu-da.md")}
+
+LANG_INDEX_LINKS = (
+    "english/index.md",
+    "chinese/index.md",
+    "korean/index.md",
+    "german/index.md",
+    "latin/index.md",
+)
+
+ROW_RE = re.compile(
+    r"^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*\[[^\]]*\]\(([^)]+)\)\s*\|\s*$"
+)
+LINK_RE = re.compile(r"\]\(([^)]+)\)")
+
+REQUIRED_FONT = "Noto Sans CJK JP"
+
+
+@dataclass
+class BuildResult:
+    pdfs: list[Path] = field(default_factory=list)
+    zips: list[Path] = field(default_factory=list)
+    warnings: list[str] = field(default_factory=list)
+    errors: list[str] = field(default_factory=list)
+
+
+def lang_dir(root: Path, level: str, lang: str, section: str) -> Path:
+    base = root / level / section
+    if lang == "japanese":
+        return base
+    return base / lang
+
+
+def read_csv(path: Path) -> tuple[list[str], list[dict[str, str]]]:
+    with path.open(newline="", encoding="utf-8-sig") as handle:
+        reader = csv.DictReader(handle)
+        if not reader.fieldnames:
+            raise ValueError(f"{path}: missing header")
+        fields = [name.strip() for name in reader.fieldnames]
+        rows: list[dict[str, str]] = []
+        for raw in reader:
+            row = {key.strip(): (value or "").strip() for key, value in raw.items() if key}
+            if all(not value for value in row.values()):
+                continue
+            rows.append(row)
+    return fields, rows
+
+
+def validate_tree(root: Path, strict: bool) -> tuple[list[str], list[str]]:
+    """Compare language CSVs with the master at the section root.
+
+    Non-strict mode (the repository during parallel work) fails on a bad copy
+    and only warns when a language file is absent. Strict mode, used for the
+    fixtures, requires every language copy.
+    """
+    errors: list[str] = []
+    warnings: list[str] = []
+    for level in LEVELS:
+        for section, spec in CSV_SPECS.items():
+            master_path = lang_dir(root, level, "japanese", section) / spec["filename"]
+            copies = {
+                lang: lang_dir(root, level, lang, section) / spec["filename"]
+                for lang in LANG_FOLDERS
+            }
+            present = {lang: path for lang, path in copies.items() if path.is_file()}
+            if not master_path.is_file():
+                if present:
+                    errors.append(
+                        f"{level}/{section}: language CSV present without master {master_path}"
+                    )
+                continue
+            try:
+                master_fields, master_rows = read_csv(master_path)
+            except ValueError as exc:
+                errors.append(str(exc))
+                continue
+            if master_fields != spec["columns"]:
+                errors.append(
+                    f"{master_path}: columns {master_fields} != {spec['columns']}"
+                )
+                continue
+            missing = [lang for lang, path in copies.items() if not path.is_file()]
+            if missing:
+                message = f"{level}/{section}: no CSV for {', '.join(missing)}"
+                if strict or present:
+                    # A partial set is already wrong. Strict also rejects a master with no copies.
+                    if strict or present:
+                        errors.append(message)
+                else:
+                    warnings.append(message)
+            for lang, path in present.items():
+                try:
+                    fields, rows = read_csv(path)
+                except ValueError as exc:
+                    errors.append(str(exc))
+                    continue
+                if fields != spec["columns"]:
+                    errors.append(f"{path}: columns {fields} != {spec['columns']}")
+                    continue
+                if len(rows) != len(master_rows):
+                    errors.append(
+                        f"{path}: {len(rows)} rows, master has {len(master_rows)}"
+                    )
+                    continue
+                for index, (master_row, copy_row) in enumerate(zip(master_rows, rows), start=2):
+                    for key in spec["keys"]:
+                        if master_row.get(key, "") != copy_row.get(key, ""):
+                            errors.append(
+                                f"{path}:{index}: {key} {copy_row.get(key, '')!r} "
+                                f"!= master {master_row.get(key, '')!r}"
+                            )
+    return errors, warnings
+
+
+def parse_index(text: str) -> list[tuple[str, str, str]]:
+    rows: list[tuple[str, str, str]] = []
+    for line in text.splitlines():
+        match = ROW_RE.match(line.strip())
+        if not match:
+            continue
+        number, pattern, href = match.groups()
+        if not re.fullmatch(r"\d+", number.strip()):
+            continue
+        rows.append((number.strip(), pattern.strip(), href.strip()))
+    return rows
+
+
+def grammar_structural(entry: dict) -> dict:
+    return {
+        "id": entry.get("id"),
+        "pattern": entry.get("pattern"),
+        "reading": entry.get("reading"),
+        "formation": entry.get("formation"),
+        "examples": [
+            {"ja": ex.get("ja"), "reading": ex.get("reading")} for ex in entry.get("examples") or []
+        ],
+        "related": entry.get("related"),
+    }
+
+
+def check_grammar_json(root: Path) -> list[str]:
+    """Language grammar files match the master in ids, order, count and non-text fields."""
+    import json
+
+    errors: list[str] = []
+    schema_candidates = [
+        root / "schema" / "grammar.schema.json",
+        Path(__file__).resolve().parents[1] / "schema" / "grammar.schema.json",
+    ]
+    schema_path = next((path for path in schema_candidates if path.is_file()), None)
+    validator = None
+    if schema_path is not None:
+        import jsonschema
+
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        validator = jsonschema.Draft202012Validator(schema)
+    levels = [level for level in LEVELS if (root / level / "grammar").is_dir()]
+    if not levels:
+        return ["no grammar directories found"]
+    for level in levels:
+        master_path = root / level / "grammar" / "grammar.json"
+        if not master_path.is_file():
+            errors.append(f"missing {master_path}")
+            continue
+        master = json.loads(master_path.read_text(encoding="utf-8"))
+        if validator:
+            for err in validator.iter_errors(master):
+                errors.append(f"{master_path}: {err.message}")
+        for lang in LANG_FOLDERS:
+            path = root / level / "grammar" / lang / "grammar.json"
+            if not path.is_file():
+                errors.append(f"missing {path}")
+                continue
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if validator:
+                for err in validator.iter_errors(data):
+                    errors.append(f"{path}: {err.message}")
+            if len(data) != len(master):
+                errors.append(f"{path}: {len(data)} entries, master has {len(master)}")
+                continue
+            for index, (left, right) in enumerate(zip(master, data), start=1):
+                if grammar_structural(left) != grammar_structural(right):
+                    errors.append(f"{path}: entry {index} ({left.get('id')}) differs from the master")
+                    break
+    return errors
+
+
+def require_cjk_font() -> None:
+    try:
+        result = subprocess.run(
+            ["fc-list", ":family"],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+    except FileNotFoundError as exc:
+        raise SystemExit(
+            "fontconfig (fc-list) is not installed. Install fonts-noto-cjk."
+        ) from exc
+    families = result.stdout
+    if REQUIRED_FONT not in families:
+        raise SystemExit(
+            "Noto Sans CJK is required so Japanese, Chinese, and Korean render. "
+            "Install it with: sudo apt-get install fonts-noto-cjk fonts-noto-core\n"
+            "The PDF uses Noto Sans CJK JP/SC/KR, and Noto Sans for German and Latin."
+        )
+
+
+def pdf_filename(level: str, section: str, lang: str) -> str:
+    return f"{level}-{SECTION_SLUG[section]}-{LANG_LABEL[lang]}.pdf"
+
+
+def html_document(title: str, body: str, lang: str) -> str:
+    stack = FONT_STACK[lang]
+    return f"""<!DOCTYPE html>
+<html lang="{LANG_HTML[lang]}">
+<head>
+<meta charset="utf-8">
+<title>{escape(title)}</title>
+<style>
+@page {{ size: A4; margin: 16mm 14mm; }}
+body {{ font-family: {stack}; font-size: 11pt; line-height: 1.45; color: #111; }}
+h1 {{ font-size: 18pt; margin: 0 0 0.4em; }}
+h2 {{ font-size: 13pt; margin: 0.8em 0 0.3em; }}
+table {{ width: 100%; border-collapse: collapse; margin: 0.4em 0 0.8em; }}
+th, td {{ border: 1px solid #444; padding: 3px 6px; vertical-align: top; text-align: left; }}
+th {{ background: #f0f0f0; }}
+thead {{ display: table-header-group; }}
+tr {{ page-break-inside: avoid; }}
+.toc {{ page-break-after: always; }}
+article {{ margin: 0 0 1.15em; }}
+article h1 {{ font-size: 15pt; page-break-after: avoid; }}
+ul {{ margin: 0.2em 0 0.4em 1.2em; }}
+</style>
+</head>
+<body>
+{body}
+</body>
+</html>
+"""
+
+
+def write_pdf(html: str, path: Path) -> None:
+    from weasyprint import HTML
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    HTML(string=html).write_pdf(str(path))
+
+
+GRAMMAR_LABELS = {
+    "japanese": ("意味", "接続", "注意", "例文", "関連"),
+    "english": ("Meaning", "Formation", "Notes", "Examples", "Related"),
+    "chinese": ("意思", "接续", "注意", "例句", "相关"),
+    "korean": ("의미", "접속", "주의", "예문", "관련"),
+    "german": ("Bedeutung", "Bildung", "Hinweise", "Beispiele", "Verwandtes"),
+    "latin": ("Significatio", "Formatio", "Notae", "Exempla", "Cognata"),
+}
+
+
+def load_grammar(path: Path) -> list[dict]:
+    import json
+
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, list):
+        raise ValueError(f"{path}: grammar JSON must be an array")
+    return data
+
+
+def grammar_html(root: Path, level: str, lang: str) -> str | None:
+    master_path = lang_dir(root, level, "japanese", "grammar") / "grammar.json"
+    lang_path = lang_dir(root, level, lang, "grammar") / "grammar.json"
+    if not master_path.is_file() or not lang_path.is_file():
+        return None
+    master = load_grammar(master_path)
+    entries = load_grammar(lang_path)
+    if [row.get("id") for row in master] != [row.get("id") for row in entries]:
+        raise ValueError(f"{lang_path}: ids differ from the Japanese master")
+    by_id = {row["id"]: row for row in master}
+    title = f"{level} {SECTION_TITLE['grammar'][lang]}"
+    pattern_heading = {
+        "japanese": "文型",
+        "english": "Pattern",
+        "chinese": "句型",
+        "korean": "문형",
+        "german": "Muster",
+        "latin": "Forma",
+    }[lang]
+    toc_rows = "\n".join(
+        f"<tr><td>{escape(row['id'].split('-')[1])}</td><td>{escape(row['pattern'])}</td></tr>"
+        for row in master
+    )
+    meaning_l, formation_l, notes_l, examples_l, related_l = GRAMMAR_LABELS[lang]
+    articles: list[str] = []
+    for entry in entries:
+        notes = "".join(f"<li>{escape(note)}</li>" for note in entry.get("notes") or [])
+        examples = []
+        for example in entry.get("examples") or []:
+            line = escape(example.get("ja", ""))
+            gloss = example.get("translation") or ""
+            if gloss:
+                line += " — " + escape(gloss)
+            examples.append(f"<li>{line}</li>")
+        related = []
+        for rel_id in entry.get("related") or []:
+            target = by_id.get(rel_id)
+            label = target["pattern"] if target else rel_id
+            related.append(escape(label))
+        parts = [
+            f"<article><h1>{escape(entry['pattern'])}</h1>",
+            f"<p><strong>{escape(meaning_l)}:</strong> {escape(entry.get('meaning', ''))}</p>",
+            f"<p><strong>{escape(formation_l)}:</strong> {escape(entry.get('formation', ''))}</p>",
+        ]
+        if notes:
+            parts.append(f"<p><strong>{escape(notes_l)}</strong></p><ul>{notes}</ul>")
+        if examples:
+            parts.append(f"<p><strong>{escape(examples_l)}</strong></p><ul>{''.join(examples)}</ul>")
+        if related:
+            parts.append(f"<p><strong>{escape(related_l)}:</strong> {', '.join(related)}</p>")
+        parts.append("</article>")
+        articles.append("".join(parts))
+    body = (
+        f'<p class="intro">{escape(PDF_INTRO)}</p>'
+        f'<section class="toc"><h1>{escape(title)}</h1>'
+        f"<h2>{escape(TOC_HEADING[lang])}</h2>"
+        f"<table><thead><tr><th>#</th><th>{escape(pattern_heading)}</th></tr></thead>"
+        f"<tbody>{toc_rows}</tbody></table></section>"
+        + "\n".join(articles)
+    )
+    return html_document(title, body, lang)
+
+
+def table_html(title: str, headers: tuple[str, ...], records: list[list[str]], lang: str) -> str:
+    head = "".join(f"<th>{escape(header)}</th>" for header in headers)
+    body_rows = []
+    for record in records:
+        cells = "".join(f"<td>{escape(cell)}</td>" for cell in record)
+        body_rows.append(f"<tr>{cells}</tr>")
+    body = (
+        f'<p class="intro">{escape(PDF_INTRO)}</p>'
+        f"<h1>{escape(title)}</h1>"
+        f"<table><thead><tr>{head}</tr></thead><tbody>"
+        + "".join(body_rows)
+        + "</tbody></table>"
+    )
+    return html_document(title, body, lang)
+
+
+def csv_html(root: Path, level: str, lang: str, section: str) -> str | None:
+    spec = CSV_SPECS[section]
+    path = lang_dir(root, level, lang, section) / spec["filename"]
+    if not path.is_file():
+        return None
+    _fields, rows = read_csv(path)
+    title = f"{level} {SECTION_TITLE[section][lang]}"
+    if section == "kanji":
+        headers = KANJI_HEADERS[lang]
+        records = [
+            [row["kanji"], row["on-yomi"], row["kun-yomi"], row["explainer"]] for row in rows
+        ]
+    else:
+        headers = VOCAB_HEADERS[lang]
+        records = [[row["vocab"], row["reading"], row["explainer"]] for row in rows]
+    return table_html(title, headers, records, lang)
+
+
+def attribution_text(lang: str) -> str:
+    label = LANG_LABEL[lang]
+    return (
+        f"{PDF_INTRO}\n\n"
+        f"JLPT-study {label} bundle\n"
+        "Levels N5 to N1. Sections: ぶんぽう (grammar), かんじ (kanji), ごい (vocabulary).\n"
+        "The lists are Jonathan Waller's non-cumulative Tanos.co.uk lists, used under CC BY.\n"
+        "Explainers in this repository are licensed CC BY 4.0.\n"
+        "Attribute Jonathan Waller / Tanos.co.uk for the lists and this repository for the explainers.\n"
+        "This zip is a local build output. Continuous integration does not publish a release.\n"
+    )
+
+
+def build_tree(root: Path, output: Path, bundle: bool, strict: bool) -> BuildResult:
+    require_cjk_font()
+    result = BuildResult()
+    written: dict[str, list[tuple[str, str, Path]]] = {lang: [] for lang in LANGUAGES}
+    levels = [level for level in LEVELS if (root / level).is_dir()]
+    if not levels:
+        result.errors.append(f"no level directories under {root}")
+        return result
+    for level in levels:
+        for lang in LANGUAGES:
+            for section in ("grammar", "kanji", "vocabulary"):
+                label = f"{level}/{section}/{lang}"
+                try:
+                    if section == "grammar":
+                        html = grammar_html(root, level, lang)
+                    else:
+                        html = csv_html(root, level, lang, section)
+                except (FileNotFoundError, ValueError, KeyError) as exc:
+                    result.errors.append(f"{label}: {exc}")
+                    continue
+                if html is None:
+                    message = f"{label}: source missing, skipped"
+                    if strict:
+                        result.errors.append(message)
+                    else:
+                        result.warnings.append(message)
+                    continue
+                destination = output / lang / pdf_filename(level, section, lang)
+                try:
+                    write_pdf(html, destination)
+                except Exception as exc:  # weasyprint raises several backend errors
+                    result.errors.append(f"{label}: {exc}")
+                    continue
+                result.pdfs.append(destination)
+                written[lang].append((level, section, destination))
+    if bundle:
+        order = {level: index for index, level in enumerate(LEVELS)}
+        section_order = {"grammar": 0, "kanji": 1, "vocabulary": 2}
+        for lang, items in written.items():
+            if not items:
+                continue
+            items.sort(key=lambda item: (order[item[0]], section_order[item[1]]))
+            zip_path = output / f"{lang}.zip"
+            with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+                for _level, _section, pdf in items:
+                    archive.write(pdf, pdf.name)
+                archive.writestr("ATTRIBUTION.txt", attribution_text(lang))
+            result.zips.append(zip_path)
+    return result
+
+
+def _print_result(result: BuildResult) -> int:
+    for warning in result.warnings:
+        print(f"warning: {warning}", file=sys.stderr)
+    for error in result.errors:
+        print(f"error: {error}", file=sys.stderr)
+    for pdf in result.pdfs:
+        print(pdf)
+    for zip_path in result.zips:
+        print(zip_path)
+    return 1 if result.errors else 0
+
+
+def main_generate(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Generate per-language JLPT PDFs and zip bundles.")
+    parser.add_argument("--root", type=Path, default=Path("."), help="repository or fixture root")
+    parser.add_argument("--output", type=Path, default=Path("dist"), help="gitignored build directory")
+    parser.add_argument("--no-bundle", action="store_true", help="do not write one zip per language")
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="fail when a level is present but a language or section source is missing",
+    )
+    args = parser.parse_args(argv)
+    result = build_tree(args.root, args.output, bundle=not args.no_bundle, strict=args.strict)
+    return _print_result(result)
+
+
+def main_validate(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Check language kanji and vocabulary CSVs against the master files."
+    )
+    parser.add_argument("--root", type=Path, default=Path("."))
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="require english/chinese/korean/german/latin copies for every master that exists",
+    )
+    args = parser.parse_args(argv)
+    errors, warnings = validate_tree(args.root, strict=args.strict)
+    for warning in warnings:
+        print(f"warning: {warning}", file=sys.stderr)
+    for error in errors:
+        print(f"error: {error}", file=sys.stderr)
+    if not errors and not warnings:
+        print(f"{args.root}: CSV language copies match their masters")
+    elif not errors:
+        print(f"{args.root}: no CSV mismatches")
+    return 1 if errors else 0
+
+
+def main_grammar(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Check grammar JSON against the schema and the Japanese master."
+    )
+    parser.add_argument("--root", type=Path, default=Path("."))
+    args = parser.parse_args(argv)
+    errors = check_grammar_json(args.root)
+    for error in errors:
+        print(f"error: {error}", file=sys.stderr)
+    if errors:
+        return 1
+    print(f"{args.root}: grammar language folders match")
+    return 0
