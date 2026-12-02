@@ -5,6 +5,10 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 - `extract_tanos.py` reads the archived Tanos `KanjiList.N#.pdf` / `VocabList.N#.pdf` with `pdftotext -bbox` and writes one TSV per level.
 - `kanji_from_html.py` parses the Wayback capture of the Tanos kanji pages. It is the same table as the kanji PDF but with real row boundaries; the PDF extraction is used to check it (the two agree).
 - `build_masters.py` writes the Japanese master CSVs (`data/N#/kanji/kanji.csv`, `data/N#/vocabulary/vocabulary.csv`), or with `--lang` a language copy. Every CSV starts with a `no` column, the 1-based Tanos position of the row within its level.
+- `validate_grammar.py` checks every `grammar.json` against `data/schema/grammar.schema.json` and the Japanese master; `check_grammar_names.py` rejects placeholder grammar names.
+- `check_links.py` checks that the relative links (and `#anchors`) in the Markdown files resolve.
+- `check_disclaimer.py` checks that the project notice appears only in the root README and on the first page of the PDFs.
+- `jlptbuild.py` is the library behind the PDF generator (languages, labels, fonts, layout); `requirements.txt` lists the Python packages (weasyprint, jsonschema, pypdf).
 - `validate_csv.py` checks that `no` runs 1 to N in order in every file, that every language copy matches its master (row count and non-explainer columns, `no` included) and reports explainer completion.
 - `build_manifest.py` writes `data/manifest.json`, the index of levels, sections, languages (code, names, direction) and per-section, per-level entry counts and completeness; `--check` fails when the file is out of date. See `data/README.md`.
 - `check_errata.py` checks that every `row` in the errata files exists and carries the headword of that entry number, that categories, columns and statuses are known, that `repo_value` is what the repository holds now, and that no row is listed twice.
@@ -42,7 +46,7 @@ One language takes a few minutes (N1 vocabulary is the slow file). `--edition v2
 The lists are Jonathan Waller's Tanos.co.uk non-cumulative JLPT lists (the 2010 PDFs). They are kept as published, so some of their quirks remain:
 
 - Kanji on-yomi / kun-yomi cells are copied verbatim, including Tanos' `.` okurigana marks, `-` affix marks and a few truncated or empty cells.
-- Vocabulary: `vocab` is the kanji form when Tanos has one, otherwise the kana word; `reading` is the kana. Tanos' English glosses are not stored here; they were only used as a reference for writing the explainers.
+- Vocabulary: `vocab` is the kanji form when Tanos has one, otherwise the kana word; `reading` is the kana. The English copy (`english/`) holds the Tanos English glosses as published, with only whitespace around commas and parentheses normalised (logged in the errata); the Japanese explainers and the other translations are our own text.
 - Where Tanos' second column holds only an annotation such as `（感）` instead of a reading, the reading is the kana headword.
 
 ## Checks (what CI runs)
@@ -54,9 +58,10 @@ python tools/check_grammar_names.py
 python tools/check_errata.py              # also checks the errata structure the PDF marks rely on
 python tools/build_errata_summary.py --check
 python tools/build_manifest.py --check
+python tools/check_links.py
 python tools/check_disclaimer.py          # scans the whole repository
 python tools/generate_pdfs.py --root tests/fixtures --output dist/fixtures --strict
-python -m unittest tests/test_build.py tests/test_manifest.py tests/test_errata_marks.py
+python -m unittest tests/test_build.py tests/test_manifest.py tests/test_errata_marks.py tests/test_release.py tests/test_links.py
 ```
 
 Generated files go to `dist/` (gitignored) and are never committed.
