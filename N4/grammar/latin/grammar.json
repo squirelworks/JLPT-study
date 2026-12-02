@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "n4-001",
+    "pattern": "～し",
+    "meaning": "Et etiam (causa / enumeratio).",
+    "formation": "Plain form + し",
+    "notes": [
+      "Causas addit aut res leni nexu enumerat."
+    ],
+    "examples": [
+      {
+        "ja": "安いし、近いし、いいです。",
+        "translation": "Et vile est et prope, ideo bonum est."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n4-002",
+    "pattern": "そうです",
+    "meaning": "Videtur / audivi.",
+    "formation": "Verb/adj stem + そうです (appearance) or plain + そうです (hearsay)",
+    "notes": [
+      "Species aut nuntius relatus."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降りそうです。",
+        "translation": "Pluiturum videtur."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-003",
+    "pattern": "てみる",
+    "meaning": "Experiri faciendo.",
+    "formation": "Verb (て-form) + みる",
+    "notes": [
+      "Conatus aut experimentum."
+    ],
+    "examples": [
+      {
+        "ja": "この料理を作ってみます。",
+        "translation": "Hoc ferculum parare experiar."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-004",
+    "pattern": "なら",
+    "meaning": "Si (conditionalis).",
+    "formation": "Noun / な-adj + なら",
+    "notes": [
+      "Condicio posita."
+    ],
+    "examples": [
+      {
+        "ja": "時間があるなら行きます。",
+        "translation": "Si tempus tibi est, ibo."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-005",
+    "pattern": "(period)に(frequency)",
+    "meaning": "Quotiens aliquid intra datum spatium temporis fiat, declarat.",
+    "formation": "Time period + に + Number + 回 / 度 / etc.",
+    "notes": [
+      "Particula に spatium notat.",
+      "Numeratores usitati: 回, 度, 回 et cetera.",
+      "Ad approximationem etiam くらい/ほど adhiberi possunt."
+    ],
+    "examples": [
+      {
+        "ja": "一週間に三回ジムに行きます。",
+        "translation": "Ter in hebdomade in palaestram eo."
+      },
+      {
+        "ja": "一年に一度、実家に帰ります。",
+        "translation": "Semel in anno ad domum parentum redeo."
+      },
+      {
+        "ja": "一日に二回薬を飲みます。",
+        "translation": "Bis in die medicamentum sumo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-006",
+    "pattern": "～がほしい",
+    "meaning": "Velle (rem).",
+    "formation": "Noun + がほしい",
+    "notes": [
+      "Desiderium nominis (loquentis)."
+    ],
+    "examples": [
+      {
+        "ja": "新しいパソコンがほしいです。",
+        "translation": "Novum computatorium volo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-007",
+    "pattern": "～たがる",
+    "meaning": "Velle (tertia persona).",
+    "formation": "Verb (ます-stem) + たがる",
+    "notes": [
+      "Desiderium alterius."
+    ],
+    "examples": [
+      {
+        "ja": "弟はゲームをしたがっています。",
+        "translation": "Frater minor ludere cupit."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-008",
+    "pattern": "～かもしれない",
+    "meaning": "Fortasse.",
+    "formation": "Plain form + かもしれない",
+    "notes": [
+      "Possibilitas."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降るかもしれません。",
+        "translation": "Fortasse pluet."
+      }
+    ],
+    "related": [
+      "n5-038"
+    ]
+  },
+  {
+    "id": "n4-009",
+    "pattern": "～たらどうですか",
+    "meaning": "Quid si facias?",
+    "formation": "Verb (た-form) + らどうですか",
+    "notes": [
+      "Propositio."
+    ],
+    "examples": [
+      {
+        "ja": "休んだらどうですか。",
+        "translation": "Quid si quiescas?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-010",
+    "pattern": "Number+も",
+    "meaning": "Tam multi; numerum aut quantitatem praeter spem magnam urget.",
+    "formation": "Number (+ counter) + も",
+    "notes": [
+      "Sensum «tam multi» aut admirationem addit.",
+      "Saepe de pecunia, hominibus, vicibus adhibetur."
+    ],
+    "examples": [
+      {
+        "ja": "この本は2000円もします。",
+        "translation": "Hic liber usque ad duo milia yen constat."
+      },
+      {
+        "ja": "十人も来ました。",
+        "translation": "Ad decem homines venerunt."
+      },
+      {
+        "ja": "三時間も待ちました。",
+        "translation": "Tres horas integras exspectavi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-011",
+    "pattern": "しか～ない",
+    "meaning": "Tantum; nihil nisi (limitationem urget). Verbum negativum requirit.",
+    "formation": "Noun / Number + しか + Negative form",
+    "notes": [
+      "Semper cum verbo negativo adhibetur.",
+      "Sensum «tantum» / «nihil amplius» fortiorem quam だけ habet.",
+      "しか particula usitata non est; eam particulam supplet quae alioqui adesset."
+    ],
+    "examples": [
+      {
+        "ja": "日本語しか話せません。",
+        "translation": "Linguam Iaponicam tantum loqui possum."
+      },
+      {
+        "ja": "お金が500円しかありません。",
+        "translation": "Quingentos tantum yen habeo."
+      },
+      {
+        "ja": "一人しか来ませんでした。",
+        "translation": "Unus tantum venit."
+      }
+    ],
+    "related": [
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n4-012",
+    "pattern": "～ておく",
+    "meaning": "Ante facere / ita relinquere.",
+    "formation": "Verb (て-form) + おく",
+    "notes": [
+      "Praeparatio aut status relictus."
+    ],
+    "examples": [
+      {
+        "ja": "予約しておきます。",
+        "translation": "Ante reservabo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-013",
+    "pattern": "～よう",
+    "meaning": "Voluntativus (simplex).",
+    "formation": "Verb (ます-stem) + よう",
+    "notes": [
+      "Forma simplex verbi ましょう."
+    ],
+    "examples": [
+      {
+        "ja": "行こう。",
+        "translation": "Eamus. (simplex)"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-014",
+    "pattern": "～おう",
+    "meaning": "Voluntativus (godan).",
+    "formation": "Godan verb stem + おう",
+    "notes": [
+      "Voluntativus simplex verborum godan."
+    ],
+    "examples": [
+      {
+        "ja": "書こう。",
+        "translation": "Scribamus."
+      }
+    ],
+    "related": [
+      "n4-013"
+    ]
+  },
+  {
+    "id": "n4-015",
+    "pattern": "～てあげる",
+    "meaning": "Facere pro aliquo (versus alios).",
+    "formation": "Verb (て-form) + あげる",
+    "notes": [
+      "Beneficium aliis praestatum."
+    ],
+    "examples": [
+      {
+        "ja": "友達に本を買ってあげました。",
+        "translation": "Amico librum emi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-016",
+    "pattern": "～てくれる",
+    "meaning": "Facere pro me (aliquis loquenti facit).",
+    "formation": "Verb (て-form) + くれる",
+    "notes": [
+      "Beneficium ab aliis acceptum."
+    ],
+    "examples": [
+      {
+        "ja": "友達が本を買ってくれました。",
+        "translation": "Amicus mihi librum emit."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-017",
+    "pattern": "～てもらう",
+    "meaning": "Beneficium accipere quo aliquis facit.",
+    "formation": "Verb (て-form) + もらう",
+    "notes": [
+      "Loquens actionem ab aliis accipit."
+    ],
+    "examples": [
+      {
+        "ja": "先生に教えてもらいました。",
+        "translation": "A magistro me doceri accepi."
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-018",
+    "pattern": "～ていただけませんか",
+    "meaning": "Petitio urbana: «Visne, quaeso…?»",
+    "formation": "Verb て-form + いただけませんか",
+    "notes": [
+      "Modus urbanissimus quo aliquem roges ut tibi faciat.",
+      "Urbanior quam 〜てください aut 〜てくれませんか.",
+      "Saepe in cura clientium aut rebus sollemnibus adhibetur."
+    ],
+    "examples": [
+      {
+        "ja": "窓を開けていただけませんか。",
+        "translation": "Visne, quaeso, fenestram aperire?"
+      },
+      {
+        "ja": "もう一度説明していただけませんか。",
+        "translation": "Visne, quaeso, iterum explanare?"
+      },
+      {
+        "ja": "手伝っていただけませんか。",
+        "translation": "Visne, quaeso, me adiuvare?"
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-019",
+    "pattern": "～といいです",
+    "meaning": "Utinam…; bonum esset si…",
+    "formation": "Plain form + といいです / といい",
+    "notes": [
+      "Spem aut votum declarat.",
+      "Et de se et de aliis adhiberi potest.",
+      "Forma familiaris saepe tantum といいね / といいな est."
+    ],
+    "examples": [
+      {
+        "ja": "明日晴れるといいです。",
+        "translation": "Utinam cras serenum sit."
+      },
+      {
+        "ja": "早く終わるといいね。",
+        "translation": "Utinam cito finiatur."
+      },
+      {
+        "ja": "無事に着くといいです。",
+        "translation": "Utinam salvus pervenias."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-020",
+    "pattern": "～てすみません",
+    "meaning": "Me paenitet quod…; ignosce quod…",
+    "formation": "Verb て-form + すみません",
+    "notes": [
+      "Excusatio actionis aut incommodi a loquente facti.",
+      "Etiam de rebus praeteritis adhiberi potest (〜てしまってすみません)."
+    ],
+    "examples": [
+      {
+        "ja": "遅れてすみません。",
+        "translation": "Ignosce quod sero veni."
+      },
+      {
+        "ja": "ご迷惑をおかけしてすみません。",
+        "translation": "Ignosce molestiam."
+      },
+      {
+        "ja": "待たせてすみません。",
+        "translation": "Ignosce quod te exspectare feci."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-021",
+    "pattern": "～そうです",
+    "meaning": "Videtur (species).",
+    "formation": "Verb/adj stem + そうです",
+    "notes": [
+      "Impressio oculorum."
+    ],
+    "examples": [
+      {
+        "ja": "おいしそうです。",
+        "translation": "Gustu bonum videtur."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-022",
+    "pattern": "～させる",
+    "meaning": "Forma causativa — aliquem facere cogere aut sinere.",
+    "formation": "Verb causative form (Godan: せる / Ichidan & する: させる)",
+    "notes": [
+      "Subiectum efficit aut sinit ut alius actionem faciat.",
+      "Pro contextu «cogere» aut «sinere» significare potest.",
+      "Is qui cogitur aut sinitur particula に aut を notatur."
+    ],
+    "examples": [
+      {
+        "ja": "母は子供に野菜を食べさせました。",
+        "translation": "Mater filium holera edere coegit."
+      },
+      {
+        "ja": "先生は学生に発表をさせました。",
+        "translation": "Magister discipulos orationem habere coegit."
+      },
+      {
+        "ja": "子供を遊ばせます。",
+        "translation": "Puerum ludere sino."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-023",
+    "pattern": "～なさい",
+    "meaning": "Imperativus lenis: «Fac…»",
+    "formation": "Verb stem + なさい",
+    "notes": [
+      "Iussum mitius quam imperativus simplex.",
+      "Saepe a parentibus ad liberos, a magistris ad discipulos, a superioribus ad inferiores adhibetur.",
+      "Paulum antiquius aut parentale sonare potest."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝なさい。",
+        "translation": "Mature cuba."
+      },
+      {
+        "ja": "静かにしなさい。",
+        "translation": "Tace."
+      },
+      {
+        "ja": "勉強しなさい。",
+        "translation": "Stude."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-024",
+    "pattern": "～ば/～れば",
+    "meaning": "Si (conditionalis ba).",
+    "formation": "Verb ba-form",
+    "notes": [
+      "Conditionalis."
+    ],
+    "examples": [
+      {
+        "ja": "時間があれば行きます。",
+        "translation": "Si tempus habeo, ibo."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-025",
+    "pattern": "～ても",
+    "meaning": "Etiam si.",
+    "formation": "Verb (て-form) + も",
+    "notes": [
+      "Concessio."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降っても行きます。",
+        "translation": "Etiam si pluet, ibo."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-026",
+    "pattern": "～たら",
+    "meaning": "Si / cum.",
+    "formation": "Verb (た-form) + ら",
+    "notes": [
+      "Conditionalis aut series."
+    ],
+    "examples": [
+      {
+        "ja": "着いたら電話してください。",
+        "translation": "Cum adveneris, me voca."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-027",
+    "pattern": "～なくてもいい",
+    "meaning": "Non necesse est; licet non facere; nihil opus est.",
+    "formation": "Verb ない-form (remove い) + くてもいい / なくてもいい",
+    "notes": [
+      "Nullam obligationem faciendi declarat.",
+      "Permissio lenis ne aliquid facias."
+    ],
+    "examples": [
+      {
+        "ja": "明日は学校に行かなくてもいいです。",
+        "translation": "Cras ad scholam ire non necesse est."
+      },
+      {
+        "ja": "無理しなくてもいいですよ。",
+        "translation": "Te cogere non necesse est."
+      },
+      {
+        "ja": "急がなくてもいいです。",
+        "translation": "Properare non necesse est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-028",
+    "pattern": "～みたい",
+    "meaning": "Videtur; speciem habet; apparet (sermo familiaris).",
+    "formation": "Noun / Plain form + みたい (だ / です)",
+    "notes": [
+      "Aequivalens cotidianum verbi ようだ.",
+      "Ex impressione oculorum aut sensu generali.",
+      "Etiam «sicut» aut «simile» significare potest."
+    ],
+    "examples": [
+      {
+        "ja": "彼は学生みたいです。",
+        "translation": "Ille discipulum refert."
+      },
+      {
+        "ja": "雨が降りそうみたい。",
+        "translation": "Pluiturum videtur."
+      },
+      {
+        "ja": "夢みたいな話です。",
+        "translation": "Fabula somnio similis est."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-029",
+    "pattern": "～てしまう",
+    "meaning": "(1) Omnino conficere; (2) aliquid invitum facere / cum paenitentia.",
+    "formation": "Verb て-form + しまう",
+    "notes": [
+      "Perfectio: actionem confectam urget.",
+      "Invitum aut paenitentia: saepe de erroribus aut rebus non consulto factis.",
+      "Contractio familiaris: 〜ちゃう / 〜じゃう."
+    ],
+    "examples": [
+      {
+        "ja": "宿題を全部やってしまいました。",
+        "translation": "Pensum totum confeci."
+      },
+      {
+        "ja": "財布を落としてしまいました。",
+        "translation": "Crumenam casu demisi."
+      },
+      {
+        "ja": "食べ過ぎてしまった。",
+        "translation": "Nimis edere mihi accidit."
+      }
+    ],
+    "related": [
+      "n4-012",
+      "n4-003"
+    ]
+  },
+  {
+    "id": "n4-030",
+    "pattern": "Dictionary form+と",
+    "meaning": "Cum / quotiens (consecutio naturalis aut habitualis).",
+    "formation": "Dictionary form + と",
+    "notes": [
+      "De legibus naturae, machinis, moribus aut eventibus necessariis.",
+      "Enuntiatum eventus plerumque non voluntativum est.",
+      "A たら / ば / なら differt."
+    ],
+    "examples": [
+      {
+        "ja": "春になると桜が咲きます。",
+        "translation": "Vere flores cerasorum efflorent."
+      },
+      {
+        "ja": "このボタンを押すとドアが開きます。",
+        "translation": "Hoc pessulo presso ostium aperitur."
+      },
+      {
+        "ja": "夜になると寒くなります。",
+        "translation": "Nocte frigus fit."
+      }
+    ],
+    "related": [
+      "n4-026",
+      "n4-004"
+    ]
+  },
+  {
+    "id": "n4-031",
+    "pattern": "～ながら",
+    "meaning": "Dum facis.",
+    "formation": "Verb (ます-stem) + ながら",
+    "notes": [
+      "Actiones simul."
+    ],
+    "examples": [
+      {
+        "ja": "音楽を聞きながら勉強します。",
+        "translation": "Dum musicam audio, studeo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-032",
+    "pattern": "～ばよかった",
+    "meaning": "Utinam fecissem…; facere debueram…",
+    "formation": "Verb ば-form + よかった",
+    "notes": [
+      "Paenitentiam rei non factae (aut factae) in praeterito declarat.",
+      "Etiam cum adiectivis et nominibus adhiberi potest (〜ければよかった / 〜ならよかった)."
+    ],
+    "examples": [
+      {
+        "ja": "もっと勉強すればよかった。",
+        "translation": "Plus studere debueram."
+      },
+      {
+        "ja": "早く来ればよかった。",
+        "translation": "Utinam citius venissem."
+      },
+      {
+        "ja": "傘を持ってくればよかった。",
+        "translation": "Umbraculum ferre debueram."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-033",
+    "pattern": "～てくれてありがとう",
+    "meaning": "Gratias quod…",
+    "formation": "Verb て-form + くれてありがとう",
+    "notes": [
+      "Gratia rei pro loquente (aut eius grege) factae.",
+      "くれる adhibetur quia actio ad loquentem spectat."
+    ],
+    "examples": [
+      {
+        "ja": "手伝ってくれてありがとう。",
+        "translation": "Gratias quod me adiuvisti."
+      },
+      {
+        "ja": "教えてくれてありがとう。",
+        "translation": "Gratias quod me docuisti."
+      },
+      {
+        "ja": "待ってくれてありがとう。",
+        "translation": "Gratias quod exspectavisti."
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-034",
+    "pattern": "～てよかった",
+    "meaning": "Gaudeo quod…; bene factum est quod…",
+    "formation": "Verb て-form + よかった",
+    "notes": [
+      "Levamentum aut gaudium de actione aut eventu praeterito.",
+      "Et de eventibus bonis et de malis vitatis adhiberi potest."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来てよかった。",
+        "translation": "Gaudeo quod Iaponiam veni."
+      },
+      {
+        "ja": "早く終わってよかった。",
+        "translation": "Gaudeo quod cito finitum est."
+      },
+      {
+        "ja": "傘を持ってきてよかった。",
+        "translation": "Gaudeo quod umbraculum tuli."
+      }
+    ],
+    "related": [
+      "n4-032"
+    ]
+  },
+  {
+    "id": "n4-035",
+    "pattern": "～はずです",
+    "meaning": "Debet esse; exspectatur esse; exspecto ut…",
+    "formation": "Plain form + はずです / はずだ",
+    "notes": [
+      "Ex exspectatione logica aut scientia priore.",
+      "A べき (obligatio) aut ようだ (species) differt."
+    ],
+    "examples": [
+      {
+        "ja": "彼はもう来ているはずです。",
+        "translation": "Iam adesse debet."
+      },
+      {
+        "ja": "明日は休みのはずです。",
+        "translation": "Cras feriae esse debent."
+      },
+      {
+        "ja": "この鍵で開くはずです。",
+        "translation": "Hac clave aperiri debet."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-036",
+    "pattern": "～ないで",
+    "meaning": "Non faciendo.",
+    "formation": "Verb (ない-form) + で",
+    "notes": [
+      "Actione non facta."
+    ],
+    "examples": [
+      {
+        "ja": "何も言わないで帰りました。",
+        "translation": "Nihil locutus abiit."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-037",
+    "pattern": "～かどうか",
+    "meaning": "Utrum necne.",
+    "formation": "Plain form + かどうか",
+    "notes": [
+      "Incertitudo."
+    ],
+    "examples": [
+      {
+        "ja": "行くかどうか分かりません。",
+        "translation": "Nescio utrum eam."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-038",
+    "pattern": "～という～",
+    "meaning": "Qui vocatur…; notus ut…; ille … qui dicitur…",
+    "formation": "Noun + という + Noun",
+    "notes": [
+      "Ad nominandum aut designandum aliquid.",
+      "Interdum etiam rem citatam inducit."
+    ],
+    "examples": [
+      {
+        "ja": "田中さんという人。",
+        "translation": "Homo qui Tanaka vocatur."
+      },
+      {
+        "ja": "日本語という言語。",
+        "translation": "Lingua quae Iaponica dicitur."
+      },
+      {
+        "ja": "「さくら」という花。",
+        "translation": "Flos qui «sakura» vocatur."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-039",
+    "pattern": "～やすい",
+    "meaning": "Facile.",
+    "formation": "Verb (ます-stem) + やすい",
+    "notes": [
+      "Facilitas actionis."
+    ],
+    "examples": [
+      {
+        "ja": "読みやすい本です。",
+        "translation": "Liber facile legendus est."
+      }
+    ],
+    "related": [
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n4-040",
+    "pattern": "～にくい",
+    "meaning": "Difficile.",
+    "formation": "Verb (ます-stem) + にくい",
+    "notes": [
+      "Difficultas actionis."
+    ],
+    "examples": [
+      {
+        "ja": "分かりにくいです。",
+        "translation": "Difficile intellectu est."
+      }
+    ],
+    "related": [
+      "n4-039"
+    ]
+  },
+  {
+    "id": "n4-041",
+    "pattern": "～られる",
+    "meaning": "Potentialis / passivum.",
+    "formation": "Verb + られる",
+    "notes": [
+      "Posse aut vox passiva."
+    ],
+    "examples": [
+      {
+        "ja": "この漢字が読めます。",
+        "translation": "Hoc kanji legere possum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-042",
+    "pattern": "～てある",
+    "meaning": "Factum est (resultativum).",
+    "formation": "Verb (て-form) + ある",
+    "notes": [
+      "Eventus actionis consulto factae manet."
+    ],
+    "examples": [
+      {
+        "ja": "窓が開けてあります。",
+        "translation": "Fenestra aperta est."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n4-043",
+    "pattern": "～ているあいだに,～",
+    "meaning": "Dum… fit; eo tempore quo…",
+    "formation": "Verb ている + あいだに",
+    "notes": [
+      "Actio intra durationem alterius actionis in cursu fit.",
+      "Actio principalis plerumque intra tempus actionis ている perficitur."
+    ],
+    "examples": [
+      {
+        "ja": "母が料理をしているあいだに、部屋を掃除しました。",
+        "translation": "Dum mater coquebat, cubiculum purgavi."
+      },
+      {
+        "ja": "電車を待っているあいだに本を読みます。",
+        "translation": "Dum tramen exspecto, librum lego."
+      },
+      {
+        "ja": "寝ているあいだに電話が来ました。",
+        "translation": "Dum dormiebam, telephonium sonuit."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n4-044",
+    "pattern": "～く/ ～にする",
+    "meaning": "Aliquid fieri efficere; decernere…",
+    "formation": "",
+    "notes": [
+      "Mutatio status effecta.",
+      "Etiam de consiliis (praesertim cum nominibus)."
+    ],
+    "examples": [
+      {
+        "ja": "部屋をきれいにします。",
+        "translation": "Cubiculum mundum efficiam."
+      },
+      {
+        "ja": "部屋を広くします。",
+        "translation": "Cubiculum latius efficiam."
+      },
+      {
+        "ja": "カレーにします。",
+        "translation": "Cari eligam."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-045",
+    "pattern": "～のようてほしい",
+    "meaning": "Volo te ita facere…; quaeso, conare…",
+    "formation": "Verb dictionary / ない-form + ようにしてほしい",
+    "notes": [
+      "Petitio ut aliquis certo modo facere studeat.",
+      "Tanos formam paulo breviorem affert; usitata est ようにしてほしい."
+    ],
+    "examples": [
+      {
+        "ja": "静かにするようにしてほしい。",
+        "translation": "Volo te tacere conari."
+      },
+      {
+        "ja": "早く来るようにしてほしい。",
+        "translation": "Volo te mature venire conari."
+      },
+      {
+        "ja": "忘れないようにしてほしい。",
+        "translation": "Volo te non oblivisci conari."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n4-046",
+    "pattern": "のに",
+    "meaning": "Quamquam / ut.",
+    "formation": "Plain form + のに",
+    "notes": [
+      "Contrarium aut finis."
+    ],
+    "examples": [
+      {
+        "ja": "勉強したのに落ちました。",
+        "translation": "Quamquam studui, excidi."
+      }
+    ],
+    "related": [
+      "n4-025"
+    ]
+  },
+  {
+    "id": "n4-047",
+    "pattern": "～のような",
+    "meaning": "Sicut / quale.",
+    "formation": "Noun + のような",
+    "notes": [
+      "Similitudo."
+    ],
+    "examples": [
+      {
+        "ja": "彼のような人は珍しい。",
+        "translation": "Homines ei similes rari sunt."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-048",
+    "pattern": "～のように",
+    "meaning": "Sicut / more.",
+    "formation": "Noun + のように",
+    "notes": [
+      "Modus aut similitudo (adverbialis)."
+    ],
+    "examples": [
+      {
+        "ja": "彼のように上手になりたい。",
+        "translation": "Peritus fieri volo sicut ille."
+      }
+    ],
+    "related": [
+      "n4-047"
+    ]
+  },
+  {
+    "id": "n4-049",
+    "pattern": "～させられる",
+    "meaning": "Causativum-passivum — cogi aliquid facere (invito animo).",
+    "formation": "Verb causative-passive form (〜させられる / 〜せられる)",
+    "notes": [
+      "Causativum et passivum coniungit.",
+      "Cogit significat ut aliquid facias.",
+      "Saepe sensum adversum aut invitum habet."
+    ],
+    "examples": [
+      {
+        "ja": "先生に宿題をたくさんさせられました。",
+        "translation": "A magistro multa pensa facere coactus sum."
+      },
+      {
+        "ja": "子供の時、野菜を食べさせられました。",
+        "translation": "Puer holera edere coactus sum."
+      },
+      {
+        "ja": "上司に残業をさせられた。",
+        "translation": "A praeposito ultra tempus laborare coactus sum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-050",
+    "pattern": "～ことにする",
+    "meaning": "Decernere.",
+    "formation": "Plain form + ことにする",
+    "notes": [
+      "Consilium proprium."
+    ],
+    "examples": [
+      {
+        "ja": "毎日運動することにしました。",
+        "translation": "Quotidie corpus exercere decrevi."
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  }
+]

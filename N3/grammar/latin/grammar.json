@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "n3-001",
+    "pattern": "～たばかり",
+    "meaning": "Modo fecit; nuper factum est (urget rem nuperrime accidisse).",
+    "formation": "Verb (た-form) + ばかり",
+    "notes": [
+      "Saepe cum です aut in enuntiatis relativis adhibetur.",
+      "A praeterito simplici differt, quod praesentiam / novitatem urget."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来たばかりです。",
+        "translation": "Modo Iaponiam adveni."
+      },
+      {
+        "ja": "食べたばかりなのに、またお腹が空いた。",
+        "translation": "Quamquam modo edi, iterum esurio."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-002",
+    "pattern": "～ようになる",
+    "meaning": "Fieri ut possis; ad eum statum pervenire (facultas aut mos mutatur).",
+    "formation": "Verb (辞書形 / ない-form) + ようになる",
+    "notes": [
+      "Mutationem per tempus spectat (antea non poteras, nunc potes / facis).",
+      "Usitatum cum forma potentiali aut forma dictionarii simplici de facultatibus et moribus."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が話せるようになりました。",
+        "translation": "Eo perveni ut Iaponice loqui possem."
+      },
+      {
+        "ja": "早く起きるようになった。",
+        "translation": "Mane surgere coepi."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n3-003",
+    "pattern": "～ことになる",
+    "meaning": "Decretum est ut; evenit ut (consilium aut eventus ex circumstantia aut ab aliis).",
+    "formation": "Verb (辞書形 / ない-form) + ことになる",
+    "notes": [
+      "Saepe consilium ab aliis, legibus aut circumstantiis externis factum innuit (non necessario ipsius loquentis electio).",
+      "Contra ～ことにする (loquens decernit)."
+    ],
+    "examples": [
+      {
+        "ja": "来月、日本へ出張することになりました。",
+        "translation": "Decretum est ut mense proximo in Iaponiam negotii causa eam."
+      },
+      {
+        "ja": "会議は延期することになった。",
+        "translation": "Colloquium differri evenit."
+      }
+    ],
+    "related": [
+      "n4-050",
+      "n2-001"
+    ]
+  },
+  {
+    "id": "n3-004",
+    "pattern": "～とても～ない",
+    "meaning": "Nullo modo posse; minime (negatio fortis facultatis aut possibilitatis).",
+    "formation": "とても + Verb (潜在形 / ない-form) or とても + い-adj (くない) / な-adj (ではない)",
+    "notes": [
+      "Fortior quam negatio simplex. Impossibilitatem aut negationem fortem urget.",
+      "Usitatum in Iaponica et locuta et scripta ab N3."
+    ],
+    "examples": [
+      {
+        "ja": "この問題はとても解けない。",
+        "translation": "Hoc problema nullo modo solvere possum."
+      },
+      {
+        "ja": "そんなことはとても信じられない。",
+        "translation": "Id minime credere possum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-005",
+    "pattern": "～らしい",
+    "meaning": "Videtur; apparet; audivi (ex indiciis aut fama).",
+    "formation": "",
+    "notes": [
+      "Adhibetur cum loquens aliquod indicium habet aut aliquid audivit (magis obiectivum quam そう).",
+      "Ut adiectivum い flectitur (らしかった, らしくない, et cetera)."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨が降るらしい。",
+        "translation": "Cras pluiturum videtur."
+      },
+      {
+        "ja": "彼は忙しいらしい。",
+        "translation": "Ille occupatus esse videtur."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n3-006",
+    "pattern": "～て初めて",
+    "meaning": "Nonnisi postquam feceris; non antequam facias (intellectus aut eventus tantum post actionem).",
+    "formation": "Verb (て-form) + 初めて",
+    "notes": [
+      "Urget intellectum aut actionem sequentem nonnisi post primam actionem fieri potuisse.",
+      "Saepe de inventionibus propriis aut momentis versoriis."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来て初めて、お菓子のおいしさが分かった。",
+        "translation": "Nonnisi postquam Iaponiam veni, intellexi quam suavis oden esset."
+      },
+      {
+        "ja": "実際に会って初めて、彼の人柄が分かった。",
+        "translation": "Nonnisi postquam eum re vera conveni, ingenium eius intellexi."
+      }
+    ],
+    "related": [
+      "n3-001",
+      "n5-040"
+    ]
+  },
+  {
+    "id": "n3-007",
+    "pattern": "～ないで",
+    "meaning": "Non faciendo; loco faciendi (negatio formae て de modo aut condicione).",
+    "formation": "Verb (ない-form without ない) + で (e.g. 行かない → 行かないで)",
+    "notes": [
+      "Actionem sine altera actione factam describit, aut petitionem negativam lenit.",
+      "In nonnullis contextibus formalius et scriptius quam ～ないで; usitatum in praeceptis."
+    ],
+    "examples": [
+      {
+        "ja": "朝ごはんを食べないで学校に行きました。",
+        "translation": "Sine ientaculo ad scholam ii."
+      },
+      {
+        "ja": "言わないでください。",
+        "translation": "Quaeso, noli quidquam dicere."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-008",
+    "pattern": "～によって",
+    "meaning": "Per; prout; propter; secundum (causa, modus, aut fons).",
+    "formation": "Noun + によって / により",
+    "notes": [
+      "Usus plures:",
+      "1. Causa: 地震によって (propter terrae motum)",
+      "2. Modus/instrumentum: インターネットによって (per interrete)",
+      "3. Secundum: 新聞によると (secundum nuntios)",
+      "によると schema usitatum famae aut fontis est."
+    ],
+    "examples": [
+      {
+        "ja": "このデータはアンケートによって収集されました。",
+        "translation": "Haec data per interrogationem collecta sunt."
+      },
+      {
+        "ja": "場合によっては、変更があります。",
+        "translation": "Pro condicione mutationes esse possunt."
+      }
+    ],
+    "related": [
+      "n3-045"
+    ]
+  },
+  {
+    "id": "n3-009",
+    "pattern": "～のような",
+    "meaning": "Sicut; quale; eius generis (similitudo aut exemplum).",
+    "formation": "Noun + のような / のように / のようだ",
+    "notes": [
+      "のような nomen modificat.",
+      "のように verbum aut adiectivum modificat.",
+      "のようだ forma praedicati est."
+    ],
+    "examples": [
+      {
+        "ja": "彼は子供のような心を持っている。",
+        "translation": "Ille cor puerile habet."
+      },
+      {
+        "ja": "アニメのような世界で暮らしたい。",
+        "translation": "In mundo picturis animatis simili vivere volo."
+      }
+    ],
+    "related": [
+      "n4-028",
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n3-010",
+    "pattern": "～ば～ほど",
+    "meaning": "Quo magis… eo magis… (proportio).",
+    "formation": "",
+    "notes": [
+      "Ostendit, uno crescente, alterum crescere (aut interdum decrescere).",
+      "Ad N3 usitatissimum de gradibus et correlationibus."
+    ],
+    "examples": [
+      {
+        "ja": "練習すればするほど、上手になる。",
+        "translation": "Quo magis exercaris, eo peritior fias."
+      },
+      {
+        "ja": "安ければ安いほど、買いたくなる。",
+        "translation": "Quo vilius est, eo magis emere cupio."
+      }
+    ],
+    "related": [
+      "n3-017"
+    ]
+  },
+  {
+    "id": "n3-011",
+    "pattern": "N+ばかり",
+    "meaning": "Tantum; modo; nihil nisi (exclusivitatem aut copiam unius rei urget).",
+    "formation": "Noun + ばかり",
+    "notes": [
+      "«Id tantum» aut «multum eius» significare potest.",
+      "Saepe negativum, cum sensu querulo «tantum»."
+    ],
+    "examples": [
+      {
+        "ja": "ケーキばかり食べている。",
+        "translation": "Nihil nisi placentam edo."
+      },
+      {
+        "ja": "彼は遊んでばかりいる。",
+        "translation": "Ille nihil nisi ludit."
+      }
+    ],
+    "related": [
+      "n4-011",
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n3-012",
+    "pattern": "～は～で有名",
+    "meaning": "Clarum est propter; notum propter.",
+    "formation": "Noun + は + Noun + で有名",
+    "notes": [
+      "Schema rectum quo dicitur qua re aliquid notum sit."
+    ],
+    "examples": [
+      {
+        "ja": "京都はお寺で有名です。",
+        "translation": "Kyotum templis clarum est."
+      },
+      {
+        "ja": "この街はレストランで有名だ。",
+        "translation": "Haec via popinis clara est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-013",
+    "pattern": "N+を始め",
+    "meaning": "Incipiendo ab; includendo; et alii (exempla enumerat, primo principali).",
+    "formation": "Noun + を始めて / を始めとする",
+    "notes": [
+      "Adhibetur cum res enumerantur et una ut exemplum principale aut primum eligitur."
+    ],
+    "examples": [
+      {
+        "ja": "日本を始め、アジアの国々を旅行した。",
+        "translation": "Terras Asiae peragravi, ab Iaponia incipiens."
+      },
+      {
+        "ja": "先生を始め、みんなが助けてくれた。",
+        "translation": "Omnes adiuverunt, a magistro incipientes."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-014",
+    "pattern": "的",
+    "meaning": "-alis; -inus; ad rem pertinens; proprius (nomen in formam adiectivam vertit).",
+    "formation": "Noun + 的",
+    "notes": [
+      "Suffixum valde fecundum. Nomina saepe ut adiectiva な fungi facit.",
+      "Usitatum in stilo formali et scripto."
+    ],
+    "examples": [
+      {
+        "ja": "科学的な方法",
+        "translation": "methodus scientifica"
+      },
+      {
+        "ja": "実際的には難しい。",
+        "translation": "Ad usum spectando, difficile est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-015",
+    "pattern": "～は～くらいです",
+    "meaning": "Circa magnitudinem aut modum est; tam … quam (comparatio rudis gradus).",
+    "formation": "Noun + は + Noun + くらいです",
+    "notes": [
+      "Comparatio lenis et approximata."
+    ],
+    "examples": [
+      {
+        "ja": "この都市は東京くらいです。",
+        "translation": "Haec urbs circa magnitudinem Tokii est."
+      },
+      {
+        "ja": "彼の日本語は私くらいです。",
+        "translation": "Lingua Iaponica eius fere tantum valet quantum mea."
+      }
+    ],
+    "related": [
+      "n3-017",
+      "n3-023"
+    ]
+  },
+  {
+    "id": "n3-016",
+    "pattern": "～さえ～ば",
+    "meaning": "Dummodo; si modo; vel tantum (una condicio sufficit).",
+    "formation": "",
+    "notes": [
+      "Urget unam condicionem esse minimum aut unicum requisitum eventus.",
+      "Utilissimum de consiliis aut condicionibus minimis."
+    ],
+    "examples": [
+      {
+        "ja": "勉強さえすれば、合格できる。",
+        "translation": "Dummodo studeas, probari potes."
+      },
+      {
+        "ja": "お金さえあれば、何でも買える。",
+        "translation": "Dummodo pecuniam habeas, quidvis emere potes."
+      }
+    ],
+    "related": [
+      "n3-039"
+    ]
+  },
+  {
+    "id": "n3-017",
+    "pattern": "ほど",
+    "meaning": "Eo usque ut; adeo … ut; circiter tantum (gradus aut quantitas approximata).",
+    "formation": "",
+    "notes": [
+      "Usus plures: gradus (adeo ut), quantitas approximata, aut in comparationibus (～ほど～ない)."
+    ],
+    "examples": [
+      {
+        "ja": "死ぬほど疲れた。",
+        "translation": "Adeo fessus eram ut mori possem."
+      },
+      {
+        "ja": "いつものほど美味しくない。",
+        "translation": "Non tam suave est quam solet."
+      }
+    ],
+    "related": [
+      "n3-010"
+    ]
+  },
+  {
+    "id": "n3-018",
+    "pattern": "まま",
+    "meaning": "Ut est; in eo statu; sine mutatione.",
+    "formation": "",
+    "notes": [
+      "In eodem statu sine mutatione manere significat."
+    ],
+    "examples": [
+      {
+        "ja": "靴を履いたまま部屋に入った。",
+        "translation": "Calceis indutis cubiculum intravi."
+      },
+      {
+        "ja": "そのまま待っていてください。",
+        "translation": "Ita, quaeso, exspecta."
+      }
+    ],
+    "related": [
+      "n1-065",
+      "n3-007"
+    ]
+  },
+  {
+    "id": "n3-019",
+    "pattern": "わざわざ",
+    "meaning": "Extra operam dare; consulto; de industria (saepe cum sensu laboris additi).",
+    "formation": "Adverb わざわざ + verb",
+    "notes": [
+      "Innuit aliquem operam singularem dedisse quae non stricte necessaria erat."
+    ],
+    "examples": [
+      {
+        "ja": "わざわざ会いに来てくれた。",
+        "translation": "Extra viam fecit ut me conveniret."
+      },
+      {
+        "ja": "わざわざ買いに行かなくてもいいです。",
+        "translation": "Non necesse est consulto ire ut emas."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-020",
+    "pattern": "～としたら",
+    "meaning": "Si ponamus; si supponamus; si ita esset.",
+    "formation": "Plain form + としたら / とすると",
+    "notes": [
+      "Suppositio hypothetica aut conditionalis.",
+      "Mitior aut magis coniecturalis quam ～たら simplex."
+    ],
+    "examples": [
+      {
+        "ja": "もし宝くじにあったとしたら、いつ帰る？",
+        "translation": "Si domi esses, quando redibis?"
+      },
+      {
+        "ja": "それが本当だとしたら、大変だ。",
+        "translation": "Si id verum esset, res magna esset."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n3-021",
+    "pattern": "～たものだ",
+    "meaning": "Solebam facere (mos praeteritus); memini me fecisse (recordatio desiderii).",
+    "formation": "Verb (た-form) + ものだ",
+    "notes": [
+      "Saepe de memoria pueritiae aut moribus praeteritis qui non iam durant."
+    ],
+    "examples": [
+      {
+        "ja": "子供の頃、よく遊んだものだ。",
+        "translation": "Puer multum ludere solebam."
+      },
+      {
+        "ja": "あの店でよく食べたものだ。",
+        "translation": "In illa popina saepe edere solebam."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-022",
+    "pattern": "～たて",
+    "meaning": "Modo (factum); recens; novus (perfectionem nuperrimam urget).",
+    "formation": "Verb (ます-stem) + たて",
+    "notes": [
+      "Simile ～たばかり, sed saepe ut modificator nominis adhibetur."
+    ],
+    "examples": [
+      {
+        "ja": "焼きたてのパン",
+        "translation": "panis recens coctus"
+      },
+      {
+        "ja": "生まれたての赤ん坊",
+        "translation": "infans modo natus"
+      }
+    ],
+    "related": [
+      "n3-001"
+    ]
+  },
+  {
+    "id": "n3-023",
+    "pattern": "～ぐらい",
+    "meaning": "Circiter; fere; eo usque (quantitas, gradus, aut exemplum).",
+    "formation": "Noun / number + ぐらい / くらい",
+    "notes": [
+      "Approximatio lenis. Interdum etiam «saltem» significat."
+    ],
+    "examples": [
+      {
+        "ja": "10分ぐらい待ってください。",
+        "translation": "Quaeso, circiter decem minuta exspecta."
+      },
+      {
+        "ja": "そんなことぐらい知っている。",
+        "translation": "Saltem tantum scio."
+      }
+    ],
+    "related": [
+      "n3-017"
+    ]
+  },
+  {
+    "id": "n3-024",
+    "pattern": "～かえって",
+    "meaning": "E contrario; potius; immo (eventus contrarius praeter spem).",
+    "formation": "かえって + sentence / clause",
+    "notes": [
+      "Adhibetur cum eventus contrarius est ei quod exspectabatur."
+    ],
+    "examples": [
+      {
+        "ja": "安いものを買ったかえって、高くついた。",
+        "translation": "Rem vilem emi, sed pluris constitit."
+      },
+      {
+        "ja": "勉強したかえって点が下がった。",
+        "translation": "Studui, sed nota potius descendit."
+      }
+    ],
+    "related": [
+      "n3-038"
+    ]
+  },
+  {
+    "id": "n3-025",
+    "pattern": "～には～の～がある",
+    "meaning": "Qualitatem habet; est aliquid in eo quod (proprietatem describit).",
+    "formation": "Noun + には + Noun + の + Noun + がある",
+    "notes": [
+      "Saepe de aere, sensu aut notis propriis."
+    ],
+    "examples": [
+      {
+        "ja": "この町には古い気配がある。",
+        "translation": "Huic oppido aer vetus inest."
+      },
+      {
+        "ja": "彼の話には信頼できるところがある。",
+        "translation": "In narratione eius est aliquid fide dignum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-026",
+    "pattern": "～っぽい",
+    "meaning": "-inus; videtur; speciem habet (similitudo aut inclinatio familiaris).",
+    "formation": "",
+    "notes": [
+      "Stylus familiaris et locutus. Saepe paulum negativus aut puerilis."
+    ],
+    "examples": [
+      {
+        "ja": "子供っぽい言い方",
+        "translation": "modus loquendi puerilis"
+      },
+      {
+        "ja": "怒ってるっぽい。",
+        "translation": "Iratus esse videtur."
+      }
+    ],
+    "related": [
+      "n3-005",
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n3-027",
+    "pattern": "～に関する",
+    "meaning": "De; quod attinet ad; ad rem pertinens.",
+    "formation": "Noun + に関する / に関して / に関すること",
+    "notes": [
+      "Modus formalis argumentum inducendi."
+    ],
+    "examples": [
+      {
+        "ja": "この問題に関する資料",
+        "translation": "materia de hac quaestione"
+      },
+      {
+        "ja": "環境に関して話そう。",
+        "translation": "De natura loquamur."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-028",
+    "pattern": "まさか",
+    "meaning": "Nullo modo; fieri non potest; certe non (incredulitas aut admiratio).",
+    "formation": "Adverb まさか + negative or question",
+    "notes": [
+      "Declarat rem aegre credi."
+    ],
+    "examples": [
+      {
+        "ja": "まさか、彼が来ないはずがない。",
+        "translation": "Nullo modo; venire debet."
+      },
+      {
+        "ja": "まさかのことが起こった。",
+        "translation": "Res incredibilis accidit."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-029",
+    "pattern": "～まい",
+    "meaning": "Fortasse non; non faciet; (intentio negativa aut coniectura, formalis et antiquior).",
+    "formation": "",
+    "notes": [
+      "Litterarium aut formale. In sermone cotidiano minus usitatum."
+    ],
+    "examples": [
+      {
+        "ja": "そんなことはあるまい。",
+        "translation": "Id fortasse non accidet."
+      },
+      {
+        "ja": "もう二度と行くまい。",
+        "translation": "Iterum non ibo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-030",
+    "pattern": "～きり",
+    "meaning": "Tantum; modo; ex quo (ad unam rem limitat, aut «exinde nihil amplius»).",
+    "formation": "",
+    "notes": [
+      "Saepe «et nihil aliud» innuit, aut rem post id punctum cessasse."
+    ],
+    "examples": [
+      {
+        "ja": "彼は一人きりで食べている。",
+        "translation": "Solus edit (tantum ipse)."
+      },
+      {
+        "ja": "会ったきり、連絡がない。",
+        "translation": "Ex quo convenimus, nullum nuntium est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-031",
+    "pattern": "いったい（一体）",
+    "meaning": "Quid tandem; in orbe (admirationem aut interrogationem fortem urget).",
+    "formation": "いったい + question word",
+    "notes": [
+      "Interrogationem firmat, saepe cum taedio aut incredulitate."
+    ],
+    "examples": [
+      {
+        "ja": "いったい何をしてるんですか？",
+        "translation": "Quid tandem facis?"
+      },
+      {
+        "ja": "いったいどうしたの？",
+        "translation": "Quid tandem accidit?"
+      }
+    ],
+    "related": [
+      "n3-028"
+    ]
+  },
+  {
+    "id": "n3-032",
+    "pattern": "～ふり",
+    "meaning": "Simulare; agere quasi.",
+    "formation": "",
+    "notes": [
+      "De simulatione consulta."
+    ],
+    "examples": [
+      {
+        "ja": "寝ているふりをした。",
+        "translation": "Dormire simulavi."
+      },
+      {
+        "ja": "知らないふりをする。",
+        "translation": "Agit quasi nesciat."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-033",
+    "pattern": "どうやら",
+    "meaning": "Ut apparet; videtur; quodam modo (ex indiciis vagis).",
+    "formation": "Adverb どうやら + ～らしい / ～そうだ / sentence",
+    "notes": [
+      "Illatio lenis ex informatione angusta."
+    ],
+    "examples": [
+      {
+        "ja": "どうやら彼は来ないらしい。",
+        "translation": "Ut apparet, ille non venit."
+      },
+      {
+        "ja": "どうやら間に合ったようだ。",
+        "translation": "Videtur me quodam modo in tempore pervenisse."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n3-034",
+    "pattern": "～おかげで",
+    "meaning": "Gratia; propter (causa aut ratio positiva).",
+    "formation": "",
+    "notes": [
+      "De eventibus positivis. Contra ～せいで (causa negativa).",
+      "Saepe gratiam aut agnitionem auxilii declarat."
+    ],
+    "examples": [
+      {
+        "ja": "先生のおかげで、合格できました。",
+        "translation": "Gratia magistri probari potui."
+      },
+      {
+        "ja": "大事な友達がいるおかげで、安心です。",
+        "translation": "Gratia amicorum bonorum securus sum."
+      }
+    ],
+    "related": [
+      "n3-043"
+    ]
+  },
+  {
+    "id": "n3-035",
+    "pattern": "さらに（更に）",
+    "meaning": "Praeterea; insuper; etiam magis.",
+    "formation": "Adverb さらに",
+    "notes": [
+      "Informationem additam affert, saepe intendens."
+    ],
+    "examples": [
+      {
+        "ja": "今日は雨で、さらに風も強い。",
+        "translation": "Hodie pluit, et insuper ventus fortis est."
+      },
+      {
+        "ja": "さらに努力しなければならない。",
+        "translation": "Etiam magis laborandum est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-036",
+    "pattern": "すでに（既に）",
+    "meaning": "Iam.",
+    "formation": "Adverb すでに",
+    "notes": [
+      "Formalius quam もう."
+    ],
+    "examples": [
+      {
+        "ja": "すでに出発しました。",
+        "translation": "Iam profecti sunt."
+      },
+      {
+        "ja": "すでに知っている。",
+        "translation": "Iam scio."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-037",
+    "pattern": "つい",
+    "meaning": "Non consulto; casu; modo (aliquid sine consilio fecit).",
+    "formation": "Adverb つい + verb",
+    "notes": [
+      "Saepe cum paenitentia aut de lapsibus levibus."
+    ],
+    "examples": [
+      {
+        "ja": "つい言ってしまった。",
+        "translation": "Casu id dixi."
+      },
+      {
+        "ja": "つい寝過ごしてしまった。",
+        "translation": "Dormiendo tempus excessi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-038",
+    "pattern": "むしろ",
+    "meaning": "Potius; immo; e contrario (praeferentia aut correctio).",
+    "formation": "Adverb むしろ",
+    "notes": [
+      "Adhibetur cum corrigis aut unam optionem alteri praefers."
+    ],
+    "examples": [
+      {
+        "ja": "難しいというよりむしろ面白い。",
+        "translation": "Potius iucundum quam difficile."
+      },
+      {
+        "ja": "いや、むしろ私が行きます。",
+        "translation": "Immo, ego ibo."
+      }
+    ],
+    "related": [
+      "n3-024"
+    ]
+  },
+  {
+    "id": "n3-039",
+    "pattern": "～さえ",
+    "meaning": "Etiam; si modo (casum extremum aut minimum urget).",
+    "formation": "Noun / verb stem + さえ",
+    "notes": [
+      "Fortius quam ～も. Saepe in schematibus ～さえ～ば."
+    ],
+    "examples": [
+      {
+        "ja": "子供でさえ知っている。",
+        "translation": "Etiam pueri id sciunt."
+      },
+      {
+        "ja": "水さえあれば大丈夫だ。",
+        "translation": "Dummodo aqua sit, satis est."
+      }
+    ],
+    "related": [
+      "n3-016"
+    ]
+  },
+  {
+    "id": "n3-040",
+    "pattern": "～になれる",
+    "meaning": "Fieri posse; assuescere ut fias (potentiale verbi なる).",
+    "formation": "Noun / な-adj + になれる",
+    "notes": [
+      "Forma potentialis quae facultatem status mutandi spectat."
+    ],
+    "examples": [
+      {
+        "ja": "日本人になれるといいな。",
+        "translation": "Utinam Iaponicus fieri possem."
+      },
+      {
+        "ja": "上手になれるように練習している。",
+        "translation": "Exerceor ut peritus fieri possim."
+      }
+    ],
+    "related": [
+      "n3-002"
+    ]
+  },
+  {
+    "id": "n3-041",
+    "pattern": "～に違いない",
+    "meaning": "Esse debet; non dubium est quin; certus sum (persuasio fortis).",
+    "formation": "",
+    "notes": [
+      "Persuasionem fortem loquentis ex indiciis aut ratione declarat.",
+      "Certius quam ～はず aut ～らしい."
+    ],
+    "examples": [
+      {
+        "ja": "彼は今日来るに違いない。",
+        "translation": "Hodie venire debet (certus sum)."
+      },
+      {
+        "ja": "これは本物に違いない。",
+        "translation": "Hoc verum esse debet."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-042",
+    "pattern": "なかなか",
+    "meaning": "Satis; admodum; non facile (cum negatione: non facile fit).",
+    "formation": "Adverb なかなか + positive or negative",
+    "notes": [
+      "Cum affirmativo: «satis bonum». Cum negativo: «non facile»."
+    ],
+    "examples": [
+      {
+        "ja": "なかなか上手だね。",
+        "translation": "Satis peritus es."
+      },
+      {
+        "ja": "なかなか見つからない。",
+        "translation": "Non facile id invenio."
+      }
+    ],
+    "related": [
+      "n2-003"
+    ]
+  },
+  {
+    "id": "n3-043",
+    "pattern": "～ために",
+    "meaning": "Ut; eo consilio; propter (finis aut causa).",
+    "formation": "",
+    "notes": [
+      "Finis hoc gradu usitatior est; causa quoque fieri potest."
+    ],
+    "examples": [
+      {
+        "ja": "日本語を勉強するために来ました。",
+        "translation": "Veni ut linguam Iaponicam studerem."
+      },
+      {
+        "ja": "遅刻のために間に合わなかった。",
+        "translation": "Propter tarditatem non perveni."
+      }
+    ],
+    "related": [
+      "n3-051"
+    ]
+  },
+  {
+    "id": "n3-044",
+    "pattern": "～ず",
+    "meaning": "Non faciendo (negatio formalis et litteraria formae て).",
+    "formation": "Verb (ない-form without ない) + ず",
+    "notes": [
+      "Formalius quam ～ないで. Usitatum in Iaponica scripta."
+    ],
+    "examples": [
+      {
+        "ja": "何も食べずに出かけた。",
+        "translation": "Nihil editus egressus est."
+      },
+      {
+        "ja": "言わずに去った。",
+        "translation": "Nihil locutus abiit."
+      }
+    ],
+    "related": [
+      "n3-007"
+    ]
+  },
+  {
+    "id": "n3-045",
+    "pattern": "～によると",
+    "meaning": "Secundum; ex (fons informationis).",
+    "formation": "Noun + によると / によれば",
+    "notes": [
+      "Ad fontes citandos (nuntios, homines, data)."
+    ],
+    "examples": [
+      {
+        "ja": "新聞によると、明日は晴れです。",
+        "translation": "Secundum nuntios, cras serenum erit."
+      },
+      {
+        "ja": "彼の話によると、実験は難しかった。",
+        "translation": "Secundum eum, experimentum difficile fuit."
+      }
+    ],
+    "related": [
+      "n3-008",
+      "n4-038"
+    ]
+  },
+  {
+    "id": "n3-046",
+    "pattern": "～代わり",
+    "meaning": "Pro; loco; in vicem.",
+    "formation": "",
+    "notes": [
+      "Substitutio aut compensatio."
+    ],
+    "examples": [
+      {
+        "ja": "今日は私の代わりに彼が行きます。",
+        "translation": "Hodie ille loco mei ibit."
+      },
+      {
+        "ja": "遅く来た代わりに、プレゼントを買った。",
+        "translation": "Pro eo quod sero veni, donum emi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-047",
+    "pattern": "～ようにする",
+    "meaning": "Operam dare; conari; curare (mos consultus aut opera).",
+    "formation": "Verb (辞書形 / ない-form) + ようにする",
+    "notes": [
+      "Operam loquentis spectat ut aliquid faciat aut non faciat."
+    ],
+    "examples": [
+      {
+        "ja": "毎日運動するようにしている。",
+        "translation": "Quotidie corpus exercere conor."
+      },
+      {
+        "ja": "遅刻しないようにする。",
+        "translation": "Curabo ne sero veniam."
+      }
+    ],
+    "related": [
+      "n3-002",
+      "n3-051"
+    ]
+  },
+  {
+    "id": "n3-048",
+    "pattern": "～始める",
+    "meaning": "Incipere; facere coepisse (aspectus inceptivus).",
+    "formation": "Verb (ます-stem) + 始める",
+    "notes": [
+      "Initium actionis indicat."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降り始めた。",
+        "translation": "Pluere coepit."
+      },
+      {
+        "ja": "日本語を勉強し始めた。",
+        "translation": "Linguam Iaponicam studere coepi."
+      }
+    ],
+    "related": [
+      "n3-002"
+    ]
+  },
+  {
+    "id": "n3-049",
+    "pattern": "～ても",
+    "meaning": "Etiam si; quamquam (concessivum).",
+    "formation": "",
+    "notes": [
+      "Schema concessivum fundamentale."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降っても行きます。",
+        "translation": "Etiam si pluet, ibo."
+      },
+      {
+        "ja": "高くても買います。",
+        "translation": "Etiam si carum est, emam."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n3-050",
+    "pattern": "～として",
+    "meaning": "Ut; in munere; in qualitate.",
+    "formation": "Noun + として",
+    "notes": [
+      "Munus, locum aut statum indicat."
+    ],
+    "examples": [
+      {
+        "ja": "学生として、勉強しなければならない。",
+        "translation": "Ut discipulus, studere debeo."
+      },
+      {
+        "ja": "会社の代表として参加した。",
+        "translation": "Ut legatus societatis interfui."
+      }
+    ],
+    "related": [
+      "n4-038"
+    ]
+  },
+  {
+    "id": "n3-051",
+    "pattern": "～ように",
+    "meaning": "Ut; eo consilio; eo modo (finis aut modus).",
+    "formation": "Verb (辞書形 / ない-form) + ように",
+    "notes": [
+      "Usitatum de fine aut eventu desiderato."
+    ],
+    "examples": [
+      {
+        "ja": "遅刻しないように早く出た。",
+        "translation": "Mature exii ne sero venirem."
+      },
+      {
+        "ja": "みんなに分かるように説明してください。",
+        "translation": "Quaeso, explica ut omnes intellegant."
+      }
+    ],
+    "related": [
+      "n3-043",
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n3-052",
+    "pattern": "～こそ",
+    "meaning": "Ipsum; praecise; is est … qui (emphasis).",
+    "formation": "Noun / phrase + こそ",
+    "notes": [
+      "Emphasis fortis elementi notati."
+    ],
+    "examples": [
+      {
+        "ja": "あなたこそが必要だ。",
+        "translation": "Tu ipse es quem opus est."
+      },
+      {
+        "ja": "今こそがチャンスだ。",
+        "translation": "Nunc ipsum occasio est."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n3-053",
+    "pattern": "～ないうちに",
+    "meaning": "Dum nondum; antequam (aliquid fit); dum adhuc non.",
+    "formation": "Verb (ない-form) + うちに",
+    "notes": [
+      "Aliquid facere ante mutationem indicat."
+    ],
+    "examples": [
+      {
+        "ja": "忘れないうちに書いておいてください。",
+        "translation": "Quaeso, scribe antequam obliviscaris."
+      },
+      {
+        "ja": "雨が降らないうちに帰ろう。",
+        "translation": "Redeamus antequam pluat."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-054",
+    "pattern": "どうしても",
+    "meaning": "Quidquid accidat; quovis modo; prorsus (instantia fortis aut impotentia).",
+    "formation": "Adverb どうしても",
+    "notes": [
+      "Cum affirmativo: desiderium forte. Cum negativo: nullo modo posse."
+    ],
+    "examples": [
+      {
+        "ja": "どうしても行きたい。",
+        "translation": "Quidquid accidat, ire volo."
+      },
+      {
+        "ja": "どうしても分からない。",
+        "translation": "Quidquid faciam, intellegere non possum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-055",
+    "pattern": "～がち",
+    "meaning": "Solere; pronum esse; saepe (inclinatio aut mos negativus).",
+    "formation": "Verb (ます-stem) + がち",
+    "notes": [
+      "Plerumque inclinationes non optabiles describit.",
+      "Usitatum cum verbis obliviscendi, sero veniendi, aegrotandi, et cetera."
+    ],
+    "examples": [
+      {
+        "ja": "忙しい時は、朝ごはんを食べずに出かけがちだ。",
+        "translation": "Cum occupatus sum, sine ientaculo egredi soleo."
+      },
+      {
+        "ja": "寒いと、風邪を引きがちだ。",
+        "translation": "Cum frigus est, morbo frigoris capi soleo."
+      }
+    ],
+    "related": [
+      "n4-039"
+    ]
+  },
+  {
+    "id": "n3-056",
+    "pattern": "せいぜい",
+    "meaning": "Ad summum; optime; non amplius (finis superior).",
+    "formation": "Adverb せいぜい + amount / degree",
+    "notes": [
+      "Quantitatem maximam exspectatam indicat."
+    ],
+    "examples": [
+      {
+        "ja": "せいぜい10分くらいです。",
+        "translation": "Ad summum circiter decem minuta erunt."
+      },
+      {
+        "ja": "せいぜいそんなものだろう。",
+        "translation": "Tantum fere id est."
+      }
+    ],
+    "related": [
+      "n3-017"
+    ]
+  },
+  {
+    "id": "n3-057",
+    "pattern": "～限る",
+    "meaning": "Limitatum ad; tantum; dummodo (restrictio aut condicio).",
+    "formation": "",
+    "notes": [
+      "Limitationem aut condicionem necessariam declarat."
+    ],
+    "examples": [
+      {
+        "ja": "参加は会員に限る。",
+        "translation": "Participatio sociis limitatur."
+      },
+      {
+        "ja": "生きている限り、希望はある。",
+        "translation": "Dum vivimus, spes est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-058",
+    "pattern": "～とともに～",
+    "meaning": "Una cum; ut; simul cum (mutatio simul aut comitatus).",
+    "formation": "",
+    "notes": [
+      "Aliquid eodem tempore cum alio fieri indicat."
+    ],
+    "examples": [
+      {
+        "ja": "年を取るとともに、体が弱くなった。",
+        "translation": "Ut aetate crescebam, corpus debilitabatur."
+      },
+      {
+        "ja": "科学の進歩とともに、生活が変わった。",
+        "translation": "Una cum progressu scientiae vita mutata est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-059",
+    "pattern": "～たび～",
+    "meaning": "Quotiens; quandocumque (repetitio).",
+    "formation": "Verb (辞書形) + たびに",
+    "notes": [
+      "Indicat, quotiens A fit, B quoque fieri."
+    ],
+    "examples": [
+      {
+        "ja": "この歌を聞くたびに、子供の頃を思い出す。",
+        "translation": "Quotiens hoc carmen audio, pueritiam recordor."
+      },
+      {
+        "ja": "旅行するたびに、写真を撮る。",
+        "translation": "Quandocumque iter facio, imagines capio."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n3-060",
+    "pattern": "～すぎない（過ぎない）",
+    "meaning": "Nihil amplius quam; tantum; modo (momentum extenuat).",
+    "formation": "Noun / plain form + にすぎない",
+    "notes": [
+      "Momentum aut ambitum rei minuit."
+    ],
+    "examples": [
+      {
+        "ja": "それは口説にすぎない。",
+        "translation": "Id nihil amplius est quam rumor."
+      },
+      {
+        "ja": "私は学生にすぎない。",
+        "translation": "Discipulus tantum sum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n3-061",
+    "pattern": "～おいて（於いて）",
+    "meaning": "In; apud; super (locus aut condicio formalis).",
+    "formation": "Noun + において / における",
+    "notes": [
+      "Aequivalens formale particulae で aut に de loco aut condicione."
+    ],
+    "examples": [
+      {
+        "ja": "会議は東京において行われた。",
+        "translation": "Conventus Tokii habitus est."
+      },
+      {
+        "ja": "この分野において、彼は優秀だ。",
+        "translation": "In hoc campo ille egregius est."
+      }
+    ],
+    "related": [
+      "n5-003"
+    ]
+  },
+  {
+    "id": "n3-062",
+    "pattern": "～げ",
+    "meaning": "Apparens; videns (impressio oculorum aut sensuum).",
+    "formation": "",
+    "notes": [
+      "Quomodo aliquid extrinsecus videatur aut appareat, describit."
+    ],
+    "examples": [
+      {
+        "ja": "彼は寂しげだ。",
+        "translation": "Solitarius apparet."
+      },
+      {
+        "ja": "食べたげな顔をしている。",
+        "translation": "Vultum habet quasi edere cupiat."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n3-063",
+    "pattern": "～つもりで",
+    "meaning": "Eo consilio; in animo habens; quasi (intentio aut simulatio).",
+    "formation": "",
+    "notes": [
+      "Intentionem aut agere quasi declarare potest."
+    ],
+    "examples": [
+      {
+        "ja": "明日出発するつもりでいる。",
+        "translation": "In animo habeo cras proficisci."
+      },
+      {
+        "ja": "知らないつもりで言った。",
+        "translation": "Dixit quasi nesciret."
+      }
+    ],
+    "related": [
+      "n3-032"
+    ]
+  }
+]
