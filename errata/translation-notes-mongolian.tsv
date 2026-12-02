@@ -67,3 +67,25 @@ N2	kanji	54	極	poles, settlement, conclusion, end, highest rank, electric poles
 N2	kanji	122	億	hundred million, 10**8	зуун сая	English numeral "10**8" is unrendered markup; Japanese meaning is one hundred million
 N2	kanji	222	秒	second (1, 60 minute)	секунд	English fraction "1, 60 minute" is garbled; Japanese meaning is one second
 N2	kanji	254	兆	portent, 10**12, trillion, sign, omen, symptoms	шинж тэмдэг, их наяд, тэмдэг, зөгнөл, шинж тэмдэг	English numeral "10**12" is unrendered markup; Japanese meaning includes one trillion and an omen
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	「あちら」-тай адил	English says duck and a typo note; Japanese meaning is the same as あちら
+N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	орлох	English contains leftover tag markup (v5r,vi); Japanese meaning is to take the place of
+N2	vocabulary	409	斬る	(v5r) to behead,to murder	сэлмээр зүсэх	English contains leftover tag markup (v5r); Japanese meaning is to cut with a sword
+N2	vocabulary	439	工夫	labourer,worker	сайжруулах арга бодох	English gloss belongs to the reading こうふ, not くふう; Japanese meaning is devising a better way
+N2	vocabulary	536	紅葉	(1) (Japanese) maple	намрын навч улайх, шарлах	English gives only maple; Japanese meaning is autumn leaves turning color
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	ажил хийсэнд талархах үг	English is truncated; Japanese meaning is thanks for someone's work
+N2	vocabulary	563	ごちそうさま	feast	хоолны дараах талархлын үг	English says feast; Japanese meaning is thanks after a meal
+N2	vocabulary	584	コレクション	(1) collection,(2) correction	цуглуулга	English adds correction; Japanese meaning is a collection
+N2	vocabulary	591	コンセント	(1) consent,(2) concentric	залгуур	English says consent and concentric; Japanese meaning is an electrical outlet
+N2	vocabulary	918	せめて	offense,method of attack	ядаж	English offense and method of attack belong to 攻め手; せめて is at least
+N2	vocabulary	1003	立	confrontation,opposition,antagonism	эсрэгцэл	headword 立 is a truncated entry for 対立; Japanese meaning is confrontation
+N2	vocabulary	1030	ダム	dumb	далан	English dumb is wrong for ダム; Japanese meaning is a dam
+N2	vocabulary	1192	統計	scattering,a scatter,dispersion	статистик	English glosses are wrong for 統計; Japanese meaning is statistics
+N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	буцах	English is wrong for 引返す; Japanese meaning is to turn back
+N2	vocabulary	1505	ブラシ	brushy,brush	сойз	brushy is garbled; Japanese meaning is a brush
+N2	vocabulary	1509	振り仮名	,pronunciation key	ханзны уншлагын жижиг үсэг	English begins with an empty gloss; Japanese meaning is small reading letters beside kanji
+N2	vocabulary	1537	隔てる	to be shut out	тусгаарлах	English is passive; Japanese meaning is to separate by putting something between
+N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	холих	English is passive; Japanese meaning is to mix things together
+N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	олох	to be familiar does not fit 見付ける; Japanese meaning is to find
+N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	шумбах, доогуур орох	English is truncated at undergroun; Japanese meaning is to dive or go under
+N2	vocabulary	1787	ランチ	launch,lunch	өдрийн хоол	English adds launch; Japanese meaning is lunch
+N2	vocabulary	1831	割と	relatively, comparitively	харьцангуй	English misspells comparatively; Japanese meaning is relatively
