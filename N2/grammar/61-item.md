@@ -1,15 +1,18 @@
 # たまらない
 
-**Meaning:** Cannot stand / unbearable.
+**Meaning:** Can’t stand; unbearable; can’t help.
 
-**Formation:** Verb (て-form) + たまらない / Noun + がたまらない
+**Formation:** Adjective-stem + くてたまらない / Verb-te + たまらない
 
 **Notes:**
-- Strong inability to endure.
+- Expresses strong emotion that is hard to endure.
+- Positive or negative feelings.
 
 **Examples:**
-- 待っていられない。 — I can't stand waiting.
+- 嬉しくてたまらない。 — I’m so happy I can’t stand it.
+- 寒くてたまらない。 — It’s so cold I can’t stand it.
+- 会いたくてたまらない。 — I miss him so much I can’t stand it.
 
-**Related:** 
+**Related:** ～てしょうがない, ～てならない.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

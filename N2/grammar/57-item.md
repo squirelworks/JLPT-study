@@ -1,15 +1,18 @@
 # つうじて（通じて）
 
-**Meaning:** Through / throughout.
+**Meaning:** Through; throughout; via.
 
-**Formation:** Noun + つうじて
+**Formation:** Noun + を通じて
 
 **Notes:**
-- Duration or medium.
+- Indicates the means or the entire duration/range.
+- Formal.
 
 **Examples:**
-- 一年つうじて勉強しました。 — I studied throughout the year.
+- インターネットを通じて知り合った。 — We met through the internet.
+- 一年を通じて暖かい。 — It’s warm throughout the year.
+- 友人を通じて連絡した。 — I contacted him through a friend.
 
-**Related:** 
+**Related:** ～を通して, ～を介して.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
