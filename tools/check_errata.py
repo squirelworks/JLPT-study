@@ -5,7 +5,9 @@ Every errata row carries the entry number `no` (the 1-based Tanos position in
 its level; the `row` column in `N#-<section>.tsv` and `review-notes-japanese.tsv`,
 `row` in `translation-notes-<lang>.tsv`).  This script verifies that the number
 exists in `N#/<section>/<section>.csv` and that the quoted headword is the
-headword of that row.  Lines whose row is `-` (per-level summary lines) are skipped.
+headword of that row.  Lines whose row is `-` (per-level summary lines) are skipped.  It also checks the
+parts of the files that the PDF marks depend on (see errata_marks.py): known status values,
+columns, numeric rows, and that `translation-notes-<language>.tsv` names a real language.
 
 usage: check_errata.py [DATA_ROOT]   (default: data/)
 """
@@ -76,6 +78,10 @@ def check(root: Path) -> list[str]:
     for path in sorted(errata.glob("translation-notes-*.tsv")):
         for line, row in enumerate(read_tsv(path), start=2):
             verify(path, row["level"], row["section"], row["row"], row["headword"], line)
+    from errata_marks import check_structure
+    from jlptbuild import LANG_FOLDERS
+
+    errors.extend(check_structure(root, LANG_FOLDERS))
     return errors
 
 

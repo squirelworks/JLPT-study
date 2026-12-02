@@ -1,0 +1,4 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+1	日	on-yomi	garbled	ニチ ジツ -	ニチ・ジツ	Stray lone dash.	as-published
+1	日	explainer	missing-filled		日；太陽	Empty in Tanos; filled by us.	filled-by-us
+2	人	explainer	page-break-artifact-fixed	ひ と	ひと	A line wrap split the word.	fixed-by-us

@@ -69,3 +69,20 @@ All files are UTF-8, tab-separated, with this header:
 ## Translation notes
 
 `translation-notes-<language>.tsv` records places where the Tanos English gloss was wrong or odd and the translator followed the Japanese explainer or dropped something. Columns: `level  section  row  headword  english  translated  reason`. For `kanji` and `vocabulary`, `row` is the entry number `no`; for `grammar` it is the 1-based position of the entry in `N<level>/grammar/grammar.json` (the number in its id, `n4-005` is row 5).
+
+## Marks in the PDFs
+
+The number column of every kanji and vocabulary PDF marks the entries that have errata, so a reader who only holds the PDF sees where the source needs care. The marks are computed when the PDF is built (`tools/errata_marks.py`); the `no` column in the CSV files stays a plain number. An entry can carry several marks, written in this order, for example `12*†`. A legend on the last page of each PDF explains them and links to this folder (the link points to `main`, which gets `data/` when the publication branch is merged).
+
+| Mark | Meaning | Where it comes from | Shown in |
+|---|---|---|---|
+| `*` | Error in the Tanos source list | Every row with status `as-published` in `N<level>-<section>.tsv`, and every row of `review-notes-japanese.tsv` | every language, Japanese included |
+| `†` | Cell empty or unusable in Tanos; the text was supplied by this project, please check | Rows with status `filled-by-us` in `N<level>-<section>.tsv`, except the kana-only-headword convention rows (see above), which get no mark | every language |
+| `‡` | The Tanos English gloss is wrong; this translation follows the correct Japanese meaning | Rows of `translation-notes-<language>.tsv` | that language only |
+| `+` | Error in our own translation | Reserved. No file marks it yet, so it never appears in a PDF or in the legend | none |
+
+No mark: `fixed-by-us` rows (line-wrap joins, already repaired), the per-level summary lines (`row` is `-`), and grammar rows (grammar is shown in numbered boxes, not in a number column; grammar rows of the translation notes are not marked). The legend of a language lists `‡` only if that language has a translation-notes file.
+
+The whole number column (digits and marks) is set in Noto Sans, independent of the script font, so the marks look the same in every language; DejaVu Sans is the fallback. In Arabic the column stays on the right and the mark follows the digits.
+
+`python3 tools/errata_marks.py` prints the number of marked entries per level and section. `python3 tools/check_errata.py` also fails on an unknown `status`, an unexpected column header, a non-numeric `row`, or a `translation-notes-<language>.tsv` whose language does not exist, since any of these would give a wrong mark or drop one silently.
