@@ -40,6 +40,7 @@ row	headword	column	category	tanos_value	repo_value	note	status
 345	詩	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
 371	句	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
 388	祥	on-yomi	truncated	ショ	ショ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
+410	芳	explainer	typo	perfume, balmy, flavorable, fragrant	perfume, balmy, flavorable, fragrant	"flavorable" in the gloss is not a standard word; probably "favorable" or "flavorful" (unclear which).	as-published
 413	彰	on-yomi	truncated	ショ	ショ	On-yomi cell is cut off (the final kana of the reading is missing).	as-published
 415	丁	explainer	truncated	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
 419	之	explainer	other	of, this	of, this	Rare kanji whose gloss is partial; flagged by the explainer writer.	as-published
@@ -61,6 +62,7 @@ row	headword	column	category	tanos_value	repo_value	note	status
 689	弥	explainer	other	all the more, increasingly	all the more, increasingly	Gloss "all the more, increasingly" is a partial meaning; flagged by the verifier.	as-published
 694	庄	explainer	wrong-gloss	level	level	Gloss "level" does not fit 庄 (village, manor, inn).	as-published
 696	敦	explainer	wrong-gloss	industry, kindliness	industry, kindliness	Gloss "industry, kindliness" does not fit 敦 (hospitality, kindliness).	as-published
+703	寮	explainer	typo	dormitory, hostel, villa, tea pavillion	dormitory, hostel, villa, tea pavillion	Misspelled "pavillion" in the gloss (pavilion).	as-published
 725	溝	explainer	garbled	gutter, ditch, sewer, drain, 10**32	gutter, ditch, sewer, drain, 10**32	Gloss contains "10**32" (power-of-ten markup unrendered).	as-published
 742	麗	explainer	wrong-gloss	lovely, companion	lovely, companion	Gloss "lovely, companion": the sense "companion" looks like it belongs to another kanji.	as-published
 800	厘	explainer	garbled	rin, 1, 10sen, 1, 10bu	rin, 1, 10sen, 1, 10bu	Gloss contains "1, 10sen, 1, 10bu" (fractions with the slash lost).	as-published
@@ -70,6 +72,7 @@ row	headword	column	category	tanos_value	repo_value	note	status
 965	廉	explainer	truncated	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	English gloss is cut off by Tanos mid-word or mid-phrase.	as-published
 1015	杏	on-yomi	duplicate	キョウ アン コウ アン	キョウ アン コウ アン	A reading appears twice in the cell.	as-published
 1048	芙	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+1071	檀	explainer	typo	cedar, sandlewood, spindle tree	cedar, sandlewood, spindle tree	Misspelled "sandlewood" in the gloss (sandalwood).	as-published
 1077	嗣	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
 1122	穣	explainer	garbled	good crops, prosperity, 10**28	good crops, prosperity, 10**28	Gloss contains "10**28" (power-of-ten markup unrendered).	as-published
 1161	吏	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published

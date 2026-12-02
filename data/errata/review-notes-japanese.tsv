@@ -4,11 +4,11 @@ N5	vocabulary	57	一日	explainer	Tanos English gloss 'first of the month' belon
 N5	vocabulary	106	伯父/叔父	vocab	Headword 伯父/叔父 does not match reading おじいさん (should be お祖父さん/祖父); looks like Tanos mix-up
 N5	vocabulary	320	せっけん	explainer	Tanos English gloss 'Economy' is wrong; the word means soap (Japanese explainer follows the real meaning)
 N5	vocabulary	511	半分	explainer	Tanos English gloss 'half minute' is wrong; 半分 means half (Japanese explainer follows the real meaning)
-N4	vocabulary	123	ガス	English	gloss 'petrol' belongs to ガソリン; ガス is 'gas'
-N4	vocabulary	165	君	English	'used by men towards women' is inaccurate; 君 is used by men to equals/inferiors
+N4	vocabulary	123	ガス	explainer	gloss 'petrol' belongs to ガソリン; ガス is 'gas'
+N4	vocabulary	165	君	explainer	'used by men towards women' is inaccurate; 君 is used by men to equals/inferiors
 N4	vocabulary	247	下る	vocab	headword 下る is くだる; reading さがる belongs to 下がる
-N4	vocabulary	266	しかる	English	gloss 'a particular' is wrong; meaning is 'to scold' (叱る)
-N4	vocabulary	515	ビル	English	gloss 'building or bill' - ビル here is only 'building'
+N4	vocabulary	266	しかる	explainer	gloss 'a particular' is wrong; meaning is 'to scold' (叱る)
+N4	vocabulary	515	ビル	explainer	gloss 'building or bill' - ビル here is only 'building'
 N3	kanji	4	連	on-yomi	contains katakana kun-yomi fragment(s) -ヅ. (Tanos source leak)
 N3	kanji	5	対	on-yomi	contains katakana kun-yomi fragment(s) ムカ. (Tanos source leak)
 N3	kanji	6	部	on-yomi	contains katakana kun-yomi fragment(s) - (Tanos source leak)
@@ -192,7 +192,7 @@ N2	vocabulary	918	せめて	explainer	英語 gloss（offense, method of attack�
 N2	vocabulary	1030	ダム	vocab	English "dumb" is Tanos error; should be dam (ダム)
 N2	vocabulary	1192	統計	vocab	English gloss "scattering,a scatter,dispersion" does not mean 統計 (statistics)
 N2	vocabulary	1261	傾らか	vocab	Tanos headword 傾らか is a corrupted/nonstandard form of なだらか (normally written in kana or 緩やか)
-N2	vocabulary	1267	何分	column	English gloss "what minute?,how many minutes?" is the なんぷん reading; the listed reading なにぶん means "anyhow/please (in requests)"
+N2	vocabulary	1267	何分	explainer	English gloss "what minute?,how many minutes?" is the なんぷん reading; the listed reading なにぶん means "anyhow/please (in requests)"
 N2	vocabulary	1435	日日	reading	Reading ひにち is wrong for 日日 (every day); it should be ひび (ひにち is 日にち, "date/days")
 N2	vocabulary	1543	ぺん	vocab	Headword is hiragana ぺん for the loanword ペン (pen); should be katakana
 N2	vocabulary	1638	見付ける	vocab	English gloss "to be familiar,to discover,to detect" includes a wrong sense (to be familiar belongs to 見慣れる)

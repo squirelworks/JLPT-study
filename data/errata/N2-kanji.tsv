@@ -21,4 +21,5 @@ row	headword	column	category	tanos_value	repo_value	note	status
 234	皮	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
 254	兆	explainer	garbled	portent, 10**12, trillion, sign, omen, symptoms	portent, 10**12, trillion, sign, omen, symptoms	Gloss contains "10**12" (power-of-ten markup unrendered).	as-published
 261	殿	on-yomi	other	デン テン -ド	デン テン -ド	On-yomi cell has "-ド", an unusual suffix form; flagged by the explainer writer.	as-published
+313	乾	explainer	typo	drought, dry, dessicate, drink up, heaven, emperor	drought, dry, dessicate, drink up, heaven, emperor	Misspelled "dessicate" in the gloss (desiccate).	as-published
 317	粉	on-yomi	wrong-reading	フン デシメートル	フン デシメートル	On-yomi cell has デシメートル, which is not a reading of 粉.	as-published

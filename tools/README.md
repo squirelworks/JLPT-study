@@ -7,7 +7,8 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 - `build_masters.py` writes the Japanese master CSVs (`data/N#/kanji/kanji.csv`, `data/N#/vocabulary/vocabulary.csv`), or with `--lang` a language copy. Every CSV starts with a `no` column, the 1-based Tanos position of the row within its level.
 - `validate_csv.py` checks that `no` runs 1 to N in order in every file, that every language copy matches its master (row count and non-explainer columns, `no` included) and reports explainer completion.
 - `build_manifest.py` writes `data/manifest.json`, the index of levels, sections, languages (code, names, direction) and per-section, per-level entry counts and completeness; `--check` fails when the file is out of date. See `data/README.md`.
-- `check_errata.py` checks that every `row` in the errata files exists and carries the headword of that entry number.
+- `check_errata.py` checks that every `row` in the errata files exists and carries the headword of that entry number, that categories, columns and statuses are known, that `repo_value` is what the repository holds now, and that no row is listed twice.
+- `build_errata_summary.py` writes `data/errata/summary.tsv` from the errata files; `--check` fails when the committed summary is out of date.
 - `errata_marks.py` turns the errata files into the marks (`*` `†` `‡`) that the PDF number column shows next to `no`, and checks the errata files' structure (see `data/errata/README.md`). Run it without arguments for the count of marked entries per level and section.
 - `generate_pdfs.py` writes the PDFs (kanji and vocabulary tables show `no`, with its marks, in a narrow first column set in its own Unicode font, and a legend on the last page).
 
@@ -26,6 +27,7 @@ python tools/validate_csv.py
 python tools/validate_grammar.py
 python tools/check_grammar_names.py
 python tools/check_errata.py              # also checks the errata structure the PDF marks rely on
+python tools/build_errata_summary.py --check
 python tools/build_manifest.py --check
 python tools/check_disclaimer.py          # scans the whole repository
 python tools/generate_pdfs.py --root tests/fixtures --output dist/fixtures --strict

@@ -39,13 +39,40 @@ class GrammarTests(unittest.TestCase):
             )
             (root / "errata").mkdir()
             header = "row\theadword\tcolumn\tcategory\ttanos_value\trepo_value\tnote\tstatus\n"
-            good = "-\t(summary)\tvocab\tother\t\t\tn\tfilled-by-us\n2\t水\treading\ttypo\ta\tb\tn\tas-published\n"
+            good = "-\t(summary)\tvocab\tother\t\t\tn\tfilled-by-us\n2\t水\treading\ttypo\ta\tみず\tn\tas-published\n"
             (root / "errata" / "N5-vocabulary.tsv").write_text(header + good, encoding="utf-8")
             self.assertEqual(check_errata(root), [])
-            bad = good + "1\t水\treading\ttypo\ta\tb\tn\tas-published\n3\t水\treading\ttypo\ta\tb\tn\tas-published\n"
+            bad = good + "1\t水\treading\ttypo\ta\tがくせい\tn\tas-published\n3\t水\treading\ttypo\ta\tみず\tn\tas-published\n"
             (root / "errata" / "N5-vocabulary.tsv").write_text(header + bad, encoding="utf-8")
             errors = check_errata(root)
             self.assertEqual(len(errors), 2, errors)
+
+    def test_errata_content_checks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "N5" / "vocabulary" / "english").mkdir(parents=True)
+            text = "no,vocab,reading,explainer\n1,学生,がくせい,x\n2,水,みず,water\n"
+            (root / "N5" / "vocabulary" / "vocabulary.csv").write_text(text, encoding="utf-8")
+            (root / "N5" / "vocabulary" / "english" / "vocabulary.csv").write_text(text, encoding="utf-8")
+            (root / "errata").mkdir()
+            header = "row\theadword\tcolumn\tcategory\ttanos_value\trepo_value\tnote\tstatus\n"
+            good = "2\t水\texplainer\ttypo\twater\twater\tn\tas-published\n"
+            path = root / "errata" / "N5-vocabulary.tsv"
+            path.write_text(header + good, encoding="utf-8")
+            self.assertEqual(check_errata(root), [])
+            for bad, count in (
+                (good.replace("typo", "oops"), 1),  # unknown category
+                (good.replace("explainer", "gloss"), 1),  # unknown column
+                (good + good, 1),  # duplicate row
+                (good.replace("\twater\tn", "\twaterr\tn"), 1),  # repo_value differs from the data
+            ):
+                path.write_text(header + bad, encoding="utf-8")
+                self.assertEqual(len(check_errata(root)), count, bad)
+
+    def test_errata_summary_is_up_to_date(self):
+        from build_errata_summary import build
+
+        self.assertEqual(build(DATA), (DATA / "errata" / "summary.tsv").read_text(encoding="utf-8"))
 
     def test_fixture_grammar_matches_schema_and_master(self):
         self.assertEqual(check_grammar_json(ROOT / "tests" / "fixtures"), [])
