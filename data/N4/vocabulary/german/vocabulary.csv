@@ -1,0 +1,635 @@
+no,vocab,reading,explainer
+1,あ,あ,Ah
+2,ああ,ああ,"so, auf jene Weise"
+3,あいさつ・する,あいさつ・する,grüßen
+4,間,あいだ,ein Zwischenraum
+5,合う,あう,"passen, übereinstimmen"
+6,あかちゃん,あかちゃん,Säugling
+7,上る,あがる,steigen
+8,赤ん坊,あかんぼう,Baby
+9,空く,あく,"sich öffnen, leer werden"
+10,アクセサリー,アクセサリー,Accessoire
+11,あげる,あげる,geben
+12,浅い,あさい,"flach, oberflächlich"
+13,味,あじ,Geschmack
+14,アジア,アジア,Asien
+15,明日,あす,morgen
+16,遊び,あそび,Spiel
+17,集る,あつまる,sich versammeln
+18,集める,あつめる,etwas sammeln
+19,アナウンサー,アナウンサー,Ansager
+20,アフリカ,アフリカ,Afrika
+21,アメリカ,アメリカ,Amerika
+22,謝る,あやまる,sich entschuldigen
+23,アルコール,アルコール,Alkohol
+24,アルバイト,アルバイト,Nebenjob
+25,安心,あんしん,Erleichterung
+26,安全,あんぜん,Sicherheit
+27,あんな,あんな,solch
+28,案内,あんない・する,führen
+29,以下,いか,weniger als
+30,以外,いがい,mit Ausnahme von
+31,医学,いがく,Medizin
+32,生きる,いきる,leben
+33,意見,いけん,Meinung
+34,石,いし,Stein
+35,いじめる,いじめる,necken
+36,以上,いじょう,"mehr als, das ist alles"
+37,急ぐ,いそぐ,sich beeilen
+38,致す,いたす,(bescheiden) tun
+39,いただく,いただく,(bescheiden) empfangen
+40,一度,いちど,einmal
+41,一生懸命,いっしょうけんめい,mit äußerster Anstrengung
+42,いっぱい,いっぱい,voll
+43,糸,いと,Faden
+44,以内,いない,innerhalb
+45,田舎,いなか,Land
+46,祈る,いのる,beten
+47,いらっしゃる,いらっしゃる,"(respektvoll) sein, kommen oder gehen"
+48,植える,うえる,"pflanzen, anbauen"
+49,うかがう,うかがう,besuchen
+50,受付,うけつけ,Empfang
+51,受ける,うける,eine Unterrichtsstunde oder Prüfung nehmen
+52,動く,うごく,sich bewegen
+53,うそ,うそ,eine Lüge
+54,うち,うち,innerhalb
+55,打つ,うつ,schlagen
+56,美しい,うつくしい,schön
+57,写す,うつす,kopieren oder fotografieren
+58,移る,うつる,umziehen oder wechseln
+59,腕,うで,Arm
+60,うまい,うまい,köstlich
+61,裏,うら,Rückseite
+62,売り場,うりば,"Ort, an dem Dinge verkauft werden"
+63,うれしい,うれしい,froh
+64,うん,うん,(umgangssprachlich) ja
+65,運転,うんてん・する,fahren
+66,運転手,うんてんしゅ,Fahrer
+67,運動,うんどう・する,Sport treiben
+68,エスカレーター,エスカレーター,Rolltreppe
+69,枝,えだ,"Ast, Zweig"
+70,選ぶ,えらぶ,wählen
+71,遠慮,えんりょ・する,"zurückhaltend sein, sich zurückhalten"
+72,おいでになる,おいでになる,(respektvoll) sein
+73,お祝い,おいわい,Glückwunsch
+74,オートバイ,オートバイ,Motorrad
+75,おかげ,おかげ,dank
+76,おかしい,おかしい,seltsam oder lustig
+77,億,おく,einhundert Millionen
+78,屋上,おくじょう,Dach
+79,贈り物,おくりもの,Geschenk
+80,送る,おくる,senden
+81,遅れる,おくれる,zu spät sein
+82,起す,おこす,wecken
+83,行う,おこなう,tun
+84,怒る,おこる,"wütend werden, wütend sein"
+85,押し入れ,おしいれ,Wandschrank
+86,お嬢さん,おじょうさん,junge Dame
+87,お宅,おたく,(höflich) Ihr Haus
+88,落る,おちる,fallen oder herunterfallen
+89,おっしゃる,おっしゃる,(respektvoll) sagen
+90,夫,おっと,Ehemann
+91,おつり,おつり,"Wechselgeld, Restbetrag"
+92,音,おと,"Geräusch, Ton"
+93,落す,おとす,fallen lassen
+94,踊り,おどり,ein Tanz
+95,踊る,おどる,tanzen
+96,驚く,おどろく,überrascht sein
+97,お祭り,おまつり,Fest
+98,お見舞い,おみまい,"Krankenbesuch, Erkundigung"
+99,お土産,おみやげ,Souvenir
+100,思い出す,おもいだす,sich erinnern
+101,思う,おもう,"denken, fühlen"
+102,おもちゃ,おもちゃ,Spielzeug
+103,表,おもて,die Vorderseite
+104,親,おや,Eltern
+105,下りる,おりる,aussteigen
+106,折る,おる,brechen oder falten
+107,お礼,おれい,Ausdruck der Dankbarkeit
+108,折れる,おれる,brechen oder gefaltet werden
+109,終わり,おわり,das Ende
+110,カーテン,カーテン,Vorhang
+111,海岸,かいがん,Küste
+112,会議,かいぎ,Besprechung
+113,会議室,かいぎしつ,Besprechungsraum
+114,会場,かいじょう,Versammlungshalle oder Treffpunkt
+115,会話,かいわ,Gespräch
+116,帰り,かえり,Rückkehr
+117,変える,かえる,ändern
+118,科学,かがく,Wissenschaft
+119,鏡,かがみ,Spiegel
+120,掛ける,かける,etwas aufhängen
+121,飾る,かざる,schmücken
+122,火事,かじ,Feuer
+123,ガス,ガス,Gas
+124,ガソリン,ガソリン,Benzin
+125,ガソリンスタンド,ガソリンスタンド,Tankstelle
+126,堅/硬/固い,かたい,hart
+127,形,かたち,Form
+128,片付ける,かたづける,aufräumen
+129,課長,かちょう,Abteilungsleiter
+130,勝つ,かつ,gewinnen
+131,かっこう,かっこう,Aussehen
+132,家内,かない,Hausfrau
+133,悲しい,かなしい,traurig
+134,必ず,かならず,"gewiss, notwendigerweise"
+135,お・金持ち,かねもち/おかねもち,reicher Mann
+136,彼女,かのじょ,"sie, Freundin"
+137,壁,かべ,Wand
+138,かまう,かまう,sich daran stören
+139,髪,かみ,Haar
+140,噛む,かむ,"beißen, kauen"
+141,通う,かよう,pendeln
+142,ガラス,ガラス,eine Glasscheibe
+143,彼,かれ,"er, Freund"
+144,彼ら,かれら,sie (Plural)
+145,乾く,かわく,trocknen
+146,代わり,かわり,"Ersatz, Stellvertreter"
+147,変わる,かわる,sich ändern
+148,考える,かんがえる,erwägen
+149,関係,かんけい,Beziehung
+150,看護婦,かんごふ,Krankenschwester
+151,簡単,かんたん,einfach
+152,気,き,"Geist, Stimmung"
+153,機会,きかい,Gelegenheit
+154,危険,きけん,Gefahr
+155,聞こえる,きこえる,gehört werden
+156,汽車,きしゃ,Dampflokomotive
+157,技術,ぎじゅつ,"Kunst, Technologie, Fertigkeit"
+158,季節,きせつ,Jahreszeit
+159,規則,きそく,Vorschriften
+160,きっと,きっと,sicherlich
+161,絹,きぬ,Seide
+162,厳しい,きびしい,streng
+163,気分,きぶん,Stimmung
+164,決る,きまる,entschieden sein
+165,君,きみ,(umgangssprachlich) du (von Männern gegenüber Frauen gebraucht)
+166,決める,きめる,entscheiden
+167,気持ち,きもち,"Gefühl, Stimmung"
+168,着物,きもの,Kimono
+169,客,きゃく,"Gast, Kunde"
+170,急,きゅう,"dringend, steil"
+171,急行,きゅうこう,"schnell, Express"
+172,教育,きょういく,Bildung
+173,教会,きょうかい,Kirche
+174,競争,きょうそう,Wettbewerb
+175,興味,きょうみ,ein Interesse
+176,近所,きんじょ,Nachbarschaft
+177,具合,ぐあい,"Zustand, Gesundheit"
+178,空気,くうき,"Luft, Atmosphäre"
+179,空港,くうこう,Flughafen
+180,草,くさ,Gras
+181,くださる,くださる,(respektvoll) geben
+182,首,くび,Hals
+183,雲,くも,Wolke
+184,比べる,くらべる,vergleichen
+185,くれる,くれる,geben
+186,暮れる,くれる,"dunkel werden, zu Ende gehen"
+187,君,くん,Suffix für vertraute junge Männer
+188,毛,け,Haar oder Fell
+189,計画,けいかく・する,planen
+190,経験,けいけん・する,erleben
+191,経済,けいざい,"Finanzen, Wirtschaft"
+192,警察,けいさつ,Polizei
+193,ケーキ,ケーキ,Kuchen
+194,けが・する,けが・する,verletzen
+195,景色,けしき,"Szene, Landschaft"
+196,消しゴム,けしゴム,Radiergummi
+197,下宿,げしゅく,Unterkunft
+198,決して,けっして,niemals
+199,けれど/けれども,けれど/けれども,jedoch
+200,原因,げんいん,"Ursache, Quelle"
+201,けんか・する,けんか・する,streiten
+202,研究,けんきゅう,Forschung
+203,研究室,けんきゅうしつ,"Arbeitszimmer, Labor"
+204,見物,けんぶつ,Besichtigung
+205,子,こ,Kind
+206,こう,こう,auf diese Weise
+207,郊外,こうがい,Außenbezirk
+208,講義,こうぎ,Vorlesung
+209,工業,こうぎょう,das verarbeitende Gewerbe
+210,高校,こうこう,Oberschule
+211,高校生,こうこうせい,Oberschüler
+212,工場,こうじょう,Fabrik
+213,校長,こうちょう,Schulleiter
+214,交通,こうつう,"Verkehr, Transport"
+215,講堂,こうどう,Aula
+216,高等学校,こうとうがっこう,Oberschule
+217,公務員,こうむいん,Staatsbediensteter
+218,国際,こくさい,international
+219,心,こころ,"Kern, Herz"
+220,御主人,ごしゅじん,(ehrend) Ihr Ehemann
+221,故障,こしょう・する,ausfallen
+222,ご存じ,ごぞんじ,"Wissen, Bekanntschaft"
+223,答,こたえ,Antwort
+224,ごちそう,ごちそう,ein Festmahl
+225,こと,こと,"Ding, Angelegenheit"
+226,小鳥,ことり,kleiner Vogel
+227,このあいだ,このあいだ,"neulich, kürzlich"
+228,このごろ,このごろ,"dieser Tage, heutzutage"
+229,細かい,こまかい,"klein, fein"
+230,ごみ,ごみ,Müll
+231,込む,こむ,überfüllt sein
+232,米,こめ,ungekochter Reis
+233,ごらんになる,ごらんになる,(respektvoll) sehen
+234,これから,これから,von jetzt an
+235,怖い,こわい,furchteinflößend
+236,壊す,こわす,zerbrechen
+237,壊れる,こわれる,zerbrochen sein
+238,コンサート,コンサート,Konzert
+239,今度,こんど,"jetzt, nächstes Mal"
+240,コンピュータ/コンピューター,コンピュータ/コンピューター,Computer
+241,今夜,こんや,heute Abend
+242,最近,さいきん,"neueste, heutzutage"
+243,最後,さいご,"letzte, Ende"
+244,最初,さいしょ,"Anfang, erste"
+245,坂,さか,"Hang, Hügel"
+246,探す,さがす,suchen
+247,下る,さがる,"hinuntergehen, absteigen"
+248,盛ん,さかん,"Beliebtheit, blühend"
+249,下げる,さげる,"hängen, senken, zurückbewegen"
+250,差し上げる,さしあげる,(höflich) geben
+251,さっき,さっき,vor einiger Zeit
+252,寂しい,さびしい,einsam
+253,さ来月,さらいげつ,der übernächste Monat
+254,さ来週,さらいしゅう,die übernächste Woche
+255,サラダ,サラダ,Salat
+256,騒ぐ,さわぐ,"Lärm machen, aufgeregt sein"
+257,触る,さわる,berühren
+258,産業,さんぎょう,Industrie
+259,サンダル,サンダル,Sandale
+260,サンドイッチ,サンドイッチ,Sandwich
+261,残念,ざんねん,Enttäuschung
+262,市,し,Stadt
+263,字,じ,Schriftzeichen
+264,試合,しあい,"Spiel, Wettkampf"
+265,仕方,しかた,Methode
+266,しかる,しかる,"tadeln, schimpfen"
+267,試験,しけん,Prüfung
+268,事故,じこ,Unfall
+269,地震,じしん,Erdbeben
+270,時代,じだい,Epoche
+271,下着,したぎ,Unterwäsche
+272,支度,したく・する,vorbereiten
+273,しっかり,しっかり,"fest, beständig"
+274,失敗,しっぱい,"Misserfolg, Fehler"
+275,辞典,じてん,Wörterbuch
+276,品物,しなもの,Waren
+277,しばらく,しばらく,kurze Weile
+278,島,しま,Insel
+279,市民,しみん,Bürger
+280,事務所,じむしょ,Büro
+281,社会,しゃかい,"Gesellschaft, Öffentlichkeit"
+282,社長,しゃちょう,Firmenpräsident
+283,じゃま,じゃま,"Hindernis, Störung"
+284,ジャム,ジャム,Marmelade
+285,自由,じゆう,Freiheit
+286,習慣,しゅうかん,"Brauch, Sitten"
+287,住所,じゅうしょ,"eine Adresse, ein Wohnsitz"
+288,柔道,じゅうどう,Judo
+289,十分,じゅうぶん,genug
+290,出席,しゅっせき・する,teilnehmen
+291,出発,しゅっぱつ・する,abreisen
+292,趣味,しゅみ,Hobby
+293,準備,じゅんび・する,vorbereiten
+294,紹介,しょうかい,Vorstellung
+295,小学校,しょうがっこう,Grundschule
+296,小説,しょうせつ,Roman
+297,招待,しょうたい・する,einladen
+298,承知,しょうち・する,zustimmen
+299,将来,しょうらい,"Zukunft, Aussichten"
+300,食事,しょくじ・する,eine Mahlzeit einnehmen
+301,食料品,しょくりょうひん,Lebensmittel
+302,女性,じょせい,Frau
+303,知らせる,しらせる,benachrichtigen
+304,調べる,しらべる,untersuchen
+305,人口,じんこう,Bevölkerung
+306,神社,じんじゃ,Shinto-Schrein
+307,親切,しんせつ,Freundlichkeit
+308,心配,しんぱい・する,sich sorgen
+309,新聞社,しんぶんしゃ,Zeitungsunternehmen
+310,水泳,すいえい,Schwimmen
+311,水道,すいどう,Wasserversorgung
+312,ずいぶん,ずいぶん,äußerst
+313,数学,すうがく,"Mathematik, Arithmetik"
+314,スーツ,スーツ,Anzug
+315,スーツケース,スーツケース,Koffer
+316,過ぎる,すぎる,überschreiten
+317,すく,すく,leer werden
+318,スクリーン,スクリーン,Bildschirm
+319,凄い,すごい,fantastisch
+320,進む,すすむ,Fortschritte machen
+321,すっかり,すっかり,völlig
+322,すっと,すっと,"geradeaus, ganz plötzlich"
+323,ステーキ,ステーキ,Steak
+324,捨てる,すてる,wegwerfen
+325,ステレオ,ステレオ,Stereoanlage
+326,砂,すな,Sand
+327,すばらしい,すばらしい,wunderbar
+328,滑る,すべる,"gleiten, rutschen"
+329,隅,すみ,"Ecke, Winkel"
+330,済む,すむ,beenden
+331,すり,すり,Taschendieb
+332,すると,すると,dann
+333,生活,せいかつ・する,leben
+334,生産,せいさん・する,produzieren
+335,政治,せいじ,"Politik, Regierung"
+336,西洋,せいよう,westliche Länder
+337,世界,せかい,die Welt
+338,席,せき,Sitz
+339,説明,せつめい,Erklärung
+340,背中,せなか,Rücken
+341,ぜひ,ぜひ,unbedingt
+342,世話,せわ・する,sich kümmern um
+343,線,せん,Linie
+344,ぜんぜん,ぜんぜん,nicht ganz (in verneinten Sätzen gebraucht)
+345,戦争,せんそう,Krieg
+346,先輩,せんぱい,"Älterer, Senior"
+347,そう,そう,wirklich
+348,相談,そうだん・する,besprechen
+349,育てる,そだてる,"aufziehen, großziehen"
+350,卒業,そつぎょう,Abschluss
+351,祖父,そふ,Großvater
+352,ソフト,ソフト,weich
+353,祖母,そぼ,Großmutter
+354,それで,それで,deswegen
+355,それに,それに,außerdem
+356,それほど,それほど,in dem Maße
+357,そろそろ,そろそろ,"allmählich, bald"
+358,そんな,そんな,"so ein, derartig"
+359,そんなに,そんなに,"so sehr, so"
+360,退院,たいいん・する,das Krankenhaus verlassen
+361,大学生,だいがくせい,Student
+362,大事,だいじ,"wichtig, wertvoll, ernste Angelegenheit"
+363,大体,だいたい,im Allgemeinen
+364,たいてい,たいてい,gewöhnlich
+365,タイプ,タイプ,"Typ, Stil"
+366,大分,だいぶ,sehr
+367,台風,たいふう,Taifun
+368,倒れる,たおれる,zusammenbrechen
+369,だから,だから,"also, daher"
+370,確か,たしか,sicher
+371,足す,たす,eine Zahl addieren
+372,訪ねる,たずねる,besuchen
+373,尋ねる,たずねる,fragen
+374,正しい,ただしい,richtig
+375,畳,たたみ,japanische Strohmatte
+376,立てる,たてる,etwas aufstellen
+377,建てる,たてる,bauen
+378,例えば,たとえば,zum Beispiel
+379,棚,たな,Regale
+380,楽しみ,たのしみ,Freude
+381,楽む,たのしむ,sich vergnügen
+382,たまに,たまに,gelegentlich
+383,為,ため,um zu
+384,だめ,だめ,nicht gut
+385,足りる,たりる,genügen
+386,男性,だんせい,männlich
+387,暖房,だんぼう,Heizung
+388,血,ち,Blut
+389,チェック・する,チェック・する,prüfen
+390,力,ちから,"Stärke, Kraft"
+391,ちっとも,ちっとも,überhaupt nicht (mit einem verneinten Verb gebraucht)
+392,ちゃん,ちゃん,Suffix für vertraute weibliche Personen
+393,注意,ちゅうい,Vorsicht
+394,中学校,ちゅうがっこう,Mittelschule
+395,注射,ちゅうしゃ,Spritze
+396,駐車場,ちゅうしゃじょう,Parkplatz
+397,地理,ちり,Geografie
+398,捕まえる,つかまえる,ergreifen
+399,つき,つき,Mond
+400,付く,つく,befestigt sein
+401,漬ける,つける,"einweichen, einlegen"
+402,都合,つごう,"Umstände, Zweckmäßigkeit"
+403,伝える,つたえる,berichten
+404,続く,つづく,fortgesetzt werden
+405,続ける,つづける,fortsetzen
+406,包む,つつむ,einwickeln
+407,妻,つま,(bescheiden) Ehefrau
+408,つもり,つもり,Absicht
+409,釣る,つる,angeln
+410,連れる,つれる,mitnehmen
+411,丁寧,ていねい,höflich
+412,テキスト,テキスト,"Text, Lehrbuch"
+413,適当,てきとう,Eignung
+414,できるだけ,できるだけ,so viel wie möglich
+415,手伝う,てつだう,helfen
+416,テニス,テニス,Tennis
+417,手袋,てぶくろ,Handschuh
+418,寺,てら,Tempel
+419,点,てん,Punkt
+420,店員,てんいん,Verkäufer
+421,天気予報,てんきよほう,Wettervorhersage
+422,電灯,でんとう,elektrisches Licht
+423,電報,でんぽう,Telegramm
+424,展覧会,てんらんかい,Ausstellung
+425,都,と,hauptstädtisch
+426,道具,どうぐ,"Werkzeug, Mittel"
+427,とうとう,とうとう,"schließlich, am Ende"
+428,動物園,どうぶつえん,Zoo
+429,遠く,とおく,fern
+430,通る,とおる,hindurchgehen
+431,特に,とくに,"besonders, insbesondere"
+432,特別,とくべつ,besonders
+433,とこや,とこや,Friseur
+434,途中,とちゅう,unterwegs
+435,特急,とっきゅう,Sonderschnellzug (schneller als ein Schnellzug)
+436,届ける,とどける,erreichen
+437,泊まる,とまる,übernachten
+438,止める,とめる,etwas anhalten
+439,取り替える,とりかえる,umtauschen
+440,泥棒,どろぼう,Dieb
+441,どんどん,どんどん,immer mehr
+442,直す,なおす,reparieren
+443,直る,なおる,repariert werden
+444,治る,なおる,"geheilt werden, heilen"
+445,中々,なかなか,beträchtlich
+446,泣く,なく,weinen
+447,無くなる,なくなる,"verschwinden, verloren gehen"
+448,亡くなる,なくなる,sterben
+449,投げる,なげる,werfen oder wegwerfen
+450,なさる,なさる,(respektvoll) tun
+451,鳴る,なる,ertönen
+452,なるべく,なるべく,so viel wie möglich
+453,なるほど,なるほど,jetzt verstehe ich
+454,慣れる,なれる,sich gewöhnen an
+455,におい,におい,ein Geruch
+456,苦い,にがい,bitter
+457,二階建て,にかいだて,zweistöckig
+458,逃げる,にげる,fliehen
+459,日記,にっき,Tagebuch
+460,入院,にゅういん・する,ins Krankenhaus einliefern
+461,入学,にゅうがく・する,in die Schule oder Universität eintreten
+462,似る,にる,ähnlich sein
+463,人形,にんぎょう,"Puppe, Figur"
+464,盗む,ぬすむ,stehlen
+465,塗る,ぬる,"streichen, verputzen"
+466,ぬれる,ぬれる,nass werden
+467,ねだん,ねだん,Preis
+468,熱,ねつ,Fieber
+469,ねっしん,ねっしん,Begeisterung
+470,寝坊,ねぼう,Verschlafen
+471,眠い,ねむい,schläfrig
+472,眠る,ねむる,schlafen
+473,残る,のこる,übrig bleiben
+474,のど,のど,Hals
+475,乗り換える,のりかえる,zwischen Bussen oder Zügen umsteigen
+476,乗り物,のりもの,Fahrzeug
+477,葉,は,Blatt
+478,場合,ばあい,Situation
+479,パート,パート,Teilzeit
+480,倍,ばい,doppelt
+481,拝見,はいけん・する,(bescheiden) ansehen
+482,歯医者,はいしゃ,Zahnarzt
+483,運ぶ,はこぶ,befördern
+484,始める,はじめる,beginnen
+485,場所,ばしょ,Ort
+486,はず,はず,es sollte so sein
+487,恥ずかしい,はずかしい,verlegen
+488,パソコン,パソコン,Personalcomputer
+489,発音,はつおん,Aussprache
+490,はっきり,はっきり,deutlich
+491,花見,はなみ,Kirschblütenschau
+492,林,はやし,"Wäldchen, Förster"
+493,払う,はらう,bezahlen
+494,番組,ばんぐみ,Fernseh- oder Radiosendung
+495,反対,はんたい,Widerstand
+496,ハンドバッグ,ハンドバッグ,Handtasche
+497,日,ひ,"Tag, Sonne"
+498,火,ひ,Feuer
+499,ピアノ,ピアノ,Klavier
+500,冷える,ひえる,kalt werden
+501,光,ひかり,Licht
+502,光る,ひかる,"scheinen, glitzern"
+503,引き出し,ひきだし,"Schublade, Herausziehen"
+504,引き出す,ひきだす,abheben
+505,ひげ,ひげ,Bart
+506,飛行場,ひこうじょう,Flugplatz
+507,久しぶり,ひさしぶり,nach langer Zeit
+508,美術館,びじゅつかん,Kunstgalerie
+509,非常に,ひじょうに,äußerst
+510,びっくり・する,びっくり・する,überrascht sein
+511,引っ越す,ひっこす,umziehen
+512,必要,ひつよう,notwendig
+513,ひどい,ひどい,schrecklich
+514,開く,ひらく,eine Veranstaltung eröffnen
+515,ビル,ビル,Gebäude oder Rechnung
+516,昼間,ひるま,"Tageszeit, tagsüber"
+517,昼休み,ひるやすみ,Mittagspause
+518,拾う,ひろう,"aufheben, einsammeln"
+519,ファックス,ファックス,Fax
+520,増える,ふえる,zunehmen
+521,深い,ふかい,tief
+522,複雑,ふくざつ,"Komplexität, Verwicklung"
+523,復習,ふくしゅう,Wiederholung
+524,部長,ぶちょう,Abteilungsleiter
+525,普通,ふつう,"gewöhnlich, oder ein Zug, der an jedem Bahnhof hält"
+526,ぶどう,ぶどう,Weintrauben
+527,太る,ふとる,dick werden
+528,布団,ふとん,"japanisches Bettzeug, Futon"
+529,舟,ふね,Schiff
+530,不便,ふべん,Unbequemlichkeit
+531,踏む,ふむ,treten auf
+532,降り出す,ふりだす,zu regnen beginnen
+533,プレゼント,プレゼント,Geschenk
+534,文化,ぶんか,Kultur
+535,文学,ぶんがく,Literatur
+536,文法,ぶんぽう,Grammatik
+537,別,べつ,verschieden
+538,ベル,ベル,Glocke
+539,変,へん,seltsam
+540,返事,へんじ,Antwort
+541,貿易,ぼうえき,Handel
+542,放送,ほうそう・する,senden
+543,法律,ほうりつ,Gesetz
+544,僕,ぼく,ich (von Männern gebraucht)
+545,星,ほし,Stern
+546,ほど,ほど,Ausmaß
+547,ほとんど,ほとんど,meistens
+548,ほめる,ほめる,loben
+549,翻訳,ほんやく,Übersetzung
+550,参る,まいる,"(bescheiden) gehen, kommen"
+551,負ける,まける,verlieren
+552,まじめ,まじめ,ernst
+553,まず,まず,zuerst
+554,または,または,"oder, andernfalls"
+555,間違える,まちがえる,einen Fehler machen
+556,間に合う,まにあう,rechtzeitig sein für
+557,周り,まわり,Umgebung
+558,回る,まわる,herumgehen
+559,漫画,まんが,Comic
+560,真中,まんなか,Mitte
+561,見える,みえる,in Sicht sein
+562,湖,みずうみ,See
+563,味噌,みそ,Bohnenpaste
+564,見つかる,みつかる,entdeckt werden
+565,見つける,みつける,entdecken
+566,皆,みな,alle
+567,港,みなと,Hafen
+568,向かう,むかう,zugewandt sein
+569,迎える,むかえる,abholen gehen
+570,昔,むかし,"alte Zeiten, früher"
+571,虫,むし,Insekt
+572,息子,むすこ,(bescheiden) Sohn
+573,娘,むすめ,(bescheiden) Tochter
+574,無理,むり,unmöglich
+575,召し上がる,めしあがる,(höflich) essen
+576,珍しい,めずらしい,selten
+577,申し上げる,もうしあげる,"(bescheiden) sagen, mitteilen"
+578,申す,もうす,"(bescheiden) heißen, sagen"
+579,もうすぐ,もうすぐ,bald
+580,もし,もし,wenn
+581,もちろん,もちろん,natürlich
+582,もっとも,もっとも,äußerst
+583,戻る,もどる,zurückkehren
+584,木綿,もめん,Baumwolle
+585,もらう,もらう,erhalten
+586,森,もり,Wald
+587,焼く,やく,"backen, grillen"
+588,約束,やくそく,Versprechen
+589,役に立つ,やくにたつ,hilfreich sein
+590,焼ける,やける,"brennen, geröstet werden"
+591,優しい,やさしい,freundlich
+592,痩せる,やせる,dünn werden
+593,やっと,やっと,endlich
+594,やはり/やっぱり,やはり/やっぱり,"wie ich dachte, absolut"
+595,止む,やむ,aufhören
+596,止める,やめる,aufhören
+597,柔らかい,やわらかい,weich
+598,湯,ゆ,heißes Wasser
+599,輸出,ゆしゅつ・する,exportieren
+600,輸入,ゆにゅう・する,importieren
+601,指,ゆび,Finger
+602,指輪,ゆびわ,Fingerring
+603,夢,ゆめ,Traum
+604,揺れる,ゆれる,"schwanken, wackeln"
+605,用,よう,Gebrauch
+606,用意,ようい,Vorbereitung
+607,用事,ようじ,zu erledigende Dinge
+608,汚れる,よごれる,schmutzig werden
+609,予習,よしゅう,Vorbereitung auf eine Unterrichtsstunde
+610,予定,よてい,Vorhaben
+611,予約,よやく,Reservierung
+612,寄る,よる,vorbeischauen
+613,喜ぶ,よろこぶ,sich freuen
+614,よろしい,よろしい,"(respektvoll) in Ordnung, gut"
+615,理由,りゆう,Grund
+616,利用,りよう,Nutzung
+617,両方,りょうほう,beide Seiten
+618,旅館,りょかん,japanisches Hotel
+619,留守,るす,Abwesenheit
+620,冷房,れいぼう,Klimaanlage
+621,歴史,れきし,Geschichte
+622,レジ,レジ,Kasse
+623,レポート/リポート,レポート/リポート,Bericht
+624,連絡,れんらく,Kontakt
+625,ワープロ,ワープロ,Textverarbeitungsgerät
+626,沸かす,わかす,"kochen, erhitzen"
+627,別れる,わかれる,sich trennen
+628,沸く,わく,"kochen, heiß werden, aufgeregt werden"
+629,訳,わけ,"Bedeutung, Grund"
+630,忘れ物,わすれもの,Fundsache
+631,笑う,わらう,"lachen, lächeln"
+632,割合,わりあい,"Rate, Verhältnis, Prozentsatz"
+633,割れる,われる,zerbrechen
+634,泳ぎ方,およぎかた,Art zu schwimmen

@@ -1,0 +1,1104 @@
+{
+  "schema_version": 1,
+  "levels": [
+    "N5",
+    "N4",
+    "N3",
+    "N2",
+    "N1"
+  ],
+  "sections": [
+    "grammar",
+    "kanji",
+    "vocabulary"
+  ],
+  "entries": {
+    "grammar": {
+      "N5": 40,
+      "N4": 50,
+      "N3": 63,
+      "N2": 63,
+      "N1": 70
+    },
+    "kanji": {
+      "N5": 79,
+      "N4": 166,
+      "N3": 367,
+      "N2": 367,
+      "N1": 1232
+    },
+    "vocabulary": {
+      "N5": 669,
+      "N4": 634,
+      "N3": 1835,
+      "N2": 1835,
+      "N1": 3476
+    }
+  },
+  "languages": [
+    {
+      "code": "ja",
+      "folder": null,
+      "name": "Japanese",
+      "native_name": "日本語",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "en",
+      "folder": "english",
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "zh-Hans",
+      "folder": "chinese",
+      "name": "Chinese",
+      "native_name": "中文（简体）",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "ko",
+      "folder": "korean",
+      "name": "Korean",
+      "native_name": "한국어",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "de",
+      "folder": "german",
+      "name": "German",
+      "native_name": "Deutsch",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "la",
+      "folder": "latin",
+      "name": "Latin",
+      "native_name": "Latina",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "ru",
+      "folder": "russian",
+      "name": "Russian",
+      "native_name": "Русский",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "vi",
+      "folder": "vietnamese",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "el",
+      "folder": "greek",
+      "name": "Greek",
+      "native_name": "Ελληνικά",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "hi",
+      "folder": "hindi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "ar",
+      "folder": "arabic",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "kk",
+      "folder": "kazakh",
+      "name": "Kazakh",
+      "native_name": "Қазақша",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "mn",
+      "folder": "mongolian",
+      "name": "Mongolian",
+      "native_name": "Монгол",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    },
+    {
+      "code": "zh-Hant-TW",
+      "folder": "chinese-traditional",
+      "name": "Traditional Chinese (Taiwan)",
+      "native_name": "繁體中文（台灣）",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {
+          "N5": {
+            "entries": 40,
+            "complete": true
+          },
+          "N4": {
+            "entries": 50,
+            "complete": true
+          },
+          "N3": {
+            "entries": 63,
+            "complete": true
+          },
+          "N2": {
+            "entries": 63,
+            "complete": true
+          },
+          "N1": {
+            "entries": 70,
+            "complete": true
+          }
+        },
+        "kanji": {
+          "N5": {
+            "entries": 79,
+            "complete": true
+          },
+          "N4": {
+            "entries": 166,
+            "complete": true
+          },
+          "N3": {
+            "entries": 367,
+            "complete": true
+          },
+          "N2": {
+            "entries": 367,
+            "complete": true
+          },
+          "N1": {
+            "entries": 1232,
+            "complete": true
+          }
+        },
+        "vocabulary": {
+          "N5": {
+            "entries": 669,
+            "complete": true
+          },
+          "N4": {
+            "entries": 634,
+            "complete": true
+          },
+          "N3": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N2": {
+            "entries": 1835,
+            "complete": true
+          },
+          "N1": {
+            "entries": 3476,
+            "complete": true
+          }
+        }
+      }
+    }
+  ]
+}

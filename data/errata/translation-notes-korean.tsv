@@ -1,0 +1,135 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	비누	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	반	English says half minute; 半分 is half
+N4	vocabulary	50	受付	receipt	접수	English says receipt; 受付 is the reception desk
+N4	vocabulary	266	しかる	a particular	꾸짖다	English says a particular; しかる is to scold
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	제외하다; 나눗셈(x/3); 폐지하다; 취소하다; ~을 제외하고	"comma in ""division (x, 3)"" stands for the slash in x/3"
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	슬퍼하다; 슬프다; 후회하다	jail cell does not belong to 悲
+N3	vocabulary	63	いえ	TODO same as いいえ?	아니요(いいえ와 같음)	English is a TODO pointing at いいえ; translated as no
+N3	vocabulary	116	命	command, decree, life, destiny	목숨; 운명	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards, since then, in the future	뒤; 등 뒤	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family, distinguished family	집주인	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	띠; 허리띠	conduction band is not おび; the headword is a sash
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	돈; 금속	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	무늬; 성질	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	옷감; 반죽	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	강력함	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	국; 부서	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	운동장	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping, serving	한창; 절정	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	아래에서 받치다; 떠받치다	English gives blocked/choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	지폐	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	주	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	925	角	horn	구석	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change, to be of use, to reach to	하다	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	생물	English says raw food; headword means a living thing
+N3	vocabulary	1009	そっと	face of the earth	살며시; 가만히	English says face of the earth; headword means softly or quietly
+N3	vocabulary	1015	側	side, edge, third person	옆; 근처	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	단지; 오직	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	가끔; 우연히	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	그럼; 그럼(화제를 꺼낼 때)	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child, servant, foolishness	어떻게	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	부디; 꼭	English says copper coin; どうか is a plea
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	더욱이; 여전히	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	되다; 되다	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	인기; 인기 있음	English says sign of life; reading にんき is popularity
+N3	vocabulary	1369	能	being skilled in, nicely, properly	능력; 재주	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	네; 예	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag, bug	가방	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing, naught, nil, zero	없음; 무	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1528	縁	a means, e.g. of living	가장자리; 테두리	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	닿다; 닿다; 화제에 닿다; 느끼다; 위반하다(법률, 저작권 등); 알아차리다	"English ends in a cut-off fragment "",t"""
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	변화	English gives goblin senses; reading へんか is change
+N3	vocabulary	1709	素	prime	원료; 바탕	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	구하다; 요청하다; 요구하다; 원하다; 바라다; 찾다; 추구하다(쾌락); (일자리를) 찾다	"English ends with a dangling comma after ""to hunt (a job)"""
+N3	vocabulary	1788	来	, for (10 days), next (year)	다음(열흘); 내년	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
+N3	vocabulary	1794	陸	six (used in legal documents)	육지	six in legal documents is ろく; りく is land
+N2	kanji	23	比	compare, race, ratio, Philipines	비교하다; 경주; 비율; 필리핀	Tanos spells Philippines as Philipines; gloss uses the country name
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	오리 (あひる의 오자로 추정)	Tanos headword typo; kept the note
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	대신하다, 교대하다, 대체되다	Tanos left grammar tags (v5r,vi) in the gloss; omitted in translation
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	베다, 살해하다	Tanos left grammar tag (v5r) in the gloss; omitted
+N2	vocabulary	451	郡	country, district	군, 지역	Tanos gloss "country" is wrong for 郡 (county/district); translated as county-type district
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	수고하셨습니다 (뜻을 전하는 표현)	Tanos gloss truncated ("for your...."); translated the intended meaning (thank you for your trouble/hard work)
+N2	vocabulary	563	ごちそうさま	feast	진수성찬	Tanos gloss "feast" is the gloss of 御馳走, not the set phrase ごちそうさま (thanks for the meal); translated as given
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	(1) 컬렉션, 수집, (2) 교정	Tanos sense (2) "correction" is wrong for コレクション; translated as given
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	(1) 동의, (2) 동심의	Tanos gloss is wrong for コンセント (electrical outlet, 콘센트); translated as given
+N2	vocabulary	918	せめて	offense, method of attack	공격, 공격 방법	Tanos gloss belongs to 攻め手 (せめて); the common せめて means "at least"; translated as given
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	대립, 반대, 적대	headword appears truncated (対立); English gloss fits 対立
+N2	vocabulary	1030	ダム	dumb	댐	English "dumb" is wrong for headword ダム (dam); translated intended meaning
+N2	vocabulary	1034	だらしない	slovenly, loose, a slut	칠칠치 못하다, 느슨하다, 몸가짐이 단정치 못한 여자	English "a slut" is a crude/odd gloss; translated neutrally
+N2	vocabulary	1084	チョーク	chock, chalk	(고임목), 분필	"chock" is an unusual sense; rendered as wheel chock in parentheses
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	통계	English wrong for headword (統計 = statistics); translated intended meaning
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	되돌아가다, 돌려보내다, 도로 가져오다	English "to repeat" is wrong for 引き返す (to turn back); translated intended meaning
+N2	vocabulary	1505	ブラシ	brushy, brush	솔, 브러시	English "brushy" is garbled; translated only "brush"
+N2	vocabulary	1509	振り仮名	, pronunciation key	발음 표기, 후리가나	English starts with an empty item (leading comma); translated "pronunciation key" and added furigana
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	발견하다, 찾아내다	English "to be familiar" belongs to 見慣れる, not 見付ける; translated discover/detect only
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) 빠져나가다, 통과하다, (2) 피하다, 숨다, (3) 잠수하다(물속으로), 지하로 잠복하다	English truncated mid-word ("undergroun"); completed as "go underground"
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	메아리; N5116도 참조; 소리; 울리다; 울림; 진동하다	Tanos cross-reference code left in the English; kept in the gloss
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	하다; 바꾸다; 만들다; 이익; 복지; 쓸모 있다; 이르다; 시도하다; 실행하다; 비용; ~로 쓰이다; 좋음; 이점; 결과로서	"English cuts off after ""as a re""; completed as ""as a result"""
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	관통하다; 8과 3분의 1파운드; 관통하다; 받치다	"Garbled weight ""8 1, 3lbs""; read as 8 1/3 pounds"
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	데카메론; 10일 기간; 제철(특정 산물의	"English cuts off inside ""season (for specific products"""
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	조정된; 비슷하다; 같다; 같은 종류의	"English cuts off after ""similar variety of"""
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	거리; 구; 마을; 총·도구·잎·떡의 단위; 짝수; 네 번째 달력 기호	"English cuts off after ""4th calendar sig"""
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	따르다; 비록; 그럼에도; ~하는 동안; 동안; 둘 다; 모두; 복종하다; 굴복하다; 따르다; (파도)에 맡기다	"English cuts off inside ""at the mercy of (the wave"""
+N1	kanji	543	雷	thunder, lightening bolt	천둥; 번개	Tanos spells lightning as lightening
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	신발; 구두; 부츠; (발에) 신다	"English cuts off inside ""put on (the feet"""
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	기숙사; 호스텔; 별장; 다실	Tanos spells pavilion as pavillion
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	린; 10분의 1전; 10분의 1푼	"Garbled fractions ""1, 10sen, 1, 10bu""; read as 1/10 sen and 1/10 bu"
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	싸게 파는 물건; 이유; 혐의; 의심; 점; 계산; 순수; 정직하다; 낮은 가격; 싸다; 쉰; 만족한; 평화로운	"English cuts off after ""peacef"""
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	삼나무; 백단향; 화살나무	Tanos spells sandalwood as sandlewood
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	들어가다, 올라가다, 오르다, 기어오르다, 나아가다, 오르다(값이), 승진하다, 향상되다, 방문하다	English truncated after trailing comma; dropped dangling comma
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	합치다, 마주하다, 결합하다, 마주 보다, 결합시키다, 연결하다, 합산하다, 섞다, 맞추다,	English truncated ('to'); translated only complete items
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	그다지 (부사로만 쓰임), 별로, 나머지, 잔여, 잉여, 잔액, 초과	English truncated mid-word ('rema'); translated complete items only
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	뒤틀리다, 비끼다, 휘다, 구부러지다, 일그러지다, 휘어지다, 기울다, 비스듬하다, 비뚤어지다	English truncated mid-word ('perv'); translated as perverted
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	1. 자세한 사정, 전말, 사건의 경과, 상세, 발단, 이렇게 된 경위, 2. 경위	English truncated at '2. c'; second sense completed as 'circumstances' (경위)
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	박아 넣다 (예: 못, 말뚝), 몰두하다, 쏘아 넣다, 내리치다, 던져 넣다	English truncated ('cast int'); translated as given up to 'throw into'
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	촉촉해지다, 축축해지다, 젖다, 이득을 보다, 물이 대어지다, 혜택을 받다, 총애하다, 매혹하다, 매료되다	English truncated ('t'); completed as 'to charm' -> 'to be charmed' 
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	1. 윗부분, 상류, 왼쪽 (무대의), 2. 능숙하다 (비교에서만), 솜씨 (~에 능함)	English truncated ('dexterity (on'); completed as 'dexterity (in)'
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	황송해하다, 위축되다, 놀라다, 당황하다, 어찌할 바를 모르다, 미안해하다, 죄송해하다	English truncated ('to b'); completed as 'to be sorry' -> 'to be apologetic'
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	1. 기이하다, 별나다, 멋스럽다, 세련되다, 얼얼하다, 괴상하다, 재치 있다, 맛있다, 낭만적이다, 2. 둘째 등급, 둘째 간지	English truncated ('second sign of the'); translated as given incl. 'second sign of the (calendar)'
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	게재하다, 싣다, 싣다 (기사를), 내걸다, 걸다, 올리다, 펼치다 (돛을), 띄우다 (깃발 등을)	English truncated ('to float (a'); completed as 'to float (a flag etc.)'
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	기울다, 비스듬하다, 쏠리다, 기울어지다, 경향이 있다, 향하다, ~하기 쉽다	English truncated ('to'); translated complete items only
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	기울이다, 한쪽으로 기울이다, 구부리다, 기대다, 숙이다, 기울이다, 비스듬히 하다, 집중하다, (나라를) 망치다	English truncated ('to'); translated complete items only
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	대신하다, 교대하다, 대체되다, 교환되다, 자리를 바꾸다, 맡다	English truncated ('to take'); translated as 'to take' complete items only
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	왕관, 관, 첫째, 최고, 비길 데 없는, 모자, 명명, 지정, 성인식에서의 관례, 한자의 윗부분 부수	English truncated mid-word ('top character ra'); completed as 'top character radical'
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	결합, 연합, 합병, 통합, 합병, 연립, 융합, 병합, 제휴, 편입	English truncated mid-word ('incorpor'); completed as 'incorporation'
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	거리낌, 소심함, 어색함, 남에게 폐를 끼칠까 두려움, ~하는 것에 거리낌을 느낌	English truncated mid-word ('someth'); completed as 'something'
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	1. 몰다, 통과하다, 2. 피하다, 숨다, 3. 잠수하다 (물속으로), 지하로 잠입하다	English truncated mid-word ('go undergro'); completed as 'go underground'
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	감싸이다, 휩싸이다, 싸다, 포근히 덮다, 포장하다, 정리하다, 덮다, 입히다	English truncated ('to dress i'); translated complete items only
+N1	vocabulary	1070	焦げ茶	black tea	짙은 갈색	English gloss "black tea" is wrong for 焦げ茶 (dark brown); translated intended meaning from Japanese explainer
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	~에 적합하다, ~을 감당하다	English truncated mid-word ("to be fit for, t"); completed as "to be fit for, to be equal to"
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	~에 적합하다, ~을 감당하다	English truncated mid-word ("to be fit for, t"); completed as "to be fit for, to be equal to"
+N1	vocabulary	1139	今日は	hello, good day (daytime greeting id)	안녕하세요, 좋은 하루 (낮 인사)	English ends with stray "id" (truncated "idiom"); dropped it
+N1	vocabulary	1149	強気	great, grand	강경한 태도, 자신 있는 모습	English gloss belongs to a different word (豪気), wrong for 強気; translated intended meaning from Japanese explainer
+N1	vocabulary	1154	ご苦労様	Thank you very much for your....	대단히 수고하셨습니다 (수고를 위로하는 말)	English truncated ("for your...."); translated intended meaning from Japanese explainer
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	…, 개간	English truncated mid-word after "reclamation, r"; last item not translated
+N1	vocabulary	1323	下地	groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade	…, 사전 준비, 사전 작업	English truncated mid-word ("spade", likely "spadework"); translated as preparatory work
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	…, 헤쳐 나가다, 맞서다	English truncated mid-word after "to defy, t"; final item not translated; added 버텨 내다 from Japanese explainer (切りぬける)
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	1. …, 2. …	English truncated at item "3"; item 3 not translated
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	출근 (일하러 회사에 감)	English garbled for 出社 (going to the office); translated intended meaning from Japanese explainer
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	…, 억압, 자제, 보유	English truncated mid-word ("holdin", likely "holding"); translated as 보유
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	견디다, 참다, ... 무릅쓰다, ~에 알맞다	English truncated mid-word ("t"); ended the list at "to be fit for"
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	담배, 궐련	English garbled with dictionary markup; translated intended meaning
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	유지하다, 보존하다, ... 오래가다, 견디다	English truncated mid-word ("we"); dropped the fragment
+N1	vocabulary	1911	誰	adjectival suffix for a person	누구	English gloss wrong for headword (誰, archaic "who"); translated the intended meaning from the Japanese explainer
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	잠깐, 잠시, 약간, 조금, 쉽게, 손쉽게, 꽤	English truncated mid-word ("rath", probably "rather") and contains dictionary markup; dropped markup, completed as "꽤"
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	만들다, ... 재배하다, 조직하다	English truncated mid-word ("org"); completed as "조직하다" (to organize)
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	버티다, ... 고집하다, 고집을 부리다	English truncated mid-word ("to in", probably "insist"); completed as "고집을 부리다"
+N1	vocabulary	2164	出直し	adjustment, touch up	조정, 손질	English gloss wrong for headword (出直し = starting over, a fresh start); translated as given
+N1	vocabulary	2271	取り分	especially, above all	특히, 무엇보다도	English gloss belongs to 取り分け (とりわけ); 取り分 normally means "share, portion"; translated as given
+N1	vocabulary	2272	副	especially, above all	특히, 무엇보다도	English gloss does not fit 副 (vice-, deputy); it belongs to とりわけ; translated as given
+N1	vocabulary	2392	悪い	hateful, abominable, poor-looking	밉살스러운, 가증스러운, 못생긴	English gloss belongs to 憎い (にくい); headword 悪い normally means "bad"; translated as given
+N1	vocabulary	2430	熱量	temperature	온도	English gloss wrong for headword (熱量 = quantity of heat, calories); translated as given
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	탑승하다, ... (누구를) 도와 들어가게 하다	English truncated mid-word ("int"); translated the fragment as "help (someone) into"
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	벗겨 내다, ... 박탈하다, 떼어 놓다	English truncated mid-word ("t"); dropped the fragment
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	튀다, ... 큰맘 먹고 사다	English truncated ("to"); ended at "to treat oneself to"
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	빠지다, ... 속다	English truncated ("to be"); ended at "to be deceived"
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	1. 걸다, (옷을) 걸치다, 2. 갈고리로 걸다, 잡다, 덫에 걸리다, 함정에 빠뜨리다	English truncated mid-word ("ensnar"); completed as "ensnare" (함정에 빠뜨리다)
+N1	vocabulary	2713	不便	pity, compassion	가엾음, 연민	Tanos gloss is wrong for the headword (reading ふびん suggests 不憫; 不便 means inconvenience); translated as given
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	다음 낱말, 보상, 배상, 변상, 상환	Tanos gloss contains stray "next word" (scraping artifact); translated as given
+N1	vocabulary	2911	不味い	...unwise, untime	...어리석은, 때에 맞지 않는	Tanos gloss truncated mid-word ("untime" = untimely); completed as "때에 맞지 않는"
+N1	vocabulary	3030	召す	...to eat, to drink, to catch (a	...먹다, 마시다, (감기에) 걸리다	Tanos gloss truncated mid-phrase ("to catch (a"); completed as "(감기에) 걸리다" (catch a cold)
+N1	vocabulary	3046	申し出る	...to come forward with informati	...정보를 갖고 나서다	Tanos gloss truncated mid-word ("informati"); completed as "information"
+N1	vocabulary	3079	催す	...to feel (sick	...(메스꺼움을) 느끼다	Tanos gloss truncated ("to feel (sick"); completed as "(메스꺼움을) 느끼다" (feel sick)
+N1	vocabulary	3120	遣る	...to dispatch (a letter	...(편지를) 보내다	Tanos gloss truncated mid-phrase ("(a letter"); completed as "(a letter)"
+N1	vocabulary	3211	流	styleof, method of, manner of	~식, ~의 방법, ~의 방식	Tanos gloss has a missing space ("styleof"); translated as "style of"

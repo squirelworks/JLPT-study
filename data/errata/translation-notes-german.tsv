@@ -1,0 +1,163 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	Seife	English wrong for headword (soap); intended meaning taken from Japanese explainer
+N5	vocabulary	511	半分	half minute	Hälfte	English wrong for headword (half); intended meaning taken from Japanese explainer
+N5	vocabulary	559	ポスト	post	Briefkasten	English "post" ambiguous/wrong sense; intended meaning (mailbox) taken from Japanese explainer
+N4	vocabulary	50	受付	receipt	Empfang	gloss "receipt" does not fit the headword (reception/accepting people); intended meaning translated
+N4	vocabulary	123	ガス	petrol	Gas	Tanos gloss "petrol" is wrong for ガス (gas); Japanese master says gaseous fuel; translated the intended meaning
+N4	vocabulary	266	しかる	a particular	tadeln, schimpfen	Tanos gloss "a particular" is wrong for しかる (to scold, 叱る); intended meaning translated from the Japanese explainer
+N4	vocabulary	492	林	woods, forester	Wäldchen, Förster	gloss "forester" looks like a Tanos mix-up with the surname; translated as given
+N3	kanji	221	除	division (x, 3), 	Division (x, 3)	English contains a garbled formula fragment (division sign lost); translated as given
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	Gefängniszelle, trauern, traurig, beklagen, bedauern	English begins with a gloss ("jail cell") that does not fit the headword (Tanos error); translated as given
+N3	vocabulary	63	いえ	TODO same as いいえ?	Nein	English gloss is a Tanos placeholder ("TODO same as いいえ?"); translated intended meaning
+N3	vocabulary	83	いずれ	where, which, who	wo, welcher, wer	Tanos gloss does not fit いずれ (usually "which of, any, sooner or later"); translated as given
+N3	vocabulary	148	後	afterwards, since then, in the future	danach, seitdem, in Zukunft	Tanos gloss belongs to 後 (のち), not うしろ ("behind"); translated as given
+N3	vocabulary	153	撃つ	to attack, to defeat, to destroy	angreifen, besiegen, vernichten	Tanos gloss fits 討つ rather than 撃つ (to shoot); translated as given
+N3	vocabulary	205	大家	rich family, distinguished family	reiche Familie, vornehme Familie	Tanos gloss for 大家 reading おおや; おおや usually means landlord; translated as given
+N3	vocabulary	250	カード	card, curd	Karte, Quark	"curd" in Tanos looks like a homophone error for card/curd (カード); translated as given
+N3	vocabulary	388	生地	birthplace	Geburtsort	Tanos gloss does not fit the reading きじ (fabric, dough; "birthplace" is the reading せいち); translated as given
+N3	vocabulary	442	局	court lady, lady in waiting	Hofdame, Kammerfrau	Tanos gloss belongs to the reading つぼね; headword reading きょく means bureau/office/department; translated as given
+N3	vocabulary	468	臭い	odour, scent, smell, stench	Geruch, Duft, Gestank	Tanos gloss gives nouns (odour/scent/smell/stench) for adjective 臭い (くさい, "smelly"); translated as given
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	Drüse, Groß, (elektrische) Erdung	Tanos gloss "gland" looks wrong for グランド (ground); translated as given
+N3	vocabulary	657	盛り	helping, serving	Portion, Zuteilung	Tanos gloss fits もり (helping); the reading さかり means prime/peak; translated as given
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	blockiert sein, ersticken, behindert sein	Tanos gloss belongs to つかえる (to be blocked); the headword reading ささえる means to support; translated as given
+N3	vocabulary	766	州	sandbank	Sandbank	Tanos gloss fits 洲 (す, sandbank); the reading しゅう means state/province/continent; translated as given
+N3	vocabulary	925	角	horn	Horn	English gloss "horn" does not fit the reading すみ (corner); translated as given
+N3	vocabulary	927	為る	to change, to be of use, to reach to	sich verändern,nützlich sein,erreichen	Tanos gloss odd for 為る (to do); translated as given
+N3	vocabulary	957	生物	raw food	Rohkost	Tanos gloss matches なまもの not the reading せいぶつ (living thing); translated as given
+N3	vocabulary	1001	そこ	bottom, sole	Boden,Sohle	Headword そこ (kana) given gloss of 底 (bottom); translated as given
+N3	vocabulary	1009	そっと	face of the earth	leise,behutsam	English gloss wrong for headword; intended meaning taken from Japanese explainer
+N3	vocabulary	1056	ダイヤ	(1) dyer, (2) diagram, (3) (railway) schedule, (4) diamond	(1) Färber,(2) Diagramm,(3) (Eisenbahn-)Fahrplan,(4) Diamant	Tanos sense (1) "dyer" is a spurious sense; translated as given
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	gerade Zahl,Paar,Mann und Frau,Freund	Gloss does not fit reading たま (by chance); translated as given
+N3	vocabulary	1191	で	outflow, coming (going) out, graduate (of)	Ausfluss,Hinausgehen,Absolvent (von)	Gloss belongs to noun 出; headword で is the particle; translated as given
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	Möglichkeit auszugehen,Gelegenheit (zum Erfolg),Augenblick des Aufbruchs,Arbeitsbeginn	Gloss belongs to noun 出端 (では), not the particle では; translated as given
+N3	vocabulary	1232	どう	child, servant, foolishness	Kind,Diener,Torheit	Gloss belongs to 童/僮/憧 reading どう, not the adverb どう; translated as given
+N3	vocabulary	1235	どうか	copper coin	Kupfermünze	Gloss is for 銅貨 (どうか); headword どうか (kana) usually means please/somehow; translated as given
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	gerade,Unfug,gewöhnlich,üblich	Gloss belongs to 直 (なお) not the adverb なお (still/furthermore); translated as given
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	sich verändern,nützlich sein,erreichen	Reading なる; gloss is odd for 為る; translated as given
+N3	vocabulary	1347	人気	sign of life	Lebenszeichen	Gloss fits ひとけ not reading にんき (popularity); translated as given
+N3	vocabulary	1362	熱中	nuts!, enthusiasm, zeal, mania	verrückt!,Begeisterung,Eifer,Manie	"nuts!" looks like a Tanos artifact; translated as given
+N3	vocabulary	1393	はい	wear, put on (sword)	tragen,anlegen (Schwert)	Gloss belongs to 佩 (はい); headword はい is the common word for yes; translated as given
+N3	vocabulary	1426	バッグ	bag, bug	Tasche,Bug	"bug" looks like a Tanos artifact (ambiguous バッグ/バグ); translated as given
+N3	vocabulary	1432	ばったり	with a clash (thud), with a bang, plump, flop	mit einem Knall (Plumps),mit einem Schlag,plumps,Plumps	"flop" rendered as Plumps; sense of sudden chance meeting absent in Tanos; translated as given
+N3	vocabulary	1528	縁	a means, e.g. of living	ein Mittel, z. B. zum Lebensunterhalt	Gloss fits 縁 as よすが, not reading ふち (edge/rim); translated as given
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	wahrnehmen,	English truncated mid-word at "t"; translated up to the cut, trailing comma kept
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	Kobold,Geist,Erscheinung,Schreckgespenst	Gloss belongs to reading へんげ; reading へんか normally means change; translated as given
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	suchen,bitten,fordern,wollen,wünschen,nachjagen (Vergnügen),jagen (eine Stelle),	English gloss cut off after a trailing comma (truncated at source); translated as given
+N3	vocabulary	1781	余裕	surplus, composure, margin, room, time, allowance, scope, rope	Überschuss,Gelassenheit,Spielraum,Raum,Zeit,Zugabe,Umfang, Seil	"rope" looks like a Tanos artifact (likely "scope, slack"); translated as given
+N3	vocabulary	1788	来	, for (10 days), next (year)	,für (10 Tage),nächstes (Jahr)	English gloss garbled (starts with a comma, missing head words); translated as given
+N3	vocabulary	1794	陸	six (used in legal documents)	sechs (in Rechtsdokumenten verwendet)	Gloss is for 陸 as numeral ろく; reading りく normally means land; translated as given
+N2	kanji	23	比	compare, race, ratio, Philipines	vergleichen, Wettlauf, Verhältnis, Philippinen	Tanos typo 'Philipines' in the English; translated as the country Philippinen
+N2	kanji	91	介	jammed in, shellfish, mediate, concern oneself with	eingeklemmt, Schalentier, vermitteln, sich kümmern um	gloss as given; 'jammed in' is unusual for 介 (probable Tanos oddity)
+N2	kanji	111	換	interchange, period, charge, change?	austauschen, Zeitraum, Gebühr, wechseln?	Tanos gloss is uncertain ('change?'), 'period, charge' look dubious; translated as given including the question mark
+N2	kanji	222	秒	second (1, 60 minute)	Sekunde (1/60 Minute)	Tanos gloss is garbled ('1, 60'); translated the intended meaning one sixtieth of a minute
+N2	kanji	237	貯	savings, store, lay in, keep, wear mustache	Ersparnisse, lagern, einlagern, aufbewahren, Schnurrbart tragen	'wear mustache' looks like a Tanos error (does not fit 貯); translated as given
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	Ente (wahrscheinlich Tippfehler für あひる)	Tanos headword/reading is a typo (あひら for あひる); kept as published
+N2	vocabulary	451	郡	country, district	Landkreis,Bezirk	English 'country' is wrong for 郡 (county); translated intended meaning
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	Vielen Dank für Ihre....	English truncated at source (ellipsis); translated as given
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	(1) Sammlung,(2) Korrektur	Second sense 'correction' is not a meaning of コレクション; translated as given
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	(1) Zustimmung,(2) konzentrisch	English glosses are loanword look-alikes; actual meaning is electrical outlet; translated as given
+N2	vocabulary	918	せめて	offense, method of attack	wenigstens,zumindest	English gloss belongs to a different word (攻め); せめて means 'at least'; translated intended meaning
+N2	vocabulary	964	卒直	frankness, candour, openheartedness	Offenheit, Aufrichtigkeit, Freimütigkeit	Headword 卒直 appears to be a typo for 率直; gloss translated as given
+N2	vocabulary	990	大小	size	Größe	English "size" is incomplete (meaning is 'large and small'); translated as given
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	Gegensatz, Opposition, Antagonismus	Headword 立 is truncated (should be 対立); gloss translated as given
+N2	vocabulary	1030	ダム	dumb	Staudamm	English "dumb" is wrong for ダム (dam); translated the intended meaning 'dam'
+N2	vocabulary	1084	チョーク	chock, chalk	Bremsklotz, Kreide	English "chock" is an odd gloss for チョーク (chalk) but kept as given
+N2	vocabulary	1152	テーマ	(n) theme, project, topic (de: Thema)	(Subst.) Thema, Projekt, Gegenstand (dt.: Thema)	English contains a stray etymology note "(de: Thema)"; kept as given
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	Statistik	English gloss is wrong for 統計 (statistics); translated the intended meaning
+N2	vocabulary	1261	傾らか	gentle (of a slope), smooth, easy-flowing	sanft (von einem Hang), glatt, flüssig	Headword 傾らか appears to be a typo for 滑らか; gloss translated as given
+N2	vocabulary	1354	斜	diagonal, slanting, oblique	diagonal, schräg, schief	Headword 斜 looks truncated (斜め); gloss translated as given
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	wiederholen, zurückschicken, zurückbringen	English "to repeat" does not fit 引返す (to turn back, return); translated as given
+N2	vocabulary	1505	ブラシ	brushy, brush	Bürste	English "brushy" is not a gloss of ブラシ; only 'brush' translated
+N2	vocabulary	1509	振り仮名	, pronunciation key	Furigana, Aussprachehilfe	English begins with an empty item (truncated, leading comma); translated as 'Furigana' + pronunciation key
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	vertraut sein, entdecken, aufspüren	English "to be familiar" does not fit 見付ける (to find, discover); translated as given
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) fahren, durchfahren, (2) ausweichen, sich verstecken, (3) tauchen (in oder unter Wasser), in den Untergrund gehen	English truncated mid-word ("undergroun"); completed as 'underground'
+N2	vocabulary	1787	ランチ	launch, lunch	Barkasse, Mittagessen	English gives both 'launch' (boat) and 'lunch'; translated both
+N2	vocabulary	1831	割と	relatively, comparitively	relativ, vergleichsweise	English has typo "comparitively"; translated intended 'comparatively'
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	Echo, auch N5116, Klang, widerhallen, klingen, vibrieren	stray cross-reference "also N5116" in Tanos gloss kept as given
+N1	kanji	148	為	... practice, cost, serve as, good, advantage, as a re	... üben, Kosten, dienen als, gut, Vorteil, als Folge	English truncated mid-word ("as a re"); completed as "as a result" (als Folge)
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	durchbohren, 8 1/3 Pfund, durchdringen, Strebe	garbled "8 1, 3lbs" (slash lost); rendered as intended "8 1/3 lbs"
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	Dekade, 10-Tage-Zeitraum, Saison (für bestimmte Produkte)	truncated, closing parenthesis missing; closed in translation
+N1	kanji	415	丁	... even number, 4th calendar sig	... gerade Zahl, 4. Kalenderzeichen	truncated mid-word ("sig"); completed as "sign" (Zeichen)
+N1	kanji	462	浄	clean, purify, cleanse, exorcise, Manchu Dynasty	sauber, reinigen, säubern, exorzieren, Mandschu-Dynastie	Tanos gloss "Manchu Dynasty" looks wrong for this headword (likely a Qing/清 confusion); translated as given, flagged for human check
+N1	kanji	472	随	... at the mercy of (the wave	... ausgeliefert (den Wellen)	truncated mid-word ("(the wave"); completed as "(the waves)" and parenthesis closed
+N1	kanji	602	仰	face-up, look up, depend, seek, respect, rever, drink, take	mit dem Gesicht nach oben, aufblicken, abhängen, suchen, respektieren, verehren, trinken, nehmen	truncated mid-word ("rever"); completed as "revere" (verehren)
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	Schuhwerk, Schuhe, Stiefel, anziehen (an die Füße)	truncated, closing parenthesis missing; completed as "(the feet)"
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	Rin, 1/10 Sen, 1/10 Bu	garbled (slashes lost: "1, 10"); rendered as intended fractions 1/10
+N1	kanji	849	秦	Manchu dynasty, name given to naturalized foreigners	Mandschu-Dynastie, Name für eingebürgerte Ausländer	Tanos gloss "Manchu dynasty" looks wrong for 秦 (Qin dynasty); translated as given, flagged for human check
+N1	kanji	965	廉	... rested, contented, peacef	... ausgeruht, zufrieden, friedlich	truncated mid-word ("peacef"); completed as "peaceful" (friedlich)
+N1	vocabulary	7	愛憎	likes and dislikes	Zuneigung und Abneigung	English gloss 'likes and dislikes' belongs to 愛憎 (あいぞう), not あいにく; translated as given
+N1	vocabulary	22	上がり	1. slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish, after	1. Anstieg,Einkommen,Ernteertrag,Aufstieg,Erhöhung,Fortschritt,Tod,Spinnen,Abschluss,Stopp,Ende,nach	English possibly truncated at source (list ends abruptly at 'after'); translated as given
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	hineingehen,hinaufgehen,steigen,hinaufklettern,vorrücken,zunehmen,befördert werden,sich verbessern,besuchen	English truncated at source (ends with trailing comma after 'to call on'); translated as given
+N1	vocabulary	31	悪日	unlucky day	Unglückstag	English gloss 'unlucky day' does not match reading あくび (悪日 is あくにち); translated as given
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	zusammenfügen,gegenüberstellen,vereinen,gegenüberliegen,kombinieren,verbinden,zusammenzählen,mischen,passend machen	English truncated at source (ends 'to match, to'); translated as given
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	nicht sehr (nur adverbial verwendet),nicht viel,Rest,Überrest,Überschuss,Saldo,Übermaß	English truncated mid-word at source (ends 'rema'); omitted fragment, translated rest
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	sich verziehen,abweichen,ablenken,krumm sein,verzerrt sein,verbogen sein,sich neigen,schräg sein,verdorben sein	English truncated mid-word at source (ends 'to be perv'); completed as 'verdorben sein' (perverted)
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	1. Einzelheiten,die ganze Geschichte,Abfolge der Ereignisse,Besonderheiten,wie es anfing,wie es dazu kam	English truncated at source (sense 2 cut off at '2. c'); second sense omitted
+N1	vocabulary	177	一見	unfamiliar, never before met	unvertraut,noch nie begegnet	English gloss 'unfamiliar, never before met' fits 一見 (いちげん) as published; translated as given
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	einschlagen (z. B. Nagel,Pfahl),sich widmen,hineinschießen,schmettern,hineinwerfen,hineinschleudern	English truncated at source (ends 'to cast int'); completed as 'hineinschleudern' (cast into)
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	feucht sein,klamm sein,nass werden,profitieren von,bewässert werden,Vorteile erhalten,begünstigen,bezaubern	English truncated mid-word at source (ends 'to charm, t'); last fragment omitted
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	1. oberer Teil,Oberlauf,linke Seite (der Bühne),2. geschickt (nur in Vergleichen),Geschicklichkeit (	English truncated at source (ends 'dexterity (on'); translated as given
+N1	vocabulary	336	お出でになる	to be	sein	English 'to be' is a fragment of the honorific gloss for お出でになる (to be/go/come, honorific); translated as given
+N1	vocabulary	342	応募	subscription, application	Zeichnung,Bewerbung	English 'subscription, application' (応募 = applying/entry); 'subscription' translated as Zeichnung (financial subscription) as given
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	von Ehrfurcht erfüllt sein,sich klein fühlen,erstaunt sein,überrascht sein,aus der Fassung sein,bedauern	English truncated at source (ends 'to be sorry, to b'); last fragment omitted
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	1. seltsam,kauzig,stilvoll,schick,pikant,sonderbar,witzig,schmackhaft,romantisch,2. zweiter im Rang,zweites Zeichen des	English truncated at source (ends 'second sign of the'); translated as given
+N1	vocabulary	427	お目出度う	(ateji) (int) (uk) Congratulations!, an auspicious occasion!	(ateji) (int) (meist Kana) Glückwunsch!,ein glückverheißender Anlass!	English contains EDICT tags '(ateji) (int) (uk)'; translated as given with (uk) rendered as 'meist Kana'
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	veröffentlichen,drucken,bringen (einen Artikel),aufstellen,heraushängen,hissen,setzen (ein Segel),schweben lassen (ein	English truncated at source (ends 'to float (a'); translated as given
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	sich neigen zu,schräg sein,schlingern,kentern,geneigt sein zu,tendieren zu,anfällig sein für	English truncated at source (ends 'to trend toward, to be prone to, to'); translated as given
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	neigen,krängen,biegen,lehnen,kippen,kanten,schräg stellen,sich konzentrieren auf,(ein Land) ruinieren	English truncated at source (ends 'to ruin (a country), to'); translated as given
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	knapp,gerade noch,etwas gerade noch schaffen	English truncated mid-word at source (ends 'just manage to do st'); completed as 'do something'
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	ersetzen,ablösen,ersetzt werden durch,ausgetauscht werden,die Plätze tauschen mit,übernehmen	English truncated at source (ends 'to take'); translated as given with 'übernehmen'
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	Krone,Diadem,erster,beste,unvergleichlich,Kappe,Benennung,Bezeichnung,Einweihung bei Volljährigkeit,oberes Zeichen-Ra	English truncated mid-word at source (ends 'top character ra'); fragment kept as 'Zeichen-Ra'
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	Kombination,Vereinigung,Verschmelzung,Zusammenlegung,Fusion,Koalition,Zusammenschluss,Annexion,Angliederung,Eingliederung	English truncated mid-word at source (ends 'incorpor'); completed as 'Eingliederung' (incorporation)
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	Zögern,Befangenheit,Zwang empfinden,Angst jemanden zu belästigen,Skrupel haben etwas zu tun	English truncated mid-word at source (ends 'doing someth'); completed as 'etwas zu tun'
+N1	vocabulary	741	甲	1st in rank, first sign of the Chinese calendar, shell, instep, grade A	1. im Rang,erstes Zeichen des chinesischen Kalenders,Schale,Spann,Note A	English 'first in rank' reads oddly (1st in rank); translated as given
+N1	vocabulary	744	気品	aroma	Aroma	English gloss 'aroma' does not fit 気品 (elegance, refinement); translated as given
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	1. fahren,hindurchgehen,2. umgehen,sich verstecken,3. tauchen (in oder unter Wasser),in den Untergrund gehen	English truncated mid-word at source (ends 'to go undergro'); completed as 'in den Untergrund gehen' (go underground)
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	eingehüllt werden in,umhüllt werden von,einwickeln,einpacken,verpacken,herrichten,bedecken mit,kleiden in	English truncated at source (ends 'to dress i'); completed as 'kleiden in' (dress in)
+N1	vocabulary	929	汚らわしい	filthy, unfair	schmutzig, unfair	English 'unfair' is wrong for headword 汚らわしい (filthy, disgusting); translated as given
+N1	vocabulary	1070	焦げ茶	black tea	schwarzer Tee	English 'black tea' is wrong for 焦げ茶 (dark brown); translated as given
+N1	vocabulary	1084	凝らす	to freeze, to congeal	gefrieren, erstarren	English 'to freeze, to congeal' is wrong for 凝らす (to concentrate, devote); translated as given
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	ertragen, aushalten, erdulden, hinnehmen, unterstützen, widerstehen, trotzen, tapfer begegnen, geeignet sein für	English truncated mid-word ('to be fit for, t'); truncated tail dropped, rest translated
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	ertragen, aushalten, erdulden, hinnehmen, unterstützen, widerstehen, trotzen, tapfer begegnen, geeignet sein für	English truncated mid-word ('to be fit for, t'); truncated tail dropped, rest translated
+N1	vocabulary	1139	今日は	hello, good day (daytime greeting id)	Hallo, guten Tag (Tagesgruß, Redewendung)	English truncated ('id' = idiom?); translated with 'Redewendung' as probable intended meaning
+N1	vocabulary	1149	強気	great, grand	groß, großartig	English 'great, grand' is wrong for 強気 (bullish, strong-willed); translated as given
+N1	vocabulary	1154	ご苦労様	Thank you very much for your....	Vielen Dank für Ihre ...	English truncated ('Thank you very much for your....'); translated as given
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	Wiedergabe, Regeneration, Wiederbelebung, Rückkehr ins Leben, Wiedergeburt, Reinkarnation, knappes Entkommen, Rückgewinnung	English truncated mid-word ('..., r'); truncated tail dropped, rest translated (Rückgewinnung for reclamation)
+N1	vocabulary	1208	作物	literary work	literarisches Werk	English 'literary work' is wrong for 作物 (crops); translated as given
+N1	vocabulary	1252	参照	reference, consultation, consultation	Verweis, Konsultation, Konsultation	English duplicates 'consultation, consultation'; translated as given
+N1	vocabulary	1301	施行	1. execution, enforcing, carrying out	1. Ausführung, Durchsetzung, Durchführung	English begins with stray list number '1.' (Tanos entry cut); kept as given
+N1	vocabulary	1323	下地	groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade	Grundlage, Fundament, Neigung, Eignung, Grundkenntnisse in, Grundausbildung in, Vorabsprache, Spaten	English 'spade' is odd for 下地 (probably 'spade' mis-gloss); translated as given
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	übertreffen, übertrumpfen, aushalten, (Regen) abhalten, abwehren, überbrücken, durchstehen, trotzen	English truncated mid-word ('to defy, t'); truncated tail dropped, rest translated
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	1. geschmackvoll (Kleidung), cool, eine Aura kultivierter Männlichkeit, 2. herb, mürrisch, bitter (Geschmack), 3.	English truncated ('..., 3'); numbering kept, last item missing in source
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	Ankunft (in einem Land bei der Arbeit usw.)	English garbled ('arrival (in a country at work etc.)'; meaning is arrival at the office); translated as given
+N1	vocabulary	1518	地形	terrain, geographical features, topography	Gelände, geografische Merkmale, Topografie	Reading じぎょう is wrong for 地形 (should be ちけい); translated gloss as given
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	System, Organisation, kaiserlicher Befehl, Gesetze, Vorschrift, Kontrolle, Regierung, Unterdrückung, Zurückhaltung, Halten	English truncated mid-word ('holdin'); completed as 'Halten' (holding)
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	ertragen,aushalten,erdulden,sich abfinden mit,stützen,standhalten,widerstehen,trotzen,geeignet sein für	English gloss truncated mid-word ("t"); translated up to the last complete item only
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	halten,bewahren,behalten,beibehalten,aufrechterhalten,unterstützen,tragen,dauern,aushalten,gut halten	English gloss truncated mid-word ("we"); last item completed as "to keep well" (gut halten), cf. Japanese explainer (keep a state)
+N1	vocabulary	1911	誰	adjectival suffix for a person	Suffix (adjektivisch) für eine Person	Tanos gloss does not fit 誰 (たれ = who, archaic reading of だれ); translated as given
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	(Ateji) (Adv., Interj.) (umgangssprachlich) einen Moment,kurze Zeit,eine Weile,ein wenig,etwas,leicht,mühelos,ziemlich	English gloss truncated mid-word ("rath"); completed as "rather" (ziemlich)
+N1	vocabulary	2048	付き	attached to, impression, sociality, appearance, furnished with, under, to	angehängt an,Eindruck,Geselligkeit,Aussehen,ausgestattet mit,unter,zu	English gloss ends in a dangling "to" (probably truncated); translated literally as "zu"
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	machen,schaffen,herstellen,aufstellen,schreiben,komponieren,bauen,prägen,kultivieren,organisieren	English gloss truncated mid-word ("org"); completed as "to organize" (organisieren)
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	stützen,steif werden,straff werden,(den Gegner) stoßen,(an seiner Meinung) festhalten,darauf bestehen	English gloss truncated ("to in"); completed as "to insist" (darauf bestehen), cf. Japanese explainer (stubbornly hold one's ground)
+N1	vocabulary	2164	出直し	adjustment, touch up	Anpassung,Ausbesserung	Tanos gloss does not fit 出直し (starting over, a fresh start); translated as given
+N1	vocabulary	2271	取り分	especially, above all	besonders,vor allem	Tanos gloss belongs to 取り分け (とりわけ); 取り分 normally means "share, portion"; translated as given
+N1	vocabulary	2272	副	especially, above all	besonders,vor allem	Tanos gloss does not fit 副 (deputy, vice-, secondary); translated as given
+N1	vocabulary	2273	蕩ける	to be enchanted with	verzaubert sein von	Tanos gloss odd for 蕩ける (to melt, to be charmed); translated as given
+N1	vocabulary	2392	悪い	hateful, abominable, poor-looking	hassenswert,abscheulich,unansehnlich	Tanos gloss belongs to 憎い (にくい); headword 悪い normally means "bad" (reading わるい); translated as given
+N1	vocabulary	2430	熱量	temperature	Temperatur	Tanos gloss does not fit 熱量 (quantity of heat, calories); translated as given
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	einsteigen,aufbrechen zu,(in ein Auto) steigen,(Passagiere) verladen,(ein Schiff) bemannen,(jemandem) helfen hineinzukommen	English gloss truncated ("int"); completed as "into" (hineinzukommen)
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	abreißen,abziehen,herunterreißen,abstreifen,häuten,schinden,entkleiden,berauben,lösen	English gloss truncated after "to detach, t"; translated only the complete items
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	springen,hüpfen,abprallen,angeregt werden,ermutigt werden,lebhaft werden,sich etwas gönnen	English gloss truncated after a dangling "to"; translated only the complete items
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	hineingeraten,hineingehen,passen,geeignet sein für,passen zu,hineinfallen,sich stürzen in,getäuscht werden	English gloss truncated after a dangling "to be"; translated only the complete items
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	1. (etwas) an (etwas) aufhängen,(Kleidung) überwerfen,2. einhaken,fangen,in eine Falle locken,umgarnen	English gloss truncated mid-word ("ensnar"); completed as "to ensnare" (umgarnen)
+N1	vocabulary	2713	不便	pity, compassion	Mitleid, Mitgefühl	English matches 不憫, not 不便 (inconvenience); translated as given
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	Entschädigung, Wiedergutmachung, Schadenersatz, Erstattung	Tanos scraping artifact "next word" dropped
+N1	vocabulary	2821	補強	compensation, reinforcement	Ausgleich, Verstärkung	"compensation" looks wrong for 補強; translated as given
+N1	vocabulary	2911	不味い	unappetising, ... unwise, untime	..., unklug, unzeitgemäß	English truncated mid-word ("untime"); completed as untimely
+N1	vocabulary	2990	民俗	people, race, nation, racial customs, folk customs	Volk, Rasse, Nation, Volksbräuche, Brauchtum	English is a copy of 民族 entry; translated as given
+N1	vocabulary	3030	召す	... to catch (a	..., sich zuziehen (eine Erkältung)	English truncated; completed as "to catch (a cold)"
+N1	vocabulary	3046	申し出る	... to come forward with informati	... mit Informationen hervortreten	English truncated mid-word; completed as "information"
+N1	vocabulary	3079	催す	... to feel (sick	... sich (krank) fühlen	English truncated; completed as "to feel (sick)"
+N1	vocabulary	3120	遣る	... to dispatch (a letter	... versenden (einen Brief)	English truncated; closed parenthesis
+N1	vocabulary	3211	流	styleof, method of, manner of	Stil von, Methode von, Art von	English has missing space ("styleof")
+N1	vocabulary	3308	カンニング	cunning, cheat	Verschlagenheit, Schummeln	English "cunning" is a false-friend gloss for カンニング (cheating); translated as given

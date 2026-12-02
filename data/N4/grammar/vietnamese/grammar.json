@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "n4-001",
+    "pattern": "～し",
+    "meaning": "Và cũng có thể (lý do / danh sách).",
+    "formation": "Plain form + し",
+    "notes": [
+      "Thêm lý do hoặc liệt kê các mục có kết nối mềm."
+    ],
+    "examples": [
+      {
+        "ja": "安いし、近いし、いいです。",
+        "translation": "Vừa rẻ vừa gần nên tốt."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n4-002",
+    "pattern": "そうです",
+    "meaning": "Có vẻ như / tôi đã nghe thấy.",
+    "formation": "Verb/adj stem + そうです (appearance) or plain + そうです (hearsay)",
+    "notes": [
+      "Sự xuất hiện hoặc thông tin được báo cáo."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降りそうです。",
+        "translation": "Có vẻ như trời sẽ mưa."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-003",
+    "pattern": "てみる",
+    "meaning": "Hãy thử làm.",
+    "formation": "Verb (て-form) + みる",
+    "notes": [
+      "Hãy thử hoặc thử nghiệm."
+    ],
+    "examples": [
+      {
+        "ja": "この料理を作ってみます。",
+        "translation": "Tôi sẽ thử làm món ăn này."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-004",
+    "pattern": "なら",
+    "meaning": "Nếu (có điều kiện).",
+    "formation": "Noun / な-adj + なら",
+    "notes": [
+      "Giả định có điều kiện."
+    ],
+    "examples": [
+      {
+        "ja": "時間があるなら行きます。",
+        "translation": "Nếu bạn có thời gian, tôi sẽ đi."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-005",
+    "pattern": "(period)に(frequency)",
+    "meaning": "Thể hiện số lần một điều gì đó xảy ra trong một khoảng thời gian nhất định.",
+    "formation": "Time period + に + Number + 回 / 度 / etc.",
+    "notes": [
+      "Trợ từ に đánh dấu thời kỳ.",
+      "Các lượng từ phổ biến: 回, 度, 回, v.v.",
+      "Cũng có thể sử dụng くらい/ほど để ước lượng."
+    ],
+    "examples": [
+      {
+        "ja": "一週間に三回ジムに行きます。",
+        "translation": "Tôi đến phòng tập thể dục ba lần một tuần."
+      },
+      {
+        "ja": "一年に一度、実家に帰ります。",
+        "translation": "Tôi về nhà bố mẹ tôi mỗi năm một lần."
+      },
+      {
+        "ja": "一日に二回薬を飲みます。",
+        "translation": "Tôi uống thuốc hai lần một ngày."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-006",
+    "pattern": "～がほしい",
+    "meaning": "Muốn (cái gì đó).",
+    "formation": "Noun + がほしい",
+    "notes": [
+      "Mong muốn một danh từ (người nói)."
+    ],
+    "examples": [
+      {
+        "ja": "新しいパソコンがほしいです。",
+        "translation": "Tôi muốn một chiếc máy tính mới."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-007",
+    "pattern": "～たがる",
+    "meaning": "Muốn (người thứ ba).",
+    "formation": "Verb (ます-stem) + たがる",
+    "notes": [
+      "Mong muốn của người khác."
+    ],
+    "examples": [
+      {
+        "ja": "弟はゲームをしたがっています。",
+        "translation": "Em trai tôi muốn chơi trò chơi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-008",
+    "pattern": "～かもしれない",
+    "meaning": "Có lẽ.",
+    "formation": "Plain form + かもしれない",
+    "notes": [
+      "Khả năng."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降るかもしれません。",
+        "translation": "Trời có thể mưa."
+      }
+    ],
+    "related": [
+      "n5-038"
+    ]
+  },
+  {
+    "id": "n4-009",
+    "pattern": "～たらどうですか",
+    "meaning": "Còn việc làm thì sao?",
+    "formation": "Verb (た-form) + らどうですか",
+    "notes": [
+      "Gợi ý."
+    ],
+    "examples": [
+      {
+        "ja": "休んだらどうですか。",
+        "translation": "Còn việc nghỉ ngơi thì thế nào?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-010",
+    "pattern": "Number+も",
+    "meaning": "Nhiều như vậy; nhấn mạnh một số lượng hoặc số lượng lớn đáng ngạc nhiên.",
+    "formation": "Number (+ counter) + も",
+    "notes": [
+      "Thêm sắc thái “nhiều như” hoặc bất ngờ.",
+      "Thường được sử dụng với tiền bạc, con người, thời gian, v.v."
+    ],
+    "examples": [
+      {
+        "ja": "この本は2000円もします。",
+        "translation": "Cuốn sách này có giá khoảng 2000 yên."
+      },
+      {
+        "ja": "十人も来ました。",
+        "translation": "Có tới mười người đến."
+      },
+      {
+        "ja": "三時間も待ちました。",
+        "translation": "Tôi đã đợi tới ba tiếng đồng hồ."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-011",
+    "pattern": "しか～ない",
+    "meaning": "Chỉ một; không có gì ngoài (nhấn mạnh sự hạn chế). Yêu cầu một động từ phủ định.",
+    "formation": "Noun / Number + しか + Negative form",
+    "notes": [
+      "Luôn dùng với động từ phủ định.",
+      "Cảm giác “chỉ” / “không gì hơn” mạnh hơn だけ.",
+      "しか không phải là một trợ từ theo nghĩa thông thường; nó thay thế hạt thường xuất hiện."
+    ],
+    "examples": [
+      {
+        "ja": "日本語しか話せません。",
+        "translation": "Tôi chỉ có thể nói được tiếng Nhật."
+      },
+      {
+        "ja": "お金が500円しかありません。",
+        "translation": "Tôi chỉ có 500 yên."
+      },
+      {
+        "ja": "一人しか来ませんでした。",
+        "translation": "Chỉ có một người đến."
+      }
+    ],
+    "related": [
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n4-012",
+    "pattern": "～ておく",
+    "meaning": "Làm trước/ cứ để nguyên.",
+    "formation": "Verb (て-form) + おく",
+    "notes": [
+      "Chuẩn bị hoặc rời đi trong một trạng thái."
+    ],
+    "examples": [
+      {
+        "ja": "予約しておきます。",
+        "translation": "Tôi sẽ đặt chỗ trước."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-013",
+    "pattern": "～よう",
+    "meaning": "Ý chí (đồng bằng).",
+    "formation": "Verb (ます-stem) + よう",
+    "notes": [
+      "Dạng đơn giản của ましょう."
+    ],
+    "examples": [
+      {
+        "ja": "行こう。",
+        "translation": "Đi thôi. (đồng bằng)"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-014",
+    "pattern": "～おう",
+    "meaning": "Ý chí (ngũ đoạn).",
+    "formation": "Godan verb stem + おう",
+    "notes": [
+      "Ý chí đơn giản cho động từ ngũ đoạn."
+    ],
+    "examples": [
+      {
+        "ja": "書こう。",
+        "translation": "Hãy viết."
+      }
+    ],
+    "related": [
+      "n4-013"
+    ]
+  },
+  {
+    "id": "n4-015",
+    "pattern": "～てあげる",
+    "meaning": "Làm cho ai đó (hướng ngoại).",
+    "formation": "Verb (て-form) + あげる",
+    "notes": [
+      "Mang lại sự ưu ái cho người khác."
+    ],
+    "examples": [
+      {
+        "ja": "友達に本を買ってあげました。",
+        "translation": "Tôi đã mua một cuốn sách cho bạn tôi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-016",
+    "pattern": "～てくれる",
+    "meaning": "Làm cho tôi (có người làm cho người nói).",
+    "formation": "Verb (て-form) + くれる",
+    "notes": [
+      "Nhận được sự giúp đỡ từ người khác."
+    ],
+    "examples": [
+      {
+        "ja": "友達が本を買ってくれました。",
+        "translation": "Bạn tôi đã mua cho tôi một cuốn sách."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-017",
+    "pattern": "～てもらう",
+    "meaning": "Nhận được sự ưu ái của ai đó làm.",
+    "formation": "Verb (て-form) + もらう",
+    "notes": [
+      "Người nói nhận được hành động từ người khác."
+    ],
+    "examples": [
+      {
+        "ja": "先生に教えてもらいました。",
+        "translation": "Tôi đã được thầy dạy cho."
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-018",
+    "pattern": "～ていただけませんか",
+    "meaning": "Yêu cầu lịch sự: “Bạn có thể vui lòng…?”",
+    "formation": "Verb て-form + いただけませんか",
+    "notes": [
+      "Cách rất lịch sự để yêu cầu ai đó làm điều gì đó cho bạn.",
+      "Lịch sự hơn 〜てください hay 〜てくれませんか.",
+      "Thường được sử dụng trong dịch vụ khách hàng hoặc các tình huống trang trọng."
+    ],
+    "examples": [
+      {
+        "ja": "窓を開けていただけませんか。",
+        "translation": "Bạn có thể vui lòng mở cửa sổ được không?"
+      },
+      {
+        "ja": "もう一度説明していただけませんか。",
+        "translation": "Bạn có thể vui lòng giải thích nó một lần nữa?"
+      },
+      {
+        "ja": "手伝っていただけませんか。",
+        "translation": "Bạn có thể vui lòng giúp tôi được không?"
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-019",
+    "pattern": "～といいです",
+    "meaning": "Tôi hy vọng rằng…; sẽ tốt nếu…",
+    "formation": "Plain form + といいです / といい",
+    "notes": [
+      "Diễn tả một niềm hy vọng hoặc mong muốn.",
+      "Có thể dùng cho mình hoặc cho người khác.",
+      "Hình thức thông thường thường chỉ là といいね / といいな."
+    ],
+    "examples": [
+      {
+        "ja": "明日晴れるといいです。",
+        "translation": "Tôi hy vọng ngày mai trời sẽ nắng."
+      },
+      {
+        "ja": "早く終わるといいね。",
+        "translation": "Tôi hy vọng nó sẽ kết thúc sớm."
+      },
+      {
+        "ja": "無事に着くといいです。",
+        "translation": "Tôi hy vọng bạn đến nơi an toàn."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-020",
+    "pattern": "～てすみません",
+    "meaning": "Tôi xin lỗi vì (đã làm)…; xin lỗi vì…",
+    "formation": "Verb て-form + すみません",
+    "notes": [
+      "Xin lỗi về một hành động hoặc sự bất tiện do người nói gây ra.",
+      "Cũng có thể dùng cho hành động trong quá khứ (〜てしまってすみません)."
+    ],
+    "examples": [
+      {
+        "ja": "遅れてすみません。",
+        "translation": "Xin lỗi vì đã đến muộn."
+      },
+      {
+        "ja": "ご迷惑をおかけしてすみません。",
+        "translation": "Xin lỗi vì sự cố."
+      },
+      {
+        "ja": "待たせてすみません。",
+        "translation": "Xin lỗi đã để bạn chờ đợi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-021",
+    "pattern": "～そうです",
+    "meaning": "Hình như (ngoại hình).",
+    "formation": "Verb/adj stem + そうです",
+    "notes": [
+      "Ấn tượng thị giác."
+    ],
+    "examples": [
+      {
+        "ja": "おいしそうです。",
+        "translation": "Nó trông rất ngon."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-022",
+    "pattern": "～させる",
+    "meaning": "Dạng nguyên nhân - thực hiện hoặc để ai đó làm điều gì đó.",
+    "formation": "Verb causative form (Godan: せる / Ichidan & する: させる)",
+    "notes": [
+      "Chủ ngữ gây ra hoặc cho phép người khác thực hiện hành động.",
+      "Có thể có nghĩa là “làm” (ép buộc) hoặc “cho phép” (sự cho phép) tùy theo ngữ cảnh.",
+      "Người được làm/cho phép được đánh dấu bằng に hoặc を."
+    ],
+    "examples": [
+      {
+        "ja": "母は子供に野菜を食べさせました。",
+        "translation": "Mẹ bắt con ăn rau."
+      },
+      {
+        "ja": "先生は学生に発表をさせました。",
+        "translation": "Giáo viên cho học sinh trình bày."
+      },
+      {
+        "ja": "子供を遊ばせます。",
+        "translation": "Tôi cho trẻ chơi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-023",
+    "pattern": "～なさい",
+    "meaning": "Mệnh lệnh/mệnh lệnh mềm: “Làm…”",
+    "formation": "Verb stem + なさい",
+    "notes": [
+      "Lệnh nhẹ hơn mệnh lệnh thông thường.",
+      "Thường được cha mẹ sử dụng với con cái, giáo viên đối với học sinh hoặc cấp trên đối với cấp dưới.",
+      "Nghe có vẻ hơi lỗi thời hoặc kiểu cha mẹ."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝なさい。",
+        "translation": "Đi ngủ sớm đi."
+      },
+      {
+        "ja": "静かにしなさい。",
+        "translation": "Hãy im lặng."
+      },
+      {
+        "ja": "勉強しなさい。",
+        "translation": "Học."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-024",
+    "pattern": "～ば/～れば",
+    "meaning": "Nếu (ba có điều kiện).",
+    "formation": "Verb ba-form",
+    "notes": [
+      "Có điều kiện."
+    ],
+    "examples": [
+      {
+        "ja": "時間があれば行きます。",
+        "translation": "Nếu có thời gian tôi sẽ đi."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-025",
+    "pattern": "～ても",
+    "meaning": "Ngay cả khi.",
+    "formation": "Verb (て-form) + も",
+    "notes": [
+      "Nhượng bộ."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降っても行きます。",
+        "translation": "Dù trời có mưa tôi cũng sẽ đi."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-026",
+    "pattern": "～たら",
+    "meaning": "Nếu/khi nào.",
+    "formation": "Verb (た-form) + ら",
+    "notes": [
+      "Có điều kiện hoặc tuần tự."
+    ],
+    "examples": [
+      {
+        "ja": "着いたら電話してください。",
+        "translation": "Hãy gọi cho tôi khi bạn đến."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-027",
+    "pattern": "～なくてもいい",
+    "meaning": "Không cần phải làm vậy; không sao đâu; không cần phải làm vậy.",
+    "formation": "Verb ない-form (remove い) + くてもいい / なくてもいい",
+    "notes": [
+      "Diễn tả rằng không có nghĩa vụ phải làm điều gì đó.",
+      "Sự cho phép mềm mại không làm điều gì đó."
+    ],
+    "examples": [
+      {
+        "ja": "明日は学校に行かなくてもいいです。",
+        "translation": "Ngày mai bạn không cần phải đến trường."
+      },
+      {
+        "ja": "無理しなくてもいいですよ。",
+        "translation": "Bạn không cần phải thúc ép bản thân."
+      },
+      {
+        "ja": "急がなくてもいいです。",
+        "translation": "Bạn không cần phải vội vàng."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-028",
+    "pattern": "～みたい",
+    "meaning": "Có vẻ như; trông giống như; có vẻ là (thông thường).",
+    "formation": "Noun / Plain form + みたい (だ / です)",
+    "notes": [
+      "Thông thường tương đương với ようだ.",
+      "Dựa trên ấn tượng trực quan hoặc cảm giác chung.",
+      "Cũng có thể có nghĩa là “thích” hoặc “tương tự”."
+    ],
+    "examples": [
+      {
+        "ja": "彼は学生みたいです。",
+        "translation": "Anh ấy trông giống như một sinh viên."
+      },
+      {
+        "ja": "雨が降りそうみたい。",
+        "translation": "Có vẻ như trời sắp mưa."
+      },
+      {
+        "ja": "夢みたいな話です。",
+        "translation": "Nó giống như một giấc mơ."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-029",
+    "pattern": "～てしまう",
+    "meaning": "(1) Kết thúc hoàn toàn; (2) Làm điều gì đó một cách vô ý/ hối tiếc.",
+    "formation": "Verb て-form + しまう",
+    "notes": [
+      "Sự hoàn thành: nhấn mạnh rằng hành động đã kết thúc.",
+      "Ngoài ý muốn/hối tiếc: thường là vì những sai lầm hoặc những điều mình không cố ý làm.",
+      "Co rút thông thường: 〜ちゃう / 〜じゃう."
+    ],
+    "examples": [
+      {
+        "ja": "宿題を全部やってしまいました。",
+        "translation": "Tôi đã làm xong tất cả bài tập về nhà."
+      },
+      {
+        "ja": "財布を落としてしまいました。",
+        "translation": "Tôi đánh rơi ví (vô tình)."
+      },
+      {
+        "ja": "食べ過ぎてしまった。",
+        "translation": "Cuối cùng tôi đã ăn quá nhiều."
+      }
+    ],
+    "related": [
+      "n4-012",
+      "n4-003"
+    ]
+  },
+  {
+    "id": "n4-030",
+    "pattern": "Dictionary form+と",
+    "meaning": "Khi nào/bất cứ khi nào (hậu quả tự nhiên hoặc theo thói quen).",
+    "formation": "Dictionary form + と",
+    "notes": [
+      "Dùng cho các quy luật tự nhiên, máy móc, thói quen hoặc những kết quả tất yếu.",
+      "Mệnh đề kết quả thường không mang tính chủ ý.",
+      "Khác với たら / ば / なら."
+    ],
+    "examples": [
+      {
+        "ja": "春になると桜が咲きます。",
+        "translation": "Khi mùa xuân đến, hoa anh đào nở rộ."
+      },
+      {
+        "ja": "このボタンを押すとドアが開きます。",
+        "translation": "Khi bạn nhấn nút này, cửa sẽ mở ra."
+      },
+      {
+        "ja": "夜になると寒くなります。",
+        "translation": "Khi màn đêm buông xuống, trời trở lạnh."
+      }
+    ],
+    "related": [
+      "n4-026",
+      "n4-004"
+    ]
+  },
+  {
+    "id": "n4-031",
+    "pattern": "～ながら",
+    "meaning": "Trong khi làm.",
+    "formation": "Verb (ます-stem) + ながら",
+    "notes": [
+      "Các hành động đồng thời"
+    ],
+    "examples": [
+      {
+        "ja": "音楽を聞きながら勉強します。",
+        "translation": "Tôi vừa học vừa nghe nhạc."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-032",
+    "pattern": "～ばよかった",
+    "meaning": "Tôi ước gì tôi có…; Đáng lẽ tôi phải…",
+    "formation": "Verb ば-form + よかった",
+    "notes": [
+      "Thể hiện sự tiếc nuối về điều gì đó chưa được làm (hoặc đã làm) trong quá khứ.",
+      "Cũng có thể dùng với tính từ/danh từ (〜ければよかった / 〜ならよかった)."
+    ],
+    "examples": [
+      {
+        "ja": "もっと勉強すればよかった。",
+        "translation": "Lẽ ra tôi nên nghiên cứu nhiều hơn."
+      },
+      {
+        "ja": "早く来ればよかった。",
+        "translation": "Tôi ước gì tôi đã đến sớm hơn."
+      },
+      {
+        "ja": "傘を持ってくればよかった。",
+        "translation": "Lẽ ra tôi nên mang theo một chiếc ô."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-033",
+    "pattern": "～てくれてありがとう",
+    "meaning": "Cảm ơn bạn đã (làm)…",
+    "formation": "Verb て-form + くれてありがとう",
+    "notes": [
+      "Bày tỏ lòng biết ơn về điều gì đó đã làm cho người nói (hoặc nhóm của họ).",
+      "Sử dụng くれる vì hành động hướng tới người nói."
+    ],
+    "examples": [
+      {
+        "ja": "手伝ってくれてありがとう。",
+        "translation": "Cảm ơn bạn đã giúp tôi."
+      },
+      {
+        "ja": "教えてくれてありがとう。",
+        "translation": "Cảm ơn bạn đã dạy tôi."
+      },
+      {
+        "ja": "待ってくれてありがとう。",
+        "translation": "Cảm ơn bạn đã chờ đợi."
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-034",
+    "pattern": "～てよかった",
+    "meaning": "Tôi vui vì điều đó…; thật tốt là…",
+    "formation": "Verb て-form + よかった",
+    "notes": [
+      "Thể hiện sự nhẹ nhõm hoặc hạnh phúc về một hành động hoặc sự kiện trong quá khứ.",
+      "Có thể được sử dụng cho cả kết quả tích cực và tránh tiêu cực."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来てよかった。",
+        "translation": "Tôi rất vui vì đã đến Nhật Bản."
+      },
+      {
+        "ja": "早く終わってよかった。",
+        "translation": "Tôi rất vui vì nó kết thúc sớm."
+      },
+      {
+        "ja": "傘を持ってきてよかった。",
+        "translation": "Tôi rất vui vì đã mang theo ô."
+      }
+    ],
+    "related": [
+      "n4-032"
+    ]
+  },
+  {
+    "id": "n4-035",
+    "pattern": "～はずです",
+    "meaning": "Nên như vậy; được cho là như vậy; Tôi mong đợi điều đó…",
+    "formation": "Plain form + はずです / はずだ",
+    "notes": [
+      "Dựa trên kỳ vọng lô-gíc hoặc kiến thức trước đó.",
+      "Khác với べき (nghĩa vụ) hay ようだ (ngoại hình)."
+    ],
+    "examples": [
+      {
+        "ja": "彼はもう来ているはずです。",
+        "translation": "Lẽ ra anh ấy phải ở đây rồi."
+      },
+      {
+        "ja": "明日は休みのはずです。",
+        "translation": "Ngày mai được cho là một ngày nghỉ lễ."
+      },
+      {
+        "ja": "この鍵で開くはずです。",
+        "translation": "Chìa khóa này sẽ mở nó."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-036",
+    "pattern": "～ないで",
+    "meaning": "Không làm gì cả.",
+    "formation": "Verb (ない-form) + で",
+    "notes": [
+      "Mà không thực hiện hành động."
+    ],
+    "examples": [
+      {
+        "ja": "何も言わないで帰りました。",
+        "translation": "Anh ấy bỏ đi mà không nói gì."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-037",
+    "pattern": "～かどうか",
+    "meaning": "Có hay không.",
+    "formation": "Plain form + かどうか",
+    "notes": [
+      "Sự không chắc chắn."
+    ],
+    "examples": [
+      {
+        "ja": "行くかどうか分かりません。",
+        "translation": "Tôi không biết liệu tôi có đi không."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-038",
+    "pattern": "～という～",
+    "meaning": "Gọi điện…; được gọi là…; cái… gọi là…",
+    "formation": "Noun + という + Noun",
+    "notes": [
+      "Dùng để đặt tên hoặc xác định một cái gì đó.",
+      "Cũng có thể giới thiệu nội dung trích dẫn trong một số cách sử dụng."
+    ],
+    "examples": [
+      {
+        "ja": "田中さんという人。",
+        "translation": "Một người tên là Ta-na-ca."
+      },
+      {
+        "ja": "日本語という言語。",
+        "translation": "Ngôn ngữ được gọi là tiếng Nhật."
+      },
+      {
+        "ja": "「さくら」という花。",
+        "translation": "Một loài hoa tên là “hoa anh đào”."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-039",
+    "pattern": "～やすい",
+    "meaning": "Dễ dàng.",
+    "formation": "Verb (ます-stem) + やすい",
+    "notes": [
+      "Dễ dàng hành động."
+    ],
+    "examples": [
+      {
+        "ja": "読みやすい本です。",
+        "translation": "Đó là một cuốn sách dễ đọc."
+      }
+    ],
+    "related": [
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n4-040",
+    "pattern": "～にくい",
+    "meaning": "Khó để.",
+    "formation": "Verb (ます-stem) + にくい",
+    "notes": [
+      "Khó khăn của hành động."
+    ],
+    "examples": [
+      {
+        "ja": "分かりにくいです。",
+        "translation": "Thật khó hiểu."
+      }
+    ],
+    "related": [
+      "n4-039"
+    ]
+  },
+  {
+    "id": "n4-041",
+    "pattern": "～られる",
+    "meaning": "Tiềm năng/thụ động.",
+    "formation": "Verb + られる",
+    "notes": [
+      "Có thể làm hoặc thụ động."
+    ],
+    "examples": [
+      {
+        "ja": "この漢字が読めます。",
+        "translation": "Tôi có thể đọc được chữ Hán này."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-042",
+    "pattern": "～てある",
+    "meaning": "Đã được thực hiện (kết quả).",
+    "formation": "Verb (て-form) + ある",
+    "notes": [
+      "Kết quả của hành động cố ý vẫn còn."
+    ],
+    "examples": [
+      {
+        "ja": "窓が開けてあります。",
+        "translation": "Cửa sổ đã được mở."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n4-043",
+    "pattern": "～ているあいだに,～",
+    "meaning": "Trong khi… đang diễn ra; trong khoảng thời gian đó…",
+    "formation": "Verb ている + あいだに",
+    "notes": [
+      "Một hành động xảy ra trong khoảng thời gian của một hành động khác đang diễn ra.",
+      "Hành động chính thường kết thúc trong thời gian của hành động ている."
+    ],
+    "examples": [
+      {
+        "ja": "母が料理をしているあいだに、部屋を掃除しました。",
+        "translation": "Trong khi mẹ nấu ăn, tôi dọn phòng."
+      },
+      {
+        "ja": "電車を待っているあいだに本を読みます。",
+        "translation": "Tôi đọc một cuốn sách trong khi chờ tàu."
+      },
+      {
+        "ja": "寝ているあいだに電話が来ました。",
+        "translation": "Điện thoại reo khi tôi đang ngủ."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n4-044",
+    "pattern": "～く/ ～にする",
+    "meaning": "Để làm cho một cái gì đó trở thành…; để quyết định…",
+    "formation": "い-adjective stem + くする / な-adjective + にする / Noun + にする",
+    "notes": [
+      "Gây ra sự thay đổi trạng thái.",
+      "Cũng được dùng để đưa ra quyết định (đặc biệt với danh từ)."
+    ],
+    "examples": [
+      {
+        "ja": "部屋をきれいにします。",
+        "translation": "Tôi sẽ dọn phòng sạch sẽ."
+      },
+      {
+        "ja": "部屋を広くします。",
+        "translation": "Tôi sẽ làm cho căn phòng rộng hơn."
+      },
+      {
+        "ja": "カレーにします。",
+        "translation": "Tôi sẽ ăn cà ri (tôi quyết định ăn cà ri)."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-045",
+    "pattern": "～のようてほしい",
+    "meaning": "Tôi muốn bạn làm điều đó như…; hãy cố gắng…",
+    "formation": "Verb dictionary / ない-form + ようにしてほしい",
+    "notes": [
+      "Yêu cầu ai đó nỗ lực làm việc gì đó theo một cách nào đó.",
+      "Bản gốc ghi một dạng hơi viết tắt; tiêu chuẩn là ようにしてほしい."
+    ],
+    "examples": [
+      {
+        "ja": "静かにするようにしてほしい。",
+        "translation": "Tôi muốn bạn cố gắng im lặng."
+      },
+      {
+        "ja": "早く来るようにしてほしい。",
+        "translation": "Tôi muốn bạn cố gắng đến sớm."
+      },
+      {
+        "ja": "忘れないようにしてほしい。",
+        "translation": "Tôi muốn bạn cố gắng không quên."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n4-046",
+    "pattern": "のに",
+    "meaning": "Mặc dù / để.",
+    "formation": "Plain form + のに",
+    "notes": [
+      "Tương phản hoặc mục đích."
+    ],
+    "examples": [
+      {
+        "ja": "勉強したのに落ちました。",
+        "translation": "Mặc dù tôi đã học nhưng tôi đã thất bại."
+      }
+    ],
+    "related": [
+      "n4-025"
+    ]
+  },
+  {
+    "id": "n4-047",
+    "pattern": "～のような",
+    "meaning": "Thích/chẳng hạn như.",
+    "formation": "Noun + のような",
+    "notes": [
+      "Sự tương đồng."
+    ],
+    "examples": [
+      {
+        "ja": "彼のような人は珍しい。",
+        "translation": "Người như anh ấy hiếm lắm."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-048",
+    "pattern": "～のように",
+    "meaning": "Giống như / theo cách của.",
+    "formation": "Noun + のように",
+    "notes": [
+      "Cách thức hoặc sự tương đồng (trạng từ)."
+    ],
+    "examples": [
+      {
+        "ja": "彼のように上手になりたい。",
+        "translation": "Tôi muốn trở nên thành thạo như anh ấy."
+      }
+    ],
+    "related": [
+      "n4-047"
+    ]
+  },
+  {
+    "id": "n4-049",
+    "pattern": "～させられる",
+    "meaning": "Nguyên nhân-thụ động - bị buộc phải làm điều gì đó (trái với ý muốn của một người).",
+    "formation": "Verb causative-passive form (〜させられる / 〜せられる)",
+    "notes": [
+      "Kết hợp nguyên nhân và thụ động.",
+      "Thể hiện sự buộc phải làm điều gì đó.",
+      "Thường mang theo cảm giác tiêu cực hoặc miễn cưỡng."
+    ],
+    "examples": [
+      {
+        "ja": "先生に宿題をたくさんさせられました。",
+        "translation": "Tôi bị giáo viên bắt phải làm rất nhiều bài tập về nhà."
+      },
+      {
+        "ja": "子供の時、野菜を食べさせられました。",
+        "translation": "Khi còn nhỏ, tôi đã được dạy phải ăn rau."
+      },
+      {
+        "ja": "上司に残業をさせられた。",
+        "translation": "Tôi bị sếp ép làm thêm giờ."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-050",
+    "pattern": "～ことにする",
+    "meaning": "Quyết định.",
+    "formation": "Plain form + ことにする",
+    "notes": [
+      "Quyết định cá nhân."
+    ],
+    "examples": [
+      {
+        "ja": "毎日運動することにしました。",
+        "translation": "Tôi quyết định tập thể dục mỗi ngày."
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  }
+]

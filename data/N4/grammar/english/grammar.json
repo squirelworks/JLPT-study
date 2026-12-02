@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "n4-001",
+    "pattern": "～し",
+    "meaning": "And also (reason / listing).",
+    "formation": "Plain form + し",
+    "notes": [
+      "Adds reasons or lists items with a soft connection."
+    ],
+    "examples": [
+      {
+        "ja": "安いし、近いし、いいです。",
+        "translation": "It's cheap and close, so it's good."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n4-002",
+    "pattern": "そうです",
+    "meaning": "Looks like / I heard.",
+    "formation": "Verb/adj stem + そうです (appearance) or plain + そうです (hearsay)",
+    "notes": [
+      "Appearance or reported information."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降りそうです。",
+        "translation": "It looks like it will rain."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-003",
+    "pattern": "てみる",
+    "meaning": "Try doing.",
+    "formation": "Verb (て-form) + みる",
+    "notes": [
+      "Attempt or experiment."
+    ],
+    "examples": [
+      {
+        "ja": "この料理を作ってみます。",
+        "translation": "I'll try making this dish."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-004",
+    "pattern": "なら",
+    "meaning": "If (conditional).",
+    "formation": "Noun / な-adj + なら",
+    "notes": [
+      "Conditional assumption."
+    ],
+    "examples": [
+      {
+        "ja": "時間があるなら行きます。",
+        "translation": "If you have time, I'll go."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-005",
+    "pattern": "(period)に(frequency)",
+    "meaning": "Expresses how many times something happens within a given time period.",
+    "formation": "Time period + に + Number + 回 / 度 / etc.",
+    "notes": [
+      "The particle に marks the period.",
+      "Common counters: 回, 度, 回 etc.",
+      "Can also use くらい/ほど for approximation."
+    ],
+    "examples": [
+      {
+        "ja": "一週間に三回ジムに行きます。",
+        "translation": "I go to the gym three times a week."
+      },
+      {
+        "ja": "一年に一度、実家に帰ります。",
+        "translation": "I go back to my parents’ house once a year."
+      },
+      {
+        "ja": "一日に二回薬を飲みます。",
+        "translation": "I take medicine twice a day."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-006",
+    "pattern": "～がほしい",
+    "meaning": "Want (something).",
+    "formation": "Noun + がほしい",
+    "notes": [
+      "Desire for a noun (speaker)."
+    ],
+    "examples": [
+      {
+        "ja": "新しいパソコンがほしいです。",
+        "translation": "I want a new computer."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-007",
+    "pattern": "～たがる",
+    "meaning": "Want to (third person).",
+    "formation": "Verb (ます-stem) + たがる",
+    "notes": [
+      "Desire of someone else."
+    ],
+    "examples": [
+      {
+        "ja": "弟はゲームをしたがっています。",
+        "translation": "My little brother wants to play games."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-008",
+    "pattern": "～かもしれない",
+    "meaning": "Maybe.",
+    "formation": "Plain form + かもしれない",
+    "notes": [
+      "Possibility."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降るかもしれません。",
+        "translation": "It might rain."
+      }
+    ],
+    "related": [
+      "n5-038"
+    ]
+  },
+  {
+    "id": "n4-009",
+    "pattern": "～たらどうですか",
+    "meaning": "How about doing?",
+    "formation": "Verb (た-form) + らどうですか",
+    "notes": [
+      "Suggestion."
+    ],
+    "examples": [
+      {
+        "ja": "休んだらどうですか。",
+        "translation": "How about taking a rest?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-010",
+    "pattern": "Number+も",
+    "meaning": "As many as; emphasizing a surprisingly large number or quantity.",
+    "formation": "Number (+ counter) + も",
+    "notes": [
+      "Adds a nuance of “as many as” or surprise.",
+      "Often used with money, people, times, etc."
+    ],
+    "examples": [
+      {
+        "ja": "この本は2000円もします。",
+        "translation": "This book costs as much as 2000 yen."
+      },
+      {
+        "ja": "十人も来ました。",
+        "translation": "As many as ten people came."
+      },
+      {
+        "ja": "三時間も待ちました。",
+        "translation": "I waited as long as three hours."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-011",
+    "pattern": "しか～ない",
+    "meaning": "Only; nothing but (emphasizes limitation). Requires a negative verb.",
+    "formation": "Noun / Number + しか + Negative form",
+    "notes": [
+      "Always used with a negative verb.",
+      "Stronger sense of “only” / “nothing more than” than だけ.",
+      "しか is not a particle in the usual sense; it replaces the particle that would normally appear."
+    ],
+    "examples": [
+      {
+        "ja": "日本語しか話せません。",
+        "translation": "I can only speak Japanese."
+      },
+      {
+        "ja": "お金が500円しかありません。",
+        "translation": "I only have 500 yen."
+      },
+      {
+        "ja": "一人しか来ませんでした。",
+        "translation": "Only one person came."
+      }
+    ],
+    "related": [
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n4-012",
+    "pattern": "～ておく",
+    "meaning": "Do in advance / leave as is.",
+    "formation": "Verb (て-form) + おく",
+    "notes": [
+      "Preparation or leaving in a state."
+    ],
+    "examples": [
+      {
+        "ja": "予約しておきます。",
+        "translation": "I'll make a reservation in advance."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-013",
+    "pattern": "～よう",
+    "meaning": "Volitional (plain).",
+    "formation": "Verb (ます-stem) + よう",
+    "notes": [
+      "Plain form of ましょう."
+    ],
+    "examples": [
+      {
+        "ja": "行こう。",
+        "translation": "Let's go. (plain)"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n4-014",
+    "pattern": "～おう",
+    "meaning": "Volitional (godan).",
+    "formation": "Godan verb stem + おう",
+    "notes": [
+      "Plain volitional for godan verbs."
+    ],
+    "examples": [
+      {
+        "ja": "書こう。",
+        "translation": "Let's write."
+      }
+    ],
+    "related": [
+      "n4-013"
+    ]
+  },
+  {
+    "id": "n4-015",
+    "pattern": "～てあげる",
+    "meaning": "Do for someone (outward).",
+    "formation": "Verb (て-form) + あげる",
+    "notes": [
+      "Giving favor to others."
+    ],
+    "examples": [
+      {
+        "ja": "友達に本を買ってあげました。",
+        "translation": "I bought a book for my friend."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-016",
+    "pattern": "～てくれる",
+    "meaning": "Do for me (someone does for speaker).",
+    "formation": "Verb (て-form) + くれる",
+    "notes": [
+      "Receiving a favor from others."
+    ],
+    "examples": [
+      {
+        "ja": "友達が本を買ってくれました。",
+        "translation": "My friend bought a book for me."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-017",
+    "pattern": "～てもらう",
+    "meaning": "Receive the favor of someone doing.",
+    "formation": "Verb (て-form) + もらう",
+    "notes": [
+      "Speaker receives action from others."
+    ],
+    "examples": [
+      {
+        "ja": "先生に教えてもらいました。",
+        "translation": "I had the teacher teach me."
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-018",
+    "pattern": "～ていただけませんか",
+    "meaning": "Polite request: “Could you please…?”",
+    "formation": "Verb て-form + いただけませんか",
+    "notes": [
+      "Very polite way to ask someone to do something for you.",
+      "More polite than 〜てください or 〜てくれませんか.",
+      "Often used in customer service or formal situations."
+    ],
+    "examples": [
+      {
+        "ja": "窓を開けていただけませんか。",
+        "translation": "Could you please open the window?"
+      },
+      {
+        "ja": "もう一度説明していただけませんか。",
+        "translation": "Could you please explain it once more?"
+      },
+      {
+        "ja": "手伝っていただけませんか。",
+        "translation": "Could you please help me?"
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-019",
+    "pattern": "～といいです",
+    "meaning": "I hope that…; it would be good if…",
+    "formation": "Plain form + といいです / といい",
+    "notes": [
+      "Expresses a hope or wish.",
+      "Can be used for oneself or for others.",
+      "Casual form is often just といいね / といいな."
+    ],
+    "examples": [
+      {
+        "ja": "明日晴れるといいです。",
+        "translation": "I hope it will be sunny tomorrow."
+      },
+      {
+        "ja": "早く終わるといいね。",
+        "translation": "I hope it ends soon."
+      },
+      {
+        "ja": "無事に着くといいです。",
+        "translation": "I hope you arrive safely."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-020",
+    "pattern": "～てすみません",
+    "meaning": "I’m sorry for (doing)…; excuse me for…",
+    "formation": "Verb て-form + すみません",
+    "notes": [
+      "Apologizing for an action or inconvenience caused by the speaker.",
+      "Can also be used for past actions (〜てしまってすみません)."
+    ],
+    "examples": [
+      {
+        "ja": "遅れてすみません。",
+        "translation": "Sorry for being late."
+      },
+      {
+        "ja": "ご迷惑をおかけしてすみません。",
+        "translation": "Sorry for the trouble."
+      },
+      {
+        "ja": "待たせてすみません。",
+        "translation": "Sorry to have kept you waiting."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-021",
+    "pattern": "～そうです",
+    "meaning": "Looks like (appearance).",
+    "formation": "Verb/adj stem + そうです",
+    "notes": [
+      "Visual impression."
+    ],
+    "examples": [
+      {
+        "ja": "おいしそうです。",
+        "translation": "It looks delicious."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-022",
+    "pattern": "～させる",
+    "meaning": "Causative form — to make or let someone do something.",
+    "formation": "Verb causative form (Godan: せる / Ichidan & する: させる)",
+    "notes": [
+      "The subject causes or allows another person to perform the action.",
+      "Can mean “make” (force) or “let” (permission) depending on context.",
+      "The person who is made/let is marked with に or を."
+    ],
+    "examples": [
+      {
+        "ja": "母は子供に野菜を食べさせました。",
+        "translation": "Mother made the child eat vegetables."
+      },
+      {
+        "ja": "先生は学生に発表をさせました。",
+        "translation": "The teacher made the students give a presentation."
+      },
+      {
+        "ja": "子供を遊ばせます。",
+        "translation": "I let the child play."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-023",
+    "pattern": "～なさい",
+    "meaning": "Soft imperative / command: “Do…”",
+    "formation": "Verb stem + なさい",
+    "notes": [
+      "Milder command than the plain imperative.",
+      "Often used by parents to children, teachers to students, or superiors to subordinates.",
+      "Can sound a bit old-fashioned or parental."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝なさい。",
+        "translation": "Go to bed early."
+      },
+      {
+        "ja": "静かにしなさい。",
+        "translation": "Be quiet."
+      },
+      {
+        "ja": "勉強しなさい。",
+        "translation": "Study."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n4-024",
+    "pattern": "～ば/～れば",
+    "meaning": "If (conditional ba).",
+    "formation": "Verb ba-form",
+    "notes": [
+      "Conditional."
+    ],
+    "examples": [
+      {
+        "ja": "時間があれば行きます。",
+        "translation": "If I have time, I'll go."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n4-025",
+    "pattern": "～ても",
+    "meaning": "Even if.",
+    "formation": "Verb (て-form) + も",
+    "notes": [
+      "Concession."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降っても行きます。",
+        "translation": "Even if it rains, I'll go."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-026",
+    "pattern": "～たら",
+    "meaning": "If / when.",
+    "formation": "Verb (た-form) + ら",
+    "notes": [
+      "Conditional or sequential."
+    ],
+    "examples": [
+      {
+        "ja": "着いたら電話してください。",
+        "translation": "Call me when you arrive."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-027",
+    "pattern": "～なくてもいい",
+    "meaning": "Don’t have to; it’s okay not to; no need to.",
+    "formation": "Verb ない-form (remove い) + くてもいい / なくてもいい",
+    "notes": [
+      "Expresses that there is no obligation to do something.",
+      "Soft permission not to do something."
+    ],
+    "examples": [
+      {
+        "ja": "明日は学校に行かなくてもいいです。",
+        "translation": "You don’t have to go to school tomorrow."
+      },
+      {
+        "ja": "無理しなくてもいいですよ。",
+        "translation": "You don’t have to push yourself."
+      },
+      {
+        "ja": "急がなくてもいいです。",
+        "translation": "You don’t have to hurry."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-028",
+    "pattern": "～みたい",
+    "meaning": "Seems like; looks like; appears to be (casual).",
+    "formation": "Noun / Plain form + みたい (だ / です)",
+    "notes": [
+      "Casual equivalent of ようだ.",
+      "Based on visual impression or general feeling.",
+      "Can also mean “like” or “similar to”."
+    ],
+    "examples": [
+      {
+        "ja": "彼は学生みたいです。",
+        "translation": "He looks like a student."
+      },
+      {
+        "ja": "雨が降りそうみたい。",
+        "translation": "It looks like it’s going to rain."
+      },
+      {
+        "ja": "夢みたいな話です。",
+        "translation": "It’s like a dream."
+      }
+    ],
+    "related": [
+      "n3-005"
+    ]
+  },
+  {
+    "id": "n4-029",
+    "pattern": "～てしまう",
+    "meaning": "(1) Finish completely; (2) Do something unintentionally / with regret.",
+    "formation": "Verb て-form + しまう",
+    "notes": [
+      "Completion: emphasizes that the action is finished.",
+      "Unintended/regret: often for mistakes or things one didn’t mean to do.",
+      "Casual contraction: 〜ちゃう / 〜じゃう."
+    ],
+    "examples": [
+      {
+        "ja": "宿題を全部やってしまいました。",
+        "translation": "I finished all the homework."
+      },
+      {
+        "ja": "財布を落としてしまいました。",
+        "translation": "I dropped my wallet (by accident)."
+      },
+      {
+        "ja": "食べ過ぎてしまった。",
+        "translation": "I ended up eating too much."
+      }
+    ],
+    "related": [
+      "n4-012",
+      "n4-003"
+    ]
+  },
+  {
+    "id": "n4-030",
+    "pattern": "Dictionary form+と",
+    "meaning": "When / whenever (natural or habitual consequence).",
+    "formation": "Dictionary form + と",
+    "notes": [
+      "Used for natural laws, machines, habits, or inevitable results.",
+      "The result clause is usually not volitional.",
+      "Different from たら / ば / なら."
+    ],
+    "examples": [
+      {
+        "ja": "春になると桜が咲きます。",
+        "translation": "When spring comes, the cherry blossoms bloom."
+      },
+      {
+        "ja": "このボタンを押すとドアが開きます。",
+        "translation": "When you press this button, the door opens."
+      },
+      {
+        "ja": "夜になると寒くなります。",
+        "translation": "When night falls, it gets cold."
+      }
+    ],
+    "related": [
+      "n4-026",
+      "n4-004"
+    ]
+  },
+  {
+    "id": "n4-031",
+    "pattern": "～ながら",
+    "meaning": "While doing.",
+    "formation": "Verb (ます-stem) + ながら",
+    "notes": [
+      "Simultaneous actions."
+    ],
+    "examples": [
+      {
+        "ja": "音楽を聞きながら勉強します。",
+        "translation": "I study while listening to music."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-032",
+    "pattern": "～ばよかった",
+    "meaning": "I wish I had…; I should have…",
+    "formation": "Verb ば-form + よかった",
+    "notes": [
+      "Expresses regret about something not done (or done) in the past.",
+      "Can also be used with adjectives/nouns (〜ければよかった / 〜ならよかった)."
+    ],
+    "examples": [
+      {
+        "ja": "もっと勉強すればよかった。",
+        "translation": "I should have studied more."
+      },
+      {
+        "ja": "早く来ればよかった。",
+        "translation": "I wish I had come earlier."
+      },
+      {
+        "ja": "傘を持ってくればよかった。",
+        "translation": "I should have brought an umbrella."
+      }
+    ],
+    "related": [
+      "n4-046"
+    ]
+  },
+  {
+    "id": "n4-033",
+    "pattern": "～てくれてありがとう",
+    "meaning": "Thank you for (doing)…",
+    "formation": "Verb て-form + くれてありがとう",
+    "notes": [
+      "Expressing gratitude for something done for the speaker (or their group).",
+      "Uses くれる because the action is directed toward the speaker."
+    ],
+    "examples": [
+      {
+        "ja": "手伝ってくれてありがとう。",
+        "translation": "Thank you for helping me."
+      },
+      {
+        "ja": "教えてくれてありがとう。",
+        "translation": "Thank you for teaching me."
+      },
+      {
+        "ja": "待ってくれてありがとう。",
+        "translation": "Thank you for waiting."
+      }
+    ],
+    "related": [
+      "n4-016"
+    ]
+  },
+  {
+    "id": "n4-034",
+    "pattern": "～てよかった",
+    "meaning": "I’m glad that…; it was good that…",
+    "formation": "Verb て-form + よかった",
+    "notes": [
+      "Expresses relief or happiness about a past action or event.",
+      "Can be used for both positive outcomes and avoided negatives."
+    ],
+    "examples": [
+      {
+        "ja": "日本に来てよかった。",
+        "translation": "I’m glad I came to Japan."
+      },
+      {
+        "ja": "早く終わってよかった。",
+        "translation": "I’m glad it finished early."
+      },
+      {
+        "ja": "傘を持ってきてよかった。",
+        "translation": "I’m glad I brought an umbrella."
+      }
+    ],
+    "related": [
+      "n4-032"
+    ]
+  },
+  {
+    "id": "n4-035",
+    "pattern": "～はずです",
+    "meaning": "Should be; is supposed to be; I expect that…",
+    "formation": "Plain form + はずです / はずだ",
+    "notes": [
+      "Based on logical expectation or prior knowledge.",
+      "Different from べき (obligation) or ようだ (appearance)."
+    ],
+    "examples": [
+      {
+        "ja": "彼はもう来ているはずです。",
+        "translation": "He should already be here."
+      },
+      {
+        "ja": "明日は休みのはずです。",
+        "translation": "Tomorrow is supposed to be a holiday."
+      },
+      {
+        "ja": "この鍵で開くはずです。",
+        "translation": "This key should open it."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-036",
+    "pattern": "～ないで",
+    "meaning": "Without doing.",
+    "formation": "Verb (ない-form) + で",
+    "notes": [
+      "Without performing the action."
+    ],
+    "examples": [
+      {
+        "ja": "何も言わないで帰りました。",
+        "translation": "He left without saying anything."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-037",
+    "pattern": "～かどうか",
+    "meaning": "Whether or not.",
+    "formation": "Plain form + かどうか",
+    "notes": [
+      "Uncertainty."
+    ],
+    "examples": [
+      {
+        "ja": "行くかどうか分かりません。",
+        "translation": "I don't know whether I'll go."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-038",
+    "pattern": "～という～",
+    "meaning": "Called…; known as…; the … called…",
+    "formation": "Noun + という + Noun",
+    "notes": [
+      "Used to name or identify something.",
+      "Can also introduce quoted content in some uses."
+    ],
+    "examples": [
+      {
+        "ja": "田中さんという人。",
+        "translation": "A person called Tanaka."
+      },
+      {
+        "ja": "日本語という言語。",
+        "translation": "The language called Japanese."
+      },
+      {
+        "ja": "「さくら」という花。",
+        "translation": "A flower called “sakura”."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-039",
+    "pattern": "～やすい",
+    "meaning": "Easy to.",
+    "formation": "Verb (ます-stem) + やすい",
+    "notes": [
+      "Ease of action."
+    ],
+    "examples": [
+      {
+        "ja": "読みやすい本です。",
+        "translation": "It's an easy-to-read book."
+      }
+    ],
+    "related": [
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n4-040",
+    "pattern": "～にくい",
+    "meaning": "Hard to.",
+    "formation": "Verb (ます-stem) + にくい",
+    "notes": [
+      "Difficulty of action."
+    ],
+    "examples": [
+      {
+        "ja": "分かりにくいです。",
+        "translation": "It's hard to understand."
+      }
+    ],
+    "related": [
+      "n4-039"
+    ]
+  },
+  {
+    "id": "n4-041",
+    "pattern": "～られる",
+    "meaning": "Potential / passive.",
+    "formation": "Verb + られる",
+    "notes": [
+      "Can do or passive voice."
+    ],
+    "examples": [
+      {
+        "ja": "この漢字が読めます。",
+        "translation": "I can read this kanji."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-042",
+    "pattern": "～てある",
+    "meaning": "Has been done (resultative).",
+    "formation": "Verb (て-form) + ある",
+    "notes": [
+      "Result of intentional action remains."
+    ],
+    "examples": [
+      {
+        "ja": "窓が開けてあります。",
+        "translation": "The window has been opened."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n4-043",
+    "pattern": "～ているあいだに,～",
+    "meaning": "While… is happening; during the time that…",
+    "formation": "Verb ている + あいだに",
+    "notes": [
+      "An action occurs during the duration of another ongoing action.",
+      "The main action usually finishes within the time of the ている action."
+    ],
+    "examples": [
+      {
+        "ja": "母が料理をしているあいだに、部屋を掃除しました。",
+        "translation": "While mom was cooking, I cleaned the room."
+      },
+      {
+        "ja": "電車を待っているあいだに本を読みます。",
+        "translation": "I read a book while waiting for the train."
+      },
+      {
+        "ja": "寝ているあいだに電話が来ました。",
+        "translation": "The phone rang while I was sleeping."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n4-044",
+    "pattern": "～く/ ～にする",
+    "meaning": "To make something become…; to decide on…",
+    "formation": "い-adjective stem + くする / な-adjective + にする / Noun + にする",
+    "notes": [
+      "Causing a change of state.",
+      "Also used for decisions (especially with nouns)."
+    ],
+    "examples": [
+      {
+        "ja": "部屋をきれいにします。",
+        "translation": "I’ll make the room clean."
+      },
+      {
+        "ja": "部屋を広くします。",
+        "translation": "I’ll make the room bigger."
+      },
+      {
+        "ja": "カレーにします。",
+        "translation": "I’ll have curry (I decide on curry)."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-045",
+    "pattern": "～のようてほしい",
+    "meaning": "I want you to do it like…; please try to…",
+    "formation": "Verb dictionary / ない-form + ようにしてほしい",
+    "notes": [
+      "Request for someone to make an effort to do something in a certain way.",
+      "Tanos lists a slightly abbreviated form; standard is ようにしてほしい."
+    ],
+    "examples": [
+      {
+        "ja": "静かにするようにしてほしい。",
+        "translation": "I want you to try to be quiet."
+      },
+      {
+        "ja": "早く来るようにしてほしい。",
+        "translation": "I want you to try to come early."
+      },
+      {
+        "ja": "忘れないようにしてほしい。",
+        "translation": "I want you to try not to forget."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n4-046",
+    "pattern": "のに",
+    "meaning": "Despite / in order to.",
+    "formation": "Plain form + のに",
+    "notes": [
+      "Contrast or purpose."
+    ],
+    "examples": [
+      {
+        "ja": "勉強したのに落ちました。",
+        "translation": "Even though I studied, I failed."
+      }
+    ],
+    "related": [
+      "n4-025"
+    ]
+  },
+  {
+    "id": "n4-047",
+    "pattern": "～のような",
+    "meaning": "Like / such as.",
+    "formation": "Noun + のような",
+    "notes": [
+      "Similarity."
+    ],
+    "examples": [
+      {
+        "ja": "彼のような人は珍しい。",
+        "translation": "People like him are rare."
+      }
+    ],
+    "related": [
+      "n4-028"
+    ]
+  },
+  {
+    "id": "n4-048",
+    "pattern": "～のように",
+    "meaning": "Like / in the manner of.",
+    "formation": "Noun + のように",
+    "notes": [
+      "Manner or similarity (adverbial)."
+    ],
+    "examples": [
+      {
+        "ja": "彼のように上手になりたい。",
+        "translation": "I want to become skilled like him."
+      }
+    ],
+    "related": [
+      "n4-047"
+    ]
+  },
+  {
+    "id": "n4-049",
+    "pattern": "～させられる",
+    "meaning": "Causative-passive — to be made to do something (against one’s will).",
+    "formation": "Verb causative-passive form (〜させられる / 〜せられる)",
+    "notes": [
+      "Combines causative and passive.",
+      "Expresses being forced to do something.",
+      "Often carries a negative or reluctant feeling."
+    ],
+    "examples": [
+      {
+        "ja": "先生に宿題をたくさんさせられました。",
+        "translation": "I was made to do a lot of homework by the teacher."
+      },
+      {
+        "ja": "子供の時、野菜を食べさせられました。",
+        "translation": "When I was a child, I was made to eat vegetables."
+      },
+      {
+        "ja": "上司に残業をさせられた。",
+        "translation": "I was forced to work overtime by my boss."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n4-050",
+    "pattern": "～ことにする",
+    "meaning": "Decide to.",
+    "formation": "Plain form + ことにする",
+    "notes": [
+      "Personal decision."
+    ],
+    "examples": [
+      {
+        "ja": "毎日運動することにしました。",
+        "translation": "I decided to exercise every day."
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  }
+]

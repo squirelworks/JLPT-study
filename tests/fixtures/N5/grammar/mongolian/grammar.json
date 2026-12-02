@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "Энэ бол ном."
+      }
+    ],
+    "related": [],
+    "meaning": "Эелдэг холбоос.",
+    "notes": [
+      "だ-ийн эелдэг хэлбэр."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "Би ч бас оюутан."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "Мөн.",
+    "notes": [
+      "Ихэвчлэн は-г орлоно."
+    ]
+  }
+]

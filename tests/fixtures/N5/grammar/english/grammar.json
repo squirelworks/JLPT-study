@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "This is a book."
+      }
+    ],
+    "related": [],
+    "meaning": "Polite copula.",
+    "notes": [
+      "Polite form of だ."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "I am a student too."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "Also; too.",
+    "notes": [
+      "Often replaces は."
+    ]
+  }
+]

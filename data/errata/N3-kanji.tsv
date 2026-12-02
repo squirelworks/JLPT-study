@@ -1,0 +1,28 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+1	政	on-yomi	truncated	セイ ショウ マ	セイ ショウ マ	On-yomi cell contains the cut-off fragment マ (or is missing its final kana).	as-published
+2	議	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+6	部	on-yomi	garbled	ブ -	ブ -	Stray lone "-" in the on-yomi cell.	as-published
+7	合	explainer	garbled	fit, suit, join, 0.1	fit, suit, join, 0.1	Gloss ends "0.1" (a unit sense with the markup lost).	as-published
+14	米	on-yomi	truncated	ベイ マイ メエトル ヨ	ベイ マイ メエトル ヨ	On-yomi cell contains the cut-off fragment ヨ (or is missing its final kana).	as-published
+20	戦	on-yomi	truncated	セン ワナナ.	セン ワナナ.	On-yomi cell contains the cut-off fragment ワナナ. (or is missing its final kana).	as-published
+21	経	on-yomi	truncated	ケイ キョウ ノ	ケイ キョウ ノ	On-yomi cell contains the cut-off fragment ノ (or is missing its final kana).	as-published
+22	最	on-yomi	truncated	サイ シュ ツ	サイ シュ ツ	On-yomi cell contains the cut-off fragment ツ (or is missing its final kana).	as-published
+28	首	on-yomi	truncated	シュ ク	シュ ク	On-yomi cell contains the cut-off fragment ク (or is missing its final kana).	as-published
+41	平	kun-yomi	duplicate	たい.ら -だいら ひら ひら	たい.ら -だいら ひら ひら	A reading appears twice in the cell.	as-published
+51	支	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+62	資	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+72	参	explainer	wrong-gloss	nonplussed, three, going, coming, visiting, visit, be defeated, die, be madly in love	nonplussed, three, going, coming, visiting, visit, be defeated, die, be madly in love	Gloss starts with "nonplussed", a sense that does not match the main meaning of 参.	as-published
+117	球	on-yomi	truncated	キュウ タ	キュウ タ	On-yomi cell contains the cut-off fragment タ (or is missing its final kana).	as-published
+118	職	on-yomi	truncated	ショク ソ	ショク ソ	On-yomi cell contains the cut-off fragment ソ (or is missing its final kana).	as-published
+138	規	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+141	宅	on-yomi	truncated	タ	タ	On-yomi cell contains the cut-off fragment タ (or is missing its final kana).	as-published
+164	景	on-yomi	truncated	ケ	ケ	On-yomi cell contains the cut-off fragment ケ (or is missing its final kana).	as-published
+203	科	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+210	師	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+243	婦	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+260	途	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+277	等	on-yomi	garbled	トウ -	トウ -	Stray lone "-" in the on-yomi cell.	as-published
+289	欠	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+321	悲	explainer	wrong-gloss	jail cell, grieve, sad, deplore, regret	jail cell, grieve, sad, deplore, regret	The first sense "jail cell" belongs to another kanji (the first gloss word is wrong).	as-published
+345	祖	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+360	忙	kun-yomi	garbled	いそが.しい せわ.しい おそ.れる うれえるさま	いそが.しい せわ.しい おそ.れる うれえるさま	Kun-yomi cell includes おそ.れる and うれえるさま, which are not readings of 忙.	as-published

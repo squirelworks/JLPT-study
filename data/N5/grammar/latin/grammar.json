@@ -1,0 +1,686 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "meaning": "Copula urbana (esse).",
+    "formation": "Noun / な-adj + です",
+    "notes": [
+      "Forma urbana fundamentalis verbi だ."
+    ],
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "Hic liber est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "meaning": "Etiam / quoque.",
+    "formation": "Noun + も",
+    "notes": [
+      "Pro は aut が ponitur ad significandum 'etiam'."
+    ],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "Ego quoque discipulus sum."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n5-003",
+    "pattern": "で",
+    "meaning": "Locus actionis / instrumentum / materia.",
+    "formation": "Noun + で",
+    "notes": [
+      "Locus actionis, instrumentum, materia."
+    ],
+    "examples": [
+      {
+        "ja": "図書館で勉強します。",
+        "translation": "In bibliotheca studeo."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-004",
+    "pattern": "に/へ",
+    "meaning": "Particula directionis aut destinationis (ad / versus).",
+    "formation": "Noun + に or へ",
+    "notes": [
+      "に usitatior est de destinatione; へ directionem magis urget."
+    ],
+    "examples": [
+      {
+        "ja": "東京に行きます。",
+        "translation": "Tokium eo."
+      },
+      {
+        "ja": "東京へ行きます。",
+        "translation": "Versus Tokium contendo."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-005",
+    "pattern": "に",
+    "meaning": "Destinatio / tempus / finis.",
+    "formation": "Noun + に",
+    "notes": [
+      "Directio, punctum temporis, propositum."
+    ],
+    "examples": [
+      {
+        "ja": "学校に行きます。",
+        "translation": "Ad scholam eo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-006",
+    "pattern": "を",
+    "meaning": "Nota obiecti.",
+    "formation": "Noun + を",
+    "notes": [
+      "Obiectum rectum verborum transeuntium."
+    ],
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "translation": "Librum lego."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-007",
+    "pattern": "～ませんか",
+    "meaning": "Nonne faciamus / nonne vis?",
+    "formation": "Verb (ます-stem) + ませんか",
+    "notes": [
+      "Invitatio."
+    ],
+    "examples": [
+      {
+        "ja": "一緒に行きませんか。",
+        "translation": "Nonne mecum ibis?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-008",
+    "pattern": "は",
+    "meaning": "Nota thematis.",
+    "formation": "Noun + は",
+    "notes": [
+      "Thema sententiae designat."
+    ],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "translation": "Ego discipulus sum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-009",
+    "pattern": "～があります",
+    "meaning": "Est / adest (res inanimata).",
+    "formation": "Noun + があります",
+    "notes": [
+      "De rebus adhibetur, non de hominibus aut animalibus."
+    ],
+    "examples": [
+      {
+        "ja": "デスクの上に本があります。",
+        "translation": "Super mensam liber est."
+      }
+    ],
+    "related": [
+      "n5-010"
+    ]
+  },
+  {
+    "id": "n5-010",
+    "pattern": "～がいます",
+    "meaning": "Est / adest (animatum).",
+    "formation": "Noun + がいます",
+    "notes": [
+      "De hominibus et animalibus adhibetur."
+    ],
+    "examples": [
+      {
+        "ja": "部屋に犬がいます。",
+        "translation": "In cubiculo canis est."
+      }
+    ],
+    "related": [
+      "n5-009"
+    ]
+  },
+  {
+    "id": "n5-011",
+    "pattern": "と",
+    "meaning": "Et / cum / citatio.",
+    "formation": "Noun + と",
+    "notes": [
+      "Nomina coniungit; citationem quoque notat."
+    ],
+    "examples": [
+      {
+        "ja": "果物と野菜を買います。",
+        "translation": "Poma et holera emo."
+      }
+    ],
+    "related": [
+      "n5-032"
+    ]
+  },
+  {
+    "id": "n5-012",
+    "pattern": "～ましょう",
+    "meaning": "Faciamus.",
+    "formation": "Verb (ます-stem) + ましょう",
+    "notes": [
+      "Propositio ut una agatur."
+    ],
+    "examples": [
+      {
+        "ja": "行きましょう。",
+        "translation": "Eamus."
+      }
+    ],
+    "related": [
+      "n5-007"
+    ]
+  },
+  {
+    "id": "n5-013",
+    "pattern": "～ましょうか",
+    "meaning": "Faciamusne / faciamne?",
+    "formation": "Verb (ます-stem) + ましょうか",
+    "notes": [
+      "Auxilium offert aut actionem proponit."
+    ],
+    "examples": [
+      {
+        "ja": "手伝いましょうか。",
+        "translation": "Adiuvemne?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-014",
+    "pattern": "～てください",
+    "meaning": "Quaeso, fac.",
+    "formation": "Verb (て-form) + ください",
+    "notes": [
+      "Petitio urbana."
+    ],
+    "examples": [
+      {
+        "ja": "座ってください。",
+        "translation": "Quaeso, sede."
+      }
+    ],
+    "related": [
+      "n4-023"
+    ]
+  },
+  {
+    "id": "n5-015",
+    "pattern": "～てもいいです",
+    "meaning": "Licet / fas est.",
+    "formation": "Verb (て-form) + もいいです",
+    "notes": [
+      "Permissio."
+    ],
+    "examples": [
+      {
+        "ja": "写真を撮ってもいいです。",
+        "translation": "Imaginem capere licet."
+      }
+    ],
+    "related": [
+      "n5-016"
+    ]
+  },
+  {
+    "id": "n5-016",
+    "pattern": "～てはいけません",
+    "meaning": "Non licet.",
+    "formation": "Verb (て-form) + はいけません",
+    "notes": [
+      "Prohibitio."
+    ],
+    "examples": [
+      {
+        "ja": "ここで泳いではいけません。",
+        "translation": "Hic natare non licet."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-017",
+    "pattern": "～から",
+    "meaning": "Quia / ab.",
+    "formation": "Clause + から",
+    "notes": [
+      "Causa aut punctum unde incipitur."
+    ],
+    "examples": [
+      {
+        "ja": "忙しいから行きません。",
+        "translation": "Quia occupatus sum, non ibo."
+      }
+    ],
+    "related": [
+      "n5-036"
+    ]
+  },
+  {
+    "id": "n5-018",
+    "pattern": "～ている",
+    "meaning": "Actio in cursu / status.",
+    "formation": "Verb (て-form) + いる",
+    "notes": [
+      "Progressivum aut resultativum."
+    ],
+    "examples": [
+      {
+        "ja": "今勉強しています。",
+        "translation": "Nunc studeo."
+      }
+    ],
+    "related": [
+      "n4-042"
+    ]
+  },
+  {
+    "id": "n5-019",
+    "pattern": "～にいく",
+    "meaning": "Ire ut aliquid facias.",
+    "formation": "Verb (ます-stem) + に行く",
+    "notes": [
+      "Finis eundi."
+    ],
+    "examples": [
+      {
+        "ja": "ショッピングしに行きます。",
+        "translation": "Emptum eo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-020",
+    "pattern": "ないでください",
+    "meaning": "Noli, quaeso.",
+    "formation": "Verb (ない-form) + でください",
+    "notes": [
+      "Petitio negativa."
+    ],
+    "examples": [
+      {
+        "ja": "ここで食べないでください。",
+        "translation": "Quaeso, hic noli edere."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n5-021",
+    "pattern": "～のがすきです",
+    "meaning": "Facere placet.",
+    "formation": "Verb (辞書-form) + のがすきです",
+    "notes": [
+      "Praeferentiam actionis declarat."
+    ],
+    "examples": [
+      {
+        "ja": "泳ぐのがすきです。",
+        "translation": "Natare mihi placet."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-022",
+    "pattern": "～のがじょうずです",
+    "meaning": "Peritus.",
+    "formation": "Verb (辞書-form) + のがじょうずです",
+    "notes": [
+      "Ars aut peritia."
+    ],
+    "examples": [
+      {
+        "ja": "歌うのがじょうずです。",
+        "translation": "In canendo peritus sum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-023",
+    "pattern": "～のがへたです",
+    "meaning": "Imperitus.",
+    "formation": "Verb (辞書-form) + のがへたです",
+    "notes": [
+      "Defectus artis."
+    ],
+    "examples": [
+      {
+        "ja": "料理するのがへたです。",
+        "translation": "In coquendo imperitus sum."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-024",
+    "pattern": "まだ～ていません",
+    "meaning": "Nondum factum est.",
+    "formation": "まだ + Verb (て-form) + いません",
+    "notes": [
+      "Nondum usque adhuc factum."
+    ],
+    "examples": [
+      {
+        "ja": "まだ朝ご飯を食べていません。",
+        "translation": "Nondum ientaculum edi."
+      }
+    ],
+    "related": [
+      "n5-031"
+    ]
+  },
+  {
+    "id": "n5-025",
+    "pattern": "～のほうが～より",
+    "meaning": "Magis … quam.",
+    "formation": "Noun/動詞 + のほうが + Noun/動詞 + より",
+    "notes": [
+      "Comparatio."
+    ],
+    "examples": [
+      {
+        "ja": "バスのほうが電車より便利です。",
+        "translation": "Raeda publica commodior est quam tramen."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-026",
+    "pattern": "～のなかで～がいちばん～",
+    "meaning": "Maxime … inter.",
+    "formation": "Noun + のなかで + Noun + がいちばん",
+    "notes": [
+      "Superlativus intra gregem."
+    ],
+    "examples": [
+      {
+        "ja": "この中でこの本がいちばん面白いです。",
+        "translation": "Inter hos hic liber maxime iucundus est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-027",
+    "pattern": "つもりです",
+    "meaning": "In animo habere / consilium esse.",
+    "formation": "Verb (辞書-form) + つもりです",
+    "notes": [
+      "Propositum futurum."
+    ],
+    "examples": [
+      {
+        "ja": "明日東京に行くつもりです。",
+        "translation": "Cras Tokium ire in animo habeo."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n5-028",
+    "pattern": "～く/ ～になる",
+    "meaning": "Fieri.",
+    "formation": "い-adj (く) / な-adj/名詞 + に + なる",
+    "notes": [
+      "Mutatio status."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりました。",
+        "translation": "Lingua Iaponica mea melior facta est."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-029",
+    "pattern": "stem +たいです",
+    "meaning": "Velle.",
+    "formation": "Verb (ます-stem) + たいです",
+    "notes": [
+      "Desiderium."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行きたいです。",
+        "translation": "Iaponiam ire volo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-030",
+    "pattern": "～たり …～たりする",
+    "meaning": "Talia facere.",
+    "formation": "Verb (た-form) + り + Verb (た-form) + りする",
+    "notes": [
+      "Actiones exempli gratia enumerat."
+    ],
+    "examples": [
+      {
+        "ja": "週末は映画を見たり買い物したりします。",
+        "translation": "Diebus otii talia facio, ut pelliculas spectem et res emam."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-031",
+    "pattern": "～たことがある",
+    "meaning": "Aliquando fecisse.",
+    "formation": "Verb (た-form) + ことがある",
+    "notes": [
+      "Experientia."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行ったことがあります。",
+        "translation": "Iaponiam adii."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n5-032",
+    "pattern": "や",
+    "meaning": "Et (index non integer).",
+    "formation": "Noun + や + Noun",
+    "notes": [
+      "Plura adesse innuit."
+    ],
+    "examples": [
+      {
+        "ja": "果物や野菜を買いました。",
+        "translation": "Poma, holera et similia emi."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n5-033",
+    "pattern": "～んです",
+    "meaning": "Explanatorium.",
+    "formation": "Plain form + んです",
+    "notes": [
+      "Explanat aut mitigat."
+    ],
+    "examples": [
+      {
+        "ja": "どうしたんですか。",
+        "translation": "Quid accidit?"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-034",
+    "pattern": "～すぎる",
+    "meaning": "Nimis.",
+    "formation": "Verb/adj stem + すぎる",
+    "notes": [
+      "Excessus."
+    ],
+    "examples": [
+      {
+        "ja": "食べすぎました。",
+        "translation": "Nimis edi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-035",
+    "pattern": "～ほうがいい",
+    "meaning": "Melius est.",
+    "formation": "Verb (た-form) / ない + ほうがいい",
+    "notes": [
+      "Monitum."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝たほうがいい。",
+        "translation": "Melius est mature cubare."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-036",
+    "pattern": "ので",
+    "meaning": "Quia (mitius).",
+    "formation": "Plain form + ので",
+    "notes": [
+      "Causa, urbanior et mitior quam から."
+    ],
+    "examples": [
+      {
+        "ja": "雨なので行きません。",
+        "translation": "Quia pluit, non ibo."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n5-037",
+    "pattern": "～なくちゃいけない",
+    "meaning": "Necesse est (sermo cotidianus).",
+    "formation": "Verb (ない-stem) + なくちゃいけない",
+    "notes": [
+      "Obligatio (sermo familiaris)."
+    ],
+    "examples": [
+      {
+        "ja": "行かなくちゃいけない。",
+        "translation": "Eundum est mihi."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-038",
+    "pattern": "でしょう",
+    "meaning": "Fortasse / nonne?",
+    "formation": "Plain form + でしょう",
+    "notes": [
+      "Coniectura aut confirmatio."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨でしょう。",
+        "translation": "Cras fortasse pluet."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n5-039",
+    "pattern": "～まえに",
+    "meaning": "Ante.",
+    "formation": "Verb (辞書-form) + まえに",
+    "notes": [
+      "Actio prior."
+    ],
+    "examples": [
+      {
+        "ja": "食べるまえに手を洗います。",
+        "translation": "Antequam edo, manus lavo."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-040",
+    "pattern": "～てから",
+    "meaning": "Postquam feceris.",
+    "formation": "Verb (て-form) + から",
+    "notes": [
+      "Actio sequens."
+    ],
+    "examples": [
+      {
+        "ja": "家に帰ってから食べます。",
+        "translation": "Postquam domum rediero, edam."
+      }
+    ],
+    "related": []
+  }
+]

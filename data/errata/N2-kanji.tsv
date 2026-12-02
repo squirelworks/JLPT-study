@@ -1,0 +1,25 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+6	県	on-yomi	truncated	ケン カ.ケ	ケン カ.ケ	On-yomi cell is incomplete: カ.ケ is a cut-off kun-yomi.	as-published
+7	設	on-yomi	truncated	セツ モウ.ケ	セツ モウ.ケ	On-yomi cell is incomplete: モウ.ケ is a cut-off kun-yomi.	as-published
+9	府	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+23	比	explainer	typo	compare, race, ratio, Philipines	compare, race, ratio, Philipines	Typo "Philipines" for "Philippines".	as-published
+43	辺	on-yomi	garbled	ヘン -	ヘン -	Stray lone "-" in the on-yomi cell.	as-published
+54	極	explainer	garbled	poles, settlement, conclusion, end, highest rank, electric poles, very, extremely, most, highly, 10**48	poles, settlement, conclusion, end, highest rank, electric poles, very, extremely, most, highly, 10**48	Gloss contains "10**48" (power-of-ten markup unrendered).	as-published
+63	史	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+104	河	on-yomi	duplicate	カ カ	カ カ	A reading appears twice in the cell.	as-published
+105	航	on-yomi	truncated	コ	コ	On-yomi cell is incomplete: コ is cut off (コウ).	as-published
+106	鉄	on-yomi	truncated	テツ クロガ	テツ クロガ	On-yomi cell is incomplete: クロガ is a cut-off kun-yomi.	as-published
+111	換	explainer	other	interchange, period, charge, change?	interchange, period, charge, change?	Gloss ends "change?" with a question mark.	as-published
+112	久	on-yomi	other	キュウ ク ヒサ.シ	キュウ ク ヒサ.シ	On-yomi cell is キュウ ク ヒサ.シ; the cell was split across a PDF page break and ヒサ.シ is a kun-yomi stem.	as-published
+120	倍	on-yomi	truncated	バ	バ	On-yomi cell is incomplete: バ is cut off (バイ).	as-published
+122	億	explainer	garbled	hundred million, 10**8	hundred million, 10**8	Gloss contains "10**8" (power-of-ten markup unrendered).	as-published
+164	績	on-yomi	truncated	セ	セ	On-yomi cell is incomplete: セ is cut off (セキ).	as-published
+172	季	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+185	宇	on-yomi	missing-empty			Tanos prints an empty on-yomi cell (the kun-yomi cell is also empty).	as-published
+186	巨	on-yomi	truncated	キ	キ	On-yomi cell is incomplete: キ is cut off (キョ).	as-published
+222	秒	explainer	garbled	second (1, 60 minute)	second (1, 60 minute)	Gloss "second (1, 60 minute)" has the fraction 1/60 with the slash lost.	as-published
+234	皮	on-yomi	missing-empty			Tanos prints an empty on-yomi cell.	as-published
+254	兆	explainer	garbled	portent, 10**12, trillion, sign, omen, symptoms	portent, 10**12, trillion, sign, omen, symptoms	Gloss contains "10**12" (power-of-ten markup unrendered).	as-published
+261	殿	on-yomi	other	デン テン -ド	デン テン -ド	On-yomi cell has "-ド", an unusual suffix form; flagged by the explainer writer.	as-published
+313	乾	explainer	typo	drought, dry, dessicate, drink up, heaven, emperor	drought, dry, dessicate, drink up, heaven, emperor	Misspelled "dessicate" in the gloss (desiccate).	as-published
+317	粉	on-yomi	wrong-reading	フン デシメートル	フン デシメートル	On-yomi cell has デシメートル, which is not a reading of 粉.	as-published

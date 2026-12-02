@@ -1,0 +1,237 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	мыло	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	половина	English says half minute; 半分 is half
+N5	vocabulary	637	四日	four days, fouth day of the month	четыре дня, четвёртый день месяца	English spells fourth as fouth
+N4	grammar	45	～のようてほしい	Request for someone to make an effort to do something in a certain way.	Просьба постараться сделать что-то определённым образом.	Tanos writes のようてほしい; standard form is ようにしてほしい
+N2	kanji	23	比	compare, race, ratio, Philipines	сравнивать, гонка, соотношение, Филиппины	Tanos spells Philippines as Philipines
+N2	kanji	222	秒	second (1, 60 minute)	секунда (1/60 минуты)	Garbled fraction 1, 60 minute read as 1/60
+N4	vocabulary	35	いじめる	to tease	издеваться	English says to tease; いじめる means to bully or torment
+N4	vocabulary	50	受付	receipt	стойка приёма	English says receipt; 受付 is the reception desk
+N4	vocabulary	123	ガス	petrol	газ	English says petrol; ガス is fuel gas, not petrol
+N4	vocabulary	132	家内	housewife	(скромно) жена	English says housewife; 家内 is one's own wife
+N4	vocabulary	266	しかる	a particular	ругать	English says a particular; しかる means to scold
+N4	vocabulary	344	ぜんぜん	not entirely (used in a negative sentence)	совсем не (в отрицательном предложении)	English says not entirely; ぜんぜん with a negative means not at all
+N4	vocabulary	368	倒れる	to break down	падать	English says to break down; 倒れる means to fall or collapse
+N4	vocabulary	436	届ける	to reach	доставлять	English says to reach; 届ける means to deliver
+N4	vocabulary	460	入院	to hospitalise	ложиться в больницу	English is transitive; 入院する means to enter hospital
+N4	vocabulary	492	林	woods, forester	роща	English includes forester; 林 is a wood or grove, not a person
+N4	vocabulary	515	ビル	building or bill	здание	English includes bill; ビル means a building
+N4	vocabulary	594	やはり/やっぱり	as I thought, absolutely	как я и думал	English includes absolutely; やはり means as expected
+N5	vocabulary	57	一日	first of the month	один день	reading いちにち means one day; first of the month is the reading ついたち
+N4	kanji	22	京	capital, 10**16	столица, 10 в 16-й степени	English gloss has unrendered markup 10**16; the numeral sense is 10 to the 16th power
+N4	kanji	45	正	correct, justice, righteous, 10**40	правильный, справедливость, праведный, 10 в 40-й степени	English gloss has unrendered markup 10**40; the numeral sense is 10 to the 40th power
+N2	kanji	54	極	poles, settlement, conclusion, end, highest rank, electric poles, very, extremely, most, highly, 10**48	полюсы, поселение, заключение, конец, высший ранг, электрические столбы, очень, крайне, наиболее, в высшей степени, 10 в 48-й степени	10**48 is unrendered power markup; the sense is 10 to the 48th
+N2	kanji	73	省	focus, government ministry, conserve	самоанализ, министерство, беречь	focus does not fit 省; the senses are self-examination, a ministry, and conserving
+N2	kanji	111	換	interchange, period, charge, change?	обмен, замена, менять	period and charge do not fit 換, and change? is an uncertain tag; the sense is to exchange
+N2	kanji	122	億	hundred million, 10**8	сто миллионов, 10 в 8-й степени	10**8 is unrendered power markup; the sense is 10 to the 8th, a hundred million
+N2	kanji	237	貯	savings, store, lay in, keep, wear mustache	сбережения, хранить, запасать, держать	wear mustache does not fit 貯; the senses are saving and storing
+N2	kanji	254	兆	portent, 10**12, trillion, sign, omen, symptoms	предзнаменование, 10 в 12-й степени, триллион, знак, знамение, симптомы	10**12 is unrendered power markup; the sense is 10 to the 12th
+N2	kanji	313	乾	drought, dry, dessicate, drink up, heaven, emperor	засуха, сухой, иссушать, выпивать до дна, небо, император	dessicate is a misspelling of desiccate
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	вон там, в той стороне	English guesses duck as a typo for あひる; the headword is used like あちら
+N2	vocabulary	269	拡張	expansion, extension, enlargement, escape (ESC)	расширение, распространение, увеличение	escape (ESC) is a control-code name, not a sense of 拡張
+N2	vocabulary	278	火口	a burner, origin of a fire	кратер, жерло вулкана	a burner and origin of a fire do not fit 火口 read かこう; it is a volcanic crater
+N2	vocabulary	319	仮名	(n) alias, pseudonym, pen name	кана, слоговая азбука	alias, pseudonym, and pen name are かめい; 仮名 read かな is kana
+N2	vocabulary	348	間隔	space, interval, SPC	пространство, промежуток	SPC is a control-code name, not a sense of 間隔
+N2	vocabulary	439	工夫	labourer, worker	выдумка, изобретательность, приём	labourer and worker are こうふ; 工夫 read くふう is a device or ingenuity
+N2	vocabulary	451	郡	country, district	уезд, район	country does not fit 郡; it is a county or district
+N2	vocabulary	536	紅葉	(1) (Japanese) maple	осенняя листва, покраснение листьев	(Japanese) maple does not fit 紅葉 read こうよう; it is autumn foliage
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	большое спасибо за ваши труды	English is cut off after your
+N2	vocabulary	563	ごちそうさま	feast	спасибо за угощение	feast is ごちそう; ごちそうさま is thanks after a meal
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	(1) коллекция	correction is not a sense of コレクション
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	розетка, электрическая розетка	consent and concentric do not fit コンセント; it is an electrical outlet
+N2	vocabulary	738	重点	important point, lay stress on, colon, emphasis	важный пункт, делать упор, акцент	colon is not a sense of 重点
+N2	vocabulary	918	せめて	offense, method of attack	по крайней мере, хотя бы	offense and method of attack are 攻め; せめて means at least
+N2	vocabulary	1030	ダム	dumb	плотина	dumb does not fit ダム; it is a dam
+N2	vocabulary	1084	チョーク	chock, chalk	мел	chock does not fit チョーク; it is chalk
+N2	vocabulary	1122	努める	(1) to serve, to fill a post, to serve under, to work (for)	стараться, прилагать усилия	the gloss is copied from 務める; 努める means to strive
+N2	vocabulary	1187	問い合わせ	enquiry, ENQ	запрос, справка	ENQ is a control-code name, not a sense of 問い合わせ
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	статистика	scattering does not fit 統計; it is statistics
+N2	vocabulary	1210	尖る	to taper to a point, to become sharp, to be sour, to look displeased	сужаться к острию, становиться острым, выглядеть недовольным	to be sour does not fit 尖る
+N2	vocabulary	1267	何分	what minute?, how many minutes?	так или иначе, прошу вас, учитывая обстоятельства	what minute is the reading なんぷん; なにぶん means at any rate or please
+N2	vocabulary	1326	鈍い	dull (e.g. a knife), thickheaded, slow (opposite of fast), stupid	медленный, вялый	the gloss is copied from にぶい; のろい means slow
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	возвращаться, идти обратно	to repeat, to send back, and to bring back do not fit 引返す; it means to turn back
+N2	vocabulary	1505	ブラシ	brushy, brush	щётка	brushy is not a sense of ブラシ
+N2	vocabulary	1509	振り仮名	, pronunciation key	фуригана, указание чтения	the gloss starts with an empty item and is fragmentary; 振り仮名 is furigana
+N2	vocabulary	1537	隔てる	to be shut out	разделять, отделять	to be shut out is the wrong voice; 隔てる means to separate
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	смешивать, перемешивать	the gloss is the intransitive 交ざる; 交ぜる means to mix
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	находить, обнаруживать, выявлять	to be familiar does not fit 見付ける; it means to find
+N2	vocabulary	1678	目下	at present, now	подчинённый, младший	at present is the reading もっか; めした means a junior
+N2	vocabulary	1681	めちゃくちゃ	absurd, unreasonable, excessive, messed up, spoiled, wreaked	абсурдный, неразумный, чрезмерный, запутанный, испорченный, разгромленный	wreaked is a misspelling of wrecked
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) проезжать, проходить, (2) уклоняться, прятаться, (3) нырять (в воду или под воду), уходить под землю	English is cut off at undergroun
+N2	vocabulary	1746	浴衣	bathrobe, informal summer kimono, yukata	неформальное летнее кимоно, юката	bathrobe does not fit 浴衣; it is an informal summer kimono
+N2	vocabulary	1787	ランチ	launch, lunch	обед, ланч	launch does not fit ランチ; it is lunch
+N2	vocabulary	1831	割と	relatively, comparitively	относительно, сравнительно	comparitively is a misspelling of comparatively
+N4	grammar	5	(period)に(frequency)	Common counters: 回, 度, 回 etc.	Частые счётные суффиксы: 回, 度 и т. п.	回 is listed twice; the duplicate was dropped.
+N3	grammar	7	～ないで	More formal/written than ～ないで in some contexts; common in instructions.	Разговорнее, чем ～ず; часто в указаниях.	The note compares the pattern to itself. ～ないで is the spoken form; the formal written counterpart is ～ず.
+N3	grammar	40	～になれる	Can become; get used to becoming (potential of なる).	Мочь стать (потенциальная форма なる).	になれる is the potential of なる «can become», not 慣れる «get used to».
+N3	grammar	12	～は～で有名	This street is famous for restaurants.	Этот город славится ресторанами.	街 is a town or city, not a street; the example translation was corrected to the Japanese.
+N2	grammar	51	それにしても	Similar to それにしても in casual speech.	Характерно для разговорной речи.	The note compares the pattern to itself; the intended point is that it is typical of casual speech.
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	исключать, деление (x/3), удалять, упразднять, отменять, кроме	"The comma in ""division (x, 3)"" stands for the slash in x/3"
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	скорбеть, печальный, сокрушаться, сожалеть	"""jail cell"" does not belong to 悲; kept grieve, sad, deplore and regret"
+N3	vocabulary	63	いえ	TODO same as いいえ?	нет	English is a TODO pointing at いいえ; translated as no
+N3	vocabulary	83	いずれ	where, which, who	который из, рано или поздно	where and who do not match いずれ; it means which, or sooner or later
+N3	vocabulary	116	命	command, decree, life, destiny	жизнь, судьба	command and decree belong to めい; いのち is life and destiny
+N3	vocabulary	148	後	afterwards, since then, in the future	сзади, спина	afterwards belongs to あと; うしろ is behind and the back
+N3	vocabulary	153	撃つ	to attack, to defeat, to destroy	стрелять	attack, defeat and destroy do not match 撃つ, which means to shoot
+N3	vocabulary	205	大家	rich family, distinguished family	арендодатель	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	пояс, оби	a conduction band is not おび; the headword is a sash
+N3	vocabulary	250	カード	card, curd	карта	curd is a false sense of カード
+N3	vocabulary	284	額	forehead, brow	рама, сумма	forehead is the reading ひたい; がく is a frame or a sum of money
+N3	vocabulary	313	方々	persons, this and that, here and there, everywhere	лица (вежл.)	here and there belongs to ほうぼう; かたがた is a polite word for people
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	деньги, металл	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	334	上	(1) first volume, (2) superior quality, (3) governmental	верховье, верх	first volume belongs to じょう; かみ is upstream or the upper side
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	узор, характер	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	ткань, тесто	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	мощный	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	отдел, бюро	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	468	臭い	odour, scent, smell, stench	вонючий	the gloss gives nouns; くさい is the adjective smelly
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	спортивная площадка	gland, grand and electrical ground do not match the sports ground
+N3	vocabulary	609	越す	to go over (e.g. with audience)	переходить, переезжать	"""with audience"" does not match 越す, which means to pass over or move house"
+N3	vocabulary	638	こんにちは	hello, good day (daytime greeting, id)	здравствуйте, добрый день (дневное приветствие)	"trailing fragment ""id"" is not a sense of こんにちは"
+N3	vocabulary	657	盛り	helping, serving	разгар, самый расцвет	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	поддерживать	blocked and choke belong to つかえる; ささえる means to support
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	банкнота	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	штат	sandbank belongs to す; しゅう is a state
+N3	vocabulary	900	末	the end of, powder	конец	powder does not match すえ, which is the end
+N3	vocabulary	925	角	horn	угол	horn is つの; すみ is a corner
+N3	vocabulary	927	為る	to change, to be of use, to reach to	делать	the gloss is copied from なる; する means to do
+N3	vocabulary	957	生物	raw food	живое существо	raw food is なまもの; せいぶつ is a living thing
+N3	vocabulary	1001	そこ	bottom, sole	там	bottom and sole belong to 底; そこ means there
+N3	vocabulary	1009	そっと	face of the earth	тихо, украдкой	face of the earth does not match そっと, which means softly or quietly
+N3	vocabulary	1015	側	side, edge, third person	рядом, поблизости	third person does not match そば, which means beside or near
+N3	vocabulary	1056	ダイヤ	(1) dyer, (2) diagram, (3) (railway) schedule, (4) diamond	диаграмма, (железнодорожное) расписание, алмаз	dyer is a false sense; kept diagram, railway schedule and diamond
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	всего лишь	the gloss is copied from ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	изредка, случайно	even number and couple belong to ぐう; たま means occasionally or by chance
+N3	vocabulary	1191	で	outflow, coming (going) out, graduate (of)	в, посредством, из-за	the gloss belongs to the noun 出; で marks place, means or cause
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	итак, ну (ввод темы)	the gloss belongs to 出端; では opens a topic
+N3	vocabulary	1232	どう	child, servant, foolishness	как	child, servant and foolishness do not match どう, which means how
+N3	vocabulary	1235	どうか	copper coin	пожалуйста, непременно	copper coin is 銅貨; どうか is a plea
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	кроме того, всё ещё	the gloss does not match なお, which means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	становиться	the gloss does not match this なる, which means to become
+N3	vocabulary	1347	人気	sign of life	популярность	sign of life is ひとけ; にんき is popularity
+N3	vocabulary	1362	熱中	nuts!, enthusiasm, zeal, mania	увлечение, рвение, мания	nuts! is not a sense of 熱中
+N3	vocabulary	1369	能	being skilled in, nicely, properly	способность	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	да	wearing a sword does not match はい, which means yes
+N3	vocabulary	1426	バッグ	bag, bug	сумка	bug is a false sense; kept bag
+N3	vocabulary	1440	羽	counter for birds, counter for rabbits	перо, крыло	the counter reading is わ; はね is a feather or wing
+N3	vocabulary	1503	無	nothing, naught, nil, zero	не-, отсутствие	zero and nil fit む; ぶ is a negative prefix or absence
+N3	vocabulary	1528	縁	a means, e.g. of living	край, кромка	a means of living belongs to よすが; ふち is an edge or brim
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	касаться, быть задетым, затрагивать тему, чувствовать, нарушать (закон, авторское право и т. д.), воспринимать	"English ends in a cut-off fragment ""t""; kept the touch senses"
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	изменение	goblin senses belong to へんげ; へんか is change
+N3	vocabulary	1577	方々	persons, this and that, here and there, everywhere	там и сям, повсюду	persons belongs to かたがた; ほうぼう is here and there
+N3	vocabulary	1639	円	circle, money	круг	money belongs to えん; まる is a circle
+N3	vocabulary	1644	万一	by some chance, by some possibility, if by any chance, 10E4:1 odds	по какой-то случайности, по какой-то возможности, если вдруг, шансы 10000:1	10E4:1 is a garbled 10^4:1; 万一 is one chance in ten thousand
+N3	vocabulary	1679	明確	clear up, clarify, define	ясный, определённый	the gloss gives verbs; 明確 is the adjective clear or definite
+N3	vocabulary	1709	素	prime	основа, сырьё	prime does not match もと, which is a basis or raw material
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	искать, просить, требовать, хотеть, желать, разыскивать, преследовать (удовольствие), искать (работу)	English ends with a dangling comma; kept the listed senses
+N3	vocabulary	1769	横切る	to cross (e.g. arms), to traverse	пересекать, переходить	crossing the arms is the wrong example; 横切る means to cross
+N3	vocabulary	1781	余裕	surplus, composure, margin, room, time, allowance, scope, rope	излишек, хладнокровие, запас, место, время, допуск, рамки	rope is not a sense of 余裕
+N3	vocabulary	1782	より	twist, ply	чем	twist and ply do not match the particle より, which means than
+N3	vocabulary	1788	来	, for (10 days), next (year)	следующий (год, десять дней)	English begins with a comma and is fragmentary; kept next year and ten days
+N3	vocabulary	1794	陸	six (used in legal documents)	суша	six in legal documents is ろく; りく is land
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	эхо, также N5116, звук, отдаваться, звенеть, вибрировать	garbled stray code N5116 kept
+N1	kanji	145	載	ride, board, get on, place, spread, 10**44	ехать, садиться, подниматься, помещать, расстилать, 10 в 44-й степени	garbled 10**44 is 10 to the 44th
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	делать, менять, изготовлять, польза, благосостояние, быть полезным, достигать, пытаться, практиковать, стоимость, служить в качестве, добро, преимущество, в результате	cut off mid-word: as a re completed as as a result
+N1	kanji	175	懸	suspend, hang, 10%, install, depend, consult	подвешивать, вешать, 10 процентов, устанавливать, зависеть, советоваться	garbled 10% (lost fraction markup) rendered as ten percent
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	пронзать, 8 1/3 фунта, проникать, распорка	garbled 8 1, 3lbs is 8 1/3 pounds
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	декамерон, десятидневный период, сезон (для определённых продуктов)	season phrase cut off; completed for specific products
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	выровненный, схожий, равный, сходная разновидность	similar variety of is cut off; completed as a similar variety
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	улица, квартал, город, счётное слово для ружей, инструментов, листьев или лепёшек, чётное число, 4-й знак календаря	calendar sig cut off; calendar sign
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	следовать, хотя, несмотря на, в то время как, в течение, оба, все, повиноваться, подчиняться, исполнять, во власти волн	the wave cut off; at the mercy of the waves
+N1	kanji	543	雷	thunder, lightening bolt	гром, молния	lightening is lightning, молния
+N1	kanji	602	仰	face-up, look up, depend, seek, respect, rever, drink, take	лицом вверх, смотреть вверх, зависеть, искать, уважать, почитать, пить, принимать	rever cut off; revere
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	обувь, туфли, сапоги, надевать на ноги	the feet cut off; put on the feet
+N1	kanji	674	寸	measurement, foot, 10	измерение, фут, одна десятая фута	garbled 10 is one tenth of a foot
+N1	kanji	694	庄	level	деревня, поместье, постоялый двор	wrong gloss level; village, manor, inn
+N1	kanji	696	敦	industry, kindliness	радушие, доброта	industry does not fit; hospitality and kindliness
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	общежитие, гостиница, вилла, чайная беседка	pavillion is беседка
+N1	kanji	725	溝	gutter, ditch, sewer, drain, 10**32	водосток, канава, сточная труба, слив, 10 в 32-й степени	garbled 10**32 is 10 to the 32nd
+N1	kanji	742	麗	lovely, companion	прекрасный	companion does not fit; lovely only
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	рин, 1/10 сэна, 1/10 бу	garbled 1, 10sen, 1, 10bu is 1/10 sen and 1/10 bu
+N1	kanji	841	斗	Big Dipper, 10 sho (vol), sake dipper	Большая Медведица, 10 сё (объём), черпак для сакэ	garbled number kept as 10 sho
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	выгодная покупка, причина, обвинение, подозрение, пункт, счёт, чистота, честный, низкая цена, дешёвый, отдохнувший, довольный, мирный	peacef cut off; peaceful, мирный
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	кедр, сандал, бересклет	sandlewood is сандал
+N1	kanji	1122	穣	good crops, prosperity, 10**28	хороший урожай, процветание, 10 в 28-й степени	garbled 10**28 is 10 to the 28th
+N1	vocabulary	22	上がり	1. slope, advance income, crop yield, ascent, rise, advance, death, spinning, completion, stop, finish, after	1. склон, доход авансом, урожай, восхождение, подъём, продвижение, смерть, прядение, завершение, остановка, окончание, после	gloss cut off after after; intact senses translated
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	входить, подниматься, подниматься, взбираться, продвигаться, дорожать, быть повышенным, улучшаться, заходить	gloss cut off after to call on; intact senses translated
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	соединять, обращать лицом, объединять, быть напротив, сочетать, соединять, складывать, смешивать, подбирать	cut off at to; intact senses translated
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	не очень (эта форма только как наречие), не много, остаток, остальное, остаток, излишек, остаток, избыток	rema cut off; intact senses translated
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	коробить, сворачивать, отклонять, быть кривым, быть искажённым, быть согнутым, наклоняться, крениться, быть извращённым	to be perv completed as to be perverted
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	1. подробности, вся история, последовательность событий, частности, как началось, как всё так вышло, 2. долгота и широта	2. c completed as longitude and latitude
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	вбивать (напр. гвоздь, кол), отдаваться, стрелять в, разбивать, бросать в, бросать внутрь	to cast int completed as to cast into
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	быть влажным, быть сырым, намокать, извлекать выгоду, быть орошённым, получать пользу	cut off after charm, t; moist and profit from the headword
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	1. верхняя часть, верхнее течение, левая сторона (сцены), 2. искусный (только в сравнениях)	cut off at dexterity (on; upper side and skillful only in comparisons
+N1	vocabulary	300	会	understanding	собрание	understanding does not fit 会 (え); meeting
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	быть преисполненным благоговения, чувствовать себя ничтожным, изумляться, удивляться, смущаться, извиняться, быть благодарным	cut off at to b; awe, sorry, and grateful
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	1. странный, причудливый, стильный, шикарный, пряный, чудной, остроумный, вкусный, романтичный, 2. второй по рангу, второй знак зодиака	second sign of the completed as the second zodiac sign
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	публиковать, печатать, помещать (статью), вывешивать, вывешивать наружу, поднимать, поднимать (парус), выдвигать (слух, идею)	to float (a completed as to float a rumour or idea
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	наклоняться к, крениться, накреняться, валиться на бок, быть расположенным к, клониться к, быть склонным к	cut off at to; incline from the headword
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	наклонять, кренить, гнуть, наклонять, опрокидывать, наклонять, кренить, сосредоточиваться на, разорять (страну)	cut off after to ruin (a country), to; intact senses translated
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	едва, еле-еле, едва успевать сделать что-либо	to do st completed as to manage to do something
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	занимать место, сменять, быть заменённым, быть обменянным, меняться местами, принимать	cut off at to take; intact senses translated
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	корона, диадема, первый, лучший, несравненный, шапка, именование, обозначение, инициация при совершеннолетии, верхний ключ	top character ra completed as the top radical
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	объединение, союз, слияние, консолидация, слияние, коалиция, сплавление, аннексия, присоединение, инкорпорация	incorpor completed as incorporation
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	нерешительность, застенчивость, чувство стеснения, боязнь побеспокоить кого-либо, сомнения насчёт того чтобы сделать что-либо	doing someth completed as doing something
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	1. проезжать, проходить сквозь, 2. уклоняться, прятаться, 3. нырять (в воду или под воду), уходить под землю	undergro completed as underground
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	быть поглощённым, быть окутанным, завёртывать, подтыкать, упаковывать, увязывать, покрывать, одевать в	to dress i completed as to dress in
+N1	vocabulary	934	結核	tuberculosis, tubercule	туберкулёз, бугорок	tubercule is tubercle
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	10 в 32-й степени	10^38 does not fit 溝; 10 to the 32nd
+N1	vocabulary	1070	焦げ茶	black tea	тёмно-коричневый	black tea does not fit 焦げ茶; dark brown
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	выносить, выдерживать, терпеть, мириться, поддерживать, противостоять, сопротивляться, храбро встречать, годиться, быть достойным	cut off at t; be fit for and be worthy
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	выносить, выдерживать, терпеть, мириться, поддерживать, противостоять, сопротивляться, храбро встречать, годиться, быть достойным	cut off at t; be fit for and be worthy
+N1	vocabulary	1139	今日は	hello, good day (daytime greeting id)	здравствуйте, добрый день (дневное приветствие)	daytime greeting id cleaned to a daytime greeting
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	воспроизведение, регенерация, реанимация, возвращение к жизни, перерождение, реинкарнация, счастливое спасение, рекультивация, переработка	reclamation, r completed with recycling
+N1	vocabulary	1323	下地	groundwork, foundation, inclination, aptitude, elementary knowledge of, grounding in, prearrangement, spade	подготовка, основание, склонность, способность, начальные знания, основы, предварительная договорённость, подготовительная работа	spade completed as spadework
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	превосходить, превосходить, терпеть, не пропускать (дождь), отводить, переждать, выкарабкаться, бросать вызов	cut off at t; intact senses translated
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	1. со вкусом (одежда), крутой, аура утончённой мужественности, 2. вяжущий, угрюмый, горький (вкус), 3. скупой	sense 3 cut off; stingy
+N1	vocabulary	1549	弱	weakness, the weak, little less then	слабость, слабые, чуть меньше чем	little less then is little less than
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	система, организация, императорский указ, законы, регулирование, контроль, правительство, подавление, сдерживание, удерживание	holdin completed as holding back
+N1	vocabulary	1746	前提	preamble, premise, reason, prerequisite	посылка, предпосылка, основание, предварительное условие	preamble does not fit 前提; premise and prerequisite
+N1	vocabulary	1834	大金	great cost	большая сумма денег	great cost does not fit 大金; a large sum of money
+N1	vocabulary	1849	大部	most (e.g. most part), greater, fairly, a good deal, much	большая часть, больший	fairly and much are senses of 大分; 大部 is the greater part
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	выносить, выдерживать, терпеть, мириться, поддерживать, противостоять, сопротивляться, храбро встречать, годиться, быть достойным	cut off at t; be fit for and be worthy
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	хранить, сохранять, держать, удерживать, поддерживать, поддерживать, поддерживать, длиться, выдерживать, хорошо сохраняться	to keep we completed as to keep well
+N1	vocabulary	1911	誰	adjectival suffix for a person	кто	adjectival suffix for a person does not fit 誰; who
+N1	vocabulary	1915	単一	single, simple, sole, individual, unitory	единый, простой, единственный, отдельный, единый	unitory is garbled; unitary
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	минутку, короткое время, некоторое время, немного, несколько, легко, охотно, довольно	rath completed as rather; dictionary tags not carried over
+N1	vocabulary	2032	追及	gaining on, carrying out, solving (crime)	расследование, привлечение к ответственности, раскрытие (преступления)	gaining on and carrying out do not fit 追及
+N1	vocabulary	2048	付き	attached to, impression, sociality, appearance, furnished with, under, to	прикреплённый к, впечатление, общительность, внешность, снабжённый, под	cut off at to; intact senses translated
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	делать, создавать, изготовлять, составлять, писать, сочинять, строить, чеканить, возделывать, организовывать	to org completed as to organize
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	поддерживать, становиться жёстким, натягиваться, толкать (противника), держаться (своего мнения), настаивать	to in completed as to insist
+N1	vocabulary	2160	出来物	able man, tumour, growth, boil, ulcer, abcess, rash, pimple	фурункул, нарост, нарыв, язва, абсцесс, сыпь, прыщ	able man does not fit; abcess is abscess
+N1	vocabulary	2271	取り分	especially, above all	доля, своя часть	especially, above all does not fit 取り分; one's share
+N1	vocabulary	2272	副	especially, above all	заместитель, второстепенный	especially, above all does not fit 副; vice, secondary
+N1	vocabulary	2288	如何しても	by all means, at any cost, no matter what, after all, in the long run, cravingly, at any rate, surely	непременно, любой ценой, несмотря ни на что, в конце концов, в конечном счёте, во всяком случае, наверняка	cravingly does not fit 如何しても
+N1	vocabulary	2392	悪い	hateful, abominable, poor-looking	плохой, дурной	hateful, abominable matches 憎い, not 悪い
+N1	vocabulary	2430	熱量	temperature	количество тепла	temperature does not fit 熱量; quantity of heat
+N1	vocabulary	2431	粘り	stickyness, viscosity	липкость, вязкость	stickyness is stickiness
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	садиться, погружаться, садиться (в машину), грузить (пассажиров), укомплектовывать (судно), помогать (кому-либо) войти	int completed as into
+N1	vocabulary	2490	図る	to plot, to attempt, to plan, to take in, to deceive, to devise, to design, to refer A to B	замышлять, пытаться, планировать, замышлять, проектировать	to take in, to deceive, to refer A to B do not fit 図る
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	срывать, счищать, отдирать, сдирать, снимать кожу, сдирать кожу, раздевать, лишать, отсоединять	cut off at t; intact senses translated
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	пружинить, скакать, отскакивать, быть возбуждённым, быть ободрённым, оживляться, позволять себе	cut off at to; intact senses translated
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	входить, входить, подходить, годиться, подходить, впадать, погружаться, быть обманутым	cut off at to be; intact senses translated
+N1	vocabulary	2573	倍率	diameter, magnification	кратность, увеличение	diameter does not fit 倍率; magnification
+N1	vocabulary	2590	番目	cardinal number suffix	суффикс порядкового числительного	cardinal suffix is wrong; 番目 is ordinal
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	1. вешать (что-либо) на (что-либо), набрасывать (одежду), 2. зацеплять, ловить, ловить в ловушку, заманивать	ensnar completed as ensnare
+N1	vocabulary	2724	震わせる	to be shaking, to be trembling	заставлять дрожать, заставлять трястись	intransitive gloss; 震わせる makes something shake
+N1	vocabulary	2762	兵器	arms, weapons, ordinance	оружие, оружие, боеприпасы	ordinance is ordnance
+N1	vocabulary	2763	閉口	shut mouth	быть в тупике, не справляться	shut mouth is only literal; 閉口 is to be stumped
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	компенсация, возмещение, возмещение, возмещение	stray next word dropped
+N1	vocabulary	2821	補強	compensation, reinforcement	усиление, подкрепление	compensation does not fit 補強
+N1	vocabulary	2849	本格	propriety, fundamental rules	подлинный, настоящий, формальный	propriety and fundamental rules do not fit 本格
+N1	vocabulary	2851	本気	seriousness, truth, sanctity	серьёзность, правда	sanctity does not fit 本気
+N1	vocabulary	2908	交わる	to cross, to intersect, to associate with, to mingle with, to interest, to join	пересекаться, пересекаться, общаться с, смешиваться с, присоединяться	to interest does not fit 交わる
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	невкусный, неприятный (вкус, вид, ситуация), уродливый, неумелый, неловкий, неуклюжий, неразумный, несвоевременный	untime completed as untimely
+N1	vocabulary	2967	導く	to be guided, to be shown	вести, показывать	passive gloss; 導く means to guide
+N1	vocabulary	2987	民主	democratic, the head of the nation	демократия	the head of the nation does not fit 民主
+N1	vocabulary	2990	民俗	people, race, nation, racial customs, folk customs	народные обычаи	people, race, nation copy 民族; 民俗 is folk customs
+N1	vocabulary	3006	無駄遣い	waste money on, squander money on, flog a dead horse	тратить деньги впустую, растрачивать	flog a dead horse does not fit 無駄遣い
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	звать, посылать за, надевать, носить, принимать (ванну), ехать в, покупать, есть, пить, заболевать (болезнью)	cut off at (a; to catch an illness
+N1	vocabulary	3032	滅茶苦茶	absurd, unreasonable, excessive, messed up, spoiled, wreaked	абсурдный, неразумный, чрезмерный, перепутанный, испорченный, разгромленный	wreaked is garbled
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	докладывать, рассказывать, предлагать, подавать, просить, делать предложение, выступать со сведениями	informati completed as information
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	проводить (собрание), устраивать (обед), чувствовать, проявлять признаки, развивать симптомы, чувствовать (тошноту)	cut off at (sick; to feel sick
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	делать, совершать половой акт, убивать, давать (низшим, животным и т. д.), отправлять (письмо)	cut off at (a letter; to dispatch a letter
+N1	vocabulary	3192	弱まる	to abate, to weaken, to be emaciated, to be dejected, to be perplexed	ослабевать, слабеть	emaciated and dejected belong to 弱る; 弱まる abates
+N1	vocabulary	3211	流	styleof, method of, manner of	стиль, способ, манера	styleof is style of
+N1	vocabulary	3256	枠	frame, slide	рама, рамка	slide does not fit 枠
+N1	vocabulary	3308	カンニング	cunning, cheat	списывание на экзамене, обман	cunning is the source word; カンニング is cheating on a test

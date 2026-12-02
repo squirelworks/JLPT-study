@@ -1,0 +1,4 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+1	学生	explainer	missing-filled		student	Empty in Tanos; filled by us.	filled-by-us
+2	水	vocab	other		水	Tanos prints an empty headword cell for this kana-only word. By project convention the vocab column repeats the reading.	filled-by-us
+-	(summary)	vocab	other			141 kana-only entries have an empty headword cell.	filled-by-us

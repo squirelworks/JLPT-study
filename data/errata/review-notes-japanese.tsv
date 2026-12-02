@@ -1,0 +1,294 @@
+level	section	row	headword	column	problem
+N5	vocabulary	6	明い	vocab	Tanos headword 明い is not standard; should be 明るい
+N5	vocabulary	57	一日	explainer	Tanos English gloss 'first of the month' belongs to reading ついたち; listed reading is いちにち
+N5	vocabulary	106	伯父/叔父	vocab	Headword 伯父/叔父 does not match reading おじいさん (should be お祖父さん/祖父); looks like Tanos mix-up
+N5	vocabulary	320	せっけん	explainer	Tanos English gloss 'Economy' is wrong; the word means soap (Japanese explainer follows the real meaning)
+N5	vocabulary	511	半分	explainer	Tanos English gloss 'half minute' is wrong; 半分 means half (Japanese explainer follows the real meaning)
+N4	vocabulary	123	ガス	explainer	gloss 'petrol' belongs to ガソリン; ガス is 'gas'
+N4	vocabulary	165	君	explainer	'used by men towards women' is inaccurate; 君 is used by men to equals/inferiors
+N4	vocabulary	247	下る	vocab	headword 下る is くだる; reading さがる belongs to 下がる
+N4	vocabulary	266	しかる	explainer	gloss 'a particular' is wrong; meaning is 'to scold' (叱る)
+N4	vocabulary	515	ビル	explainer	gloss 'building or bill' - ビル here is only 'building'
+N3	kanji	4	連	on-yomi	contains katakana kun-yomi fragment(s) -ヅ. (Tanos source leak)
+N3	kanji	5	対	on-yomi	contains katakana kun-yomi fragment(s) ムカ. (Tanos source leak)
+N3	kanji	6	部	on-yomi	contains katakana kun-yomi fragment(s) - (Tanos source leak)
+N3	kanji	7	合	on-yomi	contains katakana kun-yomi fragment(s) -ア.ワセ (Tanos source leak)
+N3	kanji	11	定	on-yomi	contains katakana kun-yomi fragment(s) サダ. (Tanos source leak)
+N3	kanji	15	実	on-yomi	contains katakana kun-yomi fragment(s) ミチ. (Tanos source leak)
+N3	kanji	18	全	on-yomi	contains katakana kun-yomi fragment(s) スベ. (Tanos source leak)
+N3	kanji	20	戦	on-yomi	contains katakana kun-yomi fragment(s) ワナナ. (Tanos source leak)
+N3	kanji	23	現	on-yomi	contains katakana kun-yomi fragment(s) アラワ. (Tanos source leak)
+N3	kanji	24	調	on-yomi	contains katakana kun-yomi fragment(s) トトノ.エ (Tanos source leak)
+N3	kanji	26	当	on-yomi	contains katakana kun-yomi fragment(s) マサ.ニベ (Tanos source leak)
+N3	kanji	31	要	on-yomi	contains katakana kun-yomi fragment(s) イ. (Tanos source leak)
+N3	kanji	33	治	on-yomi	contains katakana kun-yomi fragment(s) ナオ. (Tanos source leak)
+N3	kanji	34	務	on-yomi	contains katakana kun-yomi fragment(s) ツト.メ (Tanos source leak)
+N3	kanji	35	成	on-yomi	contains katakana kun-yomi fragment(s) -ナ. (Tanos source leak)
+N3	kanji	37	取	on-yomi	contains katakana kun-yomi fragment(s) -ド. (Tanos source leak)
+N3	kanji	39	和	on-yomi	contains katakana kun-yomi fragment(s) ナゴ.ヤ (Tanos source leak)
+N3	kanji	43	受	on-yomi	contains katakana kun-yomi fragment(s) ウ.カ (Tanos source leak)
+N3	kanji	44	続	on-yomi	contains katakana kun-yomi fragment(s) ツグ.ナ (Tanos source leak)
+N3	kanji	45	進	on-yomi	contains katakana kun-yomi fragment(s) スス.メ (Tanos source leak)
+N3	kanji	46	数	on-yomi	contains katakana kun-yomi fragment(s) ワズラワ.シ (Tanos source leak)
+N3	kanji	47	記	on-yomi	contains katakana kun-yomi fragment(s) シル. (Tanos source leak)
+N3	kanji	48	初	on-yomi	contains katakana kun-yomi fragment(s) -ゾ. (Tanos source leak)
+N3	kanji	49	指	on-yomi	contains katakana kun-yomi fragment(s) -サ. (Tanos source leak)
+N3	kanji	51	支	kun-yomi	'しんよう じゅうまた' is not a reading of 支 (garbled); on-yomi shi missing
+N3	kanji	52	産	on-yomi	contains katakana kun-yomi fragment(s) ム. (Tanos source leak)
+N3	kanji	53	点	kun-yomi	'ぼち' is not a kun-yomi of 点
+N3	kanji	55	済	on-yomi	contains katakana kun-yomi fragment(s) ワタ. (Tanos source leak)
+N3	kanji	59	得	on-yomi	contains katakana kun-yomi fragment(s) ウ. (Tanos source leak)
+N3	kanji	60	解	on-yomi	contains katakana kun-yomi fragment(s) サト. (Tanos source leak)
+N3	kanji	64	向	on-yomi	contains katakana kun-yomi fragment(s) ムカ. (Tanos source leak)
+N3	kanji	65	際	on-yomi	contains katakana kun-yomi fragment(s) -ギ (Tanos source leak)
+N3	kanji	68	告	on-yomi	contains katakana kun-yomi fragment(s) ツ.ゲ (Tanos source leak)
+N3	kanji	69	反	on-yomi	contains katakana kun-yomi fragment(s) -カエ. (Tanos source leak)
+N3	kanji	73	利	on-yomi	contains katakana kun-yomi fragment(s) キ. (Tanos source leak)
+N3	kanji	76	在	on-yomi	contains katakana kun-yomi fragment(s) ア. (Tanos source leak)
+N3	kanji	79	任	on-yomi	contains katakana kun-yomi fragment(s) マカ. (Tanos source leak)
+N3	kanji	80	引	on-yomi	contains katakana kun-yomi fragment(s) ヒ.ケ (Tanos source leak)
+N3	kanji	87	増	on-yomi	contains katakana kun-yomi fragment(s) フ.ヤ (Tanos source leak)
+N3	kanji	94	打	on-yomi	contains katakana kun-yomi fragment(s) ブ. (Tanos source leak)
+N3	kanji	95	直	on-yomi	contains katakana kun-yomi fragment(s) ス. (Tanos source leak)
+N3	kanji	96	両	kun-yomi	'てる' is not a kun-yomi of 両 (on-yomi has stray フタ)
+N3	kanji	99	果	on-yomi	contains katakana kun-yomi fragment(s) ハ. (Tanos source leak)
+N3	kanji	100	容	on-yomi	contains katakana kun-yomi fragment(s) イ.レ (Tanos source leak)
+N3	kanji	106	能	on-yomi	contains katakana kun-yomi fragment(s) ヨ. (Tanos source leak)
+N3	kanji	108	置	on-yomi	contains katakana kun-yomi fragment(s) -オ. (Tanos source leak)
+N3	kanji	109	流	on-yomi	contains katakana kun-yomi fragment(s) -ナガ. (Tanos source leak)
+N3	kanji	114	放	on-yomi	contains katakana kun-yomi fragment(s) ホウ. (Tanos source leak)
+N3	kanji	122	構	on-yomi	contains katakana kun-yomi fragment(s) カマ. (Tanos source leak)
+N3	kanji	125	付	on-yomi	contains katakana kun-yomi fragment(s) -ヅ (Tanos source leak)
+N3	kanji	127	説	on-yomi	contains katakana kun-yomi fragment(s) ト. (Tanos source leak)
+N3	kanji	128	難	on-yomi	contains katakana kun-yomi fragment(s) -ニク. (Tanos source leak)
+N3	kanji	129	優	on-yomi	contains katakana kun-yomi fragment(s) マサ. (Tanos source leak)
+N3	kanji	130	夫	on-yomi	contains katakana kun-yomi fragment(s) ソ. (Tanos source leak)
+N3	kanji	131	収	on-yomi	contains katakana kun-yomi fragment(s) オサ.マ (Tanos source leak)
+N3	kanji	137	番	on-yomi	contains katakana kun-yomi fragment(s) ツガ. (Tanos source leak)
+N3	kanji	140	備	on-yomi	contains katakana kun-yomi fragment(s) ツブサ. (Tanos source leak)
+N3	kanji	145	育	on-yomi	contains katakana kun-yomi fragment(s) ハグク. (Tanos source leak)
+N3	kanji	147	訪	on-yomi	contains katakana kun-yomi fragment(s) ト. (Tanos source leak)
+N3	kanji	148	乗	on-yomi	contains katakana kun-yomi fragment(s) ノ.セ (Tanos source leak)
+N3	kanji	158	追	on-yomi	contains katakana kun-yomi fragment(s) オ. (Tanos source leak)
+N3	kanji	159	商	on-yomi	contains katakana kun-yomi fragment(s) アキナ. (Tanos source leak)
+N3	kanji	165	落	on-yomi	contains katakana kun-yomi fragment(s) オ.ト (Tanos source leak)
+N3	kanji	166	好	on-yomi	contains katakana kun-yomi fragment(s) イ. (Tanos source leak)
+N3	kanji	170	渡	on-yomi	contains katakana kun-yomi fragment(s) ワタ. (Tanos source leak)
+N3	kanji	175	若	on-yomi	contains katakana kun-yomi fragment(s) モ.シク (Tanos source leak)
+N3	kanji	176	種	on-yomi	contains katakana kun-yomi fragment(s) -グ (Tanos source leak)
+N3	kanji	177	美	on-yomi	contains katakana kun-yomi fragment(s) ウツク.シ (Tanos source leak)
+N3	kanji	192	呼	on-yomi	contains katakana kun-yomi fragment(s) ヨ. (Tanos source leak)
+N3	kanji	193	達	on-yomi	contains katakana kun-yomi fragment(s) -タ (Tanos source leak)
+N3	kanji	194	良	on-yomi	contains katakana kun-yomi fragment(s) -イ. (Tanos source leak)
+N3	kanji	196	程	on-yomi	contains katakana kun-yomi fragment(s) -ホ (Tanos source leak)
+N3	kanji	197	満	on-yomi	contains katakana kun-yomi fragment(s) ミ.タ (Tanos source leak)
+N3	kanji	204	積	on-yomi	contains katakana kun-yomi fragment(s) ツ.モ (Tanos source leak)
+N3	kanji	207	太	on-yomi	contains katakana kun-yomi fragment(s) フト. (Tanos source leak)
+N3	kanji	211	登	on-yomi	contains katakana kun-yomi fragment(s) ア.ガ (Tanos source leak)
+N3	kanji	213	速	on-yomi	contains katakana kun-yomi fragment(s) スミ.ヤ (Tanos source leak)
+N3	kanji	215	飛	on-yomi	contains katakana kun-yomi fragment(s) -ト.バ (Tanos source leak)
+N3	kanji	220	破	on-yomi	contains katakana kun-yomi fragment(s) ヤブ.レ (Tanos source leak)
+N3	kanji	223	降	on-yomi	contains katakana kun-yomi fragment(s) クダ. (Tanos source leak)
+N3	kanji	227	給	on-yomi	contains katakana kun-yomi fragment(s) -タマ. (Tanos source leak)
+N3	kanji	229	迎	on-yomi	contains katakana kun-yomi fragment(s) ムカ.エ (Tanos source leak)
+N3	kanji	231	具	on-yomi	contains katakana kun-yomi fragment(s) ツブサ. (Tanos source leak)
+N3	kanji	233	因	on-yomi	contains katakana kun-yomi fragment(s) チナ. (Tanos source leak)
+N3	kanji	235	愛	on-yomi	contains katakana kun-yomi fragment(s) イト.シ (Tanos source leak)
+N3	kanji	237	彼	on-yomi	contains katakana kun-yomi fragment(s) カ. (Tanos source leak)
+N3	kanji	244	寄	on-yomi	contains katakana kun-yomi fragment(s) ヨ.セ (Tanos source leak)
+N3	kanji	245	込	on-yomi	contains katakana kun-yomi fragment(s) コ.メ (Tanos source leak)
+N3	kanji	248	余	on-yomi	contains katakana kun-yomi fragment(s) アマ. (Tanos source leak)
+N3	kanji	249	王	on-yomi	contains katakana kun-yomi fragment(s) -ノ (Tanos source leak)
+N3	kanji	253	熱	on-yomi	contains katakana kun-yomi fragment(s) アツ. (Tanos source leak)
+N3	kanji	254	宿	on-yomi	contains katakana kun-yomi fragment(s) ヤド. (Tanos source leak)
+N3	kanji	257	頼	on-yomi	contains katakana kun-yomi fragment(s) タヨ. (Tanos source leak)
+N3	kanji	262	抜	on-yomi	contains katakana kun-yomi fragment(s) ヌ.カ (Tanos source leak)
+N3	kanji	269	静	on-yomi	contains katakana kun-yomi fragment(s) シズ.メ (Tanos source leak)
+N3	kanji	271	喜	on-yomi	contains katakana kun-yomi fragment(s) ヨロコ.バ (Tanos source leak)
+N3	kanji	272	浮	on-yomi	contains katakana kun-yomi fragment(s) ウ.カベ (Tanos source leak)
+N3	kanji	274	幸	on-yomi	contains katakana kun-yomi fragment(s) シアワ. (Tanos source leak)
+N3	kanji	275	押	on-yomi	contains katakana kun-yomi fragment(s) オサ.エ (Tanos source leak)
+N3	kanji	277	等	on-yomi	contains katakana kun-yomi fragment(s) - (Tanos source leak)
+N3	kanji	278	老	on-yomi	contains katakana kun-yomi fragment(s) フ.ケ (Tanos source leak)
+N3	kanji	279	曲	on-yomi	contains katakana kun-yomi fragment(s) マ.ゲ (Tanos source leak)
+N3	kanji	280	払	on-yomi	contains katakana kun-yomi fragment(s) -バラ. (Tanos source leak)
+N3	kanji	284	遅	on-yomi	contains katakana kun-yomi fragment(s) オソ. (Tanos source leak)
+N3	kanji	285	居	on-yomi	contains katakana kun-yomi fragment(s) オ. (Tanos source leak)
+N3	kanji	293	抱	on-yomi	contains katakana kun-yomi fragment(s) カカ.エ (Tanos source leak)
+N3	kanji	297	遠	on-yomi	contains katakana kun-yomi fragment(s) トオ. (Tanos source leak)
+N3	kanji	299	願	on-yomi	contains katakana kun-yomi fragment(s) -ネガ (Tanos source leak)
+N3	kanji	301	越	on-yomi	contains katakana kun-yomi fragment(s) -ゴ. (Tanos source leak)
+N3	kanji	304	笑	on-yomi	contains katakana kun-yomi fragment(s) エ. (Tanos source leak)
+N3	kanji	307	似	on-yomi	contains katakana kun-yomi fragment(s) ヒ. (Tanos source leak)
+N3	kanji	311	遊	on-yomi	contains katakana kun-yomi fragment(s) アソ.バ (Tanos source leak)
+N3	kanji	314	君	on-yomi	contains katakana kun-yomi fragment(s) -ギ (Tanos source leak)
+N3	kanji	315	閉	on-yomi	contains katakana kun-yomi fragment(s) タ.テ (Tanos source leak)
+N3	kanji	317	折	on-yomi	contains katakana kun-yomi fragment(s) オ.レ (Tanos source leak)
+N3	kanji	318	草	on-yomi	contains katakana kun-yomi fragment(s) -グ (Tanos source leak)
+N3	kanji	319	暮	on-yomi	contains katakana kun-yomi fragment(s) ク.ラ (Tanos source leak)
+N3	kanji	322	晴	on-yomi	contains katakana kun-yomi fragment(s) ハ.ラ (Tanos source leak)
+N3	kanji	323	掛	on-yomi	contains katakana kun-yomi fragment(s) -ガカ (Tanos source leak)
+N3	kanji	334	吹	on-yomi	contains katakana kun-yomi fragment(s) フ. (Tanos source leak)
+N3	kanji	337	洗	on-yomi	contains katakana kun-yomi fragment(s) アラ. (Tanos source leak)
+N3	kanji	349	鳴	on-yomi	contains katakana kun-yomi fragment(s) ナ.ラ (Tanos source leak)
+N3	kanji	351	煙	on-yomi	contains katakana kun-yomi fragment(s) ケム. (Tanos source leak)
+N3	kanji	352	眠	on-yomi	contains katakana kun-yomi fragment(s) ネム. (Tanos source leak)
+N3	kanji	358	寒	on-yomi	contains katakana kun-yomi fragment(s) サム. (Tanos source leak)
+N3	kanji	365	偉	on-yomi	contains katakana kun-yomi fragment(s) エラ. (Tanos source leak)
+N3	kanji	367	幾	on-yomi	contains katakana kun-yomi fragment(s) イク. (Tanos source leak)
+N3	vocabulary	63	いえ	explainer	Tanos English gloss is the placeholder "TODO same as いいえ?"
+N3	vocabulary	93	いち	vocab	Headword is only the reading; the kanji 市 appears to be missing (example uses 市)
+N3	vocabulary	284	額	explainer	Tanos English "forehead" is the reading ひたい; the reading がく means picture frame / amount
+N3	vocabulary	341	空	explainer	Tanos English "sky" is the reading そら; the reading から means empty
+N3	vocabulary	388	生地	explainer	Tanos English "birthplace" is the reading せいち; the reading きじ means cloth / dough
+N3	vocabulary	442	局	explainer	Tanos English "court lady, lady in waiting" is the sense つぼね; for the reading きょく it means bureau/office/station
+N3	vocabulary	465	句	explainer	Tanos English "sentence" is inexact; 句 is a phrase / verse
+N3	vocabulary	506	計	explainer	Tanos English "plan" belongs to 計画; 計 alone means total / measure
+N3	vocabulary	624	塵	reading	Headword 塵 is normally read ちり; ごみ is usually written ごみ/芥 or 塵芥 (Tanos reading may be nonstandard)
+N3	vocabulary	657	盛り	explainer	Tanos English "helping, serving" is the sense もり; for さかり it means the peak / prime
+N3	vocabulary	666	支える	explainer	Tanos English "to be blocked, to choke" is the sense つかえる; ささえる means to support
+N3	vocabulary	925	角	vocab	「隅」と同じ読みすみ；英語glossのhorn（つの）は別語
+N3	vocabulary	927	為る	explainer	英語glossは別語の意味（to change, be of use）が混ざっている
+N3	vocabulary	931	正	explainer	英語glossのlogical trueは不正確
+N3	vocabulary	932	生	reading/explainer	英語gloss(draft beer,raw)は「なま」の意味で、読みせいと合わない
+N3	vocabulary	957	生物	explainer	英語glossのraw foodは「生もの(なまもの)」の意味。せいぶつ=living thing
+N3	vocabulary	1001	そこ	explainer	英語glossのbottom,soleは「底」の意味で、「そこ（其処）」と合わない
+N3	vocabulary	1009	そっと	explainer	英語gloss(face of the earth)は別語の意味で誤り
+N3	vocabulary	1073	唯	reading/explainer	唯（ただ）は通常かな書き。英語glossはtadaとtattaを混在
+N3	vocabulary	1082	唯	reading	たった は通常「たった」とかな書き。唯の読みとしては特殊
+N3	vocabulary	1191	で	explainer	英語gloss(outflow,coming out)は別語「出」の意味で、助詞「で」と合わない
+N3	vocabulary	1218	では	explainer	英語gloss(chance of going out)は「出番」の意味で誤り
+N3	vocabulary	1232	どう	explainer	英語gloss(child,servant,foolishness)は「童」の意味で、「どう」(how)と合わない
+N3	vocabulary	1235	どうか	explainer	英語gloss(copper coin)は「銅貨」の意味で誤り
+N3	vocabulary	1254	得意	explainer	英語gloss(pride,triumph,prosperity)は一部のみで、「得意だ」(good at)が欠けている
+N3	vocabulary	1293	とん	vocab	「トン」の誤植らしく、ひらがなで表記されている
+N3	vocabulary	1300	なお	explainer	英語gloss(straight,mischief,ordinary,common)は「直」「猶」などの別語の意味で、副詞「なお」と合わない
+N3	vocabulary	1326	為る	explainer	英語gloss(to change,be of use,to reach to)は為る(する)と共通。「なる」読みは特殊
+N3	vocabulary	1347	人気	explainer	英語gloss(sign of life)は「ひとけ」の意味で、読み「にんき」(popularity)と合わない
+N3	vocabulary	1393	はい	explainer	英語gloss(wear,put on (sword))は「佩」の意味で誤り。「はい」(yes)の意味ではない
+N3	vocabulary	1440	羽	explainer	英語gloss(counter for birds,rabbits)は「わ/ば/ぱ」の読みで、「はね」(feather,wing)と合わない
+N3	vocabulary	1528	縁	explainer	英語gloss(a means, e.g. of living)は「便」の意味。「ふち」(edge,rim)と合わない
+N3	vocabulary	1529	打つ	reading	「ぶつ」は「打つ」の読みとしては稀。うつ の誤りの可能性
+N3	vocabulary	1561	変化	explainer	英語gloss(goblin,ghost)は「へんげ」の意味。「へんか」(change)と合わない
+N3	vocabulary	1700	文字	reading	もんじ は通常の読み「もじ」と別の読みで、使い方が不明確（古い読み・熟語内）
+N2	kanji	14	各	on-yomi	カク オノオ: オノオ is a cut-off kun-yomi (おのおの)
+N2	kanji	29	算	kun-yomi	そろ is a truncated kun-yomi (そろ.える?) / questionable
+N2	kanji	53	脳	kun-yomi	のうずる is garbage (not a kun-yomi of 脳)
+N2	kanji	78	材	on-yomi	ザ is cut off (ザイ)
+N2	kanji	80	央	on-yomi	オ is cut off (オウ)
+N2	kanji	147	順	on-yomi	ジュ is cut off (ジュン)
+N2	kanji	151	了	on-yomi	リョ is cut off (リョウ)
+N2	kanji	157	令	on-yomi	レ is cut off (レイ)
+N2	kanji	188	希	on-yomi	キ ケ マ: ケ and マ are cut-off fragments (ケ=ケ, マ=まれ)
+N2	kanji	193	枚	on-yomi	マイ バ: バ is a cut-off fragment
+N2	kanji	209	紹	on-yomi	ショ is cut off (ショウ)
+N2	kanji	215	章	on-yomi	ショ is cut off (ショウ)
+N2	kanji	227	純	on-yomi	ジュ is cut off (ジュン)
+N2	vocabulary	75	佚	vocab	見出しが漢字一字で、英語の意味は漢字の字義の羅列。語彙としては不自然（Tanos側の問題）
+N2	vocabulary	319	仮名	explainer	英語 gloss（alias, pseudonym）は読み「かめい」の意味で、読み「かな」（kana）には合わない（Tanos側）
+N2	vocabulary	439	工夫	explainer	英語 gloss（labourer, worker）は読み「こうふ」の意味で、読み「くふう」には合わない（Tanos側）
+N2	vocabulary	883	滑れる	vocab	見出しが「滑れる」だが、読み「ずれる」の通常表記は「ずれる」（「滑る」は「すべる」）。Tanos側の誤記と思われる
+N2	vocabulary	918	せめて	explainer	英語 gloss（offense, method of attack）は「責め」の意味で、副詞「せめて」(at least) と合わない（Tanos側）
+N2	vocabulary	1030	ダム	vocab	English "dumb" is Tanos error; should be dam (ダム)
+N2	vocabulary	1192	統計	vocab	English gloss "scattering,a scatter,dispersion" does not mean 統計 (statistics)
+N2	vocabulary	1261	傾らか	vocab	Tanos headword 傾らか is a corrupted/nonstandard form of なだらか (normally written in kana or 緩やか)
+N2	vocabulary	1267	何分	explainer	English gloss "what minute?,how many minutes?" is the なんぷん reading; the listed reading なにぶん means "anyhow/please (in requests)"
+N2	vocabulary	1435	日日	reading	Reading ひにち is wrong for 日日 (every day); it should be ひび (ひにち is 日にち, "date/days")
+N2	vocabulary	1543	ぺん	vocab	Headword is hiragana ぺん for the loanword ペン (pen); should be katakana
+N2	vocabulary	1638	見付ける	vocab	English gloss "to be familiar,to discover,to detect" includes a wrong sense (to be familiar belongs to 見慣れる)
+N1	kanji	126	善	on-yomi	ゼン ヨシ.トス: ヨシ.トス is a cut-off kun-yomi fragment
+N1	kanji	144	志	on-yomi	シ シリング: シリング (shilling) is not a reading of 志 as a kanji reading of Japanese
+N1	kanji	201	賃	on-yomi	チ is cut off (チン)
+N1	kanji	205	徹	on-yomi	テ is cut off (テツ)
+N1	kanji	258	扱	on-yomi	ショウ is not an on-yomi of 扱 (キュウ/ソウ)
+N1	kanji	271	甲	on-yomi	コウ カン カ キノ: キノ is a cut-off kun-yomi (きのえ)
+N1	kanji	282	徳	on-yomi	ト is cut off (トク)
+N1	kanji	283	哲	on-yomi	テ is cut off (テツ)
+N1	kanji	315	剤	kun-yomi	かる けず.る are not kun-yomi of 剤 (look like another kanji's readings)
+N1	kanji	385	砲	on-yomi	ホ is cut off (ホウ)
+N1	kanji	395	泰	on-yomi	タ is cut off (タイ)
+N1	kanji	409	猛	on-yomi	モ is cut off (モウ)
+N1	kanji	420	倫	on-yomi	リ is cut off (リン)
+N1	kanji	438	卓	on-yomi	タ is cut off (タク)
+N1	kanji	482	漫	kun-yomi	みがりに is garbled (そぞ.ろ?)
+N1	kanji	490	恩	on-yomi	オ is cut off (オン)
+N1	kanji	541	荘	kun-yomi	ほうき is not a kun-yomi of 荘; on-yomi チャン also odd
+N1	kanji	650	佳	on-yomi	on-yomi is empty; should be カ
+N1	kanji	694	庄	explainer	Tanos English gloss "level" does not fit 庄 (village/estate); Japanese follows the real meaning
+N1	kanji	696	敦	explainer	Tanos English gloss "industry, kindliness" is odd for 敦 (thick, sincere); Japanese follows the real meaning
+N1	kanji	714	垂	on-yomi	on-yomi contains garbage "ナンナント."; should be スイ
+N1	kanji	716	澄	on-yomi	on-yomi "チョウ -ス.マ" contains a stray kun fragment; should be チョウ
+N1	kanji	732	穀	on-yomi	on-yomi truncated "コ"; should be コク
+N1	kanji	737	妃	on-yomi	on-yomi "ヒ キサ" contains a kun fragment; should be ヒ
+N1	kanji	760	洪	on-yomi	on-yomi truncated "コ"; should be コウ
+N1	kanji	785	楊	kun-yomi	kun-yomi "かわ" looks wrong (やなぎ / かわやなぎ)
+N1	kanji	810	衡	on-yomi	on-yomi truncated "コ"; should be コウ
+N1	kanji	814	款	on-yomi	on-yomi truncated "カ"; should be カン
+N1	kanji	818	敢	explainer	Tanos English gloss "daring, sad, tragic, pitiful, frail, feeble" mixes in glosses of other kanji (e.g. 憫/惨); Japanese follows the real meaning (あえて)
+N1	kanji	872	傑	on-yomi	on-yomi truncated "ケ"; should be ケツ
+N1	kanji	890	亨	explainer	Tanos English gloss "undergo, answer (phone), take, get, catch" is copied from 享; 亨 means smooth passage / success (通る); Japanese follows the real meaning
+N1	kanji	917	閑	on-yomi	on-yomi truncated "カ"; should be カン
+N1	kanji	965	廉	on-yomi	on-yomi truncated "レ"; should be レン
+N1	kanji	965	廉	explainer	Tanos English gloss is a long garbled run-on (truncated "peacef") mixing several meanings; Japanese follows the real meaning
+N1	kanji	1035	鮎	on-yomi	on-yomi "デン ネン ナマ" is garbage (鮎 is a kokuji-like character; kun あゆ); English gloss "freshwater trout, smelt" is inexact (sweetfish / ayu)
+N1	kanji	1048	芙	on-yomi	on-yomi empty; should be フ
+N1	kanji	1077	嗣	on-yomi	on-yomi empty; should be シ
+N1	kanji	1080	絢	on-yomi	on-yomi truncated "ケ"; should be ケン
+N1	kanji	1084	抄	on-yomi	on-yomi truncated "ショ"; should be ショウ
+N1	kanji	1101	舜	explainer	Tanos English gloss "type of morning glory, rose of Sharon, althea" is wrong for 舜 (the sage-king Shun / the flower is 蕣); Japanese follows the real meaning
+N1	kanji	1159	竣	kun-yomi	kun-yomi "わらわ わらべ おわ.る" contains readings of 童; only おわ.る belongs to 竣
+N1	kanji	1161	吏	on-yomi	on-yomi empty; should be リ
+N1	kanji	1182	瑚	explainer	Tanos English gloss "ancestral offering receptacle" is the ancient meaning; the modern use (珊瑚 = coral) is what the Japanese explains
+N1	kanji	1221	璃	on-yomi	on-yomi empty; should be リ
+N1	vocabulary	7	愛憎	reading	reading あいにく belongs to 生憎; 愛憎 is あいぞう
+N1	vocabulary	29	灰	vocab	あく in this sense is normally written 灰汁
+N1	vocabulary	52	他人	reading	reading あだびと is an archaic reading; explainer uses common たにん meaning
+N1	vocabulary	122	伊井	vocab	headword 伊井 looks wrong (伊 alone = Italy); reading いい and English 'that one, Italy' do not match
+N1	vocabulary	174	位地	vocab	headword looks like a typo for 位置
+N1	vocabulary	180	一定	reading	reading いちじょう is rare/archaic; common reading and the explainer meaning are いってい
+N1	vocabulary	274	甘い	vocab	うまい is normally written 旨い/美味い; 甘い is あまい (explainer follows reading うまい)
+N1	vocabulary	401	弟	reading	reading おと is archaic (as in 弟姫); common reading is おとうと, which the explainer example uses
+N1	vocabulary	432	重なる	reading	reading おもなる means 'main' (主なる); 重なる is normally かさなる; English gloss 'main, principal, important' belongs to おもなる
+N1	vocabulary	572	金庫	reading	reading かねぐら (金蔵/provider of funds) differs from usual きんこ; explainer follows きんこ
+N1	vocabulary	573	予言	reading	reading かねごと is rare; usual reading is よげん, which the explainer follows
+N1	vocabulary	821	木綿	reading	reading きわた (kapok/cotton wadding) differs from usual もめん; explainer example uses もめん
+N1	vocabulary	1001	溝	explainer	Tanos English "10^38 ... hundred undecillion (American)" is the Western reading; Japanese 溝 is 10^32
+N1	vocabulary	1030	控除	vocab	English "subsidy, deduction": 控除 is deduction; "subsidy" is wrong
+N1	vocabulary	1070	焦げ茶	vocab	English "black tea" is wrong; 焦げ茶 = dark brown
+N1	vocabulary	1149	強気	reading	Reading ごうぎ does not fit 強気 (つよき/ごうき); English "great, grand" matches 豪気/剛毅 ごうぎ, so headword and gloss disagree
+N1	vocabulary	1208	作物	explainer	Tanos English "literary work" matches reading さくぶつ; the common meaning (crops) is さくもつ
+N1	vocabulary	1518	地形	reading	Reading じぎょう is wrong; 地形 is ちけい
+N1	vocabulary	1714	前	reading	Reading せん for 前 is unusual (ぜん/まえ); possibly 先 or a compound reading
+N1	vocabulary	1819	徐々	vocab	Headword 徐々 given reading そろそろ; 徐々 is usually じょじょ (そろそろ is 徐徐/漸く rare reading)
+N1	vocabulary	1895	煙草	explainer	English gloss contains stray "(pt:) (n) (uk)" dictionary tags
+N1	vocabulary	1913	歎	reading	Reading たん; the word given is 歎 (verb 歎く = なげく); English "grief, sigh" fits but reading/usage unusual
+N1	vocabulary	1987	中指	reading	Reading ちゅうし is unusual for 中指; normal reading is なかゆび
+N1	vocabulary	1996	昼飯	reading	Reading ちゅうはん is unusual for 昼飯; normal reading is ひるめし
+N1	vocabulary	2022	一寸	explainer	English "(ateji) (adv int) (uk)" tags left in gloss
+N1	vocabulary	2064	途中	reading	Reading つちゅう should be とちゅう
+N1	vocabulary	2070	伝言	reading	Reading つてごと should be ことづて (伝言 is でんごん/ことづて)
+N1	vocabulary	2103	梯子	reading	Reading ていし is unusual for 梯子; normal reading is はしご
+N1	vocabulary	2127	鉄片	vocab	Headword 鉄片 with reading てっぺん; expected 天辺 (鉄片 is てっぺん only as a misprint; English "iron scraps" fits 鉄片 but not the reading)
+N1	vocabulary	2161	出切る	vocab	Headword 出切る with reading できる; expected 出来る
+N1	vocabulary	2191	丁々	vocab	Headword 丁々 with reading とうとう; expected 到頭 (丁々 is ちょうちょう/とうとう "clashing of swords")
+N1	vocabulary	2204	跡切れる	vocab	Headword 跡切れる; standard spelling is 途切れる
+N1	vocabulary	2241	幕	reading	Headword 幕 given with reading とばり; expected 帷 or 帳 (幕 is まく); English also mixes curtain/act
+N1	vocabulary	2271	取り分	vocab	Headword 取り分 with reading とりわけ; expected 取り分け
+N1	vocabulary	2272	副	vocab	Headword 副 with reading とりわけ; expected 殊更/取り分け (副 is not read とりわけ)
+N1	vocabulary	2311	土産	reading	Reading どさん for 土産; normal reading is みやげ (どさん = local product)
+N1	vocabulary	2369	平均	vocab	Headword 平均 with reading ならし; expected 均し (平均 is へいきん)
+N1	vocabulary	2392	悪い	vocab	Headword 悪い with reading にくい; expected 憎い
+N1	vocabulary	2403	二人	reading	Reading ににん should be ふたり for 二人
+N1	vocabulary	2430	熱量	explainer	English gloss "temperature" is wrong; 熱量 means quantity of heat/calories
+N1	vocabulary	2488	果ない	vocab	Headword 果ない; standard spellings are 儚い or 果無い
+N1	vocabulary	2617	左利き	explainer	English gloss "left-handedness, sake drinker" mixes two meanings; Japanese uses the first
+N1	vocabulary	2629	一筋	reading	Reading ひとすき should be ひとすじ
+N1	vocabulary	2695	不山戯る	vocab	Headword 不山戯る; standard spelling is 巫山戯る (or ふざける in kana)
+N1	vocabulary	2787	弁償	explainer	English gloss begins with stray 'next word,' (garbled) [reading: べんしょう]
+N1	vocabulary	2827	乾	reading	reading ほし for 乾 is unusual (probably 干し); headword/reading questionable [reading: ほし]
+N1	vocabulary	2849	本格	explainer	English gloss 'propriety, fundamental rules' does not match 本格 (authentic, genuine) [reading: ほんかく]
+N1	vocabulary	2880	藍褸	vocab	headword wrong; should be 襤褸 (ぼろ) [reading: ぼろ]
+N1	vocabulary	2952	三日月	reading	standard reading is みかづき (Tanos prints みかずき); English 'new moon, crescent moon' - 新月 is not 三日月
+N1	vocabulary	3035	愛でたい	vocab	headword wrong; standard writing is 目出度い / めでたい (愛でる is a different verb)
+N1	vocabulary	3150	緩やか	explainer	English gloss 'lenient' misses the main sense (gentle, gradual)
+N1	vocabulary	3437	ポーズ	explainer	English gloss 'pause' does not match ポーズ (pose); also 'hangar, hunger' style mixed glosses for ハンガー (3407)

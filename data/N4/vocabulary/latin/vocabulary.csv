@@ -1,0 +1,635 @@
+no,vocab,reading,explainer
+1,あ,あ,ah
+2,ああ,ああ,"sic, tali modo"
+3,あいさつ・する,あいさつ・する,salutare
+4,間,あいだ,spatium
+5,合う,あう,congruere
+6,あかちゃん,あかちゃん,infans
+7,上る,あがる,ascendere
+8,赤ん坊,あかんぼう,infans
+9,空く,あく,"aperiri, vacuum fieri"
+10,アクセサリー,アクセサリー,ornamentum
+11,あげる,あげる,dare
+12,浅い,あさい,"vadosus, levis"
+13,味,あじ,sapor
+14,アジア,アジア,Asia
+15,明日,あす,cras
+16,遊び,あそび,ludus
+17,集る,あつまる,congregari
+18,集める,あつめる,colligere
+19,アナウンサー,アナウンサー,nuntiator
+20,アフリカ,アフリカ,Africa
+21,アメリカ,アメリカ,America
+22,謝る,あやまる,veniam petere
+23,アルコール,アルコール,alcohol
+24,アルバイト,アルバイト,opus ad tempus
+25,安心,あんしん,solacium
+26,安全,あんぜん,securitas
+27,あんな,あんな,talis
+28,案内,あんない・する,ducere
+29,以下,いか,minus quam
+30,以外,いがい,praeter
+31,医学,いがく,medicina
+32,生きる,いきる,vivere
+33,意見,いけん,sententia
+34,石,いし,lapis
+35,いじめる,いじめる,vexare
+36,以上,いじょう,"plus quam, hoc est omne"
+37,急ぐ,いそぐ,festinare
+38,致す,いたす,(humiliter) facere
+39,いただく,いただく,(humiliter) accipere
+40,一度,いちど,semel
+41,一生懸命,いっしょうけんめい,summo studio
+42,いっぱい,いっぱい,plenus
+43,糸,いと,filum
+44,以内,いない,intra
+45,田舎,いなか,rus
+46,祈る,いのる,precari
+47,いらっしゃる,いらっしゃる,"(honorifice) esse, venire vel ire"
+48,植える,うえる,"plantare, serere"
+49,うかがう,うかがう,visitare
+50,受付,うけつけ,acceptio
+51,受ける,うける,lectionem vel examen accipere
+52,動く,うごく,moveri
+53,うそ,うそ,mendacium
+54,うち,うち,intra
+55,打つ,うつ,ferire
+56,美しい,うつくしい,pulcher
+57,写す,うつす,exscribere vel photographice depingere
+58,移る,うつる,domum mutare vel transferri
+59,腕,うで,bracchium
+60,うまい,うまい,suavis
+61,裏,うら,pars aversa
+62,売り場,うりば,locus venalis
+63,うれしい,うれしい,laetus
+64,うん,うん,(familiariter) ita
+65,運転,うんてん・する,vehere
+66,運転手,うんてんしゅ,auriga
+67,運動,うんどう・する,exercere corpus
+68,エスカレーター,エスカレーター,scala mobilis
+69,枝,えだ,"ramus, ramulus"
+70,選ぶ,えらぶ,eligere
+71,遠慮,えんりょ・する,"se continere, abstinere"
+72,おいでになる,おいでになる,(honorifice) esse
+73,お祝い,おいわい,gratulatio
+74,オートバイ,オートバイ,birota motoria
+75,おかげ,おかげ,propter
+76,おかしい,おかしい,mirus vel ridiculus
+77,億,おく,centum miliones
+78,屋上,おくじょう,tectum planum
+79,贈り物,おくりもの,donum
+80,送る,おくる,mittere
+81,遅れる,おくれる,serius venire
+82,起す,おこす,excitare
+83,行う,おこなう,facere
+84,怒る,おこる,"irasci, iratum esse"
+85,押し入れ,おしいれ,armarium in pariete
+86,お嬢さん,おじょうさん,puella nobilis
+87,お宅,おたく,(urbane) domus tua
+88,落る,おちる,cadere vel decidere
+89,おっしゃる,おっしゃる,(honorifice) dicere
+90,夫,おっと,maritus
+91,おつり,おつり,"reliquum pecuniae, residuum"
+92,音,おと,"sonus, nota"
+93,落す,おとす,deicere
+94,踊り,おどり,saltatio
+95,踊る,おどる,saltare
+96,驚く,おどろく,obstupescere
+97,お祭り,おまつり,festum
+98,お見舞い,おみまい,"aegrotum visitare, inquisitio"
+99,お土産,おみやげ,munus a peregrinatione relatum
+100,思い出す,おもいだす,reminisci
+101,思う,おもう,"putare, sentire"
+102,おもちゃ,おもちゃ,crepundia
+103,表,おもて,pars prior
+104,親,おや,parentes
+105,下りる,おりる,descendere
+106,折る,おる,frangere vel plicare
+107,お礼,おれい,gratiarum actio
+108,折れる,おれる,frangi vel plicari
+109,終わり,おわり,finis
+110,カーテン,カーテン,aulaeum
+111,海岸,かいがん,ora maritima
+112,会議,かいぎ,conventus
+113,会議室,かいぎしつ,conclave conventus
+114,会場,かいじょう,aula conventus vel locus conventus
+115,会話,かいわ,colloquium
+116,帰り,かえり,reditus
+117,変える,かえる,mutare
+118,科学,かがく,scientia
+119,鏡,かがみ,speculum
+120,掛ける,かける,suspendere
+121,飾る,かざる,ornare
+122,火事,かじ,incendium
+123,ガス,ガス,gas
+124,ガソリン,ガソリン,petrolium
+125,ガソリンスタンド,ガソリンスタンド,statio petrolii
+126,堅/硬/固い,かたい,durus
+127,形,かたち,forma
+128,片付ける,かたづける,ordinare
+129,課長,かちょう,praefectus sectionis
+130,勝つ,かつ,vincere
+131,かっこう,かっこう,species
+132,家内,かない,uxor domestica
+133,悲しい,かなしい,tristis
+134,必ず,かならず,"certe, necessario"
+135,お・金持ち,かねもち/おかねもち,dives
+136,彼女,かのじょ,"illa, amica"
+137,壁,かべ,paries
+138,かまう,かまう,"curare, referre"
+139,髪,かみ,capilli
+140,噛む,かむ,"mordere, mandere"
+141,通う,かよう,commeare
+142,ガラス,ガラス,tabula vitrea
+143,彼,かれ,"ille, amicus"
+144,彼ら,かれら,illi
+145,乾く,かわく,siccari
+146,代わり,かわり,"vicarius, alternus"
+147,変わる,かわる,mutari
+148,考える,かんがえる,considerare
+149,関係,かんけい,relatio
+150,看護婦,かんごふ,nosocoma
+151,簡単,かんたん,simplex
+152,気,き,"animus, affectus"
+153,機会,きかい,occasio
+154,危険,きけん,periculum
+155,聞こえる,きこえる,audiri
+156,汽車,きしゃ,currus vaporarius
+157,技術,ぎじゅつ,"ars, technologia, peritia"
+158,季節,きせつ,tempus anni
+159,規則,きそく,regulae
+160,きっと,きっと,certe
+161,絹,きぬ,sericum
+162,厳しい,きびしい,severus
+163,気分,きぶん,animus
+164,決る,きまる,decerni
+165,君,きみ,(familiariter) tu (a viris ad feminas dictum)
+166,決める,きめる,decernere
+167,気持ち,きもち,"sensus, animus"
+168,着物,きもの,vestis Iaponica
+169,客,きゃく,"hospes, emptor"
+170,急,きゅう,"urgens, praeceps"
+171,急行,きゅうこう,"celer, expressus"
+172,教育,きょういく,educatio
+173,教会,きょうかい,ecclesia
+174,競争,きょうそう,certamen
+175,興味,きょうみ,studium
+176,近所,きんじょ,vicinia
+177,具合,ぐあい,"condicio, valetudo"
+178,空気,くうき,"aer, atmosphaera"
+179,空港,くうこう,aeroportus
+180,草,くさ,herba
+181,くださる,くださる,(honorifice) dare
+182,首,くび,collum
+183,雲,くも,nubes
+184,比べる,くらべる,comparare
+185,くれる,くれる,dare
+186,暮れる,くれる,"obscurari, ad finem venire"
+187,君,くん,suffixum pro iuvene familiari
+188,毛,け,pilus vel pellis
+189,計画,けいかく・する,consilium capere
+190,経験,けいけん・する,experiri
+191,経済,けいざい,"res pecuniaria, oeconomia"
+192,警察,けいさつ,vigiles
+193,ケーキ,ケーキ,libum
+194,けが・する,けが・する,vulnerari
+195,景色,けしき,"prospectus, regio"
+196,消しゴム,けしゴム,gummi delebile
+197,下宿,げしゅく,hospitium
+198,決して,けっして,numquam
+199,けれど/けれども,けれど/けれども,tamen
+200,原因,げんいん,"causa, origo"
+201,けんか・する,けんか・する,rixari
+202,研究,けんきゅう,investigatio
+203,研究室,けんきゅうしつ,"conclave studii, laboratorium"
+204,見物,けんぶつ,spectaculum
+205,子,こ,puer
+206,こう,こう,hoc modo
+207,郊外,こうがい,suburbium
+208,講義,こうぎ,lectio
+209,工業,こうぎょう,industria fabrilis
+210,高校,こうこう,schola superior
+211,高校生,こうこうせい,discipulus scholae superioris
+212,工場,こうじょう,officina
+213,校長,こうちょう,praeses scholae
+214,交通,こうつう,"commercium, transitus"
+215,講堂,こうどう,auditorium
+216,高等学校,こうとうがっこう,schola superior
+217,公務員,こうむいん,minister publicus
+218,国際,こくさい,internationalis
+219,心,こころ,"nucleus, cor"
+220,御主人,ごしゅじん,(honorifice) maritus tuus
+221,故障,こしょう・する,frangi
+222,ご存じ,ごぞんじ,"notitia, familiaris"
+223,答,こたえ,responsum
+224,ごちそう,ごちそう,epulum
+225,こと,こと,"res, negotium"
+226,小鳥,ことり,avicula
+227,このあいだ,このあいだ,"nuper, recens"
+228,このごろ,このごろ,"his diebus, hodie"
+229,細かい,こまかい,"parvus, subtilis"
+230,ごみ,ごみ,quisquiliae
+231,込む,こむ,frequentari
+232,米,こめ,oryza cruda
+233,ごらんになる,ごらんになる,(honorifice) videre
+234,これから,これから,post hoc
+235,怖い,こわい,terribilis
+236,壊す,こわす,frangere
+237,壊れる,こわれる,fractus esse
+238,コンサート,コンサート,concentus
+239,今度,こんど,"nunc, proximo tempore"
+240,コンピュータ/コンピューター,コンピュータ/コンピューター,computatrum
+241,今夜,こんや,hac nocte
+242,最近,さいきん,"novissimus, hodie"
+243,最後,さいご,"ultimus, finis"
+244,最初,さいしょ,"initium, primus"
+245,坂,さか,"clivus, collis"
+246,探す,さがす,quaerere
+247,下る,さがる,descendere
+248,盛ん,さかん,"celebritas, florens"
+249,下げる,さげる,"suspendere, demittere, retrahere"
+250,差し上げる,さしあげる,(urbane) dare
+251,さっき,さっき,paulo ante
+252,寂しい,さびしい,"solus, desolatus"
+253,さ来月,さらいげつ,mensis post proximum
+254,さ来週,さらいしゅう,hebdomas post proximam
+255,サラダ,サラダ,acetaria
+256,騒ぐ,さわぐ,"strepere, excitari"
+257,触る,さわる,tangere
+258,産業,さんぎょう,industria
+259,サンダル,サンダル,solea
+260,サンドイッチ,サンドイッチ,pani farctum
+261,残念,ざんねん,"desiderium, dolor"
+262,市,し,urbs
+263,字,じ,littera
+264,試合,しあい,"certamen, ludus"
+265,仕方,しかた,modus
+266,しかる,しかる,quidam
+267,試験,しけん,examen
+268,事故,じこ,casus
+269,地震,じしん,terrae motus
+270,時代,じだい,aetas
+271,下着,したぎ,subucula
+272,支度,したく・する,parare
+273,しっかり,しっかり,"firme, constanter"
+274,失敗,しっぱい,"defectus, error"
+275,辞典,じてん,lexicon
+276,品物,しなもの,merces
+277,しばらく,しばらく,paulisper
+278,島,しま,insula
+279,市民,しみん,civis
+280,事務所,じむしょ,officium
+281,社会,しゃかい,"societas, publicum"
+282,社長,しゃちょう,praeses societatis
+283,じゃま,じゃま,"impedimentum, intrusio"
+284,ジャム,ジャム,conditum fructuum
+285,自由,じゆう,libertas
+286,習慣,しゅうかん,"consuetudo, mores"
+287,住所,じゅうしょ,"domicilium, habitatio"
+288,柔道,じゅうどう,iudo
+289,十分,じゅうぶん,satis
+290,出席,しゅっせき・する,adesse
+291,出発,しゅっぱつ・する,proficisci
+292,趣味,しゅみ,oblectamentum
+293,準備,じゅんび・する,parare
+294,紹介,しょうかい,introductio
+295,小学校,しょうがっこう,schola elementaria
+296,小説,しょうせつ,fabula longa
+297,招待,しょうたい・する,invitare
+298,承知,しょうち・する,consentire
+299,将来,しょうらい,"futurum, spes"
+300,食事,しょくじ・する,cenare
+301,食料品,しょくりょうひん,cibaria
+302,女性,じょせい,femina
+303,知らせる,しらせる,nuntiare
+304,調べる,しらべる,investigare
+305,人口,じんこう,numerus incolarum
+306,神社,じんじゃ,fanum Shinto
+307,親切,しんせつ,benignitas
+308,心配,しんぱい・する,sollicitari
+309,新聞社,しんぶんしゃ,societas ephemeridum
+310,水泳,すいえい,natatio
+311,水道,すいどう,aquae ductus
+312,ずいぶん,ずいぶん,valde
+313,数学,すうがく,"mathematica, arithmetica"
+314,スーツ,スーツ,vestimentum
+315,スーツケース,スーツケース,capsa itineraria
+316,過ぎる,すぎる,excedere
+317,すく,すく,vacuari
+318,スクリーン,スクリーン,velum
+319,凄い,すごい,ingens
+320,進む,すすむ,progredi
+321,すっかり,すっかり,prorsus
+322,すっと,すっと,"recte, subito"
+323,ステーキ,ステーキ,offa bubula
+324,捨てる,すてる,abicere
+325,ステレオ,ステレオ,stereophonicum
+326,砂,すな,arena
+327,すばらしい,すばらしい,mirabilis
+328,滑る,すべる,"labi, delabi"
+329,隅,すみ,"angulus, recessus"
+330,済む,すむ,finiri
+331,すり,すり,saccularius
+332,すると,すると,tum
+333,生活,せいかつ・する,vivere
+334,生産,せいさん・する,producere
+335,政治,せいじ,"res publica, gubernatio"
+336,西洋,せいよう,terrae occidentales
+337,世界,せかい,mundus
+338,席,せき,sedes
+339,説明,せつめい,explicatio
+340,背中,せなか,dorsum corporis
+341,ぜひ,ぜひ,omnino
+342,世話,せわ・する,curare
+343,線,せん,linea
+344,ぜんぜん,ぜんぜん,non omnino (in sententia negativa)
+345,戦争,せんそう,bellum
+346,先輩,せんぱい,senior
+347,そう,そう,vere
+348,相談,そうだん・する,consultare
+349,育てる,そだてる,"alere, educare"
+350,卒業,そつぎょう,gradus consecutio
+351,祖父,そふ,avus
+352,ソフト,ソフト,mollis
+353,祖母,そぼ,avia
+354,それで,それで,ideo
+355,それに,それに,praeterea
+356,それほど,それほど,tantum
+357,そろそろ,そろそろ,"paulatim, mox"
+358,そんな,そんな,talis
+359,そんなに,そんなに,"tantopere, ita"
+360,退院,たいいん・する,nosocomio exire
+361,大学生,だいがくせい,discipulus universitatis
+362,大事,だいじ,"gravis, pretiosus, res magni momenti"
+363,大体,だいたい,plerumque
+364,たいてい,たいてい,plerumque
+365,タイプ,タイプ,"genus, forma"
+366,大分,だいぶ,multum
+367,台風,たいふう,typhon
+368,倒れる,たおれる,collabi
+369,だから,だから,"itaque, ergo"
+370,確か,たしか,certus
+371,足す,たす,addere numerum
+372,訪ねる,たずねる,visitare
+373,尋ねる,たずねる,rogare
+374,正しい,ただしい,rectus
+375,畳,たたみ,tegeticula Iaponica
+376,立てる,たてる,erigere
+377,建てる,たてる,aedificare
+378,例えば,たとえば,exempli gratia
+379,棚,たな,pegmata
+380,楽しみ,たのしみ,gaudium
+381,楽む,たのしむ,oblectari
+382,たまに,たまに,interdum
+383,為,ため,"ut, causa"
+384,だめ,だめ,inutilis
+385,足りる,たりる,sufficere
+386,男性,だんせい,masculus
+387,暖房,だんぼう,calefactio
+388,血,ち,sanguis
+389,チェック・する,チェック・する,examinare
+390,力,ちから,"vis, potentia"
+391,ちっとも,ちっとも,nihil omnino (cum verbo negativo)
+392,ちゃん,ちゃん,suffixum pro femina familiari
+393,注意,ちゅうい,cautio
+394,中学校,ちゅうがっこう,schola media
+395,注射,ちゅうしゃ,iniectio
+396,駐車場,ちゅうしゃじょう,locus raedarum
+397,地理,ちり,geographia
+398,捕まえる,つかまえる,capere
+399,つき,つき,luna
+400,付く,つく,adhaerere
+401,漬ける,つける,"macerare, condire"
+402,都合,つごう,"condicio, opportunitas"
+403,伝える,つたえる,nuntiare
+404,続く,つづく,continuari
+405,続ける,つづける,continuare
+406,包む,つつむ,involvere
+407,妻,つま,(humiliter) uxor
+408,つもり,つもり,propositum
+409,釣る,つる,piscari
+410,連れる,つれる,ducere
+411,丁寧,ていねい,urbanus
+412,テキスト,テキスト,"textus, liber scholasticus"
+413,適当,てきとう,aptitudo
+414,できるだけ,できるだけ,quam maxime
+415,手伝う,てつだう,adiuvare
+416,テニス,テニス,teniludium
+417,手袋,てぶくろ,manicae digitales
+418,寺,てら,templum
+419,点,てん,punctum
+420,店員,てんいん,minister tabernae
+421,天気予報,てんきよほう,praedictio tempestatis
+422,電灯,でんとう,lux electrica
+423,電報,でんぽう,telegramma
+424,展覧会,てんらんかい,exhibitio
+425,都,と,metropolis
+426,道具,どうぐ,"instrumentum, medium"
+427,とうとう,とうとう,"tandem, denique"
+428,動物園,どうぶつえん,hortus animalium
+429,遠く,とおく,longinquum
+430,通る,とおる,transire
+431,特に,とくに,"praesertim, maxime"
+432,特別,とくべつ,specialis
+433,とこや,とこや,tonsor
+434,途中,とちゅう,in itinere
+435,特急,とっきゅう,currus expressus maxime (celerior quam expressus)
+436,届ける,とどける,perferre
+437,泊まる,とまる,deversari
+438,止める,とめる,sistere
+439,取り替える,とりかえる,permutare
+440,泥棒,どろぼう,fur
+441,どんどん,どんどん,magis magisque
+442,直す,なおす,"reficere, reparare"
+443,直る,なおる,reparari
+444,治る,なおる,"sanari, sanescere"
+445,中々,なかなか,admodum
+446,泣く,なく,flere
+447,無くなる,なくなる,"evanescere, perire"
+448,亡くなる,なくなる,mori
+449,投げる,なげる,iacere vel abicere
+450,なさる,なさる,(honorifice) facere
+451,鳴る,なる,sonare
+452,なるべく,なるべく,quam maxime
+453,なるほど,なるほど,nunc intellego
+454,慣れる,なれる,assuescere
+455,におい,におい,odor
+456,苦い,にがい,amarus
+457,二階建て,にかいだて,duorum tabulatorum
+458,逃げる,にげる,effugere
+459,日記,にっき,diarium
+460,入院,にゅういん・する,in nosocomium admitti
+461,入学,にゅうがく・する,in scholam vel universitatem ingredi
+462,似る,にる,similem esse
+463,人形,にんぎょう,"pupa, effigies"
+464,盗む,ぬすむ,furari
+465,塗る,ぬる,"pingere, illinere"
+466,ぬれる,ぬれる,madefieri
+467,ねだん,ねだん,pretium
+468,熱,ねつ,febris
+469,ねっしん,ねっしん,studium ardens
+470,寝坊,ねぼう,diu dormire
+471,眠い,ねむい,somnolentus
+472,眠る,ねむる,dormire
+473,残る,のこる,manere
+474,のど,のど,guttur
+475,乗り換える,のりかえる,vehiculum mutare
+476,乗り物,のりもの,vehiculum
+477,葉,は,folium
+478,場合,ばあい,casus
+479,パート,パート,ad tempus
+480,倍,ばい,duplum
+481,拝見,はいけん・する,(humiliter) inspicere
+482,歯医者,はいしゃ,dentista
+483,運ぶ,はこぶ,portare
+484,始める,はじめる,incipere
+485,場所,ばしょ,locus
+486,はず,はず,ita fieri debet
+487,恥ずかしい,はずかしい,pudens
+488,パソコン,パソコン,computatrum personale
+489,発音,はつおん,pronuntiatio
+490,はっきり,はっきり,clare
+491,花見,はなみ,spectatio florum cerasi
+492,林,はやし,"silva, silvicola"
+493,払う,はらう,solvere
+494,番組,ばんぐみ,programma televisificum vel radiophonicum
+495,反対,はんたい,oppositio
+496,ハンドバッグ,ハンドバッグ,sacculus manualis
+497,日,ひ,"dies, sol"
+498,火,ひ,ignis
+499,ピアノ,ピアノ,clavichordium
+500,冷える,ひえる,frigescere
+501,光,ひかり,lux
+502,光る,ひかる,"lucere, fulgere"
+503,引き出し,ひきだし,"loculus, extractio"
+504,引き出す,ひきだす,extrahere
+505,ひげ,ひげ,barba
+506,飛行場,ひこうじょう,aeroportus
+507,久しぶり,ひさしぶり,post longum tempus
+508,美術館,びじゅつかん,pinacotheca
+509,非常に,ひじょうに,maxime
+510,びっくり・する,びっくり・する,obstupescere
+511,引っ越す,ひっこす,domum mutare
+512,必要,ひつよう,necessarius
+513,ひどい,ひどい,taeter
+514,開く,ひらく,eventum aperire
+515,ビル,ビル,aedificium vel rationarium
+516,昼間,ひるま,"tempus diurnum, interdiu"
+517,昼休み,ひるやすみ,intermissio meridiana
+518,拾う,ひろう,"colligere, legere"
+519,ファックス,ファックス,telecopia
+520,増える,ふえる,augeri
+521,深い,ふかい,profundus
+522,複雑,ふくざつ,"complicatio, perplexitas"
+523,復習,ふくしゅう,repetitio
+524,部長,ぶちょう,praefectus sectionis
+525,普通,ふつう,"plerumque, vel currus qui in omni statione sistit"
+526,ぶどう,ぶどう,uvae
+527,太る,ふとる,pinguescere
+528,布団,ふとん,"stragula Iaponica, futon"
+529,舟,ふね,navis
+530,不便,ふべん,incommodum
+531,踏む,ふむ,calcare
+532,降り出す,ふりだす,pluere incipere
+533,プレゼント,プレゼント,donum
+534,文化,ぶんか,cultura
+535,文学,ぶんがく,litterae
+536,文法,ぶんぽう,grammatica
+537,別,べつ,diversus
+538,ベル,ベル,tintinnabulum
+539,変,へん,mirus
+540,返事,へんじ,responsum
+541,貿易,ぼうえき,commercium
+542,放送,ほうそう・する,diffundere
+543,法律,ほうりつ,lex
+544,僕,ぼく,ego (a viris dictum)
+545,星,ほし,stella
+546,ほど,ほど,modus
+547,ほとんど,ほとんど,fere
+548,ほめる,ほめる,laudare
+549,翻訳,ほんやく,translatio
+550,参る,まいる,"(humiliter) ire, venire"
+551,負ける,まける,vinci
+552,まじめ,まじめ,gravis
+553,まず,まず,primum omnium
+554,または,または,"vel, alioquin"
+555,間違える,まちがえる,errare
+556,間に合う,まにあう,tempestive adesse
+557,周り,まわり,circuitus
+558,回る,まわる,circumire
+559,漫画,まんが,pictura narrativa
+560,真中,まんなか,medium
+561,見える,みえる,conspici
+562,湖,みずうみ,lacus
+563,味噌,みそ,pasta fabarum
+564,見つかる,みつかる,inveniri
+565,見つける,みつける,invenire
+566,皆,みな,omnes
+567,港,みなと,portus
+568,向かう,むかう,obvertere se
+569,迎える,むかえる,obviam ire
+570,昔,むかし,"antiquitas, pristinus"
+571,虫,むし,insectum
+572,息子,むすこ,(humiliter) filius
+573,娘,むすめ,(humiliter) filia
+574,無理,むり,impossibilis
+575,召し上がる,めしあがる,(urbane) edere
+576,珍しい,めずらしい,rarus
+577,申し上げる,もうしあげる,"(humiliter) dicere, narrare"
+578,申す,もうす,"(humiliter) vocari, dicere"
+579,もうすぐ,もうすぐ,mox
+580,もし,もし,si
+581,もちろん,もちろん,certe
+582,もっとも,もっとも,maxime
+583,戻る,もどる,redire
+584,木綿,もめん,gossypium
+585,もらう,もらう,accipere
+586,森,もり,silva
+587,焼く,やく,"coquere, torrere"
+588,約束,やくそく,promissum
+589,役に立つ,やくにたつ,utilem esse
+590,焼ける,やける,"ardere, torreri"
+591,優しい,やさしい,benignus
+592,痩せる,やせる,macrescere
+593,やっと,やっと,tandem
+594,やはり/やっぱり,やはり/やっぱり,"ut putabam, omnino"
+595,止む,やむ,cessare
+596,止める,やめる,sistere
+597,柔らかい,やわらかい,mollis
+598,湯,ゆ,aqua calida
+599,輸出,ゆしゅつ・する,exportare
+600,輸入,ゆにゅう・する,importare
+601,指,ゆび,digitus
+602,指輪,ゆびわ,anulus
+603,夢,ゆめ,somnium
+604,揺れる,ゆれる,"quatiri, vacillare"
+605,用,よう,usus
+606,用意,ようい,praeparatio
+607,用事,ようじ,negotia
+608,汚れる,よごれる,sordidari
+609,予習,よしゅう,praeparatio lectionis
+610,予定,よてい,dispositio
+611,予約,よやく,reservatio
+612,寄る,よる,visitare
+613,喜ぶ,よろこぶ,laetari
+614,よろしい,よろしい,"(honorifice) bene, recte"
+615,理由,りゆう,ratio
+616,利用,りよう,usus
+617,両方,りょうほう,utraque pars
+618,旅館,りょかん,deversorium Iaponicum
+619,留守,るす,absentia
+620,冷房,れいぼう,aer refrigeratus
+621,歴史,れきし,historia
+622,レジ,レジ,capsa nummaria
+623,レポート/リポート,レポート/リポート,relatio
+624,連絡,れんらく,"nuntius, contactus"
+625,ワープロ,ワープロ,machina scribendi electronica
+626,沸かす,わかす,"fervefacere, calefacere"
+627,別れる,わかれる,separari
+628,沸く,わく,"fervere, calescere, excitari"
+629,訳,わけ,"significatio, ratio"
+630,忘れ物,わすれもの,res oblita
+631,笑う,わらう,"ridere, subridere"
+632,割合,わりあい,"proportio, ratio, centesima"
+633,割れる,われる,frangi
+634,泳ぎ方,およぎかた,modus natandi

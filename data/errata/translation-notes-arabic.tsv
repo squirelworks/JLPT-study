@@ -1,0 +1,181 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	صابون	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	نصف	English says half minute; 半分 is half
+N4	vocabulary	50	受付	receipt	مكتب الاستقبال	English says receipt; 受付 is the reception desk
+N4	vocabulary	266	しかる	a particular	يوبخ	English says a particular; しかる is to scold
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	يستبعد, يزيل, يحذف	"comma in ""division (x, 3)"" stands for the slash in x/3"
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	حزين, شعور مؤلم يدعو إلى البكاء	jail cell does not belong to 悲
+N3	vocabulary	63	いえ	TODO same as いいえ?	لا	English is a TODO pointing at いいえ; translated as no
+N3	vocabulary	116	命	command, decree, life, destiny	حياة, ما يلزم للعيش	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards, since then, in the future	خلف, جهة الظهر	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family, distinguished family	مالك العقار	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	حزام يلف على خصر الكيمونو	conduction band is not おび; the headword is a sash
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	نقود, معدن لامع	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	نقش, طبع	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	قماش, عجينة	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	قوة شديدة	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady, lady in waiting	قسم في مؤسسة	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	ملعب واسع	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping, serving	أوج, فترة الذروة	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	يسند من الأسفل	English gives blocked/choke senses; headword means to support from below
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	ورقة نقدية	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	ولاية, تقسيم إداري	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	925	角	horn	زاوية	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change, to be of use, to reach to	يفعل, يجعل في حالة ما	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	كائن حي	English says raw food; headword means a living thing
+N3	vocabulary	1009	そっと	face of the earth	بهدوء, دون صوت	English says face of the earth; headword means softly or quietly
+N3	vocabulary	1015	側	side, edge, third person	بقرب, بجانب	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	فقط, مجرد	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	أحيانا, نادرا	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	والآن, لفتح موضوع	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child, servant, foolishness	كيف	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	رجاء	English says copper coin; どうか is a plea
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	وعلاوة على ذلك, ما زال	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	يصبح	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	شعبية	English says sign of life; reading にんき is popularity
+N3	vocabulary	1369	能	being skilled in, nicely, properly	قدرة, مهارة	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear, put on (sword)	نعم	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag, bug	حقيبة	English adds bug beside bag; kept only bag
+N3	vocabulary	1503	無	nothing, naught, nil, zero	لا, بادئة نفي	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1528	縁	a means, e.g. of living	حافة	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	يلمس, يذكر عرضا	"English ends in a cut-off fragment "",t"""
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	تغير	English gives goblin senses; reading へんか is change
+N3	vocabulary	1709	素	prime	مادة أصل, أساس	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	يسعى, يطلب	"English ends with a dangling comma after ""to hunt (a job)"""
+N3	vocabulary	1788	来	, for (10 days), next (year)	القادم	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
+N3	vocabulary	1794	陸	six (used in legal documents)	يابسة	six in legal documents is ろく; りく is land
+N2	kanji	23	比	compare, race, ratio, Philipines	يقارن	English lists race, ratio, and misspelled Philippines; Japanese is compare only, so the gloss is compare
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	هناك	Tanos calls this a typo for duck あひる, but the Japanese master reading is あちら; gloss is there
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	يحل محل, يريح, يستبدل	English contains leftover tag markup (v5r,vi); tags dropped and the verb senses kept
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	يقطع الرأس, يقتل	English contains leftover tag markup (v5r); tag dropped
+N2	vocabulary	439	工夫	labourer, worker	تدبير, ابتكار	English labourer belongs to the reading こうふ; くふう is a device or ingenuity
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	شكرا على تعبك	"English is truncated after ""Thank you very much for your""; completed as thank you for your trouble"
+N2	vocabulary	918	せめて	offense, method of attack	على الأقل	"English ""offense, method of attack"" is wrong for せめて (belongs to 攻め手); translated the intended meaning ""at least"""
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	مواجهة, معارضة, عداء	headword 立 is a truncated entry (likely 対立); gloss kept as given
+N2	vocabulary	1030	ダム	dumb	سد	English 'dumb' is wrong for ダム (dam); translated intended meaning
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	إحصاء	English glosses are wrong for 統計 (statistics); translated intended meaning
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	يعود	English wrong for 引返す (to turn back); translated intended meaning
+N2	vocabulary	1505	ブラシ	brushy, brush	فرشاة	'brushy' is garbled; translated 'brush' only
+N2	vocabulary	1509	振り仮名	, pronunciation key	دليل القراءة	English begins with an empty first gloss; translated the remaining one
+N2	vocabulary	1537	隔てる	to be shut out	يفصل	English "to be shut out" is the wrong voice for 隔てる, which means to separate
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	يخلط, يمزج	English is a passive gloss copied from 混ざる; translated intended meaning of 交ぜる (to mix)
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	يكتشف, يلاحظ	'to be familiar' belongs to 見慣れる, not 見付ける; dropped it
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	(1) يقود, يعبر, (2) يتهرب, يختبئ, (3) يغوص (في الماء أو تحته), يذهب تحت الأرض	English truncated mid-word at 'undergroun'; completed as 'go underground'
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	صدى, صوت, يرن, يرن, يهتز	"Tanos cross-reference ""also N5116"" dropped; echo, sound, ring, and vibrate kept"
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	يفعل, يغير, يصنع, منفعة, رفاه, يكون ذا نفع, يصل إلى, يحاول, يمارس, تكلفة, يعمل ك, جيد, ميزة, كنتيجة	"English cuts off after ""as a re""; completed as ""as a result"""
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	يثقب, 8 وثلث رطل, يخترق, يسند	"Garbled weight ""8 1, 3lbs""; read as 8 1/3 pounds"
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	عشرية, فترة عشرة أيام, موسم (لمنتجات معينة)	"English cuts off inside ""season (for specific products"""
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	مضبوط, متشابه, متساو, من صنف مشابه	"English cuts off after ""similar variety of"""
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	شارع, حي, بلدة, أداة عد للبنادق, أدوات, أوراق أو قطع من شيء, عدد زوجي, رابع رمز تقويمي	"English cuts off after ""4th calendar sig"""
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	يتبع, رغم, رغم, حين, أثناء, كلاهما, كل, يطيع, يخضع ل, يمتثل, تحت رحمة (الأمواج)	"English cuts off inside ""at the mercy of (the wave"""
+N1	kanji	543	雷	thunder, lightening bolt	رعد, صاعقة	Tanos spells lightning as lightening
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	حذاء, أحذية, جزمة, يلبس (في القدمين)	"English cuts off inside ""put on (the feet"""
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	سكن, نزل, فيلا, جناح شاي	Tanos spells pavilion as pavillion
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	رين, عشر سن, عشر بو	"Garbled fractions ""1, 10sen, 1, 10bu""; read as 1/10 sen and 1/10 bu"
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	صفقة, سبب, تهمة, شبهة, نقطة, حساب, نقاء, صادق, سعر منخفض, رخيص, مستريح, قانع, مسالم	"English cuts off after ""peacef"""
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	أرز, خشب الصندل, شجرة المغزل	Tanos spells sandalwood as sandlewood
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	يدخل, يصعد, يرتفع, يتسلق, يتقدم, يرتفع قيمة, يرقى, يتحسن	"English truncated after ""to call on,"" (trailing comma, object missing); translated the complete items only"
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	يجمع, يواجه, يوحد, يكون مقابلا, يجمع, يربط, يجمع, يخلط, يطابق	"English truncated after the final dangling ""to""; dropped the dangling ""to"""
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	ليس جدا, ليس كثيرا, باق, بقية, بقية, فائض, رصيد, إفراط	"English truncated mid-word (""rema""); dropped the fragment"
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	يلتوي, ينحرف, ينحرف, يكون معوجا, يتشوه, ينثني, يميل, ينحرف, يكون منحرفا	"English truncated mid-word (""perv""); completed as ""perverse"" (乖僻) using the Japanese explainer (心がひねくれる)"
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	تفاصيل, القصة كاملة, تسلسل الأحداث, تفاصيل, كيف بدأ, كيف صارت الأمور هكذا	"English truncated at ""2. c""; translated sense 1 only and dropped the cut-off sense 2"
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	يدق (مثل مسمار أو وتد), يكرس نفسه, يطلق في, يحطم, يرمي في	"English truncated mid-word (""to cast int""); dropped the fragment"
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	يكون رطبا, يكون نديا, يبتل, يربح من, يسقى, يتلقى منافع, يحابي, يسحر	"English truncated mid-word (""t""); dropped the fragment"
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	1. الجزء الأعلى, المجرى الأعلى, الجانب الأيسر (من المسرح), 2. ماهر (في المقارنة فقط), براعة	"English truncated at ""dexterity (on""; kept ""dexterity"", dropped the cut-off parenthetical"
+N1	vocabulary	336	お出でになる	to be	يذهب, يأتي, يكون	"English truncated to a bare ""to be"" (cut off); translated the intended meaning (honorific of 行く/来る/いる) using the Japanese explainer"
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	يمتلئ رهبة, يشعر بالصغر, يندهش, يفاجأ, يرتبك, يأسف	"English truncated mid-word (""to b""); dropped the fragment"
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	1. غريب, طريف, أنيق, أنيق, حار, شاذ, ظريف, لذيذ, رومانسي, 2. ثان في الرتبة	"English truncated at ""second sign of the""; translated ""2nd in rank"" only and dropped the cut-off phrase"
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	ينشر, يطبع, ينشر (مقالا), يعلق, يعلق, يرفع, يرفع (شراعا), يطفو	"English truncated at ""to float (a""; kept ""to float"" and dropped the cut-off parenthetical"
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	يميل نحو, ينحرف, يترنح, يميل, ينزع إلى, يتجه نحو, يكون عرضة لـ	"English truncated after a final dangling ""to""; dropped it"
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	يميل, يميل, يثني, يتكئ, يميل, يميل, ينحرف, يركز على, يدمر (بلدا)	"English truncated after a final dangling ""to""; dropped it"
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	بالكاد, بصعوبة, ينجح بالكاد في فعل شيء	"English truncated mid-word (""st"" = something); completed as ""something"""
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	يحل محل, يريح, يستبدل, يتبادل, يتبادل الأماكن	"English truncated after a final dangling ""to take""; dropped it"
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	تاج, إكليل, أول, أفضل, لا نظير له, قبعة, تسمية, تعيين, بدء عند البلوغ	"English truncated mid-word (""top character ra"", presumably radical); dropped the fragment"
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	دمج, اتحاد, اندماج, توحيد, اندماج, تحالف, اندماج, ضم, انتساب, إدماج	"English truncated mid-word (""incorpor""); completed as ""incorporation"" (并入)"
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	تردد, خجل, شعور بالقيد, خوف من إزعاج شخص, تحفظ على فعل شيء	"English truncated mid-word (""someth""); completed as ""something"""
+N1	vocabulary	744	気品	aroma	تهذيب, وقار	"English ""aroma"" is wrong for the headword (気品 = refinement, dignity); translated the intended meaning from the Japanese explainer (上品で気高い感じ)"
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	1. يقود, يعبر, 2. يتهرب, يختبئ, 3. يغوص (في الماء أو تحته), يذهب تحت الأرض	"English truncated mid-word (""undergro""); completed as ""underground"" (潜入地下)"
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	يلف, يغلف, يلف, يحشو, يعبئ, يربط, يغطي, يلبس	"English truncated mid-word (""to dress i""); completed as ""to dress in"" (穿戴)"
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	10^38, مئة أونديسيليون (أمريكي), مئة سكستليون (بريطاني)	English gives the meaning of the numeral 溝 (10^38), not the common sense 'ditch'; translated as given
+N1	vocabulary	1070	焦げ茶	black tea	بني غامق	English 'black tea' is wrong for 焦げ茶 (dark brown); translated the intended meaning 'dark brown'
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	يتحمل, يصمد, يصبر, يطيق, يسند, يقاوم, يقاوم, يواجه, يكون صالحا لـ	English truncated at source (ends 'to be fit for, t'); translated the visible part
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	يتحمل, يصمد, يصبر, يطيق, يسند, يقاوم, يقاوم, يواجه, يكون صالحا لـ	English truncated at source (ends 'to be fit for, t'); translated the visible part
+N1	vocabulary	1149	強気	great, grand	واثق, جريء	English great/grand does not match 強気; gloss is confident, bold
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	تشغيل, تجدد, إنعاش, عودة إلى الحياة, ولادة جديدة, تناسخ, نجاة بأعجوبة, استصلاح, إعادة تدوير	English truncated at source (ends 'reclamation, r'); translated the visible part and guessed 'recycling' for the cut-off word 'r...'
+N1	vocabulary	1208	作物	literary work	عمل أدبي	English 'literary work' is an unusual sense of 作物 (usual: crops, per Japanese master); translated as given
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	يتفوق, يفوق, يصبر, يبقي (المطر) خارجا, يدرأ, يتجاوز, ينجو, يتحدى	English truncated at source (ends 'to defy, t'); translated the visible part
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	1. أنيق (ملابس), رائع, هالة رجولة مهذبة, 2. قابض, عابس, مر (المذاق)	English truncated at source (ends with a dangling '3'); translated the visible part
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	الذهاب إلى الشركة	"English ""arrival (in a country at work etc.)"" is garbled; 出社 is going to the office"
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	نظام, تنظيم, أمر إمبراطوري, قوانين, تنظيم, سيطرة, حكومة, قمع, كبح, إمساك	English truncated at source (ends 'holdin'); translated as 'holding' -> 掌握
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	يتحمل, يصمد, يصبر, يطيق, يسند, يقاوم, يقاوم, يواجه, يكون صالحا لـ	"English truncated mid-word (""to be fit for, t""); completed as ""适合于，值得"" (to be fit for, to be worth) from the pattern of the same Tanos entry"
+N1	vocabulary	1873	館	1. mansion, small castle	1. قصر, قلعة صغيرة	"English begins with a stray list number ""1.""; kept as given, headword 館 read たち means mansion/small castle"
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	تبغ, سجائر	English contains dictionary tags (pt:) (n) (uk); tags dropped, tobacco and cigarettes kept
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	يحفظ, يصون, يمسك, يحتفظ, يحافظ, يسند, يدعم, يدوم, يصبر	"English truncated mid-word (""to keep we""); completed as ""保持良好"" (to keep well) – a guess, Japanese explainer only says to keep a state"
+N1	vocabulary	1911	誰	adjectival suffix for a person	من	"English ""adjectival suffix"" does not fit 誰 read たれ, which is who"
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	يتدلى, يتدلى, يسقط, يخفض, يسحب لأسفل, يتدلى, يرتخي, يقطر, ينز, يسيل, يترك	"English truncated (""to leave""), probably cut off (to leave behind...); translated as given"
+N1	vocabulary	1993	中腹	irritated, offended	غاضب, مستاء	"English gloss ""irritated, offended"" does not match headword 中腹 (mountainside) but matches the reading ちゅうっぱら (中っ腹); translated as given"
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	لحظة, وقت قصير, هنيهة, قليلا, إلى حد ما, بسهولة, بيسر, إلى حد ما	"English truncated mid-word (""rath""); completed as 相当 (rather)"
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	يصنع, يخلق, يصنع, يحرر, يكتب, يؤلف, يبني, يسك, يزرع, ينظم	"English truncated mid-word (""to org""); completed as 组织 (to organize)"
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	يسند, يتصلب, يشتد, يدفع (خصمه), يتمسك (برأيه), يصر	"English truncated (""to in""); completed as 坚持 (to insist), a guess"
+N1	vocabulary	2127	鉄片	iron scraps	القمة	English iron scraps fits the characters 鉄片, but the reading てっぺん is the top
+N1	vocabulary	2272	副	especially, above all	خصوصا, فوق كل شيء	English fits the reading とりわけ but not the headword 副 (vice-, assistant); translated as given
+N1	vocabulary	2273	蕩ける	to be enchanted with	يذوب, ينتشي	"English gives only ""enchanted""; Japanese also means to melt, so both senses are kept"
+N1	vocabulary	2430	熱量	temperature	كمية الحرارة	English temperature is wrong for 熱量, which is quantity of heat
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	يصعد, يشرع في, يدخل (سيارة), يشحن (ركابا), يجهز (سفينة)	"English truncated mid-word (""to help (someone) int""); completed as 进入…… (into ...)"
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	يمزق, يقشر, ينزع, يجرد, يسلخ, يسلخ, يخلع, يحرم من, يفصل	"English truncated (""to detach, t""); completed with 取下 (to take off), a guess"
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	ينبثق, يثب, يرتد, يتحفز, يتشجع, ينشط, يكرم نفسه	"English truncated mid-word/at limit (""to treat oneself to, to""); last item completed as 慷慨掏钱 (to pay generously), a guess"
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	يدخل, يدخل, يناسب, يكون صالحا لـ, يناسب, يقع في, ينغمس في, يخدع	"English truncated (""to be deceived, to be""); last item completed as 成为, a guess"
+N1	vocabulary	2573	倍率	diameter, magnification	نسبة التكبير, تكبير	English diameter is not a sense of 倍率; gloss is magnification ratio
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	1. يعلق (شيئا) على (شيء), يلقي (ملابس), 2. يعلق, يمسك, يوقع, يوقع	"English truncated mid-word (""to ensnar""); completed as 诱骗 (to ensnare/entrap)"
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	تعويض, تعويض, تعويض, سداد	next word is a stray fragment, dropped; rest translated
+N1	vocabulary	2911	不味い	...ugly, unskilful, awkward, bungling, unwise, untime	غير مستساغ, غير سار (طعم أو مظهر أو موقف), قبيح, غير ماهر, أخرق, مرتبك, غير حكيم	"English truncated mid-word (""untime""); translated as ""untimely"""
+N1	vocabulary	3030	召す	...to buy, to eat, to drink, to catch (a	يدعو, يستدعي, يلبس, يرتدي, يأخذ (حماما), يركب, يشتري, يأكل, يشرب	"English truncated mid-parenthesis ""(a""; completed as ""(a cold)"" from the sense of 風邪を召す"
+N1	vocabulary	3046	申し出る	...to come forward with informati	يبلغ, يقول, يقترح, يقدم, يطلب, يقدم عرضا, يتقدم بمعلومات	"English truncated mid-word (""informati""); translated as ""information"""
+N1	vocabulary	3079	催す	...to feel (sick	يعقد (اجتماعا), يقدم (عشاء), يشعر, يظهر علامات, تظهر عليه أعراض, يشعر (بالمرض)	"English truncated mid-parenthesis ""(sick""; completed as ""(sick)"""
+N1	vocabulary	3120	遣る	...to dispatch (a letter	يفعل, يمارس الجنس, يقتل, يعطي (للأدنى أو الحيوانات إلخ), يرسل (رسالة)	"English truncated mid-parenthesis ""(a letter""; completed as ""(a letter)"""
+N2	vocabulary	15	挙げる	to raise, to fly	يرفع, يذكر	"English ""to fly"" is wrong for 挙げる; gloss is to raise, to cite"
+N2	vocabulary	269	拡張	expansion, extension, enlargement, escape (ESC)	توسيع, تمديد, تكبير	English escape (ESC) is a keyboard-key sense that does not belong; dropped
+N2	vocabulary	278	火口	a burner, origin of a fire	فوهة بركان	English burner/origin of a fire does not match 火口 read as a volcanic crater
+N2	vocabulary	319	仮名	(n) alias, pseudonym, pen name	حروف كانا	English alias/pseudonym belongs to かめい; かな is kana letters
+N2	vocabulary	348	間隔	space, interval, SPC	فراغ, فاصل	English SPC is a keyboard-key tag; dropped
+N2	vocabulary	448	くるむ	to be engulfed in, to be enveloped by, to wrap up	يلف	"English passive ""be engulfed"" is copied from 包まれる; くるむ means to wrap"
+N2	vocabulary	563	ごちそうさま	feast	شكرا على الوجبة	"English ""feast"" is too narrow; ごちそうさま is thanks for the meal"
+N2	vocabulary	584	コレクション	(1) collection, (2) correction	مجموعة مقتنيات	English lists correction beside collection; correction dropped
+N2	vocabulary	591	コンセント	(1) consent, (2) concentric	مقبس كهربائي	English consent/concentric is wrong for コンセント, which is an electrical outlet
+N2	vocabulary	738	重点	important point, lay stress on, colon, emphasis	نقطة مهمة, يضع التركيز, تأكيد	English colon does not belong among the senses of 重点; dropped
+N2	vocabulary	1034	だらしない	slovenly, loose, a slut	مهمل, فضفاض	"English ""a slut"" does not belong; slovenly and loose kept"
+N2	vocabulary	1122	努める	(1) to serve, to fill a post, to serve under, to work (for)	يجتهد	"English ""to serve, to fill a post"" is copied from 務める; 努める means to endeavor"
+N2	vocabulary	1678	目下	at present, now	أدنى مرتبة	"English ""at present, now"" is もっか; めした is of lower rank"
+N2	vocabulary	1787	ランチ	launch, lunch	غداء	English launch is wrong beside lunch; gloss is lunch
+N1	kanji	52	製	made in..., manufacture	صنع في, تصنيع	"English ""made in..."" is truncated; completed as made in"
+N1	kanji	135	博	Dr., command, esteem, win acclaim, Ph.D., exposition, fair	دكتور, قيادة, تقدير, ينال الإشادة, دكتوراه, معرض, مهرجان	English Dr. and Ph.D. rendered without Latin abbreviations
+N1	kanji	186	枠	frame, framework, spindle, spool, bounding-box, (kokuji)	إطار, هيكل, مغزل, بكرة, صندوق إحاطة, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	kanji	602	仰	face-up, look up, depend, seek, respect, rever, drink, take	مستلق, ينظر إلى الأعلى, يعتمد, يلتمس, يحترم, يوقر, يشرب, يأخذ	"English ""rever"" is truncated; completed as to revere"
+N1	kanji	681	賓	V.I.P., guest	شخصية مهمة, ضيف	English V.I.P. rendered as an important person
+N1	kanji	849	秦	Manchu dynasty, name given to naturalized foreigners	سلالة تشين, اسم يطلق على الأجانب المتجنسين	English Manchu dynasty is wrong for 秦, the ancient Chinese state of Qin
+N1	kanji	884	峠	mountain peak, mountain pass, climax, crest, (kokuji)	قمة جبل, ممر جبلي, ذروة, قمة, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	kanji	914	塀	fence, wall, (kokuji)	سياج, جدار, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	kanji	1093	壱	I, one	الرقم 1, واحد	"English ""I"" is the numeral one, not the pronoun"
+N1	kanji	1163	麿	I, you, (kokuji)	أنا, أنت, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	kanji	1171	匁	monme, 3.75 grams, (kokuji)	مونمه, 3.75 غرام, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	kanji	1174	凪	lull, calm, (kokuji)	هدوء, سكون, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	kanji	1225	柾	straight grain, spindle tree, (kokuji)	ألياف مستقيمة, شجرة المغزل, حرف ياباني	English (kokuji) rendered as a Japanese-made character
+N1	vocabulary	46	彼処	1. (uk) there, over there, that place, 2. (X) (col) genitals	هناك, هناك بعيدا, ذلك المكان	"English sense ""(X) genitals"" dropped; there/over there kept"
+N1	vocabulary	100	あられ	kind of cookie, cartoon character	حبات برد, حلوى أرز	English cookie/cartoon character is wrong for あられ; gloss is hail and a rice sweet
+N1	vocabulary	193	一気	drink!(said repeatedly as a party cheer)	دفعة واحدة دون توقف	"English party-cheer ""drink!"" does not match 一気, which is in one go"
+N1	vocabulary	1154	ご苦労様	Thank you very much for your....	شكرا على تعبك	"English is truncated after ""Thank you very much for your""; completed as thank you for your trouble"
+N1	vocabulary	3211	流	styleof, method of, manner of	أسلوب, طريقة, أسلوب	"English ""styleof"" is missing a space; gloss is style of, method, manner"
+N1	vocabulary	3282	アンケート	(fr:) (n) questionnaire (fr: enquete), survey	استبيان, مسح	English dictionary tags (fr:) (n) and the French source form dropped
+N1	vocabulary	3295	オーケー	OK	موافق	English OK rendered as agreement, without Latin letters
+N1	vocabulary	3307	カルテ	(de:) (n) clinical records (de: Karte)	سجل طبي	English dictionary tags (de:) (n) and the German source form dropped
+N1	vocabulary	3308	カンニング	cunning, cheat	غش, غش	English cunning is the wrong loanword sense; カンニング is cheating on a test
+N1	vocabulary	3315	クラブ	club, crab	ناد	English crab does not belong beside club; gloss is a club
+N1	vocabulary	3362	ゼリー	1. jelly, 2. Jerry	هلام	"English ""Jerry"" is not a sense of ゼリー; gloss is jelly"
+N1	vocabulary	3371	タイムリー	timely, run-batted-in (baseball), RBI	في الوقت المناسب, ضربة تسجل نقطة (بيسبول)	English RBI is a Latin abbreviation of the baseball sense already translated
+N1	vocabulary	3407	ハンガー	hangar, (coat) hanger, hunger	علاقة ملابس	English hangar and hunger do not match ハンガー, which is a coat hanger
+N1	vocabulary	3410	バット	bat, vat	مضرب	English vat does not belong beside bat; gloss is a baseball bat
+N1	vocabulary	3420	ファン	fan, fun	معجب	English fun does not belong beside fan; gloss is a fan (admirer)
+N1	vocabulary	3423	フォーム	foam, form	شكل, نموذج	English foam is wrong; フォーム is a form or a blank
+N1	vocabulary	3432	ペア	pair, pear	زوج	English pear does not belong beside pair; gloss is a pair
+N1	vocabulary	3434	ホール	hall, hole	قاعة	English hole does not belong beside hall; gloss is a hall
+N1	vocabulary	3437	ポーズ	pause	وضع	English pause is wrong for ポーズ, which is a pose

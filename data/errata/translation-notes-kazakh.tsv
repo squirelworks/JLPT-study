@@ -1,0 +1,140 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	сабын	English says Economy; せっけん is soap; Japanese meaning used
+N5	vocabulary	511	半分	half minute	жарты	English says half minute; 半分 is half; Japanese meaning used
+N4	vocabulary	50	受付	receipt	қабылдау орны	English says receipt; 受付 is the reception desk; Japanese meaning used
+N4	vocabulary	266	しかる	a particular	ұрысу, сөгу	English says a particular; しかる is to scold; Japanese meaning used
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	алып тастау, жою, шығарып тастау	English formula division (x, 3) is garbled (the comma stands for a slash); Japanese meaning used
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	қайғы, мұң, өкіну	jail cell does not belong to 悲; Japanese meaning used
+N3	vocabulary	63	いえ	TODO same as いいえ?	жоқ	English is a TODO pointing at いいえ; Japanese meaning used (no)
+N3	vocabulary	116	命	command, decree, life, destiny	өмір, тіршілік	command and decree belong to めい; いのち is life; Japanese meaning used
+N3	vocabulary	148	後	afterwards, since then, in the future	арт, сырт	afterwards belongs to あと; うしろ is behind; Japanese meaning used
+N3	vocabulary	205	大家	rich family, distinguished family	үй иесі, пәтер иесі	rich family belongs to たいか; おおや is a landlord; Japanese meaning used
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	белбеу	conduction band is not おび; the headword is a sash; Japanese meaning used
+N3	vocabulary	327	金	(1) gold, (2) gold general (shogi) (abbr)	ақша, металл	gold and the shogi piece belong to きん; かね is money or metal; Japanese meaning used
+N3	vocabulary	342	柄	hilt (of a sword), haft (of a dagger), handgrip	өрнек, мінез	hilt belongs to え; がら is pattern or character; Japanese meaning used
+N3	vocabulary	388	生地	birthplace	мата, қамыр	birthplace does not match きじ, which is cloth or dough; Japanese meaning used
+N3	vocabulary	440	強力	herculean strength, mountain carrier-guide	күшті, қуатты	herculean strength belongs to ごうりき; きょうりょく is powerful; Japanese meaning used
+N3	vocabulary	442	局	court lady, lady in waiting	бөлім, мекеме	court lady belongs to つぼね; きょく is a bureau or department; Japanese meaning used
+N3	vocabulary	488	グランド	gland, grand, (electrical) ground	спорт алаңы	English lists gland, grand, and electrical ground; headword is the sports ground; Japanese meaning used
+N3	vocabulary	657	盛り	helping, serving	шарықтау, ең қуатты шақ	a serving belongs to もり; さかり is the peak or prime; Japanese meaning used
+N3	vocabulary	666	支える	to be blocked, to choke, to be obstructed	төменнен тіреу, сүйеу	English gives blocked and choke senses; ささえる means to support from below; Japanese meaning used
+N3	vocabulary	670	札	(1) token, label, (2) ticket, (3) charm	қағаз ақша, банкнот	token and charm belong to ふだ; さつ is a banknote; Japanese meaning used
+N3	vocabulary	766	州	sandbank	штат, облыс	sandbank belongs to す; しゅう is a state or province; Japanese meaning used
+N3	vocabulary	925	角	horn	бұрыш	English says horn; reading すみ is a corner; Japanese meaning used
+N3	vocabulary	927	為る	to change, to be of use, to reach to	істеу, ету	English repeats the kanji 為 senses; する means to do; Japanese meaning used
+N3	vocabulary	957	生物	raw food	тірі жан, жануар немесе өсімдік	English says raw food; せいぶつ is a living thing; Japanese meaning used
+N3	vocabulary	1009	そっと	face of the earth	ақырын, тыныш	English says face of the earth; そっと means softly or quietly; Japanese meaning used
+N3	vocabulary	1015	側	side, edge, third person	қасы, жаны	third person does not match そば, which means beside or near; Japanese meaning used
+N3	vocabulary	1082	唯	free of charge, mere, sole, only, usual, common	тек, ғана	English repeats the gloss of ただ; たった means only or merely; Japanese meaning used
+N3	vocabulary	1098	偶	even number, couple, man and wife, friend	анда-санда, сирек	even number and couple belong to ぐう; たま means occasionally; Japanese meaning used
+N3	vocabulary	1218	では	chance of going out, opportunity (to succeed), moment of departure, beginning of work	ендеше, ал	English gives senses of going out; では opens a new topic; Japanese meaning used
+N3	vocabulary	1232	どう	child, servant, foolishness	қалай	English says child, servant, foolishness; どう means how; Japanese meaning used
+N3	vocabulary	1235	どうか	copper coin	өтінемін, сұраймын	English says copper coin; どうか is a plea; Japanese meaning used
+N3	vocabulary	1300	なお	straight, mischief, ordinary, common	сонымен қатар, әлі де	English says straight, mischief, ordinary; なお means furthermore or still; Japanese meaning used
+N3	vocabulary	1326	為る	to change, to be of use, to reach to	айналу, болу	English repeats the kanji 為 senses; なる means to become; Japanese meaning used
+N3	vocabulary	1347	人気	sign of life	танымалдық, сұраныс	English says sign of life; reading にんき is popularity; Japanese meaning used
+N3	vocabulary	1369	能	being skilled in, nicely, properly	қабілет, шеберлік	nicely and properly fit よく; のう is ability; Japanese meaning used
+N3	vocabulary	1393	はい	wear, put on (sword)	иә, жарайды	English says to wear a sword; はい is yes; Japanese meaning used
+N3	vocabulary	1426	バッグ	bag, bug	сөмке	English adds bug beside bag; Japanese meaning used (bag)
+N3	vocabulary	1503	無	nothing, naught, nil, zero	жоқ, болымсыздық	zero and nil fit む; ぶ is the negative prefix, as in 無事; Japanese meaning used
+N3	vocabulary	1528	縁	a means, e.g. of living	жиек, шет	a means of living belongs to よすが; ふち is an edge; Japanese meaning used
+N3	vocabulary	1545	触れる	to touch, to be touched, to touch on a subject, to feel, to violate (law, copyright, etc.), to perceive, t	тию, әңгімеге іліктіру	English ends in a cut-off fragment; Japanese meaning used
+N3	vocabulary	1561	変化	goblin, ghost, apparition, bugbear	өзгеріс	English gives goblin senses; reading へんか is change; Japanese meaning used
+N3	vocabulary	1709	素	prime	шикізат, негіз	prime does not match もと, which is a raw material or basis; Japanese meaning used
+N3	vocabulary	1712	求める	to seek, to request, to demand, to want, to wish for, to search for, to pursue (pleasure), to hunt (a job),	іздеу, сұрау	English ends with a dangling comma; Japanese meaning used
+N3	vocabulary	1788	来	, for (10 days), next (year)	келесі	English begins with a comma and is cut off; Japanese meaning used (next, as in next year)
+N3	vocabulary	1794	陸	six (used in legal documents)	құрлық	six in legal documents is ろく; りく is land; Japanese meaning used
+N2	kanji	23	比	compare, race, ratio, Philipines	салыстыру, жарыс, арақатынас, Филиппин	Tanos spells Philippines as Philipines; country name corrected from the Japanese compare-gloss and the intended country name
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	ана жақ	English says duck (typo note for あひる); Japanese master uses this reading like あちら; Japanese meaning used
+N2	vocabulary	347	代る	(v5r, vi) to take the place of, to relieve, to be substituted for	орнын басу, алмастыру	English contains leftover tag markup (v5r,vi); Japanese meaning used
+N2	vocabulary	409	斬る	(v5r) to behead, to murder	қылышпен шабу, кесу	English contains leftover tag markup (v5r); Japanese meaning used
+N2	vocabulary	439	工夫	labourer, worker	тәсіл ойлау, тапқырлық	English gloss belongs to the reading こうふ, not くふう; Japanese meaning used
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	еңбегіңізге рахмет	English truncated mid-phrase; Japanese meaning used (thanks for your trouble)
+N2	vocabulary	918	せめて	offense, method of attack	ең болмағанда, тым болмаса	English offense and method of attack belong to 攻め手; せめて means at least; Japanese meaning used
+N2	vocabulary	1003	立	confrontation, opposition, antagonism	қарама-қайшылық, қарсы тұру	headword 立 is truncated (対立); Japanese meaning used
+N2	vocabulary	1030	ダム	dumb	бөгет, дамба	English dumb is wrong for ダム (dam); Japanese meaning used
+N2	vocabulary	1192	統計	scattering, a scatter, dispersion	статистика	English glosses scattering, not 統計; Japanese meaning used
+N2	vocabulary	1405	引返す	to repeat, to send back, to bring back	кері бұрылу, қайту	English is wrong for 引返す (to turn back); Japanese meaning used
+N2	vocabulary	1505	ブラシ	brushy, brush	щетка, қылшақ	brushy is garbled; Japanese meaning used (brush)
+N2	vocabulary	1509	振り仮名	, pronunciation key	оқу белгісі, фуригана	English begins with an empty first gloss; Japanese meaning used
+N2	vocabulary	1537	隔てる	to be shut out	арасын бөлу, ажырату	English to be shut out is the wrong voice for 隔てる; Japanese meaning used
+N2	vocabulary	1600	交ぜる	to be mixed, to be blended with	араластыру	English is a passive gloss copied from 混ざる; 交ぜる means to mix; Japanese meaning used
+N2	vocabulary	1638	見付ける	to be familiar, to discover, to detect	табу, байқау	to be familiar belongs to 見慣れる, not 見付ける; Japanese meaning used
+N2	vocabulary	1697	潜る	(1) to drive, to pass through, (2) to evade, to hide, (3) to dive (into or under water), to go undergroun	суға сүңгу, астына кіру	English truncated mid-word at undergroun; Japanese meaning used
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	жаңғырық, дыбыс, шырылдау, дірілдеу	Tanos cross-reference code N5116 left in the English; Japanese meaning used
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	істеу, жасау, пайда	English cuts off after as a re; Japanese meaning used
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	тесіп өту, соңына дейін жеткізу	Garbled weight 8 1, 3lbs; Japanese meaning used
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	маусым, он күндік мерзім	English cuts off inside season (for specific products; Japanese meaning used
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	тең, бірдей, жинақы	English cuts off after similar variety of; Japanese meaning used
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	орам, санағыш, теңесу	English cuts off after 4th calendar sig; Japanese meaning used
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	ілесу, еркіне жүру	English cuts off inside at the mercy of (the wave; Japanese meaning used
+N1	kanji	543	雷	thunder, lightening bolt	күн күркіреу, найзағай	Tanos spells lightning as lightening; Japanese meaning used
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	аяқкиім кию, бастан кешіру	English cuts off inside put on (the feet; Japanese meaning used
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	жатақхана, бірге тұратын үй	Tanos spells pavilion as pavillion; Japanese meaning used
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	рин, ұсақ ақша және ұзындық өлшемі	Garbled fractions 1, 10sen, 1, 10bu; Japanese meaning used
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	арзан, адал, таза жүрек	English cuts off after peacef; Japanese meaning used
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	майым, сандал ағашы, ғибадатханаға қайырым етуші	Tanos spells sandalwood as sandlewood; Japanese meaning used
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	жоғары шығу, жақсару	English truncated after to call on; Japanese meaning used
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	біріктіру, дәл келтіру	English truncated after a dangling to; Japanese meaning used
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	тым, артық, қалдық	English truncated mid-word (rema); Japanese meaning used
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	қисаю, бұзылу	English truncated mid-word (perv); Japanese meaning used
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	мән-жай, оқиғаның барысы	English truncated at 2. c; Japanese meaning used
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	терең кіргізу, беріле кірісу	English truncated mid-word (to cast int); Japanese meaning used
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	ылғалдану, молшылық келу	English truncated mid-word; Japanese meaning used
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	жоғарғы жақ, басымдық	English truncated at dexterity (on; Japanese meaning used
+N1	vocabulary	336	お出でになる	to be	бару, келу, болу	English truncated to a bare to be; honorific of 行く, 来る, and いる; Japanese meaning used
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	ұялу, таң қалу	English truncated mid-word (to b); Japanese meaning used
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	екінші, сәл ерекше	English truncated at second sign of the; Japanese meaning used
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	жоғары көтеру, мақсатты айқын көрсету	English truncated at to float (a; Japanese meaning used
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	қисаю, әлсіреу	English truncated after a dangling to; Japanese meaning used
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	қисайту, бар күшін салу	English truncated after a dangling to; Japanese meaning used
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	әрең, зорға	English truncated mid-word (st); Japanese meaning used
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	орнын басу, ауысу	English truncated after a dangling to take; Japanese meaning used
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	тәж, бас әшекейі	English truncated mid-word (top character ra); Japanese meaning used
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	бірігу, қосылу	English truncated mid-word (incorpor); Japanese meaning used
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	ыңғайсыздану, сақтану	English truncated mid-word (someth); Japanese meaning used
+N1	vocabulary	744	気品	aroma	сыпайылық, асылдық	English aroma is wrong for 気品; Japanese meaning used
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	астынан өту, суға сүңгу	English truncated mid-word (undergro); Japanese meaning used
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	орау, түгел жабу	English truncated mid-word (to dress i); Japanese meaning used
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	өте үлкен сан бірлігі	English gives the numeral 溝, not the common sense ditch; Japanese meaning used
+N1	vocabulary	1070	焦げ茶	black tea	қою қоңыр	English black tea is wrong for 焦げ茶; Japanese meaning used
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	шыдау, қатты сезіну	English truncated at to be fit for, t; Japanese meaning used
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	шыдау, іште ұстау	English truncated at to be fit for, t; Japanese meaning used
+N1	vocabulary	1149	強気	great, grand	сенімді, басым	English great, grand does not match 強気; Japanese meaning used
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	қайта ойнату, тірілу, қайта пайдалану	English truncated at reclamation, r; Japanese meaning used
+N1	vocabulary	1208	作物	literary work	әдеби шығарма	English literary work is the sense given by the Japanese explainer for this reading; logged because it is not the usual crop sense
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	төзу, асып түсу	English truncated at to defy, t; Japanese meaning used
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	ұстамды, тұтқыр, тұнжыраңқы	English truncated at a dangling 3; Japanese meaning used
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	жұмысқа келу	English arrival (in a country at work etc.) is garbled; 出社 is arriving at the office; Japanese meaning used
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	тәртіп, жүйе	English truncated at holdin; Japanese meaning used
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	шыдау, төзу	English truncated mid-word; Japanese meaning used
+N1	vocabulary	1873	館	1. mansion, small castle	сарай, шағын қамал	English begins with a stray list number 1.; Japanese meaning used
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	темекі, сигарет	English contains raw dictionary markup (pt:) (n) (uk); Japanese meaning used
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	сақтау, сол күйінде ұстау	English truncated mid-word (to keep we); Japanese meaning used
+N1	vocabulary	1911	誰	adjectival suffix for a person	кім	English adjectival suffix for a person does not fit 誰 (たれ, old reading of だれ); Japanese meaning used
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	салбырау, тамшылау	English truncated at to leave; Japanese meaning used
+N1	vocabulary	1993	中腹	irritated, offended	ашулану, ызалану	English matches the reading ちゅうっぱら (中っ腹), not the headword 中腹; Japanese meaning used
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	сәл, аз уақыт, бір сәт	English contains dictionary markup and is truncated at rath; Japanese meaning used
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	жасау, тұрғызу	English truncated mid-word (to org); Japanese meaning used
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	кері итеру, қасарысу	English truncated at to in; Japanese meaning used
+N1	vocabulary	2127	鉄片	iron scraps	ең биік жер, шың	English iron scraps fits 鉄片, but the reading てっぺん is the top; Japanese meaning used
+N1	vocabulary	2272	副	especially, above all	әсіресе, бәрінен бұрын	English fits the reading とりわけ, not the headword 副; Japanese meaning used
+N1	vocabulary	2273	蕩ける	to be enchanted with	жібу, елжіреу	English gives only the enchanted sense; Japanese also means to melt; Japanese meaning used
+N1	vocabulary	2430	熱量	temperature	жылу мөлшері	English temperature is wrong for 熱量; Japanese meaning used
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	көлікке міну, ішке кіру	English truncated mid-word (to help (someone) int); Japanese meaning used
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	жұлып алу, сыдыру	English truncated at to detach, t; Japanese meaning used
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	серпілу, екпін алу	English truncated after to treat oneself to, to; Japanese meaning used
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	дәл кіру, берілу	English truncated at to be deceived, to be; Japanese meaning used
+N1	vocabulary	2573	倍率	diameter, magnification	ұлғайту еселігі, конкурс коэффициенті	English diameter is not a meaning of 倍率; Japanese meaning used
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	іліп қою, ілу	English truncated mid-word (to ensnar); Japanese meaning used
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	өтемақы, залалды өтеу	next word is a stray fragment; Japanese meaning used
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	дәмсіз, орынсыз	English truncated mid-word (untime); Japanese meaning used
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	шақыру, кию, жеу	English truncated inside to catch (a; honorific of call, wear, and eat; Japanese meaning used
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	өз ұсынысын айту	English truncated mid-word (informati); Japanese meaning used
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	өткізу, сезіну	English truncated inside to feel (sick; Japanese meaning used
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	істеу, беру	English truncated inside to dispatch (a letter; Japanese meaning used
+N5	vocabulary	57	一日	first of the month	бір күн	English says first of the month; reading いちにち is one full day (ついたち is the first); Japanese meaning used
+N5	vocabulary	106	伯父/叔父	grandfather, male senior citizen	ата, қарт ер адам	headword 伯父/叔父 means uncle, but the reading おじいさん and the Japanese explainer are grandfather; Japanese meaning used
+N5	vocabulary	559	ポスト	post	пошта жәшігі	English post does not give the mailbox sense of ポスト; Japanese meaning used
+N5	vocabulary	54	忙しい	busy, irritated	бос емес	irritated does not belong to 忙しい; Japanese meaning used
+N3	vocabulary	1450	バン	bun, van (caravan), VAN (value-added network)	жүк фургоны	English lists a bun and a value-added network; Japanese meaning is a boxy cargo van
