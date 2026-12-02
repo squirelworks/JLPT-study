@@ -68,7 +68,11 @@ All files are UTF-8, tab-separated, with this header:
 
 ## Reviewer notes (Japanese polish pass)
 
-`review-notes-japanese.tsv` lists further suspected problems in the Tanos headwords, readings and English glosses that were found while reviewing every Japanese explainer. Columns: `level  section  row  headword  column  problem` (`row` is again the entry number `no`). These are pointers for a human reviewer, not verified corrections; the repository still holds the published value unless an existing errata file says otherwise.
+`review-notes-japanese.tsv` lists further suspected problems in the Tanos headwords, readings and English glosses that were found while reviewing every Japanese explainer. Columns: `level  section  row  headword  column  problem` (`row` is again the entry number `no`). These are pointers for a human reviewer, not verified corrections; the repository still holds the published value unless an existing errata file says otherwise. All 293 are judgement calls (non-standard headwords such as 明い, readings that do not fit, glosses that belong to another word, kanji with a missing or odd on-yomi), so none has been applied; each one gives its entry the `*` mark in the PDFs. By level and section: N5 vocabulary 5, N4 vocabulary 5, N3 vocabulary 35, N3 kanji 127, N2 vocabulary 12, N2 kanji 13, N1 vocabulary 52, N1 kanji 44. `column` is the flagged cell (`explainer` means the Tanos English gloss); `reading/explainer` marks two rows where both are affected.
+
+## Repairs to our own text
+
+Mechanical repairs to translations (our text, not Tanos text) are not errata rows; they are recorded in the git history and in the pull request. The only ones so far (#16 second pass): two zero-width spaces removed from Kazakh N2 kanji 90, and a double space removed from Korean N1 kanji 975. The Japanese master was checked for outer or double spaces, invisible and broken characters, full-width letters in headwords and readings, non-kana in readings and on-yomi/kun-yomi cells, and markup; nothing needed repair (the Tanos dashes and dots are untouched).
 
 ## Translation notes
 
