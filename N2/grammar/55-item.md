@@ -1,15 +1,18 @@
 # さしつかえない
 
-**Meaning:** No problem / it's fine.
+**Meaning:** No problem; it’s fine; no objection.
 
 **Formation:** さしつかえない
 
 **Notes:**
-- Absence of issue.
+- Used to say that something is acceptable or causes no trouble.
+- Formal / polite.
 
 **Examples:**
-- これでさしつかえません。 — This is fine / no problem.
+- こちらでさしつかえありません。 — It’s fine with me.
+- 明日でもさしつかえないです。 — Tomorrow is no problem.
+- 使ってさしつかえなければどうぞ。 — Please use it if it doesn’t cause any trouble.
 
-**Related:** 
+**Related:** 差し支えない, 問題ない.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

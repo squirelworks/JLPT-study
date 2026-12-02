@@ -1,15 +1,18 @@
 # たちまち
 
-**Meaning:** Instantly / immediately.
+**Meaning:** Immediately; in no time; instantly.
 
-**Formation:** たちまち
+**Formation:** たちまち + Verb
 
 **Notes:**
-- Speed of change or action.
+- Indicates that something happens very quickly.
+- Often for sudden changes or rapid progress.
 
 **Examples:**
-- たちまち寝てしまった。 — I fell asleep instantly.
+- たちまち売り切れた。 — It sold out in no time.
+- たちまち人気が出た。 — It became popular immediately.
+- たちまち暗くなった。 — It got dark instantly.
 
-**Related:** 
+**Related:** すぐに, あっという間に.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

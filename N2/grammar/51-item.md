@@ -1,15 +1,18 @@
 # それにしても
 
-**Meaning:** Even so / nevertheless.
+**Meaning:** Even so; nevertheless; still.
 
-**Formation:** それにしても
+**Formation:** それにしても + Sentence
 
 **Notes:**
-- Concession after a previous statement.
+- Expresses surprise or mild criticism despite acknowledging a situation.
+- Similar to それにしても in casual speech.
 
 **Examples:**
-- 雨だけれど、それにしても行きます。 — It's raining, but even so I'll go.
+- それにしても遅すぎる。 — Even so, it’s too late.
+- 忙しいのはわかるが、それにしても連絡がない。 — I understand you’re busy, but still, there’s no contact.
+- それにしてもよくできたね。 — Even so, you did well.
 
-**Related:** 
+**Related:** それでも, それにしても.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

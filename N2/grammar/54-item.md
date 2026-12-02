@@ -1,15 +1,18 @@
 # かねる
 
-**Meaning:** Cannot / be unable to (formal).
+**Meaning:** Hesitate to; be reluctant to; find it hard to.
 
-**Formation:** Verb (ます-stem) + かねる
+**Formation:** Verb-stem + かねる
 
 **Notes:**
-- Formal inability.
+- Expresses difficulty or reluctance in doing something.
+- Often used in polite refusals or when something is hard to accept.
 
 **Examples:**
-- 応じかねます。 — I cannot respond.
+- その提案は受け入れかねます。 — I’m afraid I can’t accept that proposal.
+- 彼の意見には賛成しかねる。 — I find it hard to agree with his opinion.
+- 今すぐ答えることはできかねます。 — I can’t answer right away.
 
-**Related:** できない
+**Related:** ～にくい, ～がたい.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
