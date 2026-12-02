@@ -16,14 +16,35 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 from check_disclaimer import scan
+from check_errata import check as check_errata
 from check_grammar_names import check as check_names
-from jlptbuild import PDF_INTRO, build_tree, check_grammar_json, html_document
+from jlptbuild import PDF_INTRO, build_tree, check_grammar_json, html_document, validate_tree
 
 
 class GrammarTests(unittest.TestCase):
     def test_repository_names_and_disclaimer(self):
         self.assertEqual(check_names(ROOT), [])
         self.assertEqual(scan(ROOT), [])
+
+    def test_errata_rows_match_the_entry_numbers(self):
+        self.assertEqual(check_errata(ROOT), [])
+
+    def test_errata_check_flags_a_wrong_headword_or_number(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "N5" / "vocabulary").mkdir(parents=True)
+            (root / "N5" / "vocabulary" / "vocabulary.csv").write_text(
+                "no,vocab,reading,explainer\n1,学生,がくせい,x\n2,水,みず,x\n", encoding="utf-8"
+            )
+            (root / "errata").mkdir()
+            header = "row\theadword\tcolumn\tcategory\ttanos_value\trepo_value\tnote\tstatus\n"
+            good = "-\t(summary)\tvocab\tother\t\t\tn\tfilled-by-us\n2\t水\treading\ttypo\ta\tb\tn\tas-published\n"
+            (root / "errata" / "N5-vocabulary.tsv").write_text(header + good, encoding="utf-8")
+            self.assertEqual(check_errata(root), [])
+            bad = good + "1\t水\treading\ttypo\ta\tb\tn\tas-published\n3\t水\treading\ttypo\ta\tb\tn\tas-published\n"
+            (root / "errata" / "N5-vocabulary.tsv").write_text(header + bad, encoding="utf-8")
+            errors = check_errata(root)
+            self.assertEqual(len(errors), 2, errors)
 
     def test_fixture_grammar_matches_schema_and_master(self):
         self.assertEqual(check_grammar_json(ROOT / "tests" / "fixtures"), [])
@@ -97,8 +118,8 @@ class GrammarTests(unittest.TestCase):
             root = Path(tmp)
             for level in ("N5", "N4", "N3", "N2", "N1"):
                 for section, header, row in (
-                    ("kanji", ["kanji", "on-yomi", "kun-yomi", "explainer"], ["日", "ニチ", "ひ", "x"]),
-                    ("vocabulary", ["vocab", "reading", "explainer"], ["水", "みず", "x"]),
+                    ("kanji", ["no", "kanji", "on-yomi", "kun-yomi", "explainer"], ["1", "日", "ニチ", "ひ", "x"]),
+                    ("vocabulary", ["no", "vocab", "reading", "explainer"], ["1", "水", "みず", "x"]),
                 ):
                     for lang in (
                         None,
@@ -125,10 +146,56 @@ class GrammarTests(unittest.TestCase):
             ok = subprocess.run([sys.executable, str(script), str(root)], capture_output=True, text=True)
             self.assertEqual(ok.returncode, 0, ok.stdout + ok.stderr)
             target = root / "N5" / "vocabulary" / "english" / "vocabulary.csv"
-            target.write_text("vocab,reading,explainer\n水,みずず,other\n", encoding="utf-8")
+            target.write_text("no,vocab,reading,explainer\n1,水,みずず,other\n", encoding="utf-8")
             bad = subprocess.run([sys.executable, str(script), str(root)], capture_output=True, text=True)
             self.assertNotEqual(bad.returncode, 0)
             self.assertIn("differ", bad.stdout + bad.stderr)
+
+    def test_csv_validator_checks_entry_numbers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for level in ("N5", "N4", "N3", "N2", "N1"):
+                shutil.copytree(ROOT / "tests" / "fixtures" / "N5", root / level, ignore=shutil.ignore_patterns("grammar"))
+            script = ROOT / "tools" / "validate_csv.py"
+            master = root / "N5" / "vocabulary" / "vocabulary.csv"
+            english = root / "N5" / "vocabulary" / "english" / "vocabulary.csv"
+            original = master.read_text(encoding="utf-8")
+            english_original = english.read_text(encoding="utf-8")
+            lines = original.splitlines()
+            self.assertGreaterEqual(len(lines), 3, "fixture needs at least two rows")
+            self.assertTrue(lines[1].startswith("1,") and lines[2].startswith("2,"))
+
+            # A master whose numbers skip is rejected.
+            master.write_text("\n".join([lines[0], "1," + lines[1].split(",", 1)[1], "3," + lines[2].split(",", 1)[1], *lines[3:]]) + "\n", encoding="utf-8")
+            bad = subprocess.run([sys.executable, str(script), str(root)], capture_output=True, text=True)
+            self.assertNotEqual(bad.returncode, 0)
+            self.assertIn("expected 2", bad.stdout + bad.stderr)
+            master.write_text(original, encoding="utf-8")
+
+            # A language copy that numbers a row differently from the master is rejected.
+            copy_lines = english_original.splitlines()
+            copy_lines[1] = "7," + copy_lines[1].split(",", 1)[1]
+            english.write_text("\n".join(copy_lines) + "\n", encoding="utf-8")
+            bad = subprocess.run([sys.executable, str(script), str(root)], capture_output=True, text=True)
+            self.assertNotEqual(bad.returncode, 0)
+            self.assertIn("no is '7'", bad.stdout + bad.stderr)
+            english.write_text(english_original, encoding="utf-8")
+
+            good = subprocess.run([sys.executable, str(script), str(root)], capture_output=True, text=True)
+            self.assertEqual(good.returncode, 0, good.stdout + good.stderr)
+
+    def test_fixtures_are_numbered_and_pass_the_package_validator(self):
+        errors, _warnings = validate_tree(ROOT / "tests" / "fixtures", strict=True)
+        self.assertEqual(errors, [])
+
+    def test_pdf_tables_show_the_entry_number(self):
+        from jlptbuild import csv_html
+
+        html = csv_html(ROOT / "tests" / "fixtures", "N5", "english", "kanji")
+        self.assertIn('<th class="no">#</th>', html)
+        self.assertIn('<td class="no">1</td>', html)
+        vocab = csv_html(ROOT / "tests" / "fixtures", "N5", "arabic", "vocabulary")
+        self.assertIn('<td class="no">1</td>', vocab)
 
 
 def lang_label(lang: str) -> str:

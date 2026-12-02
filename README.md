@@ -45,10 +45,12 @@ Each object has `id` (stable, shared, `n5-001` style), `pattern`, optional `read
 
 Japanese masters, written by the kanji/vocabulary work on `language-branches`:
 
-- `N#/kanji/kanji.csv` with columns `kanji`, `on-yomi`, `kun-yomi`, `explainer`
-- `N#/vocabulary/vocabulary.csv` with columns `vocab`, `reading`, `explainer`
+- `N#/kanji/kanji.csv` with columns `no`, `kanji`, `on-yomi`, `kun-yomi`, `explainer`
+- `N#/vocabulary/vocabulary.csv` with columns `no`, `vocab`, `reading`, `explainer`
 
-Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/`, `russian/`, `vietnamese/`, `greek/`, `hindi/`, `arabic/`, `kazakh/` and `mongolian/` under the same section. They must keep the same row count and the same non-explainer columns, in order. Only `explainer` changes. `tools/validate_csv.py` checks that and reports empty explainers without failing on them.
+`no` is the entry number: the row's position in the Tanos list for its level, from the basic entries to the advanced ones, counting from 1 in each level (N5 to N1 each restart). The order is Tanos' own and is not a ranking made here. The same entry has the same `no` in every language copy, and the errata files refer to entries by it. Grammar entries keep their ids (`n5-001`).
+
+Language copies live in `english/`, `chinese/`, `korean/`, `german/`, `latin/`, `russian/`, `vietnamese/`, `greek/`, `hindi/`, `arabic/`, `kazakh/` and `mongolian/` under the same section. They must keep the same row count and the same non-explainer columns (including `no`), in order. Only `explainer` changes. `tools/validate_csv.py` checks that, checks that `no` runs 1 to N, and reports empty explainers without failing on them.
 
 ## Kanji lists
 
@@ -94,6 +96,6 @@ python3 tools/generate_pdfs.py --output dist
 
 Noto Sans CJK JP is the default face for Japanese, Noto Sans CJK SC for Chinese and Noto Sans CJK KR for Korean. The package `fonts-noto-cjk` provides all three.
 
-One PDF per language, level and section. Japanese counts as a language. Filenames look like `N5-ぶんぽう-English.pdf`, `N5-かんじ-Korean.pdf` and `N5-ごい-Latin.pdf` (`ぶんぽう` grammar, `かんじ` kanji, `ごい` vocabulary). Grammar PDFs open with one cover note, then a Tanos-style table of contents taken from the Japanese master, then that language's explainers. Kanji and vocabulary PDFs have the same cover note and then rows only: kanji, on-yomi, kun-yomi, explainer, or vocab, reading, explainer.
+One PDF per language, level and section. Japanese counts as a language. Filenames look like `N5-ぶんぽう-English.pdf`, `N5-かんじ-Korean.pdf` and `N5-ごい-Latin.pdf` (`ぶんぽう` grammar, `かんじ` kanji, `ごい` vocabulary). Grammar PDFs open with one cover note, then a Tanos-style table of contents taken from the Japanese master, then that language's explainers. Kanji and vocabulary PDFs have the same cover note and then rows only: number, kanji, on-yomi, kun-yomi, explainer, or number, vocab, reading, explainer. The number is the entry number `no`, in a narrow first column.
 
 Files land in `dist/<language>/`. The same command also writes `dist/<language>.zip` containing that language's N5–N1 PDFs plus `ATTRIBUTION.txt`, which is the shape of a per-language release bundle. This repository does not create the release.

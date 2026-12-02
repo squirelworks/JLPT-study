@@ -18,7 +18,7 @@ All files are UTF-8, tab-separated, with this header:
 
 `row  headword  column  category  tanos_value  repo_value  note  status`
 
-- **row**: 1-based data row of the section CSV (the first line after the CSV header is row 1). The same row number holds the same entry in every language copy (`english/`, `chinese/`, and so on). The only row with `-` is a per-level summary line.
+- **row**: the entry number `no` of that row: its 1-based position in the Tanos list for its level (the `no` column of the section CSV, which is the first line after the CSV header counted from 1). The same number holds the same entry in the master and in every language copy (`english/`, `chinese/`, and so on). The only row with `-` is a per-level summary line. `python3 tools/check_errata.py` checks that every `row` exists and that its headword is the headword of that entry.
 - **headword**: the `vocab` or `kanji` cell of that row in the master CSV. It is checked against the master when these files are generated.
 - **column**: the cell that is flagged: `vocab`, `reading`, `kanji`, `on-yomi`, `kun-yomi`, or `explainer`. For `explainer` the Tanos value is the English gloss, and `repo_value` is the cell in the English copy. The Japanese master and the other language copies hold our own text in `explainer`.
 - **category**: see below.
@@ -55,11 +55,15 @@ All files are UTF-8, tab-separated, with this header:
 ## How to correct a row
 
 1. Decide the correct value.
-2. Edit the cell in the master CSV (`N<level>/<section>/<section>.csv`) and in the matching row of each language copy (`english/`, `chinese/`, `korean/`, `german/`, `latin/`). Only edit the column that was flagged (for `explainer`, the text in each language).
-3. Keep the row order and the row count unchanged, because the row number is the key between languages.
+2. Edit the cell in the master CSV (`N<level>/<section>/<section>.csv`) and in the entry with the same `no` in each language copy (one folder per language next to the master). Only edit the column that was flagged (for `explainer`, the text in each language).
+3. Keep the row order, the row count and the `no` column unchanged, because the entry number is the key between languages.
 4. Update or delete the line in the matching errata file. Use a new `status` such as `corrected` when you keep the line as a record.
-5. Run `python3 tools/validate_csv.py`.
+5. Run `python3 tools/validate_csv.py` and `python3 tools/check_errata.py`.
 
 ## Reviewer notes (Japanese polish pass)
 
-`review-notes-japanese.tsv` lists further suspected problems in the Tanos headwords, readings and English glosses that were found while reviewing every Japanese explainer. Columns: `level  section  row  headword  column  problem`. These are pointers for a human reviewer, not verified corrections; the repository still holds the published value unless an existing errata file says otherwise.
+`review-notes-japanese.tsv` lists further suspected problems in the Tanos headwords, readings and English glosses that were found while reviewing every Japanese explainer. Columns: `level  section  row  headword  column  problem` (`row` is again the entry number `no`). These are pointers for a human reviewer, not verified corrections; the repository still holds the published value unless an existing errata file says otherwise.
+
+## Translation notes
+
+`translation-notes-<language>.tsv` records places where the Tanos English gloss was wrong or odd and the translator followed the Japanese explainer or dropped something. Columns: `level  section  row  headword  english  translated  reason`. For `kanji` and `vocabulary`, `row` is the entry number `no`; for `grammar` it is the 1-based position of the entry in `N<level>/grammar/grammar.json` (the number in its id, `n4-005` is row 5).
