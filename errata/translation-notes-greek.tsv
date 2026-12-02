@@ -1,0 +1,135 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	σαπούνι	English says Economy; せっけん is soap
+N5	vocabulary	511	半分	half minute	μισό	English says half minute; 半分 is half
+N4	vocabulary	50	受付	receipt	γραφείο υποδοχής	English says receipt; 受付 is the reception desk
+N4	vocabulary	266	しかる	a particular	μαλώνω, επιπλήττω	English says a particular; しかる is to scold
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	αφαιρώ, αποκλείω, εξαιρώ	"comma in ""division (x, 3)"" stands for the slash in x/3; Japanese meaning is remove or exclude"
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	λυπάμαι, θλιμμένος, θρηνώ	jail cell does not belong to 悲
+N3	vocabulary	63	いえ	TODO same as いいえ?	όχι	English is a TODO pointing at いいえ; いえ is no
+N3	vocabulary	116	命	command,decree,life,destiny	ζωή	command and decree belong to めい; いのち is life
+N3	vocabulary	148	後	afterwards,since then,in the future	πίσω	afterwards belongs to あと; うしろ is behind
+N3	vocabulary	205	大家	rich family,distinguished family	σπιτονοικοκύρης	rich family belongs to たいか; おおや is a landlord
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	ζώνη κιμονό	conduction band is not おび; the headword is a sash
+N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	χρήματα, μέταλλο	gold and the shogi piece belong to きん; かね is money or metal
+N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	σχέδιο, χαρακτήρας	hilt belongs to え; がら is pattern or character
+N3	vocabulary	388	生地	birthplace	ύφασμα, ζύμη	birthplace does not match きじ, which is cloth or dough
+N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	ισχυρός, δυνατός	herculean strength belongs to ごうりき; きょうりょく is powerful
+N3	vocabulary	442	局	court lady,lady in waiting	υπηρεσία, τμήμα	court lady belongs to つぼね; きょく is a bureau or department
+N3	vocabulary	488	グランド	gland,grand,(electrical) ground	γήπεδο	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	657	盛り	helping,serving	ακμή, κορύφωση	a serving belongs to もり; さかり is the peak or prime
+N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	στηρίζω	English gives blocked or choke senses; ささえる means to support from below
+N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	χαρτονόμισμα	token and charm belong to ふだ; さつ is a banknote
+N3	vocabulary	766	州	sandbank	πολιτεία, επαρχία	sandbank belongs to す; しゅう is a state or province
+N3	vocabulary	925	角	horn	γωνία	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change,to be of use,to reach to	κάνω	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	έμβιο ον	English says raw food; headword means a living thing
+N3	vocabulary	1009	そっと	face of the earth	απαλά, αθόρυβα	English says face of the earth; headword means softly or quietly
+N3	vocabulary	1015	側	side,edge,third person	δίπλα, κοντά	third person does not match そば, which means beside or near
+N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	μόνο, μόλις	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1098	偶	even number,couple,man and wife,friend	πότε πότε, σπάνια	even number and couple belong to ぐう; たま means occasionally
+N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	λοιπόν	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child,servant,foolishness	πώς	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	παρακαλώ	English says copper coin; どうか is a plea
+N3	vocabulary	1300	なお	straight,mischief,ordinary,common	επιπλέον, ακόμη	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change,to be of use,to reach to	γίνομαι	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	δημοτικότητα	English says sign of life; reading にんき is popularity
+N3	vocabulary	1369	能	being skilled in,nicely,properly	ικανότητα	nicely and properly fit よく; のう is ability
+N3	vocabulary	1393	はい	wear,put on (sword)	ναι	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag,bug	τσάντα	English adds bug beside bag; バッグ is a bag
+N3	vocabulary	1503	無	nothing,naught,nil,zero	χωρίς, στερητικό	zero and nil fit む; ぶ is the negative prefix, as in 無事
+N3	vocabulary	1528	縁	a means, e.g. of living	άκρη, χείλος	a means of living belongs to よすが; ふち is an edge
+N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	αγγίζω, αναφέρομαι	English ends in a cut-off fragment; ふれる is to touch or to mention
+N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	αλλαγή	English gives goblin senses; reading へんか is change
+N3	vocabulary	1709	素	prime	πρώτη ύλη, βάση	prime does not match もと, which is a raw material or basis
+N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	ζητώ, αναζητώ	English ends with a dangling comma; 求める is to seek or request
+N3	vocabulary	1788	来	,for (10 days),next (year)	επόμενος	English begins with a comma and is cut off; 来 here means next
+N3	vocabulary	1794	陸	six (used in legal documents)	στεριά	six in legal documents is ろく; りく is land
+N2	kanji	23	比	compare, race, ratio, Philipines	συγκρίνω, αγώνας, αναλογία, Φιλιππίνες	Tanos spells Philippines as Philipines
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	εκεί	English says duck; the Japanese explainer uses this reading like あちら
+N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	αντικαθιστώ, αναπληρώνω	English contains leftover tag markup (v5r,vi); 代る is to take someone's place
+N2	vocabulary	409	斬る	(v5r) to behead,to murder	κόβω με σπαθί	English contains leftover tag markup (v5r); 斬る is to cut with a sword
+N2	vocabulary	439	工夫	labourer,worker	επινόηση	English gloss belongs to the reading こうふ, not くふう
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	ευχαριστώ για τον κόπο	English truncated mid-phrase; ごくろうさま thanks someone for their trouble
+N2	vocabulary	918	せめて	offense,method of attack	τουλάχιστον	English offense and method of attack belong to 攻め手; せめて is at least
+N2	vocabulary	1003	立	confrontation,opposition,antagonism	αντιπαράθεση	headword 立 is a truncated entry for 対立; Japanese meaning is confrontation
+N2	vocabulary	1030	ダム	dumb	φράγμα	English dumb is wrong for ダム (dam)
+N2	vocabulary	1192	統計	scattering,a scatter,dispersion	στατιστική	English glosses scattering; 統計 is statistics
+N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	γυρίζω πίσω	English is wrong for 引返す, which is to turn back
+N2	vocabulary	1505	ブラシ	brushy,brush	βούρτσα	brushy is garbled; ブラシ is a brush
+N2	vocabulary	1509	振り仮名	,pronunciation key	φουριγκάνα	English begins with an empty first gloss; 振り仮名 is furigana
+N2	vocabulary	1537	隔てる	to be shut out	χωρίζω	English is passive and wrong-voiced; 隔てる is to separate
+N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	αναμειγνύω	English is a passive gloss copied from 混ざる; 交ぜる is to mix
+N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	βρίσκω	to be familiar belongs to 見慣れる, not 見付ける
+N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	βουτώ, μπαίνω από κάτω	English is truncated and mixes senses; もぐる is to dive or go under
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	ηχώ, αντηχώ, ήχος	Tanos cross-reference code N5116 left in the English; Japanese meaning is echo or resound
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	κάνω, ωφελώ	"English cuts off after ""as a re""; Japanese meaning is to do or to benefit"
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	διαπερνώ, ολοκληρώνω	"Garbled weight ""8 1, 3lbs""; Japanese meaning is to pierce or carry through"
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	δεκαήμερο, εποχή	English cuts off inside the season sense; 旬 is a ten-day period or the season for something
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	ίσος, ευθυγραμμισμένος	"English cuts off after ""similar variety of""; 斉 is equal or aligned"
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	οικοδομικό τετράγωνο, μετρητικό, άρτιος	"English cuts off after ""4th calendar sig""; Japanese meaning is a block, a counter, or evenness"
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	ακολουθώ, υπακούω	"English cuts off inside ""at the mercy of (the wave""; 随 is to follow or obey"
+N1	kanji	543	雷	thunder, lightening bolt	βροντή, κεραυνός	Tanos spells lightning as lightening
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	υποδήματα, φορώ	"English cuts off inside ""put on (the feet""; 履 is footwear or to put on the feet"
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	κοιτώνας	Tanos spells pavilion as pavillion; Japanese meaning is a dormitory
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	μικρή μονάδα	"Garbled fractions ""1, 10sen, 1, 10bu""; 厘 is a small unit of money or length"
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	φθηνός, τίμιος	"English cuts off after ""peacef""; 廉 is cheap or honest"
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	ατρακτυλίδα, έβενος, δωρητής ναού	Tanos spells sandalwood as sandlewood; Japanese meaning is the spindle tree, ebony, or a temple donor
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	ανεβαίνω, βελτιώνομαι	"English truncated after ""to call on,""; 上がる is to go up or improve"
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	ενώνω, ταιριάζω	"English truncated after a dangling ""to""; 合わす is to join or match"
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	υπερβολικά, υπόλοιπο	"English truncated mid-word (""rema""); あんまり is excessively, and also a remainder"
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	στραβώνω, διαστρεβλώνομαι	"English truncated mid-word (""perv""); いがむ is to warp or be distorted"
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	πορεία, εξελίξεις	"English truncated at ""2. c""; いきさつ is the course of events"
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	καρφώνω, αφοσιώνομαι	English truncated mid-word; 打ち込む is to drive in or devote oneself
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	υγραίνομαι, ευημερώ	English truncated mid-word; 潤う is to become moist or to prosper
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	άνω πλευρά, ανώτερος	"English truncated at ""dexterity (on""; うわて is the upper side or being a cut above"
+N1	vocabulary	336	お出でになる	to be	πηγαίνω, έρχομαι, είμαι	"English truncated to a bare ""to be""; お出でになる is the honorific of go, come, or be"
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	ντρέπομαι, εκπλήσσομαι	English truncated mid-word; 恐れ入る is to feel obliged or amazed
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	δεύτερος, ιδιότροπος	"English truncated at ""second sign of the""; 乙 is second in rank, or quaint"
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	υψώνω, αναρτώ	"English truncated at ""to float (a""; 掲げる is to put up or hoist"
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	γέρνω, παρακμάζω	"English truncated after a dangling ""to""; 傾く is to incline or decline"
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	γέρνω, στρέφω	"English truncated after a dangling ""to""; 傾ける is to tilt or to devote"
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	μόλις, μετά βίας	"English truncated mid-word (""st""); 辛うじて is barely"
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	αντικαθιστώ, εναλλάσσομαι	"English truncated after a dangling ""to take""; 代わる is to take the place of"
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	στέμμα	English truncated mid-word; 冠 is a crown
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	συγχώνευση	"English truncated mid-word (""incorpor""); 合併 is a merger"
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	συστολή, ενδοιασμός	English truncated mid-word; 気兼ね is holding back out of consideration
+N1	vocabulary	744	気品	aroma	κομψότητα, αρχοντιά	English aroma is wrong for 気品, which is refinement
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	περνώ από κάτω, βουτώ	English truncated mid-word; くぐる is to pass under or dive
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	τυλίγω	English truncated mid-word; くるむ is to wrap
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	τεράστια αριθμητική μονάδα	English gives the numeral 溝, kept as the Japanese number-unit sense rather than ditch
+N1	vocabulary	1070	焦げ茶	black tea	σκούρο καφέ	English black tea is wrong for 焦げ茶 (dark brown)
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	υπομένω, με βαραίνει	"English truncated at ""to be fit for, t""; こたえる is to endure or to tell on the body"
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	συγκρατιέμαι, υπομένω	"English truncated at ""to be fit for, t""; こらえる is to bear or hold back"
+N1	vocabulary	1149	強気	great, grand	με αυτοπεποίθηση	English great, grand does not match 強気, which is confident
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	αναπαραγωγή, αναβίωση, ανακύκλωση	"English truncated at ""reclamation, r""; 再生 is playback, revival, or recycling"
+N1	vocabulary	1208	作物	literary work	λογοτεχνικό έργο	English literary work matches this reading さくぶつ; the usual 作物 sense is crops
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	αντέχω, ξεπερνώ	"English truncated at ""to defy, t""; 凌ぐ is to endure or outdo"
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	συγκρατημένος, στυφός, σκυθρωπός	"English truncated at a dangling ""3""; 渋い is tasteful, astringent, or sullen"
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	πηγαίνω στη δουλειά	English arrival in a country is garbled; 出社 is arriving at the office
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	σύστημα, καθεστώς	"English truncated at ""holdin""; 制 is a system"
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	αντέχω, υπομένω	English truncated mid-word; たえる is to endure
+N1	vocabulary	1873	館	1. mansion, small castle	αρχοντικό, μικρό κάστρο	English begins with a stray list number; たち is a mansion or small castle
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	καπνός, τσιγάρο	English contains raw dictionary markup; たばこ is tobacco or cigarettes
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	διατηρώ	English truncated mid-word; たもつ is to keep a state
+N1	vocabulary	1911	誰	adjectival suffix for a person	ποιος	English adjectival suffix does not fit 誰 (たれ), the old word for who
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	κρέμομαι, στάζω	"English truncated at ""to leave""; 垂れる is to hang or drip"
+N1	vocabulary	1993	中腹	irritated, offended	θυμωμένος	English irritated matches the reading ちゅうっぱら, not the mountainside sense of the kanji
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	λίγο, μια στιγμή	English truncated mid-word and full of tags; ちょっと is a little or just a moment
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	φτιάχνω, κατασκευάζω	English truncated mid-word; 造る is to make or build
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	στυλώνω, επιμένω	"English truncated at ""to in""; 突っ張る is to brace or to be stubborn"
+N1	vocabulary	2127	鉄片	iron scraps	κορυφή	English iron scraps fits 鉄片, but the reading てっぺん is the top
+N1	vocabulary	2272	副	especially, above all	ιδίως	English fits the reading とりわけ, not the headword 副
+N1	vocabulary	2273	蕩ける	to be enchanted with	λιώνω, γοητεύομαι	English gives only the enchanted sense; 蕩ける is to melt or be enchanted
+N1	vocabulary	2430	熱量	temperature	ποσότητα θερμότητας	English temperature is wrong for 熱量
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	επιβιβάζομαι, μπαίνω	English truncated mid-word; 乗り込む is to board or go into
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	ξεκολλώ, ξεφλουδίζω	"English truncated at ""to detach, t""; 剥がす is to peel off"
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	αναπηδώ, παίρνω φόρα	English truncated; 弾む is to bounce or grow lively
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	εφαρμόζω, απορροφιέμαι	English truncated; 填まる is to fit in or get absorbed
+N1	vocabulary	2573	倍率	diameter, magnification	μεγέθυνση, λόγος ανταγωνισμού	English diameter is not a normal meaning of 倍率
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	κρεμάω, πιάνω	"English truncated mid-word (""ensnar""); 引っ掛ける is to hang or catch"
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	αποζημίωση	next word is a stray fragment; 弁償 is compensation
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	άνοστος, δυσάρεστος	"English truncated mid-word (""untime""); まずい is bad-tasting or unfortunate"
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	καλώ, φορώ, τρώω	"English truncated inside ""(a""; 召す is an honorific for call, wear, eat, or drink"
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	προτείνω, δηλώνω	"English truncated mid-word (""informati""); 申し出る is to offer or report"
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	διοργανώνω, νιώθω	"English truncated inside ""(sick""; 催す is to hold an event or to feel"
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	κάνω, δίνω	"English truncated inside ""(a letter""; やる is to do or to give"
