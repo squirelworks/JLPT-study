@@ -16,6 +16,32 @@ PDF_INTRO = (
     "These pages use Jonathan Waller's non-cumulative lists from Tanos.co.uk (CC BY)."
 )
 
+# Attribution and licence wording (owner-approved). Used in ATTRIBUTION.txt; the same text is in
+# LICENSE, README.md, data/README.md and docs/release-notes-template.md. PDF page 1 carries the
+# short PDF_CREDIT below, not this long form.
+SOURCE_CREDIT = (
+    "Source lists: Jonathan Waller, https://www.tanos.co.uk/jlpt/ . "
+    'Licensed by the author under Creative Commons "BY" ("Use my data!", '
+    "http://www.tanos.co.uk/jlpt/sharing/, archived: "
+    "https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/ ). "
+    'The author states only "BY", without a version number; 3.0 was the current version '
+    "when the page was last updated in October 2011."
+)
+GLOSS_NOTE = (
+    "The English glosses are reproduced as published by Tanos; "
+    "the source of those glosses is not stated by the author."
+)
+OUR_LICENCE = (
+    "Our own additions (translations, errata, numbering, PDFs, layout) are licensed under "
+    "Creative Commons Attribution 4.0 International (CC BY 4.0), "
+    "https://creativecommons.org/licenses/by/4.0/ ."
+)
+# Page 1 of each PDF only (it sits under the project notice, which is PDF_INTRO).
+PDF_CREDIT = (
+    "Source lists: Jonathan Waller, https://www.tanos.co.uk/jlpt/ , licensed by the author "
+    'under Creative Commons "BY". ' + GLOSS_NOTE + " Our additions: CC BY 4.0. Details: README."
+)
+
 import argparse
 import csv
 import re
@@ -797,6 +823,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         articles.append("".join(parts))
     body = (
         f'<p class="intro" dir="ltr" lang="en">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_CREDIT)}</p>'
         f'<section class="toc"><h1>{escape(title)}</h1>'
         f"<h2>{escape(TOC_HEADING[lang])}</h2>"
         f'<table class="tocTable"><thead><tr><th class="num">#</th><th class="pat">{escape(pattern_heading)}</th>'
@@ -857,6 +884,7 @@ def table_html(
         body_rows.append(f"<tr>{cells}</tr>")
     body = (
         f'<p class="intro" dir="ltr" lang="en">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_CREDIT)}</p>'
         f"<h1>{escape(title)}</h1>"
         f"<table><colgroup>{columns}</colgroup><thead><tr>{head}</tr></thead><tbody>"
         + "".join(body_rows)
@@ -905,9 +933,10 @@ def attribution_text(lang: str, release: bool = False) -> str:
         f"{intro}"
         f"JLPT-study {label} bundle\n"
         "Levels N5 to N1. Sections: ぶんぽう (grammar), かんじ (kanji), ごい (vocabulary).\n"
-        "The lists are Jonathan Waller's non-cumulative Tanos.co.uk lists, used under CC BY.\n"
-        "Explainers in this repository are licensed CC BY 4.0.\n"
-        "Attribute Jonathan Waller / Tanos.co.uk for the lists and this repository for the explainers.\n"
+        f"{SOURCE_CREDIT}\n"
+        f"{GLOSS_NOTE}\n"
+        f"{OUR_LICENCE}\n"
+        "Credit Jonathan Waller for the source lists and this project for our additions.\n"
         f"{closing}"
     )
 

@@ -20,7 +20,9 @@ The study material will be published as PDFs, one [GitHub Release](https://githu
 
 ## Attribution and licence
 
-The kanji and vocabulary lists are from Jonathan Waller's [Tanos.co.uk JLPT Resources](https://www.tanos.co.uk/jlpt/), which he licenses under Creative Commons Attribution ("CC BY", see [his sharing page](https://www.tanos.co.uk/jlpt/sharing/)); the licence text is at [creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/). We used archived copies of his PDFs (Wayback Machine). Please credit Jonathan Waller / Tanos.co.uk when you use the lists.
+Source lists: Jonathan Waller, [https://www.tanos.co.uk/jlpt/](https://www.tanos.co.uk/jlpt/) . Licensed by the author under Creative Commons "BY" ("Use my data!", [http://www.tanos.co.uk/jlpt/sharing/](http://www.tanos.co.uk/jlpt/sharing/), archived: [https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/](https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/) ). The author states only "BY", without a version number; 3.0 was the current version when the page was last updated in October 2011. We used archived copies of his PDFs (Wayback Machine).
+
+The English glosses are reproduced as published by Tanos; the source of those glosses is not stated by the author.
 
 What this project changed in the Tanos material (CC BY asks us to say so):
 
@@ -31,4 +33,6 @@ What this project changed in the Tanos material (CC BY asks us to say so):
 
 Errors in the Tanos lists are not silently corrected: they are recorded in [`data/errata/`](data/errata/README.md) and marked in the PDFs.
 
-Our own additions (the explainers, translations, the numbering, the tools, and this repository's structure) and the repository as a whole are licensed under [CC BY 4.0](LICENSE). Credit Jonathan Waller / Tanos.co.uk for the lists and this repository for the rest.
+Our own additions (translations, errata, numbering, PDFs, layout) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/) . See [LICENSE](LICENSE). Credit Jonathan Waller for the source lists and this project for our additions.
+
+The code in `tools/` has no licence of its own in this repository. It stays under the licence statement the repository already had (CC BY 4.0 for the repository as a whole); no separate code licence has been added.

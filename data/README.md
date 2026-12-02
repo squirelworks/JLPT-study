@@ -121,7 +121,11 @@ These PDFs were retrieved from the Internet Archive (Wayback Machine) captures o
 
 Entry counts (Japanese master, N5 to N1): grammar 286, kanji 2,211, vocabulary 8,449; per level they are in `manifest.json`.
 
-Source: https://www.tanos.co.uk/jlpt/ (via Wayback Machine). The lists are licensed by their author under Creative Commons Attribution (CC BY); see the [root README](../README.md#attribution-and-licence) for what this project changed.
+Source: https://www.tanos.co.uk/jlpt/ (via Wayback Machine). Source lists: Jonathan Waller, https://www.tanos.co.uk/jlpt/ . Licensed by the author under Creative Commons "BY" ("Use my data!", http://www.tanos.co.uk/jlpt/sharing/, archived: https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/ ). The author states only "BY", without a version number; 3.0 was the current version when the page was last updated in October 2011.
+
+The English glosses are reproduced as published by Tanos; the source of those glosses is not stated by the author.
+
+Our own additions (translations, errata, numbering, PDFs, layout) are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . See the [root README](../README.md#attribution-and-licence) for what this project changed.
 
 ## Generating the PDFs
 

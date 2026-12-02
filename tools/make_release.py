@@ -6,11 +6,15 @@
 
 For each language this writes, under `<output>/<language>/`:
 
-  * the 15 PDFs: `N#-ぶんぽう-<Language>.pdf`, `N#-かんじ-<Language>.pdf`, `N#-ごい-<Language>.pdf`
-    for N5 to N1;
-  * `JLPT-study-<Language>.zip` with the 15 PDFs and an `ATTRIBUTION.txt`;
+  * the 15 PDFs: `N#-grammar-<id>.pdf`, `N#-kanji-<id>.pdf`, `N#-vocabulary-<id>.pdf` for N5 to N1,
+    where <id> is the language folder name (`japanese`, `chinese-traditional`, ...);
+  * `JLPT-study-<id>.zip` with the 15 PDFs and an `ATTRIBUTION.txt`;
   * `SHA256SUMS.txt` (`sha256sum -c` format) for the PDFs and the zip;
   * `RELEASE-NOTES.md`, filled in from `docs/release-notes-template.md`.
+
+Asset names are plain ASCII, with no spaces or parentheses (GitHub rewrites those): they use the
+language id, not the display label ("Traditional Chinese (Taiwan)"), which stays in the release
+title and notes.
 
 It refuses to run when the data does not validate, when the language is not marked complete in
 `data/manifest.json`, or when the output folder is inside the repository (PDFs are never
@@ -25,6 +29,7 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import sys
 import zipfile
@@ -51,6 +56,15 @@ TEMPLATE = REPO_ROOT / "docs" / "release-notes-template.md"
 SECTIONS = ("grammar", "kanji", "vocabulary")
 # Publication order: Japanese last, so that it is the newest release and GitHub's "latest".
 PUBLISH_ORDER = tuple(lang for lang in LANGUAGES if lang != "japanese") + ("japanese",)
+
+
+def release_pdf_name(level: str, section: str, lang: str) -> str:
+    """ASCII asset name of one release PDF, e.g. N5-grammar-chinese-traditional.pdf."""
+    return f"{level}-{section}-{lang}.pdf"
+
+
+def release_zip_name(lang: str) -> str:
+    return f"JLPT-study-{lang}.zip"
 
 
 def git_commit(root: Path) -> str:
@@ -87,6 +101,7 @@ def notes_text(lang: str, edition: str, root: Path, when: str) -> str:
     totals, _ = manifest_counts(root, lang)
     values = {
         "language": LANG_LABEL[lang],
+        "lang_id": lang,
         "native_name": LANG_NATIVE[lang],
         "tag": tag_for(edition, lang),
         "edition": edition,
@@ -110,14 +125,25 @@ def make_one(root: Path, output: Path, lang: str, edition: str, when: str) -> li
     for old in folder.glob("*"):
         if old.is_file():
             old.unlink()
-    result = build_tree(root, output, bundle=False, strict=True, languages=(lang,))
+    # The build names its PDFs with the display label and Japanese section names; build in a
+    # scratch folder and copy to the plain ASCII release names.
+    scratch = output / "_build"
+    result = build_tree(root, scratch, bundle=False, strict=True, languages=(lang,))
     if result.errors:
         return [f"{lang}: {error}" for error in result.errors]
-    expected = [pdf_filename(level, section, lang) for level in LEVELS for section in SECTIONS]
-    missing = [name for name in expected if not (folder / name).is_file()]
+    pairs = [
+        (scratch / lang / pdf_filename(level, section, lang), folder / release_pdf_name(level, section, lang))
+        for level in LEVELS
+        for section in SECTIONS
+    ]
+    missing = [source.name for source, _ in pairs if not source.is_file()]
     if missing:
         return [f"{lang}: missing {', '.join(missing)}"]
-    zip_path = folder / f"JLPT-study-{LANG_LABEL[lang]}.zip"
+    expected = [target.name for _, target in pairs]
+    for source, target in pairs:
+        shutil.copyfile(source, target)
+    shutil.rmtree(scratch, ignore_errors=True)
+    zip_path = folder / release_zip_name(lang)
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for name in expected:
             archive.write(folder / name, name)
@@ -130,7 +156,7 @@ def make_one(root: Path, output: Path, lang: str, edition: str, when: str) -> li
 
 def release_command(lang: str, edition: str, folder: Path) -> str:
     latest = "--latest" if lang == "japanese" else "--latest=false"
-    assets = f'"{folder}"/*.pdf "{folder}/JLPT-study-{LANG_LABEL[lang]}.zip" "{folder}/SHA256SUMS.txt"'
+    assets = f'"{folder}"/*.pdf "{folder}/{release_zip_name(lang)}" "{folder}/SHA256SUMS.txt"'
     return (
         f'gh release create {tag_for(edition, lang)} {assets} -R squirelworks/JLPT-study --target main '
         f'--title "JLPT study: {LANG_LABEL[lang]} ({edition})" --notes-file "{folder}/RELEASE-NOTES.md" {latest}'
