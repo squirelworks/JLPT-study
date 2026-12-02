@@ -62,3 +62,8 @@ N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to
 N3	vocabulary	1782	より	twist,ply	бусадтай харьцуулах суурийг илэрхийлэх үг	twist and ply do not fit the particle より
 N3	vocabulary	1788	来	,for (10 days),next (year)	дараагийн	English begins with a comma and is cut off; Japanese meaning is next
 N3	vocabulary	1794	陸	six (used in legal documents)	газар	six in legal documents is ろく; りく is land
+N2	kanji	23	比	compare, race, ratio, Philipines	харьцуулах, уралдаан, харьцаа, Филиппин	Tanos spells Philippines as Philipines; gloss uses the country name
+N2	kanji	54	極	poles, settlement, conclusion, end, highest rank, electric poles, very, extremely, most, highly, 10**48	туйл, суурьшил, дүгнэлт, төгсгөл, хамгийн өндөр зэрэг, цахилгаан туйл, маш, маш, хамгийн, өндөр	English numeral "10**48" is unrendered markup; that item was dropped
+N2	kanji	122	億	hundred million, 10**8	зуун сая	English numeral "10**8" is unrendered markup; Japanese meaning is one hundred million
+N2	kanji	222	秒	second (1, 60 minute)	секунд	English fraction "1, 60 minute" is garbled; Japanese meaning is one second
+N2	kanji	254	兆	portent, 10**12, trillion, sign, omen, symptoms	шинж тэмдэг, их наяд, тэмдэг, зөгнөл, шинж тэмдэг	English numeral "10**12" is unrendered markup; Japanese meaning includes one trillion and an omen
