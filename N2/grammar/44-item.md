@@ -1,15 +1,18 @@
 # ～ものですから
 
-**Meaning:** Because (explanatory, soft).
+**Meaning:** Because; since (explanatory / justifying).
 
 **Formation:** Plain form + ものですから
 
 **Notes:**
-- Soft reason, often apologetic.
+- Used to give a reason, often with a slightly apologetic or explanatory tone.
+- Softer than から.
 
 **Examples:**
-- 忙しかったものですから、遅れました。 — Because I was busy, I was late.
+- 急いでいたものですから。 — It’s because I was in a hurry.
+- 初めてだったものですから。 — It’s because it was my first time.
+- 子供がいるものですから。 — It’s because I have children.
 
-**Related:** から
+**Related:** ～ものだから, ～から.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
