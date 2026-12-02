@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from check_disclaimer import scan
 from check_errata import check as check_errata
 from check_grammar_names import check as check_names
-from jlptbuild import PDF_INTRO, build_tree, check_grammar_json, html_document, validate_tree
+from jlptbuild import PDF_INTRO, build_tree, check_grammar_json, csv_html, html_document, validate_tree
 
 
 class GrammarTests(unittest.TestCase):
@@ -73,6 +73,20 @@ class GrammarTests(unittest.TestCase):
         from build_errata_summary import build
 
         self.assertEqual(build(DATA), (DATA / "errata" / "summary.tsv").read_text(encoding="utf-8"))
+
+    def test_table_layout_fonts_and_page_furniture(self):
+        fixtures = ROOT / "tests" / "fixtures"
+        for lang in ("english", "arabic", "chinese"):
+            html = csv_html(fixtures, "N5", lang, "kanji")
+            if html is None:
+                continue
+            self.assertIn("<colgroup>", html)
+            # Japanese cells are tagged as Japanese so the Chinese and Korean PDFs use the Japanese font
+            self.assertIn('<bdi dir="ltr" lang="ja">', html)
+            # the English cover sentence stays left to right inside the right-to-left Arabic PDF
+            self.assertIn('<p class="intro" dir="ltr" lang="en">', html)
+            self.assertIn("counter(page)", html)
+            self.assertIn("string(doctitle)", html)
 
     def test_fixture_grammar_matches_schema_and_master(self):
         self.assertEqual(check_grammar_json(ROOT / "tests" / "fixtures"), [])
