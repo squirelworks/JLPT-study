@@ -1,0 +1,686 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "meaning": "رابطة الكينونة المهذبة (يكون).",
+    "formation": "Noun / な-adj + です",
+    "notes": [
+      "الصيغة المهذبة الأساسية لـ だ."
+    ],
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "هذا كتاب."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "meaning": "أيضا / كذلك.",
+    "formation": "Noun + も",
+    "notes": [
+      "يحل محل は أو が بمعنى أيضا."
+    ],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "أنا أيضا طالب."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n5-003",
+    "pattern": "で",
+    "meaning": "مكان الفعل / الوسيلة / المادة.",
+    "formation": "Noun + で",
+    "notes": [
+      "مكان الفعل، والأداة، والمادة."
+    ],
+    "examples": [
+      {
+        "ja": "図書館で勉強します。",
+        "translation": "أدرس في المكتبة."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-004",
+    "pattern": "に/へ",
+    "meaning": "أداة الاتجاه / الوجهة (إلى / نحو).",
+    "formation": "Noun + に or へ",
+    "notes": [
+      "に أشيع للوجهة، وへ يؤكد الاتجاه."
+    ],
+    "examples": [
+      {
+        "ja": "東京に行きます。",
+        "translation": "سأذهب إلى طوكيو."
+      },
+      {
+        "ja": "東京へ行きます。",
+        "translation": "أتجه نحو طوكيو."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-005",
+    "pattern": "に",
+    "meaning": "الوجهة / الزمن / الغرض.",
+    "formation": "Noun + に",
+    "notes": [
+      "الاتجاه، ونقطة الزمن، والغرض."
+    ],
+    "examples": [
+      {
+        "ja": "学校に行きます。",
+        "translation": "أذهب إلى المدرسة."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-006",
+    "pattern": "を",
+    "meaning": "علامة المفعول به.",
+    "formation": "Noun + を",
+    "notes": [
+      "المفعول به المباشر للأفعال المتعدية."
+    ],
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "translation": "أقرأ كتابا."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-007",
+    "pattern": "～ませんか",
+    "meaning": "هل نفعل / ألا تفعل؟",
+    "formation": "Verb (ます-stem) + ませんか",
+    "notes": [
+      "دعوة."
+    ],
+    "examples": [
+      {
+        "ja": "一緒に行きませんか。",
+        "translation": "ألا تذهب معي؟"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-008",
+    "pattern": "は",
+    "meaning": "علامة الموضوع.",
+    "formation": "Noun + は",
+    "notes": [
+      "تحدد موضوع الجملة."
+    ],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "translation": "أنا طالب."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-009",
+    "pattern": "～があります",
+    "meaning": "يوجد / هناك (لغير العاقل).",
+    "formation": "Noun + があります",
+    "notes": [
+      "يستخدم للأشياء، لا للناس أو الحيوانات."
+    ],
+    "examples": [
+      {
+        "ja": "デスクの上に本があります。",
+        "translation": "هناك كتاب على المكتب."
+      }
+    ],
+    "related": [
+      "n5-010"
+    ]
+  },
+  {
+    "id": "n5-010",
+    "pattern": "～がいます",
+    "meaning": "يوجد / هناك (للعاقل).",
+    "formation": "Noun + がいます",
+    "notes": [
+      "يستخدم للناس والحيوانات."
+    ],
+    "examples": [
+      {
+        "ja": "部屋に犬がいます。",
+        "translation": "هناك كلب في الغرفة."
+      }
+    ],
+    "related": [
+      "n5-009"
+    ]
+  },
+  {
+    "id": "n5-011",
+    "pattern": "と",
+    "meaning": "و / مع / اقتباس.",
+    "formation": "Noun + と",
+    "notes": [
+      "يربط الأسماء، ويدل أيضا على الاقتباس."
+    ],
+    "examples": [
+      {
+        "ja": "果物と野菜を買います。",
+        "translation": "أشتري فاكهة وخضارا."
+      }
+    ],
+    "related": [
+      "n5-032"
+    ]
+  },
+  {
+    "id": "n5-012",
+    "pattern": "～ましょう",
+    "meaning": "هيا بنا.",
+    "formation": "Verb (ます-stem) + ましょう",
+    "notes": [
+      "اقتراح للقيام بشيء معا."
+    ],
+    "examples": [
+      {
+        "ja": "行きましょう。",
+        "translation": "هيا نذهب."
+      }
+    ],
+    "related": [
+      "n5-007"
+    ]
+  },
+  {
+    "id": "n5-013",
+    "pattern": "～ましょうか",
+    "meaning": "هل نفعل / هل أفعل؟",
+    "formation": "Verb (ます-stem) + ましょうか",
+    "notes": [
+      "يعرض المساعدة أو يقترح فعلا."
+    ],
+    "examples": [
+      {
+        "ja": "手伝いましょうか。",
+        "translation": "هل أساعدك؟"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-014",
+    "pattern": "～てください",
+    "meaning": "من فضلك افعل.",
+    "formation": "Verb (て-form) + ください",
+    "notes": [
+      "طلب مهذب."
+    ],
+    "examples": [
+      {
+        "ja": "座ってください。",
+        "translation": "تفضل بالجلوس."
+      }
+    ],
+    "related": [
+      "n4-023"
+    ]
+  },
+  {
+    "id": "n5-015",
+    "pattern": "～てもいいです",
+    "meaning": "يجوز / لا بأس أن.",
+    "formation": "Verb (て-form) + もいいです",
+    "notes": [
+      "إذن."
+    ],
+    "examples": [
+      {
+        "ja": "写真を撮ってもいいです。",
+        "translation": "يجوز لك أن تلتقط صورة."
+      }
+    ],
+    "related": [
+      "n5-016"
+    ]
+  },
+  {
+    "id": "n5-016",
+    "pattern": "～てはいけません",
+    "meaning": "يجب ألا.",
+    "formation": "Verb (て-form) + はいけません",
+    "notes": [
+      "منع."
+    ],
+    "examples": [
+      {
+        "ja": "ここで泳いではいけません。",
+        "translation": "يجب ألا تسبح هنا."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-017",
+    "pattern": "～から",
+    "meaning": "لأن / من.",
+    "formation": "Clause + から",
+    "notes": [
+      "السبب أو نقطة البداية."
+    ],
+    "examples": [
+      {
+        "ja": "忙しいから行きません。",
+        "translation": "لن أذهب لأنني مشغول."
+      }
+    ],
+    "related": [
+      "n5-036"
+    ]
+  },
+  {
+    "id": "n5-018",
+    "pattern": "～ている",
+    "meaning": "مستمر / حالة.",
+    "formation": "Verb (て-form) + いる",
+    "notes": [
+      "المضارع المستمر أو نتيجة باقية."
+    ],
+    "examples": [
+      {
+        "ja": "今勉強しています。",
+        "translation": "أدرس الآن."
+      }
+    ],
+    "related": [
+      "n4-042"
+    ]
+  },
+  {
+    "id": "n5-019",
+    "pattern": "～にいく",
+    "meaning": "يذهب ليفعل.",
+    "formation": "Verb (ます-stem) + に行く",
+    "notes": [
+      "الغرض من الذهاب."
+    ],
+    "examples": [
+      {
+        "ja": "ショッピングしに行きます。",
+        "translation": "سأذهب للتسوق."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-020",
+    "pattern": "ないでください",
+    "meaning": "من فضلك لا تفعل.",
+    "formation": "Verb (ない-form) + でください",
+    "notes": [
+      "طلب بالنفي."
+    ],
+    "examples": [
+      {
+        "ja": "ここで食べないでください。",
+        "translation": "من فضلك لا تأكل هنا."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n5-021",
+    "pattern": "～のがすきです",
+    "meaning": "يحب أن يفعل.",
+    "formation": "Verb (辞書-form) + のがすきです",
+    "notes": [
+      "يعبر عن تفضيل فعل ما."
+    ],
+    "examples": [
+      {
+        "ja": "泳ぐのがすきです。",
+        "translation": "أحب السباحة."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-022",
+    "pattern": "～のがじょうずです",
+    "meaning": "ماهر في.",
+    "formation": "Verb (辞書-form) + のがじょうずです",
+    "notes": [
+      "المهارة أو الإتقان."
+    ],
+    "examples": [
+      {
+        "ja": "歌うのがじょうずです。",
+        "translation": "أنا ماهر في الغناء."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-023",
+    "pattern": "～のがへたです",
+    "meaning": "ضعيف في.",
+    "formation": "Verb (辞書-form) + のがへたです",
+    "notes": [
+      "نقص المهارة."
+    ],
+    "examples": [
+      {
+        "ja": "料理するのがへたです。",
+        "translation": "أنا ضعيف في الطبخ."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-024",
+    "pattern": "まだ～ていません",
+    "meaning": "لم يفعل بعد.",
+    "formation": "まだ + Verb (て-form) + いません",
+    "notes": [
+      "نفي التجربة حتى الآن."
+    ],
+    "examples": [
+      {
+        "ja": "まだ朝ご飯を食べていません。",
+        "translation": "لم أتناول الفطور بعد."
+      }
+    ],
+    "related": [
+      "n5-031"
+    ]
+  },
+  {
+    "id": "n5-025",
+    "pattern": "～のほうが～より",
+    "meaning": "أكثر ... من.",
+    "formation": "Noun/動詞 + のほうが + Noun/動詞 + より",
+    "notes": [
+      "المقارنة."
+    ],
+    "examples": [
+      {
+        "ja": "バスのほうが電車より便利です。",
+        "translation": "الحافلة أوفر ملاءمة من القطار."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-026",
+    "pattern": "～のなかで～がいちばん～",
+    "meaning": "الأكثر ... بين.",
+    "formation": "Noun + のなかで + Noun + がいちばん",
+    "notes": [
+      "صيغة التفضيل داخل مجموعة."
+    ],
+    "examples": [
+      {
+        "ja": "この中でこの本がいちばん面白いです。",
+        "translation": "من بين هذه، هذا الكتاب هو الأكثر إمتاعا."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-027",
+    "pattern": "つもりです",
+    "meaning": "ينوي / يخطط أن.",
+    "formation": "Verb (辞書-form) + つもりです",
+    "notes": [
+      "نية مستقبلية."
+    ],
+    "examples": [
+      {
+        "ja": "明日東京に行くつもりです。",
+        "translation": "أنوي الذهاب إلى طوكيو غدا."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n5-028",
+    "pattern": "～く/ ～になる",
+    "meaning": "يصبح.",
+    "formation": "い-adj (く) / な-adj/名詞 + に + なる",
+    "notes": [
+      "تغير الحالة."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりました。",
+        "translation": "أصبحت يابانيتي أفضل."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-029",
+    "pattern": "stem +たいです",
+    "meaning": "يريد أن.",
+    "formation": "Verb (ます-stem) + たいです",
+    "notes": [
+      "الرغبة."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行きたいです。",
+        "translation": "أريد الذهاب إلى اليابان."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-030",
+    "pattern": "～たり …～たりする",
+    "meaning": "يفعل أشياء مثل.",
+    "formation": "Verb (た-form) + り + Verb (た-form) + りする",
+    "notes": [
+      "سرد أفعال على سبيل المثال."
+    ],
+    "examples": [
+      {
+        "ja": "週末は映画を見たり買い物したりします。",
+        "translation": "في عطلة نهاية الأسبوع أشاهد أفلاما وأتسوق وما شابه."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-031",
+    "pattern": "～たことがある",
+    "meaning": "قد فعل من قبل.",
+    "formation": "Verb (た-form) + ことがある",
+    "notes": [
+      "التجربة."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行ったことがあります。",
+        "translation": "لقد ذهبت إلى اليابان."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n5-032",
+    "pattern": "や",
+    "meaning": "و (قائمة غير كاملة).",
+    "formation": "Noun + や + Noun",
+    "notes": [
+      "يلمح إلى وجود عناصر أخرى."
+    ],
+    "examples": [
+      {
+        "ja": "果物や野菜を買いました。",
+        "translation": "اشتريت فاكهة وخضارا وغير ذلك."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n5-033",
+    "pattern": "～んです",
+    "meaning": "تفسيري.",
+    "formation": "Plain form + んです",
+    "notes": [
+      "يفسر أو يلطف الكلام."
+    ],
+    "examples": [
+      {
+        "ja": "どうしたんですか。",
+        "translation": "ماذا حدث؟"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-034",
+    "pattern": "～すぎる",
+    "meaning": "أكثر من اللازم.",
+    "formation": "Verb/adj stem + すぎる",
+    "notes": [
+      "الإفراط."
+    ],
+    "examples": [
+      {
+        "ja": "食べすぎました。",
+        "translation": "أكلت أكثر من اللازم."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-035",
+    "pattern": "～ほうがいい",
+    "meaning": "من الأفضل أن.",
+    "formation": "Verb (た-form) / ない + ほうがいい",
+    "notes": [
+      "نصيحة."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝たほうがいい。",
+        "translation": "من الأفضل أن تنام مبكرا."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-036",
+    "pattern": "ので",
+    "meaning": "لأن (ألطف).",
+    "formation": "Plain form + ので",
+    "notes": [
+      "سبب ألطف وأكثر رسمية من から."
+    ],
+    "examples": [
+      {
+        "ja": "雨なので行きません。",
+        "translation": "لأن المطر يهطل، لن أذهب."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n5-037",
+    "pattern": "～なくちゃいけない",
+    "meaning": "يجب أن (غير رسمي).",
+    "formation": "Verb (ない-stem) + なくちゃいけない",
+    "notes": [
+      "التزام عامي."
+    ],
+    "examples": [
+      {
+        "ja": "行かなくちゃいけない。",
+        "translation": "يجب أن أذهب."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-038",
+    "pattern": "でしょう",
+    "meaning": "ربما / أليس كذلك؟",
+    "formation": "Plain form + でしょう",
+    "notes": [
+      "تخمين أو طلب تأكيد."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨でしょう。",
+        "translation": "ربما تمطر غدا."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n5-039",
+    "pattern": "～まえに",
+    "meaning": "قبل.",
+    "formation": "Verb (辞書-form) + まえに",
+    "notes": [
+      "فعل سابق."
+    ],
+    "examples": [
+      {
+        "ja": "食べるまえに手を洗います。",
+        "translation": "أغسل يدي قبل الأكل."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-040",
+    "pattern": "～てから",
+    "meaning": "بعد أن يفعل.",
+    "formation": "Verb (て-form) + から",
+    "notes": [
+      "فعل متتابع."
+    ],
+    "examples": [
+      {
+        "ja": "家に帰ってから食べます。",
+        "translation": "سآكل بعد أن أعود إلى البيت."
+      }
+    ],
+    "related": []
+  }
+]
