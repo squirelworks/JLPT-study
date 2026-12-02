@@ -57,7 +57,7 @@ Based on the Tanos.co.uk compiled list (non-cumulative). There is no official JL
 | 51 | ～ように | [51-you-ni.md](51-you-ni.md) |
 | 52 | ～こそ | [52-koso.md](52-koso.md) |
 | 53 | ～ないうちに | [53-nai-uchi-ni.md](53-nai-uchi-ni.md) |
-| 54 | どうしても | [54-doushitemo.md](54-doushitemo.md) |
+| 54 | どうしても | [54-dou-shite-mo.md](54-dou-shite-mo.md) |
 | 55 | ～がち | [55-gachi.md](55-gachi.md) |
 | 56 | せいぜい | [56-seizei.md](56-seizei.md) |
 | 57 | ～限る | [57-kagiru.md](57-kagiru.md) |
