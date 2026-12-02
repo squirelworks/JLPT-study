@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "이것은 책이다."
+      }
+    ],
+    "related": [],
+    "meaning": "정중한 단정.",
+    "notes": [
+      "だ의 정중형."
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "나도 학생이다."
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "도; 또한.",
+    "notes": [
+      "は 자리에 자주 선다."
+    ]
+  }
+]

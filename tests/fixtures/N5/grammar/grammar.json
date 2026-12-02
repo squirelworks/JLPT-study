@@ -1,0 +1,36 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "formation": "Noun / な-adj + です",
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "これは本だ。"
+      }
+    ],
+    "related": [],
+    "meaning": "丁寧な断定。",
+    "notes": [
+      "だの丁寧形。"
+    ]
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "formation": "Noun + も",
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "話し手も学生だ。"
+      }
+    ],
+    "related": [
+      "n5-001"
+    ],
+    "meaning": "「も」は同類を加える。",
+    "notes": [
+      "は の代わりに立つことが多い。"
+    ]
+  }
+]

@@ -1,0 +1,686 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "meaning": "礼貌体判断词（是）。",
+    "formation": "Noun / な-adj + です",
+    "notes": [
+      "だ 的基本礼貌形式。"
+    ],
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "这是一本书。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "meaning": "也 / 同样。",
+    "formation": "Noun + も",
+    "notes": [
+      "表示“也”时，替换 は/が。"
+    ],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "我也是学生。"
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n5-003",
+    "pattern": "で",
+    "meaning": "动作场所 / 手段 / 材料。",
+    "formation": "Noun + で",
+    "notes": [
+      "动作地点、工具、材料。"
+    ],
+    "examples": [
+      {
+        "ja": "図書館で勉強します。",
+        "translation": "我在图书馆学习。"
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-004",
+    "pattern": "に/へ",
+    "meaning": "方向 / 目的地助词（去 / 朝向）。",
+    "formation": "Noun + に or へ",
+    "notes": [
+      "に 更常用于目的地；へ 强调方向。"
+    ],
+    "examples": [
+      {
+        "ja": "東京に行きます。",
+        "translation": "我要去东京。"
+      },
+      {
+        "ja": "東京へ行きます。",
+        "translation": "我正前往东京。"
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-005",
+    "pattern": "に",
+    "meaning": "目的地 / 时间 / 目的。",
+    "formation": "Noun + に",
+    "notes": [
+      "方向、时间点、目的。"
+    ],
+    "examples": [
+      {
+        "ja": "学校に行きます。",
+        "translation": "我去学校。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-006",
+    "pattern": "を",
+    "meaning": "宾语标记。",
+    "formation": "Noun + を",
+    "notes": [
+      "及物动词的直接宾语。"
+    ],
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "translation": "我读一本书。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-007",
+    "pattern": "～ませんか",
+    "meaning": "一起……好吗 / 要不要……？",
+    "formation": "Verb (ます-stem) + ませんか",
+    "notes": [
+      "邀请。"
+    ],
+    "examples": [
+      {
+        "ja": "一緒に行きませんか。",
+        "translation": "要不要和我一起去？"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-008",
+    "pattern": "は",
+    "meaning": "主题标记。",
+    "formation": "Noun + は",
+    "notes": [
+      "标记句子的主题。"
+    ],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "translation": "我是学生。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-009",
+    "pattern": "～があります",
+    "meaning": "有 / 存在（无生命）。",
+    "formation": "Noun + があります",
+    "notes": [
+      "用于事物，不用于人或动物。"
+    ],
+    "examples": [
+      {
+        "ja": "デスクの上に本があります。",
+        "translation": "桌上有一本书。"
+      }
+    ],
+    "related": [
+      "n5-010"
+    ]
+  },
+  {
+    "id": "n5-010",
+    "pattern": "～がいます",
+    "meaning": "有 / 存在（有生命）。",
+    "formation": "Noun + がいます",
+    "notes": [
+      "用于人和动物。"
+    ],
+    "examples": [
+      {
+        "ja": "部屋に犬がいます。",
+        "translation": "房间里有一只狗。"
+      }
+    ],
+    "related": [
+      "n5-009"
+    ]
+  },
+  {
+    "id": "n5-011",
+    "pattern": "と",
+    "meaning": "和 / 与……一起 / 引用。",
+    "formation": "Noun + と",
+    "notes": [
+      "连接名词；也可标记引用。"
+    ],
+    "examples": [
+      {
+        "ja": "果物と野菜を買います。",
+        "translation": "我买水果和蔬菜。"
+      }
+    ],
+    "related": [
+      "n5-032"
+    ]
+  },
+  {
+    "id": "n5-012",
+    "pattern": "～ましょう",
+    "meaning": "一起……吧。",
+    "formation": "Verb (ます-stem) + ましょう",
+    "notes": [
+      "提议一起做。"
+    ],
+    "examples": [
+      {
+        "ja": "行きましょう。",
+        "translation": "我们走吧。"
+      }
+    ],
+    "related": [
+      "n5-007"
+    ]
+  },
+  {
+    "id": "n5-013",
+    "pattern": "～ましょうか",
+    "meaning": "我们……好吗 / 我来……好吗？",
+    "formation": "Verb (ます-stem) + ましょうか",
+    "notes": [
+      "提议帮忙或建议行动。"
+    ],
+    "examples": [
+      {
+        "ja": "手伝いましょうか。",
+        "translation": "我来帮忙好吗？"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-014",
+    "pattern": "～てください",
+    "meaning": "请做……。",
+    "formation": "Verb (て-form) + ください",
+    "notes": [
+      "礼貌请求。"
+    ],
+    "examples": [
+      {
+        "ja": "座ってください。",
+        "translation": "请坐。"
+      }
+    ],
+    "related": [
+      "n4-023"
+    ]
+  },
+  {
+    "id": "n5-015",
+    "pattern": "～てもいいです",
+    "meaning": "可以 / 做了也行。",
+    "formation": "Verb (て-form) + もいいです",
+    "notes": [
+      "许可。"
+    ],
+    "examples": [
+      {
+        "ja": "写真を撮ってもいいです。",
+        "translation": "你可以拍照。"
+      }
+    ],
+    "related": [
+      "n5-016"
+    ]
+  },
+  {
+    "id": "n5-016",
+    "pattern": "～てはいけません",
+    "meaning": "不可以。",
+    "formation": "Verb (て-form) + はいけません",
+    "notes": [
+      "禁止。"
+    ],
+    "examples": [
+      {
+        "ja": "ここで泳いではいけません。",
+        "translation": "不可以在这里游泳。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-017",
+    "pattern": "～から",
+    "meaning": "因为 / 从。",
+    "formation": "Clause + から",
+    "notes": [
+      "原因或起点。"
+    ],
+    "examples": [
+      {
+        "ja": "忙しいから行きません。",
+        "translation": "因为忙，我不去。"
+      }
+    ],
+    "related": [
+      "n5-036"
+    ]
+  },
+  {
+    "id": "n5-018",
+    "pattern": "～ている",
+    "meaning": "进行中 / 状态。",
+    "formation": "Verb (て-form) + いる",
+    "notes": [
+      "进行或结果存续。"
+    ],
+    "examples": [
+      {
+        "ja": "今勉強しています。",
+        "translation": "我现在正在学习。"
+      }
+    ],
+    "related": [
+      "n4-042"
+    ]
+  },
+  {
+    "id": "n5-019",
+    "pattern": "～にいく",
+    "meaning": "去做……。",
+    "formation": "Verb (ます-stem) + に行く",
+    "notes": [
+      "去的目的。"
+    ],
+    "examples": [
+      {
+        "ja": "ショッピングしに行きます。",
+        "translation": "我去购物。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-020",
+    "pattern": "ないでください",
+    "meaning": "请不要。",
+    "formation": "Verb (ない-form) + でください",
+    "notes": [
+      "否定请求。"
+    ],
+    "examples": [
+      {
+        "ja": "ここで食べないでください。",
+        "translation": "请不要在这里吃。"
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n5-021",
+    "pattern": "～のがすきです",
+    "meaning": "喜欢做……。",
+    "formation": "Verb (辞書-form) + のがすきです",
+    "notes": [
+      "表示对某个动作的喜好。"
+    ],
+    "examples": [
+      {
+        "ja": "泳ぐのがすきです。",
+        "translation": "我喜欢游泳。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-022",
+    "pattern": "～のがじょうずです",
+    "meaning": "擅长。",
+    "formation": "Verb (辞書-form) + のがじょうずです",
+    "notes": [
+      "技能或熟练程度。"
+    ],
+    "examples": [
+      {
+        "ja": "歌うのがじょうずです。",
+        "translation": "我擅长唱歌。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-023",
+    "pattern": "～のがへたです",
+    "meaning": "不擅长。",
+    "formation": "Verb (辞書-form) + のがへたです",
+    "notes": [
+      "缺乏技能。"
+    ],
+    "examples": [
+      {
+        "ja": "料理するのがへたです。",
+        "translation": "我不擅长做饭。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-024",
+    "pattern": "まだ～ていません",
+    "meaning": "还没有做。",
+    "formation": "まだ + Verb (て-form) + いません",
+    "notes": [
+      "到目前为止还没做过。"
+    ],
+    "examples": [
+      {
+        "ja": "まだ朝ご飯を食べていません。",
+        "translation": "我还没吃早饭。"
+      }
+    ],
+    "related": [
+      "n5-031"
+    ]
+  },
+  {
+    "id": "n5-025",
+    "pattern": "～のほうが～より",
+    "meaning": "比……更……。",
+    "formation": "Noun/動詞 + のほうが + Noun/動詞 + より",
+    "notes": [
+      "比较。"
+    ],
+    "examples": [
+      {
+        "ja": "バスのほうが電車より便利です。",
+        "translation": "公交车比电车方便。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-026",
+    "pattern": "～のなかで～がいちばん～",
+    "meaning": "……当中最……。",
+    "formation": "Noun + のなかで + Noun + がいちばん",
+    "notes": [
+      "一组中的最高级。"
+    ],
+    "examples": [
+      {
+        "ja": "この中でこの本がいちばん面白いです。",
+        "translation": "这些当中，这本书最有趣。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-027",
+    "pattern": "つもりです",
+    "meaning": "打算 / 计划做。",
+    "formation": "Verb (辞書-form) + つもりです",
+    "notes": [
+      "将来的打算。"
+    ],
+    "examples": [
+      {
+        "ja": "明日東京に行くつもりです。",
+        "translation": "我打算明天去东京。"
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n5-028",
+    "pattern": "～く/ ～になる",
+    "meaning": "变成。",
+    "formation": "い-adj (く) / な-adj/名詞 + に + なる",
+    "notes": [
+      "状态变化。"
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりました。",
+        "translation": "我的日语变好了。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-029",
+    "pattern": "stem +たいです",
+    "meaning": "想做……。",
+    "formation": "Verb (ます-stem) + たいです",
+    "notes": [
+      "愿望。"
+    ],
+    "examples": [
+      {
+        "ja": "日本に行きたいです。",
+        "translation": "我想去日本。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-030",
+    "pattern": "～たり …～たりする",
+    "meaning": "做……之类的事。",
+    "formation": "Verb (た-form) + り + Verb (た-form) + りする",
+    "notes": [
+      "列举示例性的动作。"
+    ],
+    "examples": [
+      {
+        "ja": "週末は映画を見たり買い物したりします。",
+        "translation": "周末我会看看电影、逛逛街之类的。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-031",
+    "pattern": "～たことがある",
+    "meaning": "曾经做过。",
+    "formation": "Verb (た-form) + ことがある",
+    "notes": [
+      "经历。"
+    ],
+    "examples": [
+      {
+        "ja": "日本に行ったことがあります。",
+        "translation": "我去过日本。"
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n5-032",
+    "pattern": "や",
+    "meaning": "和（不完全列举）。",
+    "formation": "Noun + や + Noun",
+    "notes": [
+      "暗示还有其他事物。"
+    ],
+    "examples": [
+      {
+        "ja": "果物や野菜を買いました。",
+        "translation": "我买了水果、蔬菜等等。"
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n5-033",
+    "pattern": "～んです",
+    "meaning": "解释说明。",
+    "formation": "Plain form + んです",
+    "notes": [
+      "用于解释或使语气缓和。"
+    ],
+    "examples": [
+      {
+        "ja": "どうしたんですか。",
+        "translation": "怎么了？"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-034",
+    "pattern": "～すぎる",
+    "meaning": "过于……。",
+    "formation": "Verb/adj stem + すぎる",
+    "notes": [
+      "过度。"
+    ],
+    "examples": [
+      {
+        "ja": "食べすぎました。",
+        "translation": "我吃得太多了。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-035",
+    "pattern": "～ほうがいい",
+    "meaning": "最好……。",
+    "formation": "Verb (た-form) / ない + ほうがいい",
+    "notes": [
+      "建议。"
+    ],
+    "examples": [
+      {
+        "ja": "早く寝たほうがいい。",
+        "translation": "你最好早点睡。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-036",
+    "pattern": "ので",
+    "meaning": "因为（语气较柔）。",
+    "formation": "Plain form + ので",
+    "notes": [
+      "表示原因，比 から 更正式、更委婉。"
+    ],
+    "examples": [
+      {
+        "ja": "雨なので行きません。",
+        "translation": "因为下雨，我不去。"
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n5-037",
+    "pattern": "～なくちゃいけない",
+    "meaning": "必须（口语）。",
+    "formation": "Verb (ない-stem) + なくちゃいけない",
+    "notes": [
+      "义务（口语）。"
+    ],
+    "examples": [
+      {
+        "ja": "行かなくちゃいけない。",
+        "translation": "我必须去。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-038",
+    "pattern": "でしょう",
+    "meaning": "大概 / 对吧？",
+    "formation": "Plain form + でしょう",
+    "notes": [
+      "推测或确认。"
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨でしょう。",
+        "translation": "明天大概会下雨。"
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n5-039",
+    "pattern": "～まえに",
+    "meaning": "在……之前。",
+    "formation": "Verb (辞書-form) + まえに",
+    "notes": [
+      "此前的动作。"
+    ],
+    "examples": [
+      {
+        "ja": "食べるまえに手を洗います。",
+        "translation": "我吃饭前洗手。"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-040",
+    "pattern": "～てから",
+    "meaning": "做完……之后。",
+    "formation": "Verb (て-form) + から",
+    "notes": [
+      "按先后发生的动作。"
+    ],
+    "examples": [
+      {
+        "ja": "家に帰ってから食べます。",
+        "translation": "我回家之后再吃。"
+      }
+    ],
+    "related": []
+  }
+]

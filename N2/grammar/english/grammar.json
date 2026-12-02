@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "n2-001",
+    "pattern": "～ことにする",
+    "meaning": "Decide to (personal decision).",
+    "formation": "Plain form + ことにする",
+    "notes": [
+      "Self-directed decision."
+    ],
+    "examples": [
+      {
+        "ja": "留学することにしました。",
+        "translation": "I decided to study abroad."
+      }
+    ],
+    "related": [
+      "n3-003"
+    ]
+  },
+  {
+    "id": "n2-002",
+    "pattern": "～ばいいのに",
+    "meaning": "I wish…; if only… (regret or mild complaint about something that didn’t happen).",
+    "formation": "Verb ば-form + いいのに",
+    "notes": [
+      "Expresses regret or a wish that something were different.",
+      "Can sound a bit soft or complaining.",
+      "Often used about past situations."
+    ],
+    "examples": [
+      {
+        "ja": "もっと早く来ればいいのに。",
+        "translation": "I wish you had come earlier."
+      },
+      {
+        "ja": "雨がやめばいいのに。",
+        "translation": "I wish the rain would stop."
+      },
+      {
+        "ja": "彼がいてくれればいいのに。",
+        "translation": "I wish he were here."
+      }
+    ],
+    "related": [
+      "n4-032"
+    ]
+  },
+  {
+    "id": "n2-003",
+    "pattern": "～なかなか～ない",
+    "meaning": "Not easily…; hard to…; takes a long time to…",
+    "formation": "なかなか + Negative verb / adjective",
+    "notes": [
+      "Emphasizes difficulty or delay in achieving something.",
+      "Often used for things that are expected to happen but don’t easily."
+    ],
+    "examples": [
+      {
+        "ja": "この問題はなかなか解けない。",
+        "translation": "This problem is hard to solve."
+      },
+      {
+        "ja": "なかなか眠れない。",
+        "translation": "I can’t fall asleep easily."
+      },
+      {
+        "ja": "日本語はなかなか上達しない。",
+        "translation": "My Japanese doesn’t improve easily."
+      }
+    ],
+    "related": [
+      "n3-042",
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n2-004",
+    "pattern": "～しか～ない",
+    "meaning": "Only; nothing but (with negative).",
+    "formation": "Noun/Number + しか + Negative",
+    "notes": [
+      "Always requires a negative verb.",
+      "Stronger limitation than だけ."
+    ],
+    "examples": [
+      {
+        "ja": "これしかない。",
+        "translation": "This is the only one."
+      },
+      {
+        "ja": "日本語しか話せない。",
+        "translation": "I can only speak Japanese."
+      },
+      {
+        "ja": "一人しか来なかった。",
+        "translation": "Only one person came."
+      }
+    ],
+    "related": [
+      "n4-011"
+    ]
+  },
+  {
+    "id": "n2-005",
+    "pattern": "～わけです",
+    "meaning": "That's why / it means.",
+    "formation": "Plain form + わけです",
+    "notes": [
+      "Logical conclusion or explanation."
+    ],
+    "examples": [
+      {
+        "ja": "だから遅れたわけです。",
+        "translation": "That's why I was late."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-006",
+    "pattern": "～にあたる",
+    "meaning": "Corresponds to; is equivalent to; is responsible for.",
+    "formation": "Noun + にあたる",
+    "notes": [
+      "Used for equivalence, correspondence, or duty/responsibility.",
+      "Can also mean “to hit” or “to strike” in literal senses, but here more abstract."
+    ],
+    "examples": [
+      {
+        "ja": "1ドルは約150円にあたる。",
+        "translation": "One dollar is equivalent to about 150 yen."
+      },
+      {
+        "ja": "これは日本の「おにぎり」にあたる。",
+        "translation": "This corresponds to Japan’s onigiri."
+      },
+      {
+        "ja": "その仕事は彼にあたる。",
+        "translation": "That job falls to him."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-007",
+    "pattern": "以外の",
+    "meaning": "Other than; except; besides.",
+    "formation": "Noun + 以外の + Noun",
+    "notes": [
+      "Used to exclude something and refer to the rest.",
+      "Can also appear as 以外に / 以外は."
+    ],
+    "examples": [
+      {
+        "ja": "これ以外の方法はありません。",
+        "translation": "There is no other way than this."
+      },
+      {
+        "ja": "彼以外の人は全員来ました。",
+        "translation": "Everyone except him came."
+      },
+      {
+        "ja": "日本語以外の言語も勉強しています。",
+        "translation": "I’m also studying languages other than Japanese."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-008",
+    "pattern": "～というわけではない",
+    "meaning": "It’s not that…; it doesn’t mean that…",
+    "formation": "Plain form + というわけではない",
+    "notes": [
+      "Softens or denies a conclusion that someone might draw.",
+      "Often used to clarify a misunderstanding."
+    ],
+    "examples": [
+      {
+        "ja": "嫌いというわけではない。",
+        "translation": "It’s not that I dislike it."
+      },
+      {
+        "ja": "できないというわけではない。",
+        "translation": "It’s not that I can’t do it."
+      },
+      {
+        "ja": "忙しいというわけではないが、時間が足りない。",
+        "translation": "It’s not that I’m busy, but I don’t have enough time."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-009",
+    "pattern": "なるべく",
+    "meaning": "As much as possible; preferably; if possible.",
+    "formation": "なるべく + Verb / Adjective",
+    "notes": [
+      "Soft recommendation or preference.",
+      "Often used with ～ように or plain forms."
+    ],
+    "examples": [
+      {
+        "ja": "なるべく早く来てください。",
+        "translation": "Please come as early as possible."
+      },
+      {
+        "ja": "なるべく安いものを選ぶ。",
+        "translation": "I choose the cheapest one if possible."
+      },
+      {
+        "ja": "なるべく無理しないで。",
+        "translation": "Try not to overdo it if you can."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-010",
+    "pattern": "別に～ない",
+    "meaning": "Not particularly; not especially; it’s not like…",
+    "formation": "別に + Negative",
+    "notes": [
+      "Soft denial or downplaying.",
+      "Often used to say something is not a big deal or not the case."
+    ],
+    "examples": [
+      {
+        "ja": "別に嫌いじゃない。",
+        "translation": "I don’t particularly dislike it."
+      },
+      {
+        "ja": "別に忙しいわけじゃない。",
+        "translation": "It’s not like I’m particularly busy."
+      },
+      {
+        "ja": "別に怒っていないよ。",
+        "translation": "I’m not particularly angry."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-011",
+    "pattern": "たしか",
+    "meaning": "If I remember correctly; I believe; certainly.",
+    "formation": "たしか + Sentence",
+    "notes": [
+      "Used when recalling something with some confidence but not 100% certainty.",
+      "Often at the beginning of a sentence."
+    ],
+    "examples": [
+      {
+        "ja": "たしか明日は休みです。",
+        "translation": "If I remember correctly, tomorrow is a holiday."
+      },
+      {
+        "ja": "たしか彼はアメリカ人です。",
+        "translation": "I believe he is American."
+      },
+      {
+        "ja": "たしかここに置いたはずです。",
+        "translation": "I think I put it here."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-012",
+    "pattern": "何といっても",
+    "meaning": "After all; no matter what; above all.",
+    "formation": "何といっても + Sentence",
+    "notes": [
+      "Emphasizes the most important or defining point.",
+      "Often used to introduce a strong reason or characteristic."
+    ],
+    "examples": [
+      {
+        "ja": "何といっても日本の食べ物は美味しい。",
+        "translation": "After all, Japanese food is delicious."
+      },
+      {
+        "ja": "何といっても安全が第一です。",
+        "translation": "Above all, safety comes first."
+      },
+      {
+        "ja": "何といっても経験が大事だ。",
+        "translation": "No matter what, experience is important."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-013",
+    "pattern": "やっぱり",
+    "meaning": "As expected; after all; still.",
+    "formation": "やっぱり + Sentence",
+    "notes": [
+      "Confirms a previous expectation or feeling.",
+      "Can also mean “as I thought” or “I changed my mind back.”"
+    ],
+    "examples": [
+      {
+        "ja": "やっぱり雨が降った。",
+        "translation": "As expected, it rained."
+      },
+      {
+        "ja": "やっぱり日本に行きたい。",
+        "translation": "After all, I want to go to Japan."
+      },
+      {
+        "ja": "やっぱりこっちにしよう。",
+        "translation": "I’ve decided to go with this one after all."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-014",
+    "pattern": "～と言っても～",
+    "meaning": "Even if I say…; although I say…; it’s not as much as it sounds.",
+    "formation": "～と言っても + Sentence",
+    "notes": [
+      "Softens or qualifies a previous statement.",
+      "Often used to prevent overestimation."
+    ],
+    "examples": [
+      {
+        "ja": "日本語ができると言っても、まだ初心者です。",
+        "translation": "Even if I say I can speak Japanese, I’m still a beginner."
+      },
+      {
+        "ja": "高いと言っても、1万円くらいです。",
+        "translation": "Even if it’s expensive, it’s only about 10,000 yen."
+      },
+      {
+        "ja": "忙しいと言っても、週末は空いています。",
+        "translation": "Even if I’m busy, I’m free on weekends."
+      }
+    ],
+    "related": [
+      "n1-029"
+    ]
+  },
+  {
+    "id": "n2-015",
+    "pattern": "～は～に限る",
+    "meaning": "Nothing beats…; the best is…; limited to.",
+    "formation": "Noun / Verb-dictionary + に限る",
+    "notes": [
+      "Strongly recommends something as the best option.",
+      "Can also mean “only / limited to” in other contexts."
+    ],
+    "examples": [
+      {
+        "ja": "夏はビールに限る。",
+        "translation": "Nothing beats beer in summer."
+      },
+      {
+        "ja": "この病気にはこの薬に限る。",
+        "translation": "This medicine is the best for this illness."
+      },
+      {
+        "ja": "旅行は一人に限る。",
+        "translation": "Traveling alone is the best."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-016",
+    "pattern": "～に気をつける",
+    "meaning": "Be careful about; pay attention to.",
+    "formation": "Noun + に気をつける",
+    "notes": [
+      "Common everyday caution expression.",
+      "気をつける can also stand alone."
+    ],
+    "examples": [
+      {
+        "ja": "車に気をつけてください。",
+        "translation": "Please be careful of cars."
+      },
+      {
+        "ja": "健康に気をつけています。",
+        "translation": "I’m taking care of my health."
+      },
+      {
+        "ja": "言葉に気をつけなさい。",
+        "translation": "Watch your language."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-017",
+    "pattern": "ろくに～ない",
+    "meaning": "Not properly; barely; hardly.",
+    "formation": "ろくに + Negative",
+    "notes": [
+      "Emphasizes that something is done insufficiently or poorly.",
+      "Often has a slightly critical tone."
+    ],
+    "examples": [
+      {
+        "ja": "ろくに勉強していない。",
+        "translation": "I haven’t studied properly."
+      },
+      {
+        "ja": "ろくに食べないで出かけてしまった。",
+        "translation": "I left without eating properly."
+      },
+      {
+        "ja": "ろくに返事もしない。",
+        "translation": "He barely even replies."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-018",
+    "pattern": "せいか",
+    "meaning": "Perhaps because of; maybe due to.",
+    "formation": "Plain form + せいか",
+    "notes": [
+      "Expresses a possible or uncertain cause.",
+      "Softer than せい."
+    ],
+    "examples": [
+      {
+        "ja": "疲れたせいか、すぐに寝てしまった。",
+        "translation": "Perhaps because I was tired, I fell asleep right away."
+      },
+      {
+        "ja": "雨のせいか、人が少ない。",
+        "translation": "Maybe because of the rain, there are few people."
+      },
+      {
+        "ja": "年のせいか、物忘れがひどい。",
+        "translation": "Perhaps because of my age, I forget things a lot."
+      }
+    ],
+    "related": [
+      "n3-034"
+    ]
+  },
+  {
+    "id": "n2-019",
+    "pattern": "～に越したことはない",
+    "meaning": "The more… the better; there’s no harm in…; better if…",
+    "formation": "Verb-dictionary / Noun + に越したことはない",
+    "notes": [
+      "Suggests that doing something is preferable, even if not strictly necessary.",
+      "Often used for advice."
+    ],
+    "examples": [
+      {
+        "ja": "早いに越したことはない。",
+        "translation": "The sooner the better."
+      },
+      {
+        "ja": "保険に入るに越したことはない。",
+        "translation": "There’s no harm in getting insurance."
+      },
+      {
+        "ja": "確認するに越したことはない。",
+        "translation": "It’s better to check."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-020",
+    "pattern": "くせに",
+    "meaning": "Even though; despite; and yet (critical).",
+    "formation": "Plain form + くせに",
+    "notes": [
+      "Strongly critical or complaining tone.",
+      "Used when someone acts contrary to their position or previous statement."
+    ],
+    "examples": [
+      {
+        "ja": "知っているくせに教えない。",
+        "translation": "Even though you know, you don’t tell me."
+      },
+      {
+        "ja": "子供のくせに生意気だ。",
+        "translation": "Even though you’re a kid, you’re cheeky."
+      },
+      {
+        "ja": "自分はできないくせに人を批判する。",
+        "translation": "He criticizes others even though he can’t do it himself."
+      }
+    ],
+    "related": [
+      "n4-046",
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n2-021",
+    "pattern": "ゆえに",
+    "meaning": "Therefore; hence; for that reason.",
+    "formation": "Plain form + ゆえに",
+    "notes": [
+      "Formal / written style.",
+      "Similar to だから but more literary."
+    ],
+    "examples": [
+      {
+        "ja": "彼は優秀ゆえに選ばれた。",
+        "translation": "He was chosen because he is excellent."
+      },
+      {
+        "ja": "雨が降っているゆえに試合は中止になった。",
+        "translation": "The match was canceled because it was raining."
+      },
+      {
+        "ja": "努力したゆえに成功した。",
+        "translation": "He succeeded because he worked hard."
+      }
+    ],
+    "related": [
+      "n1-057"
+    ]
+  },
+  {
+    "id": "n2-022",
+    "pattern": "および",
+    "meaning": "And; as well as.",
+    "formation": "Noun + および + Noun",
+    "notes": [
+      "Formal written connector.",
+      "Used mainly in official or academic writing."
+    ],
+    "examples": [
+      {
+        "ja": "氏名および住所を記入してください。",
+        "translation": "Please fill in your name and address."
+      },
+      {
+        "ja": "東京および大阪で開催されます。",
+        "translation": "It will be held in Tokyo and Osaka."
+      },
+      {
+        "ja": "学生および教員が参加した。",
+        "translation": "Students and faculty participated."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n2-023",
+    "pattern": "まんいち（万一）",
+    "meaning": "If by any chance; in the unlikely event; just in case.",
+    "formation": "万一 + Sentence",
+    "notes": [
+      "Used for hypothetical low-probability situations, often with caution or preparation.",
+      "まんいち is the spoken form of 万一."
+    ],
+    "examples": [
+      {
+        "ja": "万一の時のために保険に入っておく。",
+        "translation": "I’m getting insurance just in case."
+      },
+      {
+        "ja": "万一遅れても連絡してください。",
+        "translation": "Contact me if by any chance you’re late."
+      },
+      {
+        "ja": "万一の事故に備える。",
+        "translation": "Prepare for an unlikely accident."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-024",
+    "pattern": "あえて",
+    "meaning": "Dare to; deliberately; go out of one’s way to.",
+    "formation": "あえて + Verb",
+    "notes": [
+      "Indicates doing something intentionally despite difficulty or risk.",
+      "Can also mean “not necessarily” in some negative contexts."
+    ],
+    "examples": [
+      {
+        "ja": "あえて危険な道を選んだ。",
+        "translation": "He deliberately chose the dangerous path."
+      },
+      {
+        "ja": "あえて言わせてもらえば…",
+        "translation": "If I may dare say…"
+      },
+      {
+        "ja": "あえて反対する必要はない。",
+        "translation": "There’s no need to deliberately oppose it."
+      }
+    ],
+    "related": [
+      "n3-019"
+    ]
+  },
+  {
+    "id": "n2-025",
+    "pattern": "がてら",
+    "meaning": "While; at the same time as; taking the opportunity to.",
+    "formation": "Verb-stem + がてら",
+    "notes": [
+      "Doing something secondary while doing the main action.",
+      "Often for casual, light activities."
+    ],
+    "examples": [
+      {
+        "ja": "散歩がてら買い物に行った。",
+        "translation": "I went shopping while taking a walk."
+      },
+      {
+        "ja": "旅行がてら温泉に入った。",
+        "translation": "I went to a hot spring while traveling."
+      },
+      {
+        "ja": "運動がてら駅まで歩いた。",
+        "translation": "I walked to the station for exercise."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n2-026",
+    "pattern": "かけては",
+    "meaning": "When it comes to; in terms of; regarding.",
+    "formation": "Noun + かけては",
+    "notes": [
+      "Used to highlight someone’s specialty or a particular aspect.",
+      "Often followed by a positive evaluation."
+    ],
+    "examples": [
+      {
+        "ja": "料理にかけては彼に勝てない。",
+        "translation": "When it comes to cooking, I can’t beat him."
+      },
+      {
+        "ja": "語学にかけては彼女が一番だ。",
+        "translation": "In terms of languages, she is the best."
+      },
+      {
+        "ja": "この分野にかけては専門家です。",
+        "translation": "He is an expert when it comes to this field."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-027",
+    "pattern": "かねない",
+    "meaning": "Might; could (negative possibility); liable to.",
+    "formation": "Verb-stem + かねない",
+    "notes": [
+      "Indicates a possible negative or undesirable outcome.",
+      "Stronger sense of risk than かもしれない."
+    ],
+    "examples": [
+      {
+        "ja": "このままでは事故になりかねない。",
+        "translation": "If this continues, it could lead to an accident."
+      },
+      {
+        "ja": "彼は秘密を漏らし兼ねない。",
+        "translation": "He might leak the secret."
+      },
+      {
+        "ja": "怒りすぎると体を壊しかねない。",
+        "translation": "Getting too angry could damage your health."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n2-028",
+    "pattern": "いよいよ",
+    "meaning": "At last; finally; more and more.",
+    "formation": "いよいよ + Verb",
+    "notes": [
+      "Used when something long-awaited is about to happen.",
+      "Can also mean “increasingly.”"
+    ],
+    "examples": [
+      {
+        "ja": "いよいよ試合が始まる。",
+        "translation": "The match is finally starting."
+      },
+      {
+        "ja": "いよいよ卒業だ。",
+        "translation": "It’s finally graduation."
+      },
+      {
+        "ja": "いよいよ寒くなってきた。",
+        "translation": "It’s getting colder and colder."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-029",
+    "pattern": "～からなる(成る)",
+    "meaning": "Consist of; be composed of; be made up of.",
+    "formation": "Noun + からなる",
+    "notes": [
+      "Describes the components or members of something.",
+      "Formal style."
+    ],
+    "examples": [
+      {
+        "ja": "このチームは5人からなる。",
+        "translation": "This team consists of 5 people."
+      },
+      {
+        "ja": "日本は多くの島々からなる。",
+        "translation": "Japan is made up of many islands."
+      },
+      {
+        "ja": "委員会は専門家からなる。",
+        "translation": "The committee is composed of experts."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-030",
+    "pattern": "いつのまにか",
+    "meaning": "Before one knows it; unnoticed; without realizing.",
+    "formation": "いつのまにか + Sentence",
+    "notes": [
+      "Indicates that something happened gradually without the speaker noticing.",
+      "Often used for the passage of time or subtle changes."
+    ],
+    "examples": [
+      {
+        "ja": "いつのまにか春になっていた。",
+        "translation": "Before I knew it, it was spring."
+      },
+      {
+        "ja": "いつのまにか眠ってしまった。",
+        "translation": "I fell asleep without realizing it."
+      },
+      {
+        "ja": "いつのまにか彼は帰っていた。",
+        "translation": "He had left before I noticed."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-031",
+    "pattern": "～ないで済む",
+    "meaning": "Can get by without; don’t have to; be spared from.",
+    "formation": "Verb-nai + で済む",
+    "notes": [
+      "Indicates that something can be avoided or is unnecessary.",
+      "Positive sense of relief."
+    ],
+    "examples": [
+      {
+        "ja": "試験を受けないで済んだ。",
+        "translation": "I didn’t have to take the exam."
+      },
+      {
+        "ja": "病院に行かないで済むように注意する。",
+        "translation": "I’ll be careful so I don’t have to go to the hospital."
+      },
+      {
+        "ja": "お金を払わないで済んだ。",
+        "translation": "I managed without paying."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-032",
+    "pattern": "せっかく",
+    "meaning": "With effort; specially; since (one has gone to the trouble).",
+    "formation": "せっかく + Sentence",
+    "notes": [
+      "Often used with ～のに or ～から to express that effort should not be wasted.",
+      "Can also mean “specially / taking the opportunity.”"
+    ],
+    "examples": [
+      {
+        "ja": "せっかく来たのに会えなかった。",
+        "translation": "Even though I specially came, I couldn’t meet him."
+      },
+      {
+        "ja": "せっかくの休みだから出かけよう。",
+        "translation": "Since it’s a rare day off, let’s go out."
+      },
+      {
+        "ja": "せっかく作ったのに食べてくれない。",
+        "translation": "I went to the trouble of making it, but he won’t eat it."
+      }
+    ],
+    "related": [
+      "n3-019"
+    ]
+  },
+  {
+    "id": "n2-033",
+    "pattern": "～わけにはいかない",
+    "meaning": "Cannot; must not; there is no way one can.",
+    "formation": "Verb-dictionary / Verb-nai + わけにはいかない",
+    "notes": [
+      "Expresses that something is impossible or not allowed due to circumstances, rules, or personal reasons.",
+      "Stronger than できない."
+    ],
+    "examples": [
+      {
+        "ja": "今は帰るわけにはいかない。",
+        "translation": "I can’t go home right now."
+      },
+      {
+        "ja": "約束を破るわけにはいかない。",
+        "translation": "I can’t break my promise."
+      },
+      {
+        "ja": "このまま放置するわけにはいかない。",
+        "translation": "I can’t just leave it like this."
+      }
+    ],
+    "related": [
+      "n2-034"
+    ]
+  },
+  {
+    "id": "n2-034",
+    "pattern": "～ないわけにはいかない",
+    "meaning": "Cannot help but; have no choice but to; must.",
+    "formation": "Verb-nai + わけにはいかない",
+    "notes": [
+      "Double negative meaning “must do.”",
+      "Expresses obligation or inevitability."
+    ],
+    "examples": [
+      {
+        "ja": "行くわけにはいかないが、行かないわけにはいかない。",
+        "translation": "I don’t want to go, but I have no choice."
+      },
+      {
+        "ja": "謝らないわけにはいかない。",
+        "translation": "I have no choice but to apologize."
+      },
+      {
+        "ja": "助けないわけにはいかない。",
+        "translation": "I can’t help but help."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-035",
+    "pattern": "～た上で",
+    "meaning": "After; upon; on the basis of.",
+    "formation": "Verb-ta + 上で",
+    "notes": [
+      "Indicates that an action is done after careful consideration or after another action.",
+      "Formal style."
+    ],
+    "examples": [
+      {
+        "ja": "よく考えた上で決めます。",
+        "translation": "I’ll decide after thinking carefully."
+      },
+      {
+        "ja": "相談した上で返事します。",
+        "translation": "I’ll reply after consulting."
+      },
+      {
+        "ja": "調べた上で報告します。",
+        "translation": "I’ll report after investigating."
+      }
+    ],
+    "related": [
+      "n5-040"
+    ]
+  },
+  {
+    "id": "n2-036",
+    "pattern": "～ような気がする",
+    "meaning": "I have a feeling that; it seems like.",
+    "formation": "Plain form + ような気がする",
+    "notes": [
+      "Soft, subjective impression or intuition.",
+      "Not a strong assertion."
+    ],
+    "examples": [
+      {
+        "ja": "雨が降りそうな気がする。",
+        "translation": "I have a feeling it’s going to rain."
+      },
+      {
+        "ja": "彼は知っているような気がする。",
+        "translation": "I feel like he knows."
+      },
+      {
+        "ja": "間違えたような気がする。",
+        "translation": "I have a feeling I made a mistake."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-037",
+    "pattern": "いったんーば",
+    "meaning": "Once… (then…).",
+    "formation": "いったん + Verb-ば",
+    "notes": [
+      "Means “once something happens, then…”",
+      "Often used for irreversible or consequential situations."
+    ],
+    "examples": [
+      {
+        "ja": "いったん始まれば止まらない。",
+        "translation": "Once it starts, it won’t stop."
+      },
+      {
+        "ja": "いったん約束すれば守らなければならない。",
+        "translation": "Once you make a promise, you must keep it."
+      },
+      {
+        "ja": "いったん出てしまえば戻れない。",
+        "translation": "Once you leave, you can’t go back."
+      }
+    ],
+    "related": [
+      "n4-026"
+    ]
+  },
+  {
+    "id": "n2-038",
+    "pattern": "～でいいです",
+    "meaning": "… is fine; … will do.",
+    "formation": "Noun / Verb-dictionary + でいいです",
+    "notes": [
+      "Indicates that something is acceptable or sufficient.",
+      "Softer than でいい."
+    ],
+    "examples": [
+      {
+        "ja": "これでいいです。",
+        "translation": "This is fine."
+      },
+      {
+        "ja": "明日でいいです。",
+        "translation": "Tomorrow is fine."
+      },
+      {
+        "ja": "現金でいいです。",
+        "translation": "Cash is fine."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-039",
+    "pattern": "やむをえず",
+    "meaning": "Unavoidably; reluctantly; having no choice.",
+    "formation": "やむをえず + Verb",
+    "notes": [
+      "Indicates that an action is taken against one’s will due to circumstances.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "やむをえず中止にした。",
+        "translation": "We had no choice but to cancel it."
+      },
+      {
+        "ja": "やむをえず嘘をついた。",
+        "translation": "I lied reluctantly."
+      },
+      {
+        "ja": "やむをえず会社を辞めた。",
+        "translation": "I quit the company unavoidably."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-040",
+    "pattern": "～ではないだろうか",
+    "meaning": "Isn’t it…?; I wonder if…; probably.",
+    "formation": "Plain form + ではないだろうか",
+    "notes": [
+      "Soft suggestion or mild assertion seeking agreement.",
+      "Often used in written or formal speech."
+    ],
+    "examples": [
+      {
+        "ja": "それは間違いではないだろうか。",
+        "translation": "Isn’t that a mistake?"
+      },
+      {
+        "ja": "彼は知っているのではないだろうか。",
+        "translation": "I wonder if he knows."
+      },
+      {
+        "ja": "これが最善ではないだろうか。",
+        "translation": "Isn’t this the best option?"
+      }
+    ],
+    "related": [
+      "n5-038"
+    ]
+  },
+  {
+    "id": "n2-041",
+    "pattern": "ろくに",
+    "meaning": "Properly; decently; thoroughly (usually with negative).",
+    "formation": "ろくに + Negative verb",
+    "notes": [
+      "Almost always used with a negative form.",
+      "Emphasizes insufficient or inadequate action."
+    ],
+    "examples": [
+      {
+        "ja": "ろくに準備していない。",
+        "translation": "I haven’t prepared properly."
+      },
+      {
+        "ja": "ろくに見ていない。",
+        "translation": "I haven’t looked at it properly."
+      },
+      {
+        "ja": "ろくに話せない。",
+        "translation": "I can’t speak decently."
+      }
+    ],
+    "related": [
+      "n2-017"
+    ]
+  },
+  {
+    "id": "n2-042",
+    "pattern": "～より仕方がない",
+    "meaning": "There is no choice but to; have no option but to.",
+    "formation": "Verb-dictionary + より仕方がない",
+    "notes": [
+      "Expresses that there is no alternative.",
+      "Similar to ～しかない."
+    ],
+    "examples": [
+      {
+        "ja": "歩くより仕方がない。",
+        "translation": "There’s no choice but to walk."
+      },
+      {
+        "ja": "謝るより仕方がない。",
+        "translation": "I have no choice but to apologize."
+      },
+      {
+        "ja": "待つより仕方がない。",
+        "translation": "There’s nothing to do but wait."
+      }
+    ],
+    "related": [
+      "n2-004"
+    ]
+  },
+  {
+    "id": "n2-043",
+    "pattern": "せめて",
+    "meaning": "At least; if nothing else.",
+    "formation": "せめて + Sentence",
+    "notes": [
+      "Expresses a minimal wish or request.",
+      "Often used with ～だけでも or ～たい."
+    ],
+    "examples": [
+      {
+        "ja": "せめて連絡してほしかった。",
+        "translation": "I wish you had at least contacted me."
+      },
+      {
+        "ja": "せめてこれだけは守ってください。",
+        "translation": "Please at least keep this."
+      },
+      {
+        "ja": "せめて週末は休みたい。",
+        "translation": "I want at least the weekend off."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-044",
+    "pattern": "～ものですから",
+    "meaning": "Because; since (explanatory / justifying).",
+    "formation": "Plain form + ものですから",
+    "notes": [
+      "Used to give a reason, often with a slightly apologetic or explanatory tone.",
+      "Softer than から."
+    ],
+    "examples": [
+      {
+        "ja": "急いでいたものですから。",
+        "translation": "It’s because I was in a hurry."
+      },
+      {
+        "ja": "初めてだったものですから。",
+        "translation": "It’s because it was my first time."
+      },
+      {
+        "ja": "子供がいるものですから。",
+        "translation": "It’s because I have children."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n2-045",
+    "pattern": "～が気になる",
+    "meaning": "Be concerned about; worry about; be on one’s mind.",
+    "formation": "Noun / Plain form + が気になる",
+    "notes": [
+      "Expresses that something is bothering or interesting the speaker.",
+      "Soft and personal."
+    ],
+    "examples": [
+      {
+        "ja": "彼の様子が気になる。",
+        "translation": "I’m concerned about how he looks."
+      },
+      {
+        "ja": "結果が気になる。",
+        "translation": "I’m worried about the result."
+      },
+      {
+        "ja": "あの話が気になる。",
+        "translation": "That story is on my mind."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-046",
+    "pattern": "思うように",
+    "meaning": "As one wishes; as one hopes; the way one wants.",
+    "formation": "思うように + Verb",
+    "notes": [
+      "Often used with negative to mean “not as hoped.”",
+      "Expresses that things are or are not going according to desire."
+    ],
+    "examples": [
+      {
+        "ja": "思うようにいかない。",
+        "translation": "Things aren’t going as I wish."
+      },
+      {
+        "ja": "思うように話せた。",
+        "translation": "I was able to speak the way I wanted."
+      },
+      {
+        "ja": "思うように勉強が進まない。",
+        "translation": "My studies aren’t progressing the way I want."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-047",
+    "pattern": "よっぽど",
+    "meaning": "Very; quite; considerably; really.",
+    "formation": "よっぽど + Adjective / Verb",
+    "notes": [
+      "Emphasizes a high degree, often more than expected.",
+      "Casual."
+    ],
+    "examples": [
+      {
+        "ja": "よっぽど疲れていたらしい。",
+        "translation": "He must have been really tired."
+      },
+      {
+        "ja": "よっぽど好きなんだね。",
+        "translation": "You must like it a lot."
+      },
+      {
+        "ja": "よっぽど忙しかったんだ。",
+        "translation": "It must have been quite busy."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-048",
+    "pattern": "さすがに",
+    "meaning": "As expected; even…; after all.",
+    "formation": "さすがに + Sentence",
+    "notes": [
+      "Used when something is impressive as expected, or when even a certain person/thing has limits.",
+      "Can express mild surprise or acknowledgment of limits."
+    ],
+    "examples": [
+      {
+        "ja": "さすがにプロだ。",
+        "translation": "As expected of a pro."
+      },
+      {
+        "ja": "さすがにこれは無理だ。",
+        "translation": "Even this is impossible."
+      },
+      {
+        "ja": "さすがに疲れた。",
+        "translation": "I’m tired after all."
+      }
+    ],
+    "related": [
+      "n2-013"
+    ]
+  },
+  {
+    "id": "n2-049",
+    "pattern": "ものの",
+    "meaning": "Although; even though; but.",
+    "formation": "Plain form + ものの",
+    "notes": [
+      "Concessive. Acknowledges something but presents a contrasting situation.",
+      "Formal / written."
+    ],
+    "examples": [
+      {
+        "ja": "努力したものの、結果は出なかった。",
+        "translation": "Although I tried hard, there were no results."
+      },
+      {
+        "ja": "約束したものの、行けなくなった。",
+        "translation": "Even though I promised, I couldn’t go."
+      },
+      {
+        "ja": "高いものの、品質は良い。",
+        "translation": "Although it’s expensive, the quality is good."
+      }
+    ],
+    "related": [
+      "n1-058",
+      "n1-029"
+    ]
+  },
+  {
+    "id": "n2-050",
+    "pattern": "一方では",
+    "meaning": "On the one hand; while; whereas.",
+    "formation": "Sentence + 一方では",
+    "notes": [
+      "Used to contrast two situations or aspects.",
+      "Often paired with 他方では."
+    ],
+    "examples": [
+      {
+        "ja": "一方では賛成し、他方では反対する人もいる。",
+        "translation": "On the one hand some agree, on the other hand some oppose."
+      },
+      {
+        "ja": "便利な一方では危険もある。",
+        "translation": "While it’s convenient, there are also dangers."
+      },
+      {
+        "ja": "一方では喜んでいるが、一方では心配している。",
+        "translation": "On one hand I’m happy, on the other I’m worried."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-051",
+    "pattern": "それにしても",
+    "meaning": "Even so; nevertheless; still.",
+    "formation": "それにしても + Sentence",
+    "notes": [
+      "Expresses surprise or mild criticism despite acknowledging a situation.",
+      "Similar to それにしても in casual speech."
+    ],
+    "examples": [
+      {
+        "ja": "それにしても遅すぎる。",
+        "translation": "Even so, it’s too late."
+      },
+      {
+        "ja": "忙しいのはわかるが、それにしても連絡がない。",
+        "translation": "I understand you’re busy, but still, there’s no contact."
+      },
+      {
+        "ja": "それにしてもよくできたね。",
+        "translation": "Even so, you did well."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-052",
+    "pattern": "～を～にまかせる",
+    "meaning": "Leave … to; entrust … to; leave it up to.",
+    "formation": "Noun を Noun にまかせる",
+    "notes": [
+      "Means to hand over responsibility or decision-making to someone.",
+      "Can be まかせる alone."
+    ],
+    "examples": [
+      {
+        "ja": "後はあなたにまかせます。",
+        "translation": "I’ll leave the rest to you."
+      },
+      {
+        "ja": "子供を母にまかせて出かけた。",
+        "translation": "I left the children with my mother and went out."
+      },
+      {
+        "ja": "判断を専門家にまかせる。",
+        "translation": "Leave the decision to the experts."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-053",
+    "pattern": "いたるまで（至るまで）",
+    "meaning": "Even up to; as far as; all the way to.",
+    "formation": "Noun + に至るまで",
+    "notes": [
+      "Emphasizes the extent, including unexpected or extreme points.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "細部に至るまで調べた。",
+        "translation": "We checked down to the smallest details."
+      },
+      {
+        "ja": "子供に至るまで知っている。",
+        "translation": "Even children know it."
+      },
+      {
+        "ja": "深夜に至るまで働いた。",
+        "translation": "We worked all the way until late at night."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-054",
+    "pattern": "かねる",
+    "meaning": "Hesitate to; be reluctant to; find it hard to.",
+    "formation": "Verb-stem + かねる",
+    "notes": [
+      "Expresses difficulty or reluctance in doing something.",
+      "Often used in polite refusals or when something is hard to accept."
+    ],
+    "examples": [
+      {
+        "ja": "その提案は受け入れかねます。",
+        "translation": "I’m afraid I can’t accept that proposal."
+      },
+      {
+        "ja": "彼の意見には賛成しかねる。",
+        "translation": "I find it hard to agree with his opinion."
+      },
+      {
+        "ja": "今すぐ答えることはできかねます。",
+        "translation": "I can’t answer right away."
+      }
+    ],
+    "related": [
+      "n4-040"
+    ]
+  },
+  {
+    "id": "n2-055",
+    "pattern": "さしつかえない",
+    "meaning": "No problem; it’s fine; no objection.",
+    "formation": "さしつかえない",
+    "notes": [
+      "Used to say that something is acceptable or causes no trouble.",
+      "Formal / polite."
+    ],
+    "examples": [
+      {
+        "ja": "こちらでさしつかえありません。",
+        "translation": "It’s fine with me."
+      },
+      {
+        "ja": "明日でもさしつかえないです。",
+        "translation": "Tomorrow is no problem."
+      },
+      {
+        "ja": "使ってさしつかえなければどうぞ。",
+        "translation": "Please use it if it doesn’t cause any trouble."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-056",
+    "pattern": "たちまち",
+    "meaning": "Immediately; in no time; instantly.",
+    "formation": "たちまち + Verb",
+    "notes": [
+      "Indicates that something happens very quickly.",
+      "Often for sudden changes or rapid progress."
+    ],
+    "examples": [
+      {
+        "ja": "たちまち売り切れた。",
+        "translation": "It sold out in no time."
+      },
+      {
+        "ja": "たちまち人気が出た。",
+        "translation": "It became popular immediately."
+      },
+      {
+        "ja": "たちまち暗くなった。",
+        "translation": "It got dark instantly."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-057",
+    "pattern": "つうじて（通じて）",
+    "meaning": "Through; throughout; via.",
+    "formation": "Noun + を通じて",
+    "notes": [
+      "Indicates the means or the entire duration/range.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "インターネットを通じて知り合った。",
+        "translation": "We met through the internet."
+      },
+      {
+        "ja": "一年を通じて暖かい。",
+        "translation": "It’s warm throughout the year."
+      },
+      {
+        "ja": "友人を通じて連絡した。",
+        "translation": "I contacted him through a friend."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-058",
+    "pattern": "なにしろ（何しろ）",
+    "meaning": "Anyway; after all; at any rate.",
+    "formation": "何しろ + Sentence",
+    "notes": [
+      "Used to emphasize a reason or to introduce a strong point.",
+      "Often at the beginning of a sentence."
+    ],
+    "examples": [
+      {
+        "ja": "何しろ初めてだから緊張した。",
+        "translation": "Anyway, since it was my first time, I was nervous."
+      },
+      {
+        "ja": "何しろ忙しいんだ。",
+        "translation": "After all, I’m busy."
+      },
+      {
+        "ja": "何しろ彼は天才だ。",
+        "translation": "At any rate, he’s a genius."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-059",
+    "pattern": "かたわら（傍ら）",
+    "meaning": "While; at the same time; alongside.",
+    "formation": "Verb-dictionary + かたわら",
+    "notes": [
+      "Doing one thing while also doing another (often a main job + side activity).",
+      "Formal / written."
+    ],
+    "examples": [
+      {
+        "ja": "会社で働きかたわら、夜学に通っている。",
+        "translation": "While working at a company, he attends night school."
+      },
+      {
+        "ja": "子育てのかたわら、仕事もしている。",
+        "translation": "While raising children, she also works."
+      },
+      {
+        "ja": "研究のかたわら小説を書いている。",
+        "translation": "While doing research, he writes novels."
+      }
+    ],
+    "related": [
+      "n4-031"
+    ]
+  },
+  {
+    "id": "n2-060",
+    "pattern": "ごとし（如し）",
+    "meaning": "Like; as if; similar to.",
+    "formation": "Noun + のごとし / Verb + がごとし",
+    "notes": [
+      "Classical / formal literary style.",
+      "Used in writing or formal speech for comparison."
+    ],
+    "examples": [
+      {
+        "ja": "山のごとき大波。",
+        "translation": "Waves as big as mountains."
+      },
+      {
+        "ja": "彼の才能は天才のごとし。",
+        "translation": "His talent is like that of a genius."
+      },
+      {
+        "ja": "夢を見るがごとし。",
+        "translation": "It was as if I were dreaming."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-061",
+    "pattern": "たまらない",
+    "meaning": "Can’t stand; unbearable; can’t help.",
+    "formation": "Adjective-stem + くてたまらない / Verb-te + たまらない",
+    "notes": [
+      "Expresses strong emotion that is hard to endure.",
+      "Positive or negative feelings."
+    ],
+    "examples": [
+      {
+        "ja": "嬉しくてたまらない。",
+        "translation": "I’m so happy I can’t stand it."
+      },
+      {
+        "ja": "寒くてたまらない。",
+        "translation": "It’s so cold I can’t stand it."
+      },
+      {
+        "ja": "会いたくてたまらない。",
+        "translation": "I miss him so much I can’t stand it."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n2-062",
+    "pattern": "とうてい",
+    "meaning": "Absolutely; by no means; hardly (with negative).",
+    "formation": "とうてい + Negative",
+    "notes": [
+      "Emphasizes impossibility or strong denial.",
+      "Always used with a negative form."
+    ],
+    "examples": [
+      {
+        "ja": "とうてい勝てない。",
+        "translation": "I absolutely can’t win."
+      },
+      {
+        "ja": "とうてい信じられない。",
+        "translation": "I can hardly believe it."
+      },
+      {
+        "ja": "とうてい間に合わない。",
+        "translation": "There’s absolutely no way I’ll make it in time."
+      }
+    ],
+    "related": [
+      "n3-004"
+    ]
+  },
+  {
+    "id": "n2-063",
+    "pattern": "のぼる",
+    "meaning": "Amount to; reach; total (as in numbers or extent).",
+    "formation": "Number + にのぼる",
+    "notes": [
+      "Used for totals, especially large numbers or amounts.",
+      "Formal."
+    ],
+    "examples": [
+      {
+        "ja": "被害は100億円にのぼる。",
+        "translation": "The damage amounts to 10 billion yen."
+      },
+      {
+        "ja": "参加者は500人にのぼった。",
+        "translation": "The number of participants reached 500."
+      },
+      {
+        "ja": "死者は数十人にのぼる。",
+        "translation": "The number of deaths amounts to several dozen."
+      }
+    ],
+    "related": []
+  }
+]

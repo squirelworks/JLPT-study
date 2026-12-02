@@ -1,0 +1,686 @@
+[
+  {
+    "id": "n5-001",
+    "pattern": "です",
+    "meaning": "정중한 계사(이다).",
+    "formation": "Noun / な-adj + です",
+    "notes": [
+      "だ의 기본 정중형."
+    ],
+    "examples": [
+      {
+        "ja": "これは本です。",
+        "translation": "이것은 책입니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-002",
+    "pattern": "も",
+    "meaning": "~도 / 역시.",
+    "formation": "Noun + も",
+    "notes": [
+      "‘~도’의 뜻으로 は/が를 대신한다."
+    ],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "translation": "저도 학생입니다."
+      }
+    ],
+    "related": [
+      "n5-008"
+    ]
+  },
+  {
+    "id": "n5-003",
+    "pattern": "で",
+    "meaning": "동작의 장소 / 수단 / 재료.",
+    "formation": "Noun + で",
+    "notes": [
+      "행위의 장소, 도구, 재료."
+    ],
+    "examples": [
+      {
+        "ja": "図書館で勉強します。",
+        "translation": "도서관에서 공부합니다."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-004",
+    "pattern": "に/へ",
+    "meaning": "방향·목적지의 조사(~로 / ~쪽으로).",
+    "formation": "Noun + に or へ",
+    "notes": [
+      "목적지에는 に가 더 흔하고, へ는 방향을 강조한다."
+    ],
+    "examples": [
+      {
+        "ja": "東京に行きます。",
+        "translation": "도쿄에 갑니다."
+      },
+      {
+        "ja": "東京へ行きます。",
+        "translation": "도쿄 쪽으로 향합니다."
+      }
+    ],
+    "related": [
+      "n5-005"
+    ]
+  },
+  {
+    "id": "n5-005",
+    "pattern": "に",
+    "meaning": "목적지 / 시각 / 목적.",
+    "formation": "Noun + に",
+    "notes": [
+      "방향, 시점, 목적."
+    ],
+    "examples": [
+      {
+        "ja": "学校に行きます。",
+        "translation": "학교에 갑니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-006",
+    "pattern": "を",
+    "meaning": "목적어 조사.",
+    "formation": "Noun + を",
+    "notes": [
+      "타동사의 직접 목적어."
+    ],
+    "examples": [
+      {
+        "ja": "本を読みます。",
+        "translation": "책을 읽습니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-007",
+    "pattern": "～ませんか",
+    "meaning": "~하지 않을래요? / 같이 할까요?",
+    "formation": "Verb (ます-stem) + ませんか",
+    "notes": [
+      "권유."
+    ],
+    "examples": [
+      {
+        "ja": "一緒に行きませんか。",
+        "translation": "같이 가지 않으실래요?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-008",
+    "pattern": "は",
+    "meaning": "주제 조사.",
+    "formation": "Noun + は",
+    "notes": [
+      "문장의 주제를 나타낸다."
+    ],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "translation": "저는 학생입니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-009",
+    "pattern": "～があります",
+    "meaning": "있다 / 존재한다(무생물).",
+    "formation": "Noun + があります",
+    "notes": [
+      "사람이나 동물이 아닌 사물에 쓴다."
+    ],
+    "examples": [
+      {
+        "ja": "デスクの上に本があります。",
+        "translation": "책상 위에 책이 있습니다."
+      }
+    ],
+    "related": [
+      "n5-010"
+    ]
+  },
+  {
+    "id": "n5-010",
+    "pattern": "～がいます",
+    "meaning": "있다 / 존재한다(생물).",
+    "formation": "Noun + がいます",
+    "notes": [
+      "사람과 동물에 쓴다."
+    ],
+    "examples": [
+      {
+        "ja": "部屋に犬がいます。",
+        "translation": "방에 개가 있습니다."
+      }
+    ],
+    "related": [
+      "n5-009"
+    ]
+  },
+  {
+    "id": "n5-011",
+    "pattern": "と",
+    "meaning": "그리고 / ~와 / 인용.",
+    "formation": "Noun + と",
+    "notes": [
+      "명사를 잇고, 인용도 나타낸다."
+    ],
+    "examples": [
+      {
+        "ja": "果物と野菜を買います。",
+        "translation": "과일과 채소를 삽니다."
+      }
+    ],
+    "related": [
+      "n5-032"
+    ]
+  },
+  {
+    "id": "n5-012",
+    "pattern": "～ましょう",
+    "meaning": "~합시다.",
+    "formation": "Verb (ます-stem) + ましょう",
+    "notes": [
+      "함께 하자는 제안."
+    ],
+    "examples": [
+      {
+        "ja": "行きましょう。",
+        "translation": "갑시다."
+      }
+    ],
+    "related": [
+      "n5-007"
+    ]
+  },
+  {
+    "id": "n5-013",
+    "pattern": "～ましょうか",
+    "meaning": "~할까요? / 제가 ~할까요?",
+    "formation": "Verb (ます-stem) + ましょうか",
+    "notes": [
+      "도움을 제안하거나 행동을 권한다."
+    ],
+    "examples": [
+      {
+        "ja": "手伝いましょうか。",
+        "translation": "도와드릴까요?"
+      }
+    ],
+    "related": [
+      "n5-012"
+    ]
+  },
+  {
+    "id": "n5-014",
+    "pattern": "～てください",
+    "meaning": "~해 주세요.",
+    "formation": "Verb (て-form) + ください",
+    "notes": [
+      "정중한 요청."
+    ],
+    "examples": [
+      {
+        "ja": "座ってください。",
+        "translation": "앉아 주세요."
+      }
+    ],
+    "related": [
+      "n4-023"
+    ]
+  },
+  {
+    "id": "n5-015",
+    "pattern": "～てもいいです",
+    "meaning": "~해도 됩니다.",
+    "formation": "Verb (て-form) + もいいです",
+    "notes": [
+      "허가."
+    ],
+    "examples": [
+      {
+        "ja": "写真を撮ってもいいです。",
+        "translation": "사진을 찍어도 됩니다."
+      }
+    ],
+    "related": [
+      "n5-016"
+    ]
+  },
+  {
+    "id": "n5-016",
+    "pattern": "～てはいけません",
+    "meaning": "~하면 안 됩니다.",
+    "formation": "Verb (て-form) + はいけません",
+    "notes": [
+      "금지."
+    ],
+    "examples": [
+      {
+        "ja": "ここで泳いではいけません。",
+        "translation": "여기서 수영하면 안 됩니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-017",
+    "pattern": "～から",
+    "meaning": "~때문에 / ~부터.",
+    "formation": "Clause + から",
+    "notes": [
+      "이유 또는 출발점."
+    ],
+    "examples": [
+      {
+        "ja": "忙しいから行きません。",
+        "translation": "바빠서 가지 않습니다."
+      }
+    ],
+    "related": [
+      "n5-036"
+    ]
+  },
+  {
+    "id": "n5-018",
+    "pattern": "～ている",
+    "meaning": "진행 / 상태.",
+    "formation": "Verb (て-form) + いる",
+    "notes": [
+      "진행 또는 결과로 남은 상태."
+    ],
+    "examples": [
+      {
+        "ja": "今勉強しています。",
+        "translation": "지금 공부하고 있습니다."
+      }
+    ],
+    "related": [
+      "n4-042"
+    ]
+  },
+  {
+    "id": "n5-019",
+    "pattern": "～にいく",
+    "meaning": "~하러 가다.",
+    "formation": "Verb (ます-stem) + に行く",
+    "notes": [
+      "가는 목적."
+    ],
+    "examples": [
+      {
+        "ja": "ショッピングしに行きます。",
+        "translation": "쇼핑하러 갑니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-020",
+    "pattern": "ないでください",
+    "meaning": "~하지 마세요.",
+    "formation": "Verb (ない-form) + でください",
+    "notes": [
+      "하지 말라는 요청."
+    ],
+    "examples": [
+      {
+        "ja": "ここで食べないでください。",
+        "translation": "여기서 먹지 마세요."
+      }
+    ],
+    "related": [
+      "n5-014"
+    ]
+  },
+  {
+    "id": "n5-021",
+    "pattern": "～のがすきです",
+    "meaning": "~하는 것을 좋아하다.",
+    "formation": "Verb (辞書-form) + のがすきです",
+    "notes": [
+      "어떤 동작을 좋아함."
+    ],
+    "examples": [
+      {
+        "ja": "泳ぐのがすきです。",
+        "translation": "수영하는 것을 좋아합니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-022",
+    "pattern": "～のがじょうずです",
+    "meaning": "잘하다.",
+    "formation": "Verb (辞書-form) + のがじょうずです",
+    "notes": [
+      "기술이나 능숙함."
+    ],
+    "examples": [
+      {
+        "ja": "歌うのがじょうずです。",
+        "translation": "노래를 잘합니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-023",
+    "pattern": "～のがへたです",
+    "meaning": "못하다.",
+    "formation": "Verb (辞書-form) + のがへたです",
+    "notes": [
+      "솜씨가 부족함."
+    ],
+    "examples": [
+      {
+        "ja": "料理するのがへたです。",
+        "translation": "요리를 못합니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-024",
+    "pattern": "まだ～ていません",
+    "meaning": "아직 ~하지 않았다.",
+    "formation": "まだ + Verb (て-form) + いません",
+    "notes": [
+      "지금까지는 아직 하지 않음."
+    ],
+    "examples": [
+      {
+        "ja": "まだ朝ご飯を食べていません。",
+        "translation": "아직 아침을 먹지 않았습니다."
+      }
+    ],
+    "related": [
+      "n5-031"
+    ]
+  },
+  {
+    "id": "n5-025",
+    "pattern": "～のほうが～より",
+    "meaning": "~보다 더 ~.",
+    "formation": "Noun/動詞 + のほうが + Noun/動詞 + より",
+    "notes": [
+      "비교."
+    ],
+    "examples": [
+      {
+        "ja": "バスのほうが電車より便利です。",
+        "translation": "버스가 전철보다 더 편리합니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-026",
+    "pattern": "～のなかで～がいちばん～",
+    "meaning": "~중에서 가장 ~.",
+    "formation": "Noun + のなかで + Noun + がいちばん",
+    "notes": [
+      "여럿 가운데의 최상급."
+    ],
+    "examples": [
+      {
+        "ja": "この中でこの本がいちばん面白いです。",
+        "translation": "이 중에서 이 책이 가장 재미있습니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-027",
+    "pattern": "つもりです",
+    "meaning": "~할 작정이다 / ~할 예정이다.",
+    "formation": "Verb (辞書-form) + つもりです",
+    "notes": [
+      "앞으로의 의도."
+    ],
+    "examples": [
+      {
+        "ja": "明日東京に行くつもりです。",
+        "translation": "내일 도쿄에 갈 예정입니다."
+      }
+    ],
+    "related": [
+      "n3-047"
+    ]
+  },
+  {
+    "id": "n5-028",
+    "pattern": "～く/ ～になる",
+    "meaning": "~이 되다.",
+    "formation": "い-adj (く) / な-adj/名詞 + に + なる",
+    "notes": [
+      "상태의 변화."
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりました。",
+        "translation": "일본어를 잘하게 되었습니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-029",
+    "pattern": "stem +たいです",
+    "meaning": "~하고 싶다.",
+    "formation": "Verb (ます-stem) + たいです",
+    "notes": [
+      "욕구."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行きたいです。",
+        "translation": "일본에 가고 싶습니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-030",
+    "pattern": "～たり …～たりする",
+    "meaning": "~하거나 ~하거나 하다.",
+    "formation": "Verb (た-form) + り + Verb (た-form) + りする",
+    "notes": [
+      "예가 되는 동작을 나열한다."
+    ],
+    "examples": [
+      {
+        "ja": "週末は映画を見たり買い物したりします。",
+        "translation": "주말에는 영화를 보거나 쇼핑을 하거나 합니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-031",
+    "pattern": "～たことがある",
+    "meaning": "~한 적이 있다.",
+    "formation": "Verb (た-form) + ことがある",
+    "notes": [
+      "경험."
+    ],
+    "examples": [
+      {
+        "ja": "日本に行ったことがあります。",
+        "translation": "일본에 가 본 적이 있습니다."
+      }
+    ],
+    "related": [
+      "n5-018"
+    ]
+  },
+  {
+    "id": "n5-032",
+    "pattern": "や",
+    "meaning": "~와 ~(불완전한 나열).",
+    "formation": "Noun + や + Noun",
+    "notes": [
+      "그 밖에 더 있음을 암시한다."
+    ],
+    "examples": [
+      {
+        "ja": "果物や野菜を買いました。",
+        "translation": "과일이랑 채소 등을 샀습니다."
+      }
+    ],
+    "related": [
+      "n5-011"
+    ]
+  },
+  {
+    "id": "n5-033",
+    "pattern": "～んです",
+    "meaning": "설명.",
+    "formation": "Plain form + んです",
+    "notes": [
+      "설명하거나 말투를 부드럽게 한다."
+    ],
+    "examples": [
+      {
+        "ja": "どうしたんですか。",
+        "translation": "무슨 일이에요?"
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-034",
+    "pattern": "～すぎる",
+    "meaning": "너무 ~하다.",
+    "formation": "Verb/adj stem + すぎる",
+    "notes": [
+      "지나침."
+    ],
+    "examples": [
+      {
+        "ja": "食べすぎました。",
+        "translation": "너무 많이 먹었습니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-035",
+    "pattern": "～ほうがいい",
+    "meaning": "~하는 편이 좋다.",
+    "formation": "Verb (た-form) / ない + ほうがいい",
+    "notes": [
+      "조언."
+    ],
+    "examples": [
+      {
+        "ja": "早く寝たほうがいい。",
+        "translation": "일찍 자는 편이 좋다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-036",
+    "pattern": "ので",
+    "meaning": "~이기 때문에(더 부드럽게).",
+    "formation": "Plain form + ので",
+    "notes": [
+      "이유. から보다 격식 있고 부드럽다."
+    ],
+    "examples": [
+      {
+        "ja": "雨なので行きません。",
+        "translation": "비가 와서 가지 않습니다."
+      }
+    ],
+    "related": [
+      "n5-017"
+    ]
+  },
+  {
+    "id": "n5-037",
+    "pattern": "～なくちゃいけない",
+    "meaning": "~해야 한다(구어).",
+    "formation": "Verb (ない-stem) + なくちゃいけない",
+    "notes": [
+      "의무(구어체)."
+    ],
+    "examples": [
+      {
+        "ja": "行かなくちゃいけない。",
+        "translation": "가야 해."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-038",
+    "pattern": "でしょう",
+    "meaning": "아마 ~일 것이다 / ~이지요?",
+    "formation": "Plain form + でしょう",
+    "notes": [
+      "추측 또는 확인."
+    ],
+    "examples": [
+      {
+        "ja": "明日は雨でしょう。",
+        "translation": "내일은 아마 비가 올 것입니다."
+      }
+    ],
+    "related": [
+      "n4-008"
+    ]
+  },
+  {
+    "id": "n5-039",
+    "pattern": "～まえに",
+    "meaning": "~하기 전에.",
+    "formation": "Verb (辞書-form) + まえに",
+    "notes": [
+      "그보다 먼저 하는 일."
+    ],
+    "examples": [
+      {
+        "ja": "食べるまえに手を洗います。",
+        "translation": "먹기 전에 손을 씻습니다."
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "n5-040",
+    "pattern": "～てから",
+    "meaning": "~한 뒤에.",
+    "formation": "Verb (て-form) + から",
+    "notes": [
+      "순차적인 동작."
+    ],
+    "examples": [
+      {
+        "ja": "家に帰ってから食べます。",
+        "translation": "집에 돌아와서 먹습니다."
+      }
+    ],
+    "related": []
+  }
+]
