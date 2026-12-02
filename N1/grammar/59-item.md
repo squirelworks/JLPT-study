@@ -1,15 +1,18 @@
 # ～ことなしに
 
-**Meaning:** Without doing.
+**Meaning:** Without; without doing.
 
-**Formation:** Verb (辞書-form) + ことなしに
+**Formation:** Verb-dictionary + ことなしに
 
 **Notes:**
-- Absence of the action (formal).
+- Indicates doing something without performing another action.
+- Formal. Similar to ～なしに.
 
 **Examples:**
-- 休むことなしに働き続けた。 — I continued working without resting.
+- 努力することなしに成功はない。 — There is no success without effort.
+- 許可を得ることなしに使用してはならない。 — You must not use it without obtaining permission.
+- 誰にも言うことなしに去った。 — He left without telling anyone.
 
-**Related:** ないで
+**Related:** ～なしに, ～ことなく.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

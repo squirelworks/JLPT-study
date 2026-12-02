@@ -1,15 +1,18 @@
 # ～を経て
 
-**Meaning:** Through / via / after experiencing.
+**Meaning:** Through; after going through; via.
 
 **Formation:** Noun + を経て
 
 **Notes:**
-- Process or intermediary.
+- Indicates the process or stages one goes through.
+- Formal.
 
 **Examples:**
-- 会議を経て決定した。 — It was decided through a meeting.
+- 多くの困難を経て成功した。 — He succeeded after going through many difficulties.
+- 長い議論を経て結論が出た。 — A conclusion was reached after long discussion.
+- 試験を経て合格した。 — He passed after going through the exam.
 
-**Related:** 
+**Related:** ～を通じて, ～の末.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

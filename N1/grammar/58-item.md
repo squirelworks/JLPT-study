@@ -1,15 +1,18 @@
 # ～ながらも
 
-**Meaning:** Even while / although.
+**Meaning:** Although; even while; despite.
 
-**Formation:** Verb (ます-stem) + ながらも
+**Formation:** Verb-stem / Noun + ながらも
 
 **Notes:**
-- Simultaneous concession.
+- Concessive. Doing or being something while also having a contrasting situation.
+- Formal.
 
 **Examples:**
-- 笑いながらも悲しい。 — Even while smiling, I'm sad.
+- 小さいながらも役に立つ。 — Even though it’s small, it’s useful.
+- 知っていながらも言わなかった。 — Even though he knew, he didn’t say.
+- 忙しいながらも楽しんでいる。 — Even while busy, he’s enjoying himself.
 
-**Related:** ながら
+**Related:** ～ながら, ～ものの.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
