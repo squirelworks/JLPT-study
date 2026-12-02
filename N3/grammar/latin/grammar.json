@@ -92,7 +92,7 @@
     "id": "n3-005",
     "pattern": "～らしい",
     "meaning": "Videtur; apparet; audivi (ex indiciis aut fama).",
-    "formation": "",
+    "formation": "Verb / い-adj plain form + らしい / な-adj / Noun + らしい",
     "notes": [
       "Adhibetur cum loquens aliquod indicium habet aut aliquid audivit (magis obiectivum quam そう).",
       "Ut adiectivum い flectitur (らしかった, らしくない, et cetera)."
@@ -211,7 +211,7 @@
     "id": "n3-010",
     "pattern": "～ば～ほど",
     "meaning": "Quo magis… eo magis… (proportio).",
-    "formation": "",
+    "formation": "Verb (ば-form) + Verb (辞書形) + ほど / い-adj (ければ) + い-adj + ほど / な-adj (なら) + な-adj + ほど",
     "notes": [
       "Ostendit, uno crescente, alterum crescere (aut interdum decrescere).",
       "Ad N3 usitatissimum de gradibus et correlationibus."
@@ -342,7 +342,7 @@
     "id": "n3-016",
     "pattern": "～さえ～ば",
     "meaning": "Dummodo; si modo; vel tantum (una condicio sufficit).",
-    "formation": "",
+    "formation": "Verb (ます-stem) + さえすれば / い-adj (く) + さえあれば / な-adj / Noun + でさえあれば",
     "notes": [
       "Urget unam condicionem esse minimum aut unicum requisitum eventus.",
       "Utilissimum de consiliis aut condicionibus minimis."
@@ -365,7 +365,7 @@
     "id": "n3-017",
     "pattern": "ほど",
     "meaning": "Eo usque ut; adeo … ut; circiter tantum (gradus aut quantitas approximata).",
-    "formation": "",
+    "formation": "Verb / adjective + ほど / Noun + ほど",
     "notes": [
       "Usus plures: gradus (adeo ut), quantitas approximata, aut in comparationibus (～ほど～ない)."
     ],
@@ -387,7 +387,7 @@
     "id": "n3-018",
     "pattern": "まま",
     "meaning": "Ut est; in eo statu; sine mutatione.",
-    "formation": "",
+    "formation": "Verb (た-form) + まま / Noun + のまま / そのまま, このまま, etc.",
     "notes": [
       "In eodem statu sine mutatione manere significat."
     ],
@@ -559,7 +559,7 @@
     "id": "n3-026",
     "pattern": "～っぽい",
     "meaning": "-inus; videtur; speciem habet (similitudo aut inclinatio familiaris).",
-    "formation": "",
+    "formation": "Noun + っぽい / Verb (ます-stem) + っぽい",
     "notes": [
       "Stylus familiaris et locutus. Saepe paulum negativus aut puerilis."
     ],
@@ -622,7 +622,7 @@
     "id": "n3-029",
     "pattern": "～まい",
     "meaning": "Fortasse non; non faciet; (intentio negativa aut coniectura, formalis et antiquior).",
-    "formation": "",
+    "formation": "Verb (辞書形) + まい  (Group 1: stem + まい) / する → しまい / するまい",
     "notes": [
       "Litterarium aut formale. In sermone cotidiano minus usitatum."
     ],
@@ -642,7 +642,7 @@
     "id": "n3-030",
     "pattern": "～きり",
     "meaning": "Tantum; modo; ex quo (ad unam rem limitat, aut «exinde nihil amplius»).",
-    "formation": "",
+    "formation": "Verb (た-form) + きり / Noun + きり",
     "notes": [
       "Saepe «et nihil aliud» innuit, aut rem post id punctum cessasse."
     ],
@@ -684,7 +684,7 @@
     "id": "n3-032",
     "pattern": "～ふり",
     "meaning": "Simulare; agere quasi.",
-    "formation": "",
+    "formation": "Verb (た-form / ている) + ふりをする / Noun + のふりをする",
     "notes": [
       "De simulatione consulta."
     ],
@@ -726,7 +726,7 @@
     "id": "n3-034",
     "pattern": "～おかげで",
     "meaning": "Gratia; propter (causa aut ratio positiva).",
-    "formation": "",
+    "formation": "Verb plain form + おかげで / おかげだ / い-adj + おかげで / な-adj + な + おかげで / Noun + の + おかげで",
     "notes": [
       "De eventibus positivis. Contra ～せいで (causa negativa).",
       "Saepe gratiam aut agnitionem auxilii declarat."
@@ -875,7 +875,7 @@
     "id": "n3-041",
     "pattern": "～に違いない",
     "meaning": "Esse debet; non dubium est quin; certus sum (persuasio fortis).",
-    "formation": "",
+    "formation": "Verb plain form + に違いない / い-adj + に違いない / な-adj / Noun + に違いない",
     "notes": [
       "Persuasionem fortem loquentis ex indiciis aut ratione declarat.",
       "Certius quam ～はず aut ～らしい."
@@ -918,7 +918,7 @@
     "id": "n3-043",
     "pattern": "～ために",
     "meaning": "Ut; eo consilio; propter (finis aut causa).",
-    "formation": "",
+    "formation": "Verb (辞書形) + ために / Noun + のために",
     "notes": [
       "Finis hoc gradu usitatior est; causa quoque fieri potest."
     ],
@@ -985,7 +985,7 @@
     "id": "n3-046",
     "pattern": "～代わり",
     "meaning": "Pro; loco; in vicem.",
-    "formation": "",
+    "formation": "Verb plain form + 代わりに / Noun + の代わりに",
     "notes": [
       "Substitutio aut compensatio."
     ],
@@ -1050,7 +1050,7 @@
     "id": "n3-049",
     "pattern": "～ても",
     "meaning": "Etiam si; quamquam (concessivum).",
-    "formation": "",
+    "formation": "Verb (て-form) + も / い-adj (くても) / な-adj / Noun + でも",
     "notes": [
       "Schema concessivum fundamentale."
     ],
@@ -1224,7 +1224,7 @@
     "id": "n3-057",
     "pattern": "～限る",
     "meaning": "Limitatum ad; tantum; dummodo (restrictio aut condicio).",
-    "formation": "",
+    "formation": "Noun + に限る / Verb + 限り",
     "notes": [
       "Limitationem aut condicionem necessariam declarat."
     ],
@@ -1244,7 +1244,7 @@
     "id": "n3-058",
     "pattern": "～とともに～",
     "meaning": "Una cum; ut; simul cum (mutatio simul aut comitatus).",
-    "formation": "",
+    "formation": "Noun + とともに / Verb (辞書形) + とともに",
     "notes": [
       "Aliquid eodem tempore cum alio fieri indicat."
     ],
@@ -1328,7 +1328,7 @@
     "id": "n3-062",
     "pattern": "～げ",
     "meaning": "Apparens; videns (impressio oculorum aut sensuum).",
-    "formation": "",
+    "formation": "い-adj (く) + げ / な-adj stem + げ / Some verb stems + げ",
     "notes": [
       "Quomodo aliquid extrinsecus videatur aut appareat, describit."
     ],
@@ -1350,7 +1350,7 @@
     "id": "n3-063",
     "pattern": "～つもりで",
     "meaning": "Eo consilio; in animo habens; quasi (intentio aut simulatio).",
-    "formation": "",
+    "formation": "Verb (辞書形 / た-form) + つもりで / Noun + のつもりで",
     "notes": [
       "Intentionem aut agere quasi declarare potest."
     ],

@@ -92,7 +92,7 @@
     "id": "n3-005",
     "pattern": "～らしい",
     "meaning": "好像；看来；听说（基于证据或传闻）。",
-    "formation": "",
+    "formation": "Verb / い-adj plain form + らしい / な-adj / Noun + らしい",
     "notes": [
       "说话人有一定证据或有所听闻时使用（比そう更客观）。",
       "活用与い形容词相同（らしかった、らしくない等）。"
@@ -211,7 +211,7 @@
     "id": "n3-010",
     "pattern": "～ば～ほど",
     "meaning": "越……越……（成比例的关系）。",
-    "formation": "",
+    "formation": "Verb (ば-form) + Verb (辞書形) + ほど / い-adj (ければ) + い-adj + ほど / な-adj (なら) + な-adj + ほど",
     "notes": [
       "表示一方增加，另一方也随之增加（有时则会减少）。",
       "在 N3 很常见，用来表示程度和相关关系。"
@@ -342,7 +342,7 @@
     "id": "n3-016",
     "pattern": "～さえ～ば",
     "meaning": "只要……就；哪怕只……（一个条件就足够）。",
-    "formation": "",
+    "formation": "Verb (ます-stem) + さえすれば / い-adj (く) + さえあれば / な-adj / Noun + でさえあれば",
     "notes": [
       "强调这一个条件是达成结果的最低要求或唯一要求。",
       "很适合用来提出建议或最低条件。"
@@ -365,7 +365,7 @@
     "id": "n3-017",
     "pattern": "ほど",
     "meaning": "到……的程度；如此……以至于；大约和……一样多（程度或大致数量）。",
-    "formation": "",
+    "formation": "Verb / adjective + ほど / Noun + ほど",
     "notes": [
       "多种用法：程度（以至于）、大致数量，或比较（～ほど～ない）。"
     ],
@@ -387,7 +387,7 @@
     "id": "n3-018",
     "pattern": "まま",
     "meaning": "就那样；保持该状态；不加改变。",
-    "formation": "",
+    "formation": "Verb (た-form) + まま / Noun + のまま / そのまま, このまま, etc.",
     "notes": [
       "表示维持原状，不做改变。"
     ],
@@ -559,7 +559,7 @@
     "id": "n3-026",
     "pattern": "～っぽい",
     "meaning": "有点……的样子；好像；看着像（口语里的相似或倾向）。",
-    "formation": "",
+    "formation": "Noun + っぽい / Verb (ます-stem) + っぽい",
     "notes": [
       "口语、随意的说法。常略带贬义或孩子气。"
     ],
@@ -622,7 +622,7 @@
     "id": "n3-029",
     "pattern": "～まい",
     "meaning": "大概不会；不会；（否定的意向或推测，正式、偏古旧）。",
-    "formation": "",
+    "formation": "Verb (辞書形) + まい  (Group 1: stem + まい) / する → しまい / するまい",
     "notes": [
       "书面或正式。日常会话中较少用。"
     ],
@@ -642,7 +642,7 @@
     "id": "n3-030",
     "pattern": "～きり",
     "meaning": "只；仅；自从（限定于一件事，或“自那以后再也没有”）。",
-    "formation": "",
+    "formation": "Verb (た-form) + きり / Noun + きり",
     "notes": [
       "常表示“除此之外没有别的”，或到此为止、之后不再继续。"
     ],
@@ -684,7 +684,7 @@
     "id": "n3-032",
     "pattern": "～ふり",
     "meaning": "假装；装作。",
-    "formation": "",
+    "formation": "Verb (た-form / ている) + ふりをする / Noun + のふりをする",
     "notes": [
       "用于故意装出某种样子。"
     ],
@@ -726,7 +726,7 @@
     "id": "n3-034",
     "pattern": "～おかげで",
     "meaning": "多亏；由于（正面的原因或理由）。",
-    "formation": "",
+    "formation": "Verb plain form + おかげで / おかげだ / い-adj + おかげで / な-adj + な + おかげで / Noun + の + おかげで",
     "notes": [
       "用于正面的结果。与～せいで（负面原因）相对。",
       "常表示感谢，或承认得到了帮助。"
@@ -875,7 +875,7 @@
     "id": "n3-041",
     "pattern": "～に違いない",
     "meaning": "一定是；毫无疑问；我确信（强烈的确信）。",
-    "formation": "",
+    "formation": "Verb plain form + に違いない / い-adj + に違いない / な-adj / Noun + に違いない",
     "notes": [
       "表示说话人基于证据或逻辑的强烈判断。",
       "比～はず或～らしい更加肯定。"
@@ -918,7 +918,7 @@
     "id": "n3-043",
     "pattern": "～ために",
     "meaning": "为了；为了某一目的；因为（目的或原因）。",
-    "formation": "",
+    "formation": "Verb (辞書形) + ために / Noun + のために",
     "notes": [
       "在这一级别，表目的更常见；也可以表原因。"
     ],
@@ -985,7 +985,7 @@
     "id": "n3-046",
     "pattern": "～代わり",
     "meaning": "代替；取代；作为交换。",
-    "formation": "",
+    "formation": "Verb plain form + 代わりに / Noun + の代わりに",
     "notes": [
       "表示替代或补偿。"
     ],
@@ -1050,7 +1050,7 @@
     "id": "n3-049",
     "pattern": "～ても",
     "meaning": "即使；就算；尽管（让步）。",
-    "formation": "",
+    "formation": "Verb (て-form) + も / い-adj (くても) / な-adj / Noun + でも",
     "notes": [
       "基本的让步句型。"
     ],
@@ -1224,7 +1224,7 @@
     "id": "n3-057",
     "pattern": "～限る",
     "meaning": "仅限于；只有；只要（限制或条件）。",
-    "formation": "",
+    "formation": "Noun + に限る / Verb + 限り",
     "notes": [
       "表示限制或必要条件。"
     ],
@@ -1244,7 +1244,7 @@
     "id": "n3-058",
     "pattern": "～とともに～",
     "meaning": "随着；与……同时；和……一起（同时变化或伴随）。",
-    "formation": "",
+    "formation": "Noun + とともに / Verb (辞書形) + とともに",
     "notes": [
       "表示某事与另一事同时发生。"
     ],
@@ -1328,7 +1328,7 @@
     "id": "n3-062",
     "pattern": "～げ",
     "meaning": "看上去；显得（视觉或感官上的印象）。",
-    "formation": "",
+    "formation": "い-adj (く) + げ / な-adj stem + げ / Some verb stems + げ",
     "notes": [
       "描述事物从外表看起来的样子。"
     ],
@@ -1350,7 +1350,7 @@
     "id": "n3-063",
     "pattern": "～つもりで",
     "meaning": "以……的打算；打算着；仿佛（意向或假装）。",
-    "formation": "",
+    "formation": "Verb (辞書形 / た-form) + つもりで / Noun + のつもりで",
     "notes": [
       "可以表示打算，也可以表示装作那样。"
     ],

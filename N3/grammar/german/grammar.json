@@ -92,7 +92,7 @@
     "id": "n3-005",
     "pattern": "～らしい",
     "meaning": "Scheint; sieht aus, als; ich habe gehört (aufgrund von Anzeichen oder Hörensagen).",
-    "formation": "",
+    "formation": "Verb / い-adj plain form + らしい / な-adj / Noun + らしい",
     "notes": [
       "Wenn der Sprecher Anzeichen hat oder etwas gehört hat, objektiver als そう.",
       "Beugt sich wie ein い-Adjektiv (らしかった, らしくない usw.)."
@@ -211,7 +211,7 @@
     "id": "n3-010",
     "pattern": "～ば～ほど",
     "meaning": "Je mehr …, desto mehr … (proportionales Verhältnis).",
-    "formation": "",
+    "formation": "Verb (ば-form) + Verb (辞書形) + ほど / い-adj (ければ) + い-adj + ほど / な-adj (なら) + な-adj + ほど",
     "notes": [
       "Zeigt, dass mit dem einen auch das andere zunimmt, manchmal auch abnimmt.",
       "Sehr üblich auf N3 für Grade und Zusammenhänge."
@@ -342,7 +342,7 @@
     "id": "n3-016",
     "pattern": "～さえ～ば",
     "meaning": "Solange; wenn nur; schon wenn (eine Bedingung genügt).",
-    "formation": "",
+    "formation": "Verb (ます-stem) + さえすれば / い-adj (く) + さえあれば / な-adj / Noun + でさえあれば",
     "notes": [
       "Betont, dass die eine Bedingung das Minimum oder die einzige Voraussetzung ist.",
       "Sehr nützlich für Rat oder Mindestbedingungen."
@@ -365,7 +365,7 @@
     "id": "n3-017",
     "pattern": "ほど",
     "meaning": "So sehr, dass; in dem Maße; etwa so viel wie (Grad oder ungefähre Menge).",
-    "formation": "",
+    "formation": "Verb / adjective + ほど / Noun + ほど",
     "notes": [
       "Mehrere Verwendungen: Grad, ungefähre Menge oder Vergleich (～ほど～ない)."
     ],
@@ -387,7 +387,7 @@
     "id": "n3-018",
     "pattern": "まま",
     "meaning": "So wie es ist; im selben Zustand; ohne Änderung.",
-    "formation": "",
+    "formation": "Verb (た-form) + まま / Noun + のまま / そのまま, このまま, etc.",
     "notes": [
       "Bleibt im selben Zustand, ohne ihn zu ändern."
     ],
@@ -559,7 +559,7 @@
     "id": "n3-026",
     "pattern": "～っぽい",
     "meaning": "-artig; scheint wie; sieht aus wie (lockere Ähnlichkeit oder Neigung).",
-    "formation": "",
+    "formation": "Noun + っぽい / Verb (ます-stem) + っぽい",
     "notes": [
       "Lockerer, gesprochener Stil. Oft leicht negativ oder kindlich."
     ],
@@ -622,7 +622,7 @@
     "id": "n3-029",
     "pattern": "～まい",
     "meaning": "Wohl nicht; wird nicht (verneinte Absicht oder Vermutung, formell oder altertümlich).",
-    "formation": "",
+    "formation": "Verb (辞書形) + まい  (Group 1: stem + まい) / する → しまい / するまい",
     "notes": [
       "Schriftsprachlich oder formell. Im Alltag seltener."
     ],
@@ -642,7 +642,7 @@
     "id": "n3-030",
     "pattern": "～きり",
     "meaning": "Nur; bloß; seit (beschränkt auf eines, oder seitdem nichts mehr).",
-    "formation": "",
+    "formation": "Verb (た-form) + きり / Noun + きり",
     "notes": [
       "Oft „und sonst nichts“, oder dass etwas danach aufgehört hat."
     ],
@@ -684,7 +684,7 @@
     "id": "n3-032",
     "pattern": "～ふり",
     "meaning": "So tun, als ob; sich stellen, als ob.",
-    "formation": "",
+    "formation": "Verb (た-form / ている) + ふりをする / Noun + のふりをする",
     "notes": [
       "Für absichtliche Verstellung."
     ],
@@ -726,7 +726,7 @@
     "id": "n3-034",
     "pattern": "～おかげで",
     "meaning": "Dank; weil (positive Ursache oder Grund).",
-    "formation": "",
+    "formation": "Verb plain form + おかげで / おかげだ / い-adj + おかげで / な-adj + な + おかげで / Noun + の + おかげで",
     "notes": [
       "Für positive Ergebnisse. Im Gegensatz zu ～せいで für eine negative Ursache.",
       "Oft Dank oder Anerkennung von Hilfe."
@@ -875,7 +875,7 @@
     "id": "n3-041",
     "pattern": "～に違いない",
     "meaning": "Muss sein; kein Zweifel; ich bin sicher (starke Überzeugung).",
-    "formation": "",
+    "formation": "Verb plain form + に違いない / い-adj + に違いない / な-adj / Noun + に違いない",
     "notes": [
       "Starke Überzeugung des Sprechers aufgrund von Anzeichen oder Logik.",
       "Sicherer als ～はず oder ～らしい."
@@ -918,7 +918,7 @@
     "id": "n3-043",
     "pattern": "～ために",
     "meaning": "Um zu; zum Zweck; wegen (Zweck oder Ursache).",
-    "formation": "",
+    "formation": "Verb (辞書形) + ために / Noun + のために",
     "notes": [
       "Auf diesem Niveau häufiger der Zweck; die Ursache ist auch möglich."
     ],
@@ -985,7 +985,7 @@
     "id": "n3-046",
     "pattern": "～代わり",
     "meaning": "Statt; anstelle von; im Austausch für.",
-    "formation": "",
+    "formation": "Verb plain form + 代わりに / Noun + の代わりに",
     "notes": [
       "Ersatz oder Ausgleich."
     ],
@@ -1050,7 +1050,7 @@
     "id": "n3-049",
     "pattern": "～ても",
     "meaning": "Selbst wenn; obwohl (einräumend).",
-    "formation": "",
+    "formation": "Verb (て-form) + も / い-adj (くても) / な-adj / Noun + でも",
     "notes": [
       "Grundlegendes einräumendes Muster."
     ],
@@ -1224,7 +1224,7 @@
     "id": "n3-057",
     "pattern": "～限る",
     "meaning": "Beschränkt auf; nur; solange (Einschränkung oder Bedingung).",
-    "formation": "",
+    "formation": "Noun + に限る / Verb + 限り",
     "notes": [
       "Drückt eine Begrenzung oder eine nötige Bedingung aus."
     ],
@@ -1244,7 +1244,7 @@
     "id": "n3-058",
     "pattern": "～とともに～",
     "meaning": "Zusammen mit; zugleich mit (gleichzeitige Veränderung oder Begleitung).",
-    "formation": "",
+    "formation": "Noun + とともに / Verb (辞書形) + とともに",
     "notes": [
       "Etwas geschieht gleichzeitig mit etwas anderem."
     ],
@@ -1328,7 +1328,7 @@
     "id": "n3-062",
     "pattern": "～げ",
     "meaning": "Scheinend; den Anschein habend (visueller oder sinnlicher Eindruck).",
-    "formation": "",
+    "formation": "い-adj (く) + げ / な-adj stem + げ / Some verb stems + げ",
     "notes": [
       "Beschreibt, wie etwas von außen aussieht oder wirkt."
     ],
@@ -1350,7 +1350,7 @@
     "id": "n3-063",
     "pattern": "～つもりで",
     "meaning": "In der Absicht; mit dem Vorsatz; als ob (Absicht oder Verstellung).",
-    "formation": "",
+    "formation": "Verb (辞書形 / た-form) + つもりで / Noun + のつもりで",
     "notes": [
       "Kann Absicht ausdrücken oder ein So-tun-als-ob."
     ],
