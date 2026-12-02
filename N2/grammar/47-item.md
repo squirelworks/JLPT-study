@@ -1,15 +1,18 @@
 # よっぽど
 
-**Meaning:** Quite / considerably / rather.
+**Meaning:** Very; quite; considerably; really.
 
-**Formation:** よっぽど
+**Formation:** よっぽど + Adjective / Verb
 
 **Notes:**
-- Emphatic degree.
+- Emphasizes a high degree, often more than expected.
+- Casual.
 
 **Examples:**
-- よっぽど難しい。 — It's quite difficult.
+- よっぽど疲れていたらしい。 — He must have been really tired.
+- よっぽど好きなんだね。 — You must like it a lot.
+- よっぽど忙しかったんだ。 — It must have been quite busy.
 
-**Related:** 
+**Related:** よほど, かなり, すごく.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

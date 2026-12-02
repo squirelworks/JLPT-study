@@ -1,15 +1,18 @@
 # ものの
 
-**Meaning:** Even though / although.
+**Meaning:** Although; even though; but.
 
 **Formation:** Plain form + ものの
 
 **Notes:**
-- Concession.
+- Concessive. Acknowledges something but presents a contrasting situation.
+- Formal / written.
 
 **Examples:**
-- 高いものの、買いました。 — Even though it was expensive, I bought it.
+- 努力したものの、結果は出なかった。 — Although I tried hard, there were no results.
+- 約束したものの、行けなくなった。 — Even though I promised, I couldn’t go.
+- 高いものの、品質は良い。 — Although it’s expensive, the quality is good.
 
-**Related:** のに
+**Related:** ～ながらも, ～とはいえ.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
