@@ -587,8 +587,10 @@ def pdf_filename(level: str, section: str, lang: str) -> str:
 
 
 def ltr(text: str) -> str:
-    """Keep Japanese patterns, readings and example sentences left to right."""
-    return f'<bdi dir="ltr">{escape(text)}</bdi>'
+    """Keep Japanese patterns, readings and example sentences left to right, and set them
+    in the Japanese font (lang="ja"), so that the Chinese and Korean PDFs do not draw
+    Japanese kanji with Chinese or Korean glyph forms."""
+    return f'<bdi dir="ltr" lang="ja">{escape(text)}</bdi>'
 
 
 def html_document(title: str, body: str, lang: str) -> str:
@@ -600,9 +602,14 @@ def html_document(title: str, body: str, lang: str) -> str:
 <meta charset="utf-8">
 <title>{escape(title)}</title>
 <style>
-@page {{ size: A4; margin: 16mm 14mm; }}
+@page {{
+  size: A4; margin: 16mm 14mm 18mm;
+  @top-center {{ content: string(doctitle); font-size: 8.5pt; color: #666; font-family: {stack}; }}
+  @bottom-center {{ content: counter(page) " / " counter(pages); direction: ltr; font-size: 8.5pt; color: #666; font-family: {NUMBER_FONT}; }}
+}}
+@page :first {{ @top-center {{ content: none; }} }}
 body {{ font-family: {stack}; font-size: 11pt; line-height: 1.45; color: #111; }}
-h1 {{ font-size: 18pt; margin: 0 0 0.4em; }}
+h1 {{ font-size: 18pt; margin: 0 0 0.4em; string-set: doctitle content(); }}
 h2 {{ font-size: 13pt; margin: 0.8em 0 0.3em; }}
 table {{ width: 100%; border-collapse: collapse; margin: 0.4em 0 0.8em; }}
 th, td {{ border: 1px solid #444; padding: 3px 6px; vertical-align: top; text-align: start; }}
@@ -632,6 +639,8 @@ th.no, td.no {{ width: 3.4em; text-align: center; white-space: nowrap; color: #4
 .tocTable a {{ color: #111; text-decoration: none; }}
 a.pgref::after {{ content: target-counter(attr(href), page); }}
 bdi[dir="ltr"] {{ unicode-bidi: isolate; }}
+bdi[lang="ja"] {{ font-family: {FONT_STACK["japanese"]}; word-break: keep-all; }}
+
 </style>
 </head>
 <body>
@@ -759,7 +768,7 @@ def grammar_html(root: Path, level: str, lang: str) -> str | None:
         parts.append("</article>")
         articles.append("".join(parts))
     body = (
-        f'<p class="intro">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_INTRO)}</p>'
         f'<section class="toc"><h1>{escape(title)}</h1>'
         f"<h2>{escape(TOC_HEADING[lang])}</h2>"
         f'<table class="tocTable"><thead><tr><th class="num">#</th><th class="pat">{escape(pattern_heading)}</th>'
@@ -802,6 +811,9 @@ def table_html(
         f'<th class="no">{escape(header)}</th>' if index == 0 else f"<th>{escape(header)}</th>"
         for index, header in enumerate(headers)
     )
+    # Column widths keep the readings from breaking inside a word; the explainer takes the rest.
+    widths = {5: ("3.4em", "3.4em", "20%", "26%", ""), 4: ("3.4em", "20%", "24%", "")}.get(len(headers), ())
+    columns = "".join(f'<col style="width: {width}">' if width else "<col>" for width in widths)
     # Number, headword and reading columns stay left to right; the explainer follows the page.
     ltr_cells = len(headers) - 1
     body_rows = []
@@ -816,9 +828,9 @@ def table_html(
         )
         body_rows.append(f"<tr>{cells}</tr>")
     body = (
-        f'<p class="intro">{escape(PDF_INTRO)}</p>'
+        f'<p class="intro" dir="ltr" lang="en">{escape(PDF_INTRO)}</p>'
         f"<h1>{escape(title)}</h1>"
-        f"<table><thead><tr>{head}</tr></thead><tbody>"
+        f"<table><colgroup>{columns}</colgroup><thead><tr>{head}</tr></thead><tbody>"
         + "".join(body_rows)
         + "</tbody></table>"
         + (legend_html(lang, legend) if legend else "")

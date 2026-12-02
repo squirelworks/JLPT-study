@@ -12,6 +12,18 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 - `errata_marks.py` turns the errata files into the marks (`*` `†` `‡`) that the PDF number column shows next to `no`, and checks the errata files' structure (see `data/errata/README.md`). Run it without arguments for the count of marked entries per level and section.
 - `generate_pdfs.py` writes the PDFs (kanji and vocabulary tables show `no`, with its marks, in a narrow first column set in its own Unicode font, and a legend on the last page).
 
+## PDF font and layout check
+
+The PDFs use Noto fonts only (`fonts-noto-cjk` and `fonts-noto-core`, as CI installs): Noto Sans CJK JP, SC or KR for the language's own CJK text (Japanese words and sentences are always set in the JP face, also in the Chinese and Korean PDFs), Noto Sans for Latin, Vietnamese, Cyrillic and Greek, Noto Sans Devanagari for Hindi, Noto Sans Arabic for Arabic, and Noto Sans (DejaVu Sans as fallback) for the number column and its marks. Every page has a running header with the title (not on page 1) and "page / pages" in the footer. To check a build by hand:
+
+```bash
+python tools/generate_pdfs.py --output /tmp/pdfcheck --no-bundle
+pdffonts "/tmp/pdfcheck/hindi/N1-かんじ-Hindi.pdf"       # every font embedded, only Noto (a NanumGothic or DejaVu entry means a fallback)
+pdftoppm -r 80 -png -f 1 -l 1 "/tmp/pdfcheck/arabic/N5-かんじ-Arabic.pdf" /tmp/page   # then look at the PNG
+```
+
+Look at the first, a middle and the last page of at least N5 and N1 in each section and language: no missing-glyph boxes, marks `*` `†` `‡` next to the numbers, the legend on the last page, Arabic right to left with the number column on the right, and the project notice on page 1 only.
+
 ## Data notes
 
 The lists are Jonathan Waller's Tanos.co.uk non-cumulative JLPT lists (the 2010 PDFs). They are kept as published, so some of their quirks remain:
