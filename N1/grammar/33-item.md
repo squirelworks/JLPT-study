@@ -1,15 +1,18 @@
 # ～と相まって
 
-**Meaning:** Combined with / along with.
+**Meaning:** Coupled with; together with; combined with.
 
 **Formation:** Noun + と相まって
 
 **Notes:**
-- Interaction of factors.
+- Indicates that two factors combine to produce a stronger effect.
+- Formal / written.
 
 **Examples:**
-- 努力と運が相まって成功した。 — Effort combined with luck led to success.
+- 好天と相まって、祭りは大成功だった。 — Coupled with the good weather, the festival was a great success.
+- 彼の才能と努力と相まって、成功した。 — Combined with his talent and effort, he succeeded.
+- 円安と相まって輸出が増えた。 — Combined with the weak yen, exports increased.
 
-**Related:** 
+**Related:** ～とあいまって, ～と一緒に.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
