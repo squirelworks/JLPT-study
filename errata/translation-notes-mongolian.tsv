@@ -1,0 +1,136 @@
+level	section	row	headword	english	translated	reason
+N5	vocabulary	320	せっけん	Economy	саван	English says Economy; せっけん is soap. Gloss taken from the Japanese explainer.
+N5	vocabulary	511	半分	half minute	хагас	English says half minute; 半分 is half. Gloss taken from the Japanese explainer.
+N4	vocabulary	50	受付	receipt	хүлээн авах газар	English says receipt; 受付 is the reception desk. Gloss taken from the Japanese explainer.
+N4	vocabulary	266	しかる	a particular	загнах, зэмлэх	English says a particular; しかる is to scold. Gloss taken from the Japanese explainer.
+N3	kanji	221	除	exclude, division (x, 3), remove, abolish, cancel, except	хасах, арилгах, орхих	English garbles division (x/3) as division (x, 3). Gloss taken from the Japanese explainer (remove, exclude).
+N3	kanji	321	悲	jail cell, grieve, sad, deplore, regret	гунигтай, гашуудах	English begins with jail cell, which does not belong to 悲. Gloss taken from the Japanese explainer.
+N3	vocabulary	63	いえ	TODO same as いいえ?	үгүй	English is a TODO pointing at いいえ. Gloss taken from the Japanese explainer (no).
+N3	vocabulary	116	命	command,decree,life,destiny	амь, амьдрал	English mixes command and decree, which belong to めい; いのち is life. Gloss taken from the Japanese explainer.
+N3	vocabulary	148	後	afterwards,since then,in the future	ард, хойно	English afterwards belongs to あと; うしろ is behind. Gloss taken from the Japanese explainer.
+N3	vocabulary	205	大家	rich family,distinguished family	байрны эзэн	English rich family belongs to たいか; おおや is a landlord. Gloss taken from the Japanese explainer.
+N3	vocabulary	225	帯	band (e.g. conduction, valence)	бүс	English conduction band does not match おび; the headword is a sash. Gloss taken from the Japanese explainer.
+N3	vocabulary	327	金	(1) gold,(2) gold general (shogi) (abbr)	мөнгө, металл	English gold and the shogi piece belong to きん; かね is money or metal. Gloss taken from the Japanese explainer.
+N3	vocabulary	342	柄	hilt (of a sword),haft (of a dagger),handgrip	хээ, зан араншин	English hilt belongs to え; がら is pattern or character. Gloss taken from the Japanese explainer.
+N3	vocabulary	388	生地	birthplace	даавуу, зуурмаг	English birthplace does not match きじ, which is cloth or dough. Gloss taken from the Japanese explainer.
+N3	vocabulary	440	強力	herculean strength,mountain carrier-guide	хүчтэй	English herculean strength belongs to ごうりき; きょうりょく is powerful. Gloss taken from the Japanese explainer.
+N3	vocabulary	442	局	court lady,lady in waiting	газар, хэлтэс	English court lady belongs to つぼね; きょく is a bureau or department. Gloss taken from the Japanese explainer.
+N3	vocabulary	488	グランド	gland,grand,(electrical) ground	спорт талбай	English lists gland, grand, and electrical ground; the headword is the sports ground. Gloss taken from the Japanese explainer.
+N3	vocabulary	657	盛り	helping,serving	оргил үе	English helping belongs to もり; さかり is the peak or prime. Gloss taken from the Japanese explainer.
+N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	дороос түших	English gives blocked and choke senses; the headword means to support from below. Gloss taken from the Japanese explainer.
+N3	vocabulary	670	札	(1) token,label,(2) ticket,(3) charm	мөнгөн дэвсгэрт	English token and charm belong to ふだ; さつ is a banknote. Gloss taken from the Japanese explainer.
+N3	vocabulary	766	州	sandbank	муж, аймаг	English sandbank belongs to す; しゅう is a state or province. Gloss taken from the Japanese explainer.
+N3	vocabulary	925	角	horn	булан	English says horn; reading すみ is a corner. Gloss taken from the Japanese explainer.
+N3	vocabulary	927	為る	to change,to be of use,to reach to	хийх	English repeats the kanji 為 senses; the verb means to do. Gloss taken from the Japanese explainer.
+N3	vocabulary	957	生物	raw food	амьд биет	English says raw food; the headword means a living thing. Gloss taken from the Japanese explainer.
+N3	vocabulary	1009	そっと	face of the earth	чимээгүй, зөөлөн	English says face of the earth; the headword means softly or quietly. Gloss taken from the Japanese explainer.
+N3	vocabulary	1015	側	side,edge,third person	хажуу, ойр	English third person does not match そば, which means beside or near. Gloss taken from the Japanese explainer.
+N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	ердөө, зөвхөн	English repeats the gloss of ただ; たった means only or merely. Gloss taken from the Japanese explainer.
+N3	vocabulary	1098	偶	even number,couple,man and wife,friend	хааяа	English even number and couple belong to ぐう; たま means occasionally. Gloss taken from the Japanese explainer.
+N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	тэгвэл, за	English gives senses of going out; では opens a new topic. Gloss taken from the Japanese explainer.
+N3	vocabulary	1232	どう	child,servant,foolishness	яаж, хэрхэн	English says child, servant, foolishness; どう means how. Gloss taken from the Japanese explainer.
+N3	vocabulary	1235	どうか	copper coin	гуйя	English says copper coin; どうか is a plea. Gloss taken from the Japanese explainer.
+N3	vocabulary	1300	なお	straight,mischief,ordinary,common	цааш нь, мөн л	English says straight, mischief, ordinary; なお means furthermore or still. Gloss taken from the Japanese explainer.
+N3	vocabulary	1326	為る	to change,to be of use,to reach to	болох	English repeats the kanji 為 senses; this なる means to become. Gloss taken from the Japanese explainer.
+N3	vocabulary	1347	人気	sign of life	алдар нэр, эрэлттэй байдал	English says sign of life; reading にんき is popularity. Gloss taken from the Japanese explainer.
+N3	vocabulary	1369	能	being skilled in,nicely,properly	чадвар	English nicely and properly fit よく; のう is ability. Gloss taken from the Japanese explainer.
+N3	vocabulary	1393	はい	wear,put on (sword)	тийм, за	English says to wear a sword; はい is yes. Gloss taken from the Japanese explainer.
+N3	vocabulary	1426	バッグ	bag,bug	цүнх	English adds bug beside bag. Gloss keeps only bag, from the Japanese explainer.
+N3	vocabulary	1503	無	nothing,naught,nil,zero	үгүйсгэх угтвар	English zero and nil fit む; ぶ is the negative prefix. Gloss taken from the Japanese explainer.
+N3	vocabulary	1528	縁	a means, e.g. of living	ирмэг, зах	English a means of living belongs to よすが; ふち is an edge. Gloss taken from the Japanese explainer.
+N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	хүрэх, дурдах	English is cut off after a fragment. Gloss taken from the Japanese explainer.
+N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	өөрчлөлт	English gives goblin senses; reading へんか is change. Gloss taken from the Japanese explainer.
+N3	vocabulary	1709	素	prime	түүхий эд, үндэс	English prime does not match もと, which is a raw material or basis. Gloss taken from the Japanese explainer.
+N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	эрэлхийлэх, гуйх	English ends with a dangling comma. Gloss taken from the Japanese explainer.
+N3	vocabulary	1788	来	,for (10 days),next (year)	ирэх, дараагийн	English begins with a comma and is cut off. Gloss taken from the Japanese explainer (next, as in next year).
+N3	vocabulary	1794	陸	six (used in legal documents)	хуурай газар	English six in legal documents is ろく; りく is land. Gloss taken from the Japanese explainer.
+N2	kanji	23	比	compare, race, ratio, Philipines	харьцуулах	English spells Philippines as Philipines and mixes extra senses. Gloss taken from the Japanese explainer.
+N2	vocabulary	24	あひら	duck (probable typo for あひる)	тэнд, тэр зүг	English says duck, a probable typo for あひる; the Japanese explainer equates the headword with あちら.
+N2	vocabulary	347	代る	(v5r,vi) to take the place of,to relieve,to be substituted for	орлох	English contains leftover tag markup (v5r,vi). Gloss taken from the Japanese explainer.
+N2	vocabulary	409	斬る	(v5r) to behead,to murder	сэлмээр цавчих	English contains leftover tag markup (v5r). Gloss taken from the Japanese explainer.
+N2	vocabulary	439	工夫	labourer,worker	арга бодох	English labourer belongs to こうふ, not くふう. Gloss taken from the Japanese explainer.
+N2	vocabulary	548	ごくろうさま	Thank you very much for your....	зүтгэснийг үнэлсэн талархал	English is truncated mid-phrase. Gloss taken from the Japanese explainer (thanks for your trouble).
+N2	vocabulary	918	せめて	offense,method of attack	наад зах нь, ядаж	English offense belongs to 攻め手; せめて means at least. Gloss taken from the Japanese explainer.
+N2	vocabulary	1003	立	confrontation,opposition,antagonism	сөргөлдөөн, эсрэгцэл	Headword 立 is truncated (対立). Gloss taken from the Japanese explainer.
+N2	vocabulary	1030	ダム	dumb	далан, боомт	English dumb is wrong for ダム (dam). Gloss taken from the Japanese explainer.
+N2	vocabulary	1192	統計	scattering,a scatter,dispersion	статистик	English scattering is wrong for 統計. Gloss taken from the Japanese explainer.
+N2	vocabulary	1405	引返す	to repeat,to send back,to bring back	буцаж эргэх	English is wrong for 引返す (to turn back). Gloss taken from the Japanese explainer.
+N2	vocabulary	1505	ブラシ	brushy,brush	сойз	English brushy is garbled. Gloss taken from the Japanese explainer.
+N2	vocabulary	1509	振り仮名	,pronunciation key	ханзны уншлага	English begins with an empty gloss. Gloss taken from the Japanese explainer.
+N2	vocabulary	1537	隔てる	to be shut out	тусгаарлах	English to be shut out is the wrong voice for 隔てる. Gloss taken from the Japanese explainer.
+N2	vocabulary	1600	交ぜる	to be mixed,to be blended with	холих	English is a passive gloss copied from 混ざる. Gloss taken from the Japanese explainer.
+N2	vocabulary	1638	見付ける	to be familiar,to discover,to detect	олох	English to be familiar belongs to 見慣れる, not 見付ける. Gloss taken from the Japanese explainer.
+N2	vocabulary	1697	潜る	(1) to drive,to pass through,(2) to evade,to hide,(3) to dive (into or under water),to go undergroun	шумбах, доор орох	English is truncated at undergroun. Gloss taken from the Japanese explainer.
+N1	kanji	55	響	echo, also N5116, sound, resound, ring, vibrate	цуурайтах, хангинах	English leaves a cross-reference code in the gloss. Gloss taken from the Japanese explainer.
+N1	kanji	148	為	do, change, make, benefit, welfare, be of use, reach to, try, practice, cost, serve as, good, advantage, as a re	хийх, бүтээх, ашиг	English is cut off after as a re. Gloss taken from the Japanese explainer.
+N1	kanji	320	貫	pierce, 8 1, 3lbs, penetrate, brace	нэвтлэх, туулах	English weight 8 1, 3lbs is garbled. Gloss taken from the Japanese explainer.
+N1	kanji	324	旬	decameron, 10day period, season (for specific products	дэлгэр үе, арав хоног	English is cut off inside season (for specific products. Gloss taken from the Japanese explainer.
+N1	kanji	352	斉	adjusted, alike, equal, similar variety of	адил, жигд	English is cut off after similar variety of. Gloss taken from the Japanese explainer.
+N1	kanji	415	丁	street, ward, town, counter for guns, tools, leaves or cakes of something, even number, 4th calendar sig	хорооллын хэсэг, тоологч, тэнцвэр	English is cut off after 4th calendar sig. Gloss taken from the Japanese explainer.
+N1	kanji	472	随	follow, though, notwithstanding, while, during, both, all, obey, submit to, comply, at the mercy of (the wave	дагах	English is cut off inside at the mercy of (the wave. Gloss taken from the Japanese explainer.
+N1	kanji	543	雷	thunder, lightening bolt	аянга, тэнгэрийн дуу	English spells lightning as lightening. Gloss taken from the Japanese explainer.
+N1	kanji	635	履	footgear, shoes, boots, put on (the feet	өмсөх, туулсан зам	English is cut off inside put on (the feet. Gloss taken from the Japanese explainer.
+N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	дотуур байр	English spells pavilion as pavillion. Gloss taken from the Japanese explainer.
+N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	рин, жижиг нэгж	English fractions 1, 10sen, 1, 10bu are garbled. Gloss taken from the Japanese explainer.
+N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	хямд, ариун	English is cut off after peacef. Gloss taken from the Japanese explainer.
+N1	kanji	1071	檀	cedar, sandlewood, spindle tree	гандигар мод, зандан, хандивлагч	English spells sandalwood as sandlewood. Gloss taken from the Japanese explainer.
+N1	vocabulary	23	上がる	to enter, to go up, to rise, to climb up, to advance, to appreciate, to be promoted, to improve, to call on,	өгсөх, дээшлэх, сайжрах	English is truncated after to call on. Gloss taken from the Japanese explainer.
+N1	vocabulary	109	合わす	to join together, to face, to unite, to be opposite, to combine, to connect, to add up, to mix, to match, to	нийлүүлэх, тааруулах	English is truncated after a dangling to. Gloss taken from the Japanese explainer.
+N1	vocabulary	119	余り	not very (this form only used as adverb), not much, remainder, rest, remnant, surplus, balance, excess, rema	тийм ч их биш, үлдэгдэл	English is truncated mid-word at rema. Gloss taken from the Japanese explainer.
+N1	vocabulary	135	歪む	to warp, to swerve, to deflect, to be crooked, to be distorted, to be bent, to incline, to slant, to be perv	мурийх, гажих	English is truncated mid-word at perv. Gloss taken from the Japanese explainer.
+N1	vocabulary	139	経緯	1. details, whole story, sequence of events, particulars, how it started, how things got this way, 2. c	явц, учир шалтгаан	English is truncated at sense 2. Gloss taken from the Japanese explainer.
+N1	vocabulary	260	打ち込む	to drive in (e.g. nail stake), to devote oneself to, to shoot into, to smash, to throw into, to cast int	шааж оруулах, чин сэтгэлээс зүтгэх	English is truncated mid-word at to cast int. Gloss taken from the Japanese explainer.
+N1	vocabulary	284	潤う	to be moist, to be damp, to get wet, to profit by, to be watered, to receive benefits, to favor, to charm, t	чийглэх, хангалуун болох	English is truncated. Gloss taken from the Japanese explainer.
+N1	vocabulary	288	上手	1. upper part, upper stream, left side (of a stage), 2. skillful (only in comparisons), dexterity (on	дээд тал, илүү сайн	English is truncated at dexterity (on. Gloss taken from the Japanese explainer.
+N1	vocabulary	336	お出でになる	to be	очилох, ирэх, байх	English is truncated to a bare to be. Gloss is the honorific of 行く, 来る and いる, from the Japanese explainer.
+N1	vocabulary	388	恐れ入る	to be filled with awe, to feel small, to be amazed, to be surprised, to be disconcerted, to be sorry, to b	уучлалт гуйх, гайхах	English is truncated mid-word at to b. Gloss taken from the Japanese explainer.
+N1	vocabulary	397	乙	1. strange, quaint, stylish, chic, spicy, queer, witty, tasty, romantic, 2. 2nd in rank, second sign of the	хоёрдугаар, сонин	English is truncated at second sign of the. Gloss taken from the Japanese explainer.
+N1	vocabulary	492	掲げる	to publish, to print, to carry (an article), to put up, to hang out, to hoist, to fly (a sail), to float (a	өндөрт өргөх, ил тод зарлах	English is truncated at to float (a. Gloss taken from the Japanese explainer.
+N1	vocabulary	551	傾く	to incline toward, to slant, to lurch, to heel over, to be disposed to, to trend toward, to be prone to, to	хазайх, доройтох	English is truncated after a dangling to. Gloss taken from the Japanese explainer.
+N1	vocabulary	552	傾ける	to incline, to list, to bend, to lean, to tip, to tilt, to slant, to concentrate on, to ruin (a country), to	хазайлгах, зориулах	English is truncated after a dangling to. Gloss taken from the Japanese explainer.
+N1	vocabulary	600	辛うじて	barely, narrowly, just manage to do st	арай гэж, яг л	English is truncated mid-word at st. Gloss taken from the Japanese explainer.
+N1	vocabulary	607	代わる	to take the place of, to relieve, to be substituted for, to be exchanged, to change places with, to take	орлох, солигдох	English is truncated after a dangling to take. Gloss taken from the Japanese explainer.
+N1	vocabulary	612	冠	crown, diadem, first, best, peerless, cap, naming, designating, initiating on coming of age, top character ra	титэм	English is truncated mid-word at top character ra. Gloss taken from the Japanese explainer.
+N1	vocabulary	678	合併	combination, union, amalgamation, consolidation, merger, coalition, fusion, annexation, affiliation, incorpor	нэгдэх, нийлэх	English is truncated mid-word at incorpor. Gloss taken from the Japanese explainer.
+N1	vocabulary	700	気兼ね	hesitance, diffidence, feeling constraint, fear of troubling someone, having scruples about doing someth	эвгүйцэх, биеэ барих	English is truncated mid-word at someth. Gloss taken from the Japanese explainer.
+N1	vocabulary	744	気品	aroma	дэгжин, сүрлэг	English aroma is wrong for 気品. Gloss taken from the Japanese explainer.
+N1	vocabulary	863	潜る	1. to drive, to pass through, 2. to evade, to hide, 3. to dive (into or under water), to go undergro	доогуур гарах, шумбах	English is truncated mid-word at undergro. Gloss taken from the Japanese explainer.
+N1	vocabulary	889	包む	to be engulfed in, to be enveloped by, to wrap up, to tuck in, to pack, to do up, to cover with, to dress i	ороох, боох	English is truncated mid-word at to dress i. Gloss taken from the Japanese explainer.
+N1	vocabulary	1001	溝	10^38, hundred undecillion (American), hundred sextillion (British)	асар их тооны нэгж	English gives the numeral 溝, not the common sense ditch. Gloss taken from the Japanese explainer.
+N1	vocabulary	1070	焦げ茶	black tea	бараан хүрэн	English black tea is wrong for 焦げ茶. Gloss taken from the Japanese explainer.
+N1	vocabulary	1096	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	тэсвэрлэх, хүчтэй мэдрэх	English is truncated at to be fit for, t. Gloss taken from the Japanese explainer.
+N1	vocabulary	1127	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	тэвчих, барьж байх	English is truncated at to be fit for, t. Gloss taken from the Japanese explainer.
+N1	vocabulary	1149	強気	great, grand	итгэлтэй, зоримог	English great, grand does not match 強気. Gloss taken from the Japanese explainer.
+N1	vocabulary	1154	ご苦労様	Thank you very much for your....	зүтгэснийг үнэлсэн талархал	English is truncated mid-phrase (Thank you very much for your....). Gloss taken from the Japanese explainer.
+N1	vocabulary	1181	再生	playback, regeneration, resuscitation, return to life, rebirth, reincarnation, narrow escape, reclamation, r	дахин тоглуулах, дахин амилах, дахин ашиглах	English is truncated at reclamation, r. Gloss taken from the Japanese explainer.
+N1	vocabulary	1208	作物	literary work	уран бүтээл	English literary work is the sense given by the Japanese explainer for this reading. Gloss taken from the Japanese explainer.
+N1	vocabulary	1343	凌ぐ	to outdo, to surpass, to endure, to keep out (rain), to stave off, to tide over, to pull through, to defy, t	даван туулах, илүү гарах	English is truncated at to defy, t. Gloss taken from the Japanese explainer.
+N1	vocabulary	1349	渋い	1. tasteful (clothing), cool, an aura of refined masculinity, 2. astringent, sullen, bitter (taste), 3	даруу тансаг, гашуун, уур уцаартай	English is truncated after a dangling 3. Gloss taken from the Japanese explainer.
+N1	vocabulary	1410	出社	arrival (in a country at work etc.)	ажилдаа ирэх	English arrival (in a country at work etc.) is garbled. Gloss taken from the Japanese explainer.
+N1	vocabulary	1651	制	system, organization, imperial command, laws, regulation, control, government, suppression, restraint, holdin	дэг журам, тогтолцоо	English is truncated at holdin. Gloss taken from the Japanese explainer.
+N1	vocabulary	1859	堪える	to bear, to stand, to endure, to put up with, to support, to withstand, to resist, to brave, to be fit for, t	тэсвэрлэх	English is truncated mid-word at to be fit for, t. Gloss taken from the Japanese explainer.
+N1	vocabulary	1873	館	1. mansion, small castle	харш, жижиг цайз	English begins with a stray list number. Gloss taken from the Japanese explainer.
+N1	vocabulary	1895	煙草	(pt:) (n) (uk) tobacco (pt: tabaco), cigarettes	тамхи	English contains raw dictionary markup. Gloss taken from the Japanese explainer.
+N1	vocabulary	1906	保つ	to keep, to preserve, to hold, to retain, to maintain, to support, to sustain, to last, to endure, to keep we	хадгалах, тогтоох	English is truncated mid-word at to keep we. Gloss taken from the Japanese explainer.
+N1	vocabulary	1911	誰	adjectival suffix for a person	хэн	English adjectival suffix for a person does not fit 誰 (たれ). Gloss taken from the Japanese explainer.
+N1	vocabulary	1912	垂れる	to hang, to droop, to drop, to lower, to pull down, to dangle, to sag, to drip, to ooze, to trickle, to leave	унжих, дуслах	English is truncated at to leave. Gloss taken from the Japanese explainer.
+N1	vocabulary	1993	中腹	irritated, offended	уурлах, гомдох	English matches the reading ちゅうっぱら (中っ腹), not mountainside. Gloss taken from the Japanese explainer.
+N1	vocabulary	2022	一寸	(ateji) (adv int) (uk) just a minute, a short time, a while, just a little, somewhat, easily, readily, rath	жаахан, түр	English is truncated mid-word at rath and contains dictionary markup. Gloss taken from the Japanese explainer.
+N1	vocabulary	2057	造る	to make, to create, to manufacture, to draw up, to write, to compose, to build, to coin, to cultivate, to org	бүтээх, хийх	English is truncated mid-word at to org. Gloss taken from the Japanese explainer.
+N1	vocabulary	2065	突っ張る	to support, to become stiff, to become taut, to thrust (ones opponent), to stick to (ones opinion), to in	түлхэж эсэргүүцэх, зөрүүдэлэх	English is truncated at to in. Gloss taken from the Japanese explainer.
+N1	vocabulary	2127	鉄片	iron scraps	орой, оргил	English iron scraps fits 鉄片, but the reading てっぺん is the top. Gloss taken from the Japanese explainer.
+N1	vocabulary	2272	副	especially, above all	ялангуяа	English fits the reading とりわけ, not the headword 副. Gloss taken from the Japanese explainer.
+N1	vocabulary	2273	蕩ける	to be enchanted with	хайлах, мэлрэх	English gives only to be enchanted with. Gloss taken from the Japanese explainer.
+N1	vocabulary	2430	熱量	temperature	дулааны хэмжээ	English temperature is wrong for 熱量. Gloss taken from the Japanese explainer.
+N1	vocabulary	2462	乗り込む	to board, to embark on, to get into (a car), to ship (passengers), to man (a ship), to help (someone) int	тээвэрт суух, орж ирэх	English is truncated mid-word at to help (someone) int. Gloss taken from the Japanese explainer.
+N1	vocabulary	2491	剥がす	to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, t	хуулах, салгах	English is truncated at to detach, t. Gloss taken from the Japanese explainer.
+N1	vocabulary	2513	弾む	to spring, to bound, to bounce, to be stimulated, to be encouraged, to get lively, to treat oneself to, to	үсрэх, сэргэх	English is truncated at to treat oneself to, to. Gloss taken from the Japanese explainer.
+N1	vocabulary	2540	填まる	to get into, to go into, to fit, to be fit for, to suit, to fall into, to plunge into, to be deceived, to be	яг таарах, шимтэх	English is truncated at to be deceived, to be. Gloss taken from the Japanese explainer.
+N1	vocabulary	2573	倍率	diameter, magnification	томруулалтын харьцаа, өрсөлдөөний хувь	English diameter is not the sense in the Japanese explainer. Gloss taken from the Japanese explainer.
+N1	vocabulary	2619	引っ掛ける	1. to hang (something) on (something), to throw on (clothes), 2. to hook, to catch, to trap, to ensnar	өлгөх, тээглүүлэх	English is truncated mid-word at to ensnar. Gloss taken from the Japanese explainer.
+N1	vocabulary	2787	弁償	next word, compensation, reparation, indemnity, reimbursement	нөхөн төлөх	English begins with the stray fragment next word. Gloss taken from the Japanese explainer.
+N1	vocabulary	2911	不味い	unappetising, unpleasant (taste appearance situation), ugly, unskilful, awkward, bungling, unwise, untime	амтгүй, тааруу	English is truncated mid-word at untime. Gloss taken from the Japanese explainer.
+N1	vocabulary	3030	召す	to call, to send for, to put on, to wear, to take (a bath), to ride in, to buy, to eat, to drink, to catch (a	дуудах, өмсөх, идэх	English is truncated inside to catch (a. Gloss is the honorific, from the Japanese explainer.
+N1	vocabulary	3046	申し出る	to report to, to tell, to suggest, to submit, to request, to make an offer, to come forward with informati	санал гаргах, мэдэгдэх	English is truncated mid-word at informati. Gloss taken from the Japanese explainer.
+N1	vocabulary	3079	催す	to hold (a meeting), to give (a dinner), to feel, to show signs of, to develop symptoms of, to feel (sick	зохион байгуулах, мэдрэгдэх	English is truncated inside to feel (sick. Gloss taken from the Japanese explainer.
+N1	vocabulary	3120	遣る	to do, to have sexual intercourse, to kill, to give (to inferiors animals etc.), to dispatch (a letter	хийх, өгөх	English is truncated inside to dispatch (a letter. Gloss taken from the Japanese explainer.
