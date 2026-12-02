@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""The list disclaimer may appear only in the README, the PDF intro, and historical/."""
+"""The list disclaimer may appear only in the root README, the PDF intro, and data/historical/.
+
+Scans the whole repository (default: the repo root), so data/README.md, app/README.md and the
+errata files must not repeat it."""
 
 from __future__ import annotations
 
@@ -42,7 +45,7 @@ def scan(root: Path) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    root = Path(argv[0] if argv else ".")
+    root = Path(argv[0] if argv else Path(__file__).resolve().parents[1])
     errors = scan(root)
     for error in errors:
         print(f"error: {error}", file=sys.stderr)

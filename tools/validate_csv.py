@@ -2,18 +2,18 @@
 """Validate the master and language CSVs.
 
 For every level N5..N1 and section (kanji, vocabulary):
-  * the Japanese master (N#/<section>/<section>.csv) has the right header, a
+  * the Japanese master (data/N#/<section>/<section>.csv) has the right header, a
     `no` column numbering the rows 1..N in order (the Tanos position in the
     level), no empty key columns (kanji / vocab and, for vocabulary, reading)
     and no ragged rows;
-  * every language copy (N#/<section>/<lang>/<section>.csv) has the same header,
+  * every language copy (data/N#/<section>/<lang>/<section>.csv) has the same header,
     the same number of rows, the same `no` on every row, and identical
     non-explainer columns, in order.
 Prints explainer completion (non-empty explainers / rows) per file.
 Exit status 1 on any structural problem; incomplete explainers are only
 reported, unless --strict is given.
 
-usage: validate_csv.py [--strict] [REPO_ROOT]
+usage: validate_csv.py [--strict] [DATA_ROOT]   (default: data/)
 """
 import csv, os, sys
 
@@ -34,7 +34,7 @@ def load(path):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     strict = '--strict' in sys.argv
-    root = args[0] if args else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+    root = args[0] if args else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
     errors, incomplete, missing = [], 0, []
 
     def check(rows, header, path):

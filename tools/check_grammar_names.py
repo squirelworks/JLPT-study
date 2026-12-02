@@ -68,7 +68,7 @@ def check(root: Path) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    root = Path(argv[0] if argv else ".")
+    root = Path(argv[0] if argv else Path(__file__).resolve().parents[1] / "data")
     errors = check(root)
     for error in errors:
         print(f"error: {error}", file=sys.stderr)

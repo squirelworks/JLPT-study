@@ -7,7 +7,7 @@ its level; the `row` column in `N#-<section>.tsv` and `review-notes-japanese.tsv
 exists in `N#/<section>/<section>.csv` and that the quoted headword is the
 headword of that row.  Lines whose row is `-` (per-level summary lines) are skipped.
 
-usage: check_errata.py [REPO_ROOT]
+usage: check_errata.py [DATA_ROOT]   (default: data/)
 """
 from __future__ import annotations
 
@@ -80,7 +80,7 @@ def check(root: Path) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    root = Path(argv[0] if argv else Path(__file__).resolve().parents[1])
+    root = Path(argv[0] if argv else Path(__file__).resolve().parents[1] / "data")
     errors = check(root)
     for error in errors[:50]:
         print(f"error: {error}", file=sys.stderr)

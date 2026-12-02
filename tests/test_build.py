@@ -13,6 +13,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
 sys.path.insert(0, str(ROOT / "tools"))
 
 from check_disclaimer import scan
@@ -23,11 +24,11 @@ from jlptbuild import PDF_INTRO, build_tree, check_grammar_json, html_document, 
 
 class GrammarTests(unittest.TestCase):
     def test_repository_names_and_disclaimer(self):
-        self.assertEqual(check_names(ROOT), [])
+        self.assertEqual(check_names(DATA), [])
         self.assertEqual(scan(ROOT), [])
 
     def test_errata_rows_match_the_entry_numbers(self):
-        self.assertEqual(check_errata(ROOT), [])
+        self.assertEqual(check_errata(DATA), [])
 
     def test_errata_check_flags_a_wrong_headword_or_number(self):
         with tempfile.TemporaryDirectory() as tmp:
