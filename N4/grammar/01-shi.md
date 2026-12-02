@@ -1,22 +1,15 @@
-# N4 Grammar: ～し
+# ～し
 
-**Number**: 01  
-**Romaji**: shi  
-**Pattern**: ～し
+**Meaning:** And also (reason / listing).
 
-## Meaning
-Listing reasons or compounding factors.
+**Formation:** Plain form + し
 
-## Formation
-Plain form + し (can chain multiple).
+**Notes:**
+- Adds reasons or lists items with a soft connection.
 
-## Notes
-- Used to give multiple reasons.
-- Can connect similar or contrasting points.
-- Common in conversation.
+**Examples:**
+- 安いし、近いし、いいです。 — It's cheap and close, so it's good.
 
-## Examples
-- 雨も降るし風も強いし、出かけない。 (It's raining and the wind is strong, so I can't go out.)
+**Related:** から
 
-## Related
-- ので, から for single reasons.
+*Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
