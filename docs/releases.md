@@ -4,14 +4,16 @@ PDFs are never committed. They are published as GitHub Releases, one per languag
 
 ## What a release holds
 
-For one language: the 15 PDFs (`N#-ぶんぽう-<Language>.pdf`, `N#-かんじ-<Language>.pdf`, `N#-ごい-<Language>.pdf`, N5 to N1), `JLPT-study-<Language>.zip` (the same 15 PDFs plus `ATTRIBUTION.txt`) and `SHA256SUMS.txt`. The release text is `RELEASE-NOTES.md`, generated from [`release-notes-template.md`](release-notes-template.md).
+For one language: the 15 PDFs (`N#-grammar-<id>.pdf`, `N#-kanji-<id>.pdf`, `N#-vocabulary-<id>.pdf`, N5 to N1), `JLPT-study-<id>.zip` (the same 15 PDFs plus `ATTRIBUTION.txt`) and `SHA256SUMS.txt`. `<id>` is the language folder name (`japanese`, `english`, `chinese-traditional`, ...). The release text is `RELEASE-NOTES.md`, generated from [`release-notes-template.md`](release-notes-template.md). The notes carry the Tanos credit and the licence wording of the README.
+
+Asset names are plain ASCII with no spaces or parentheses, because GitHub rewrites those characters. They use the language id; the display name ("Traditional Chinese (Taiwan)") stays in the release title and notes. The PDFs that `generate_pdfs.py` writes for local checking keep the older names with the Japanese section name and the display label (`N5-ぶんぽう-English.pdf`); `make_release.py` renames them.
 
 ## Naming and tags
 
 | | Rule | Example |
 | --- | --- | --- |
 | Tag | `<edition>-<language folder>` | `v1-japanese`, `v1-english`, `v1-arabic` |
-| Title | `JLPT study: <Language> (<edition>)` | `JLPT study: Japanese (v1)` |
+| Title | `JLPT study: <Language> (<edition>)` (display name) | `JLPT study: Traditional Chinese (Taiwan) (v1)` |
 | Edition | `v1` is the first publication of all 14 languages. A fix that touches every language starts the next edition (`v2`). | |
 | Re-release of one language | `<edition>.<n>-<language>` | `v1.1-german` |
 

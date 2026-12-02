@@ -14,8 +14,12 @@ Scripts for the study data in [`../data/`](../data/README.md) (not part of the s
 - `check_errata.py` checks that every `row` in the errata files exists and carries the headword of that entry number, that categories, columns and statuses are known, that `repo_value` is what the repository holds now, and that no row is listed twice.
 - `build_errata_summary.py` writes `data/errata/summary.tsv` from the errata files; `--check` fails when the committed summary is out of date.
 - `errata_marks.py` turns the errata files into the marks (`*` `†` `‡`) that the PDF number column shows next to `no`, and checks the errata files' structure (see `data/errata/README.md`). Run it without arguments for the count of marked entries per level and section.
-- `make_release.py` builds what one release holds, for one language or all: the 15 PDFs, `JLPT-study-<Language>.zip` (PDFs and `ATTRIBUTION.txt`), `SHA256SUMS.txt` and `RELEASE-NOTES.md`, into a folder outside the repository. It checks that the data validates and that the language is complete in `data/manifest.json`, and prints the `gh release create` commands (Japanese last and `--latest`); it never creates a release. See Releases below.
+- `make_release.py` builds what one release holds, for one language or all: the 15 PDFs (`N5-grammar-<id>.pdf`, ... with the language folder name as `<id>`: plain ASCII, no spaces or parentheses), `JLPT-study-<id>.zip` (PDFs and `ATTRIBUTION.txt`), `SHA256SUMS.txt` and `RELEASE-NOTES.md`, into a folder outside the repository. It checks that the data validates and that the language is complete in `data/manifest.json`, and prints the `gh release create` commands (Japanese last and `--latest`); it never creates a release. See Releases below.
 - `generate_pdfs.py` writes the PDFs (kanji and vocabulary tables show `no`, with its marks, in a narrow first column set in its own Unicode font, and a legend on the last page).
+
+## Licence of the code
+
+The code in this folder has no licence of its own in this repository; it stays under the licence statement the repository already had (see the [root README](../README.md#attribution-and-licence)). The licence and attribution wording for the data and the PDFs is in `jlptbuild.py` (`SOURCE_CREDIT`, `GLOSS_NOTE`, `OUR_LICENCE`, `PDF_CREDIT`), the root README, `LICENSE`, `data/README.md` and the release notes template; keep them the same.
 
 ## PDF font and layout check
 

@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import make_release
 from check_disclaimer import scan
-from jlptbuild import LANGUAGES
+from jlptbuild import LANGUAGES, LEVELS
 
 
 class ReleaseTests(unittest.TestCase):
@@ -26,12 +26,49 @@ class ReleaseTests(unittest.TestCase):
             self.assertNotIn("$", text, lang)
             self.assertTrue(text.startswith("# JLPT study"), lang)
             self.assertIn(make_release.tag_for("v1", lang), text)
-            self.assertIn(f"N5-ぶんぽう-{make_release.LANG_LABEL[lang]}.pdf", text)
+            self.assertIn(f"N5-grammar-{lang}.pdf", text)
+            self.assertIn(f"JLPT-study-{lang}.zip", text)
 
     def test_release_command_marks_only_japanese_latest(self):
         folder = Path("/tmp/x")
         self.assertTrue(make_release.release_command("japanese", "v1", folder).endswith("--latest"))
         self.assertTrue(make_release.release_command("english", "v1", folder).endswith("--latest=false"))
+
+    def test_asset_names_are_plain_ascii_without_spaces_or_parentheses(self):
+        import re
+
+        for lang in LANGUAGES:
+            names = [make_release.release_zip_name(lang)] + [
+                make_release.release_pdf_name(level, section, lang)
+                for level in LEVELS
+                for section in ("grammar", "kanji", "vocabulary")
+            ]
+            for name in names:
+                self.assertRegex(name, r"\A[A-Za-z0-9._-]+\Z", name)
+            self.assertEqual(len(set(names)), 16, lang)
+        self.assertEqual(
+            make_release.release_pdf_name("N5", "grammar", "chinese-traditional"), "N5-grammar-chinese-traditional.pdf"
+        )
+        command = make_release.release_command("chinese-traditional", "v1", Path("/tmp/x"))
+        self.assertIn("/tmp/x/JLPT-study-chinese-traditional.zip", command)
+        self.assertNotIn("(", command.split("--title")[0])
+        self.assertIn("Traditional Chinese (Taiwan)", command.split("--title")[1])  # display name stays in the title
+
+    def test_attribution_and_notes_carry_the_licence_wording(self):
+        from jlptbuild import GLOSS_NOTE, OUR_LICENCE, SOURCE_CREDIT, attribution_text
+
+        for text in (
+            attribution_text("english", release=True),
+            make_release.notes_text("english", "v1", ROOT / "data", "2026-01-01"),
+            (ROOT / "README.md").read_text(encoding="utf-8").replace("[", "").replace("]", ""),
+            (ROOT / "LICENSE").read_text(encoding="utf-8"),
+        ):
+            self.assertIn("Jonathan Waller", text)
+            self.assertIn("Use my data!", text)
+            self.assertIn("web.archive.org/web/20111014034403", text)
+        for text in (attribution_text("english", release=True), (ROOT / "LICENSE").read_text(encoding="utf-8")):
+            for sentence in (SOURCE_CREDIT, GLOSS_NOTE, OUR_LICENCE):
+                self.assertIn(sentence, text)
 
     def test_output_inside_the_repository_is_refused(self):
         self.assertEqual(make_release.main(["english", "--output", str(ROOT / "dist")]), 2)
