@@ -1,15 +1,18 @@
-# ～という～
+# 〜という〜
 
-**Meaning:** Called / known as.
+**Meaning:** Called…; known as…; the … called…
 
 **Formation:** Noun + という + Noun
 
 **Notes:**
-- Naming or defining.
+- Used to name or identify something.
+- Can also introduce quoted content in some uses.
 
 **Examples:**
-- サイコロという映画を見ました。 — I watched a movie called Psycho.
+- 田中さんという人。 — A person called Tanaka.
+- 日本語という言語。 — The language called Japanese.
+- 「さくら」という花。 — A flower called “sakura”.
 
-**Related:** 
+**Related:** 〜という, 〜というと.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*

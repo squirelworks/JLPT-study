@@ -1,15 +1,18 @@
-# ～てよかった
+# 〜てよかった
 
-**Meaning:** I'm glad that.
+**Meaning:** I’m glad that…; it was good that…
 
-**Formation:** Verb (て-form) + よかった
+**Formation:** Verb て-form + よかった
 
 **Notes:**
-- Relief or happiness about an action.
+- Expresses relief or happiness about a past action or event.
+- Can be used for both positive outcomes and avoided negatives.
 
 **Examples:**
-- 友達に会えてよかった。 — I'm glad I met my friend.
+- 日本に来てよかった。 — I’m glad I came to Japan.
+- 早く終わってよかった。 — I’m glad it finished early.
+- 傘を持ってきてよかった。 — I’m glad I brought an umbrella.
 
-**Related:** 
+**Related:** 〜ばよかった (regret).
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
