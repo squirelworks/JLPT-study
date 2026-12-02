@@ -1,15 +1,18 @@
 # ～にそくして
 
-**Meaning:** In accordance with / based on.
+**Meaning:** In accordance with; based on; conforming to.
 
-**Formation:** Noun + にそくして
+**Formation:** Noun + に即して
 
 **Notes:**
-- Following a standard or rule.
+- Indicates following rules, reality, or a certain standard.
+- Formal.
 
 **Examples:**
-- 規則にそくして処理する。 — Process it in accordance with the rules.
+- 法律に即して判断する。 — Judge in accordance with the law.
+- 現実に即した計画を立てる。 — Make a plan based on reality.
+- 規則に即して行動する。 — Act in accordance with the rules.
 
-**Related:** 
+**Related:** ～に基づいて, ～に沿って.
 
 *Source: Tanos.co.uk compiled list (non-cumulative). No official JLPT grammar list exists.*
