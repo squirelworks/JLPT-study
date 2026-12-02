@@ -17,3 +17,23 @@ N1	kanji	703	寮	dormitory, hostel, villa, tea pavillion	宿舍；旅舍；别�
 N1	kanji	800	厘	rin, 1, 10sen, 1, 10bu	厘；十分之一钱；十分之一分	"Garbled fractions ""1, 10sen, 1, 10bu""; read as 1/10 sen and 1/10 bu"
 N1	kanji	965	廉	bargain, reason, charge, suspicion, point, account, purity, honest, low price, cheap, rested, contented, peacef	便宜货；理由；指控；嫌疑；点；账目；纯洁；诚实；低价；便宜；休息过的；满足；和平的	"English cuts off after ""peacef"""
 N1	kanji	1071	檀	cedar, sandlewood, spindle tree	雪松；檀香木；卫矛	Tanos spells sandalwood as sandlewood
+N3	vocabulary	63	いえ	TODO same as いいえ?	不（与いいえ相同）	English is a TODO pointing at いいえ; translated as no
+N3	vocabulary	488	グランド	gland,grand,(electrical) ground	运动场	English lists gland, grand, and electrical ground; headword is the sports ground
+N3	vocabulary	666	支える	to be blocked,to choke,to be obstructed	从下面支撑；托住	English gives blocked/choke senses; headword means to support from below
+N3	vocabulary	925	角	horn	角落	English says horn; reading すみ is a corner
+N3	vocabulary	927	為る	to change,to be of use,to reach to	做	English repeats the kanji 為 senses; the verb means to do
+N3	vocabulary	957	生物	raw food	生物	English says raw food; headword means a living thing
+N3	vocabulary	1009	そっと	face of the earth	轻轻地；悄悄地	English says face of the earth; headword means softly or quietly
+N3	vocabulary	1082	唯	free of charge,mere,sole,only,usual,common	仅仅；只	English repeats the gloss of ただ; たった means only or merely
+N3	vocabulary	1218	では	chance of going out,opportunity (to succeed),moment of departure,beginning of work	那么；那么（提起话题时）	English gives senses of going out; では opens a new topic
+N3	vocabulary	1232	どう	child,servant,foolishness	怎样	English says child, servant, foolishness; どう means how
+N3	vocabulary	1235	どうか	copper coin	请；务必	English says copper coin; どうか is a plea
+N3	vocabulary	1300	なお	straight,mischief,ordinary,common	而且；仍然	English says straight, mischief, ordinary; なお means furthermore or still
+N3	vocabulary	1326	為る	to change,to be of use,to reach to	变成；成为	English repeats the kanji 為 senses; this なる means to become
+N3	vocabulary	1347	人気	sign of life	人气；受欢迎	English says sign of life; reading にんき is popularity
+N3	vocabulary	1393	はい	wear,put on (sword)	是；好的	English says to wear a sword; はい is yes
+N3	vocabulary	1426	バッグ	bag,bug	包	English adds bug beside bag; kept only bag
+N3	vocabulary	1545	触れる	to touch,to be touched,to touch on a subject,to feel,to violate (law, copyright, etc.),to perceive,t	触摸；被触摸；提及一个话题；感觉；违反（法律、版权等）；察觉	"English ends in a cut-off fragment "",t"""
+N3	vocabulary	1561	変化	goblin,ghost,apparition,bugbear	变化	English gives goblin senses; reading へんか is change
+N3	vocabulary	1712	求める	to seek,to request,to demand,to want,to wish for,to search for,to pursue (pleasure),to hunt (a job),	寻求；请求；要求；想要；希望；寻找；追求（快乐）；找（工作）	"English ends with a dangling comma after ""to hunt (a job)"""
+N3	vocabulary	1788	来	,for (10 days),next (year)	下（十天）；明年	English begins with a comma and is cut off; gloss keeps the next-year and ten-day senses
