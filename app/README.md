@@ -2,7 +2,7 @@
 
 The native study app for the material in [`data/`](../data/README.md). It is a Kotlin and Compose Multiplatform project: a shared module, plus a thin Android app and a thin desktop app (Linux, Windows, macOS). It is not a WebView. It works offline, with no account and no network.
 
-This is the draft on `app-dev`. Desktop packaging is configured and is not run from a normal build. There is no release and nothing is published to Play. A signed test APK can be built by hand; see below.
+The source is on `main` under `app/native/`. Desktop packaging is configured and is not run from a normal build. Nothing is published to Play. A signed test APK is in the [app-v1.0.0 release](https://github.com/squirelworks/JLPT-study/releases/tag/app-v1.0.0) and can also be built by hand; see below. The [privacy policy](PRIVACY.md) is in this folder.
 
 ## Layout
 
