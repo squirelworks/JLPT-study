@@ -1,0 +1,4 @@
+row	headword	column	category	tanos_value	repo_value	note	status
+1	日	on-yomi	garbled	ニチ ジツ -	ニチ ジツ -	Stray lone "-" at the end of the on-yomi cell.	as-published
+2	一	kun-yomi	missing-filled	ひと-	ひと-	Cell was empty in Tanos.	filled-by-us
+2	一	on-yomi	other	イチ イツ ヒト.	イチ イツ ヒト.	Mechanical join.	fixed-by-us

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "levels": ["N5", "N4", "N3", "N2", "N1"],
+  "sections": ["grammar", "kanji", "vocabulary"],
+  "entries": {
+    "grammar": {"N5": 2, "N4": 0, "N3": 0, "N2": 0, "N1": 0},
+    "kanji": {"N5": 2, "N4": 0, "N3": 0, "N2": 0, "N1": 0},
+    "vocabulary": {"N5": 2, "N4": 2, "N3": 1, "N2": 0, "N1": 0}
+  },
+  "languages": [
+    {
+      "code": "ja",
+      "folder": null,
+      "name": "Japanese",
+      "native_name": "日本語",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "kanji": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "vocabulary": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 2, "complete": true}, "N3": {"entries": 1, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}}
+      }
+    },
+    {
+      "code": "en",
+      "folder": "english",
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "kanji": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "vocabulary": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 2, "complete": true}, "N3": {"entries": 1, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}}
+      }
+    },
+    {
+      "code": "ar",
+      "folder": "arabic",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "direction": "rtl",
+      "complete": false,
+      "sections": {
+        "grammar": {"N5": {"entries": 2, "complete": false}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "kanji": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "vocabulary": {"N5": {"entries": 2, "complete": true}, "N4": {"entries": 2, "complete": true}, "N3": {"entries": 1, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}}
+      }
+    },
+    {
+      "code": "zh-Hans",
+      "folder": "chinese",
+      "name": "Chinese",
+      "native_name": "中文（简体）",
+      "direction": "ltr",
+      "complete": true,
+      "sections": {
+        "grammar": {"N5": {"entries": 0, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "kanji": {"N5": {"entries": 0, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}},
+        "vocabulary": {"N5": {"entries": 0, "complete": true}, "N4": {"entries": 0, "complete": true}, "N3": {"entries": 0, "complete": true}, "N2": {"entries": 0, "complete": true}, "N1": {"entries": 0, "complete": true}}
+      }
+    }
+  ]
+}
