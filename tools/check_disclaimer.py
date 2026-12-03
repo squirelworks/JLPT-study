@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """The list disclaimer may appear only in the root README, the PDF intro, and data/historical/.
 
-Scans the whole repository (default: the repo root), so data/README.md, app/README.md and the
-errata files must not repeat it."""
+Scans the repository (default: the repo root), so data/README.md, app/README.md and the
+errata files must not repeat it. The app source under app/native/ is skipped; the About
+screen is allowed to show the same notice."""
 
 from __future__ import annotations
 
@@ -15,6 +16,8 @@ ALLOWED = {
     "tools/jlptbuild.py": 1,
 }
 SKIP_DIRS = {".git", "dist", "__pycache__", ".venv", "historical"}
+# App UI copy may include the notice for the About screen.
+SKIP_PREFIXES = ("app/native/",)
 
 
 def scan(root: Path) -> list[str]:
@@ -28,6 +31,8 @@ def scan(root: Path) -> list[str]:
         if path.suffix.lower() in {".pdf", ".png", ".zip"}:
             continue
         relative = path.relative_to(root).as_posix()
+        if relative.startswith(SKIP_PREFIXES):
+            continue
         try:
             text = path.read_text(encoding="utf-8")
         except UnicodeError:
