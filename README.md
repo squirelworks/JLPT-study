@@ -9,7 +9,7 @@ This is a standalone project. It does not feed SquirrelGo, LanguageStudentDesk o
 | Folder | What it is |
 | --- | --- |
 | [`data/`](data/README.md) | The study material (documents only): the Japanese masters, one folder per language, the manifest, the errata for the Tanos lists, and the historical Markdown archive. Start with [`data/README.md`](data/README.md). |
-| [`app/`](app/README.md) | A native study app. **A draft exists on the `app-dev` branch ([PR #47](https://github.com/squirelworks/JLPT-study/pull/47)); it is not finished, built or released.** This folder only holds a note. |
+| [`app/`](app/README.md) | A native study app on `main` under [`app/native/`](app/native/). The [Android test APK](https://github.com/squirelworks/JLPT-study/releases/tag/app-v1.0.0) is published as a release; nothing is on Play. See the [privacy policy](app/PRIVACY.md). |
 | [`tools/`](tools/README.md) | Scripts that build, validate and check the data, and generate the PDFs and the release files. |
 | [`docs/`](docs/releases.md) | The release plan and the release notes template. |
 | `tests/` | Tests for the tools, with small fixtures. |
