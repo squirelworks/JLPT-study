@@ -1,0 +1,40 @@
+{
+  "note": "External pages named in README.md and data/README.md. This repository has no docs/sources.md and no row marked linked-only. The Tanos lists themselves are stored, converted, under the author's CC BY credit. These entries are the original site, the licence page, and the Wayback PDF captures the docs cite and do not commit.",
+  "entries": [
+    {
+      "title": "Tanos JLPT resources",
+      "publisher": "Jonathan Waller, tanos.co.uk",
+      "description": "The original site for the non-cumulative grammar, kanji, and vocabulary lists.",
+      "url": "https://www.tanos.co.uk/jlpt/",
+      "licence": "Creative Commons \"BY\", as the author states on \"Use my data!\", with no version number. The converted lists are in this repository. The site itself is not mirrored."
+    },
+    {
+      "title": "Use my data!",
+      "publisher": "Jonathan Waller, tanos.co.uk",
+      "description": "The licence page for the Tanos lists. The author writes Creative Commons \"BY\" and does not give a version number.",
+      "url": "http://www.tanos.co.uk/jlpt/sharing/",
+      "licence": "Creative Commons \"BY\" as written by the author. The page is linked. It is not copied into the app."
+    },
+    {
+      "title": "Use my data! (archived)",
+      "publisher": "Jonathan Waller, via the Internet Archive",
+      "description": "The 14 October 2011 capture of the licence page, cited because that is when the page was last updated.",
+      "url": "https://web.archive.org/web/20111014034403/http://www.tanos.co.uk/jlpt/sharing/",
+      "licence": "The same Creative Commons \"BY\" statement. 3.0 was current in October 2011; the author does not name a version. The capture is linked, not bundled."
+    },
+    {
+      "title": "GrammarList.N5.pdf (archived)",
+      "publisher": "Jonathan Waller, via the Internet Archive",
+      "description": "A Wayback capture of the N5 grammar PDF, the example cited for the grammar lists.",
+      "url": "https://web.archive.org/web/20250621051542/https://www.tanos.co.uk/jlpt/jlpt5/grammar/GrammarList.N5.pdf",
+      "licence": "Creative Commons \"BY\" from the author's sharing page. The PDF file is not in this repository. The list was converted to JSON."
+    },
+    {
+      "title": "KanjiList.N5.pdf (archived)",
+      "publisher": "Jonathan Waller, via the Internet Archive",
+      "description": "A Wayback capture of the N5 kanji PDF, the example cited for the kanji lists.",
+      "url": "https://web.archive.org/web/20101214080324/https://www.tanos.co.uk/jlpt/jlpt5/kanji/KanjiList.N5.pdf",
+      "licence": "Creative Commons \"BY\" from the author's sharing page. The PDF file is not in this repository. The list was converted to CSV."
+    }
+  ]
+}

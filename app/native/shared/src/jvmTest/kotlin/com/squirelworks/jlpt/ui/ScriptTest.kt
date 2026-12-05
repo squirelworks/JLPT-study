@@ -61,4 +61,26 @@ class ScriptTest {
         assertEquals(CjkFace.Simplified, cjkFace(han.first, HanRegion.Simplified))
         assertEquals(CjkFace.Japanese, cjkFace(kana.first, HanRegion.Simplified))
     }
+
+    @Test
+    fun localeTagSelectsTheRegionalLanguage() {
+        assertEquals("ja", localeTagFor(ScriptFace.Han, HanRegion.Japanese, "en"))
+        assertEquals("ja", localeTagFor(ScriptFace.Kana, HanRegion.Simplified, "zh-Hans"))
+        assertEquals("ja", localeTagFor(ScriptFace.Kana, HanRegion.Korean, "ko"))
+        assertEquals("zh-Hans", localeTagFor(ScriptFace.Han, HanRegion.Simplified, "zh-Hans"))
+        assertEquals("zh-Hant-TW", localeTagFor(ScriptFace.Han, HanRegion.Traditional, "zh-Hant-TW"))
+        assertEquals("ko", localeTagFor(ScriptFace.Han, HanRegion.Korean, "ko"))
+        assertEquals("ko", localeTagFor(ScriptFace.Hangul, HanRegion.Japanese, "ja"))
+        assertEquals("ar", localeTagFor(ScriptFace.Arabic, HanRegion.Japanese, "ar"))
+        assertEquals("hi", localeTagFor(ScriptFace.Devanagari, HanRegion.Japanese, "hi"))
+        listOf("ru", "mn", "kk", "el", "vi", "de", "la", "en").forEach { code ->
+            assertEquals(code, localeTagFor(ScriptFace.Common, HanRegion.Japanese, code))
+        }
+        // 骨 直 誤 are Han. Japanese text is tagged ja so the system font uses Japanese shapes.
+        val shapes = scriptRuns("骨直誤").map { localeTagFor(it.first, HanRegion.Japanese, "ja") }
+        assertEquals(listOf("ja"), shapes)
+        val quoted = scriptRuns("拐角（かど）")
+        assertEquals("zh-Hans", localeTagFor(quoted.first { it.first == ScriptFace.Han }.first, HanRegion.Simplified, "zh-Hans"))
+        assertEquals("ja", localeTagFor(quoted.first { it.first == ScriptFace.Kana }.first, HanRegion.Simplified, "zh-Hans"))
+    }
 }

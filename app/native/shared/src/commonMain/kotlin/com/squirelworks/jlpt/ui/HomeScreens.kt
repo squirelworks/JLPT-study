@@ -115,6 +115,7 @@ fun LevelsScreen(model: StudyAppModel) {
             TopAppBar(
                 title = { StudyText(text.levels, style = MaterialTheme.typography.titleLarge) },
                 actions = {
+                    StudyTextButton(text.references) { model.open(Route.References) }
                     StudyTextButton(text.settings) { model.open(Route.Settings) }
                     StudyTextButton(text.about) { model.open(Route.About) }
                 },
@@ -132,6 +133,15 @@ fun LevelsScreen(model: StudyAppModel) {
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+            }
+            item {
+                WideCard(Modifier.clickable { model.open(Route.References) }) {
+                    StudyText(
+                        text.references,
+                        modifier = Modifier.padding(horizontal = 20.dp, vertical = 22.dp),
+                        style = MaterialTheme.typography.headlineSmall,
+                    )
+                }
             }
             items(model.manifest.levels) { level ->
                 WideCard(Modifier.clickable { model.open(Route.LevelHome(level)) }) {

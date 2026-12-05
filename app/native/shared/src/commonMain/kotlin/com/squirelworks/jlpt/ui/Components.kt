@@ -19,6 +19,8 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.intl.Locale
+import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
@@ -26,6 +28,12 @@ import androidx.compose.runtime.CompositionLocalProvider
 
 /** Han region for the selected language. Japanese master fields override it. */
 val LocalHanRegion = compositionLocalOf { HanRegion.Japanese }
+
+/**
+ * BCP 47 tag for the text being drawn. Japanese master fields override it to `ja`.
+ * Gloss text uses the code from the manifest.
+ */
+val LocalTextLanguage = compositionLocalOf { "ja" }
 
 @Composable
 fun StudyText(
@@ -37,6 +45,7 @@ fun StudyText(
     han: HanRegion? = null,
 ) {
     val region = han ?: LocalHanRegion.current
+    val languageCode = LocalTextLanguage.current
     val common = rememberScriptFamily(ScriptFace.Common, region)
     val arabic = rememberScriptFamily(ScriptFace.Arabic, region)
     val devanagari = rememberScriptFamily(ScriptFace.Devanagari, region)
@@ -44,9 +53,9 @@ fun StudyText(
     val hangul = rememberScriptFamily(ScriptFace.Hangul, region)
     val hanFace = rememberScriptFamily(ScriptFace.Han, region)
     Text(
-        text = styled(text, style.fontWeight, common, arabic, devanagari, kana, hangul, hanFace),
+        text = styled(text, style.fontWeight, languageCode, region, common, arabic, devanagari, kana, hangul, hanFace),
         modifier = modifier,
-        style = style,
+        style = style.copy(localeList = LocaleList(Locale(languageCode))),
         color = color,
         maxLines = maxLines,
         overflow = TextOverflow.Ellipsis,
@@ -75,7 +84,10 @@ fun LtrText(
         }
     }
     if (japanese) {
-        CompositionLocalProvider(LocalHanRegion provides HanRegion.Japanese) { draw() }
+        CompositionLocalProvider(
+            LocalHanRegion provides HanRegion.Japanese,
+            LocalTextLanguage provides "ja",
+        ) { draw() }
     } else {
         draw()
     }
@@ -127,12 +139,14 @@ fun WideCard(modifier: Modifier = Modifier, content: @Composable ColumnScope.() 
 private fun styled(
     text: String,
     weight: FontWeight?,
+    languageCode: String,
+    han: HanRegion,
     common: FontFamily,
     arabic: FontFamily,
     devanagari: FontFamily,
     kana: FontFamily,
     hangul: FontFamily,
-    han: FontFamily,
+    hanFamily: FontFamily,
 ): AnnotatedString = buildAnnotatedString {
     for ((face, run) in scriptRuns(text)) {
         val family = when (face) {
@@ -141,9 +155,16 @@ private fun styled(
             ScriptFace.Devanagari -> devanagari
             ScriptFace.Kana -> kana
             ScriptFace.Hangul -> hangul
-            ScriptFace.Han -> han
+            ScriptFace.Han -> hanFamily
         }
-        pushStyle(SpanStyle(fontFamily = family, fontWeight = weight))
+        val tag = localeTagFor(face, han, languageCode)
+        pushStyle(
+            SpanStyle(
+                fontFamily = family,
+                fontWeight = weight,
+                localeList = LocaleList(Locale(tag)),
+            ),
+        )
         append(run)
         pop()
     }
