@@ -2,7 +2,9 @@
 
 Effective date: December 3, 2026
 
-JLPT Study ("the app") is published by squirelworks ("we"). The app is an offline study tool for the JLPT: grammar, kanji and vocabulary lists in several languages.
+Vibe Developer: Brian Hack
+
+JLPT Study ("the app") is published by Brian Hack ("we"). The app is an offline study tool for the JLPT: grammar, kanji and vocabulary lists in several languages.
 
 ## Short version
 
@@ -37,4 +39,4 @@ If the app ever changes in a way that affects privacy, we will update this polic
 
 ## Contact
 
-Questions about this policy: brianhack@hackingcovfefe.com
+Questions about this policy: [brianhack@hackingcovfefe.com](mailto:brianhack@hackingcovfefe.com)
