@@ -1,8 +1,11 @@
 package com.squirelworks.jlpt.platform
 
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import androidx.activity.compose.BackHandler
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
 import com.squirelworks.jlpt.data.StudySource
 import com.squirelworks.jlpt.settings.SettingsJson
 import com.squirelworks.jlpt.settings.SettingsStore
@@ -33,4 +36,13 @@ class AndroidSettingsStore(context: Context) : SettingsStore {
 @Composable
 actual fun PlatformBackHandler(enabled: Boolean, onBack: () -> Unit) {
     BackHandler(enabled = enabled, onBack = onBack)
+}
+
+@Composable
+actual fun rememberExternalUrlOpener(): (String) -> Unit {
+    val context = LocalContext.current
+    return { url ->
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        runCatching { context.startActivity(intent) }
+    }
 }

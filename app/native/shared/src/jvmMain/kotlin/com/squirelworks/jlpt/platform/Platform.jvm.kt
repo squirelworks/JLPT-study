@@ -33,3 +33,12 @@ fun defaultSettingsFile(): File = File(System.getProperty("user.home"), ".jlpt-s
 
 @Composable
 actual fun PlatformBackHandler(enabled: Boolean, onBack: () -> Unit) = Unit
+
+@Composable
+actual fun rememberExternalUrlOpener(): (String) -> Unit = { url ->
+    runCatching {
+        if (java.awt.Desktop.isDesktopSupported()) {
+            java.awt.Desktop.getDesktop().browse(java.net.URI(url))
+        }
+    }
+}

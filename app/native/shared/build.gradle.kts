@@ -19,6 +19,7 @@ val copyStudyData = tasks.register<Copy>("copyStudyData") {
     description = "Copy repository data/ into build/generated for the app classpath. Not committed."
     from(studyDataRoot) {
         include("manifest.json")
+        include("references.json")
         include("errata/**")
         include("N5/**")
         include("N4/**")

@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -24,6 +25,8 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.runtime.CompositionLocalProvider
+import com.squirelworks.jlpt.data.References
+import com.squirelworks.jlpt.platform.rememberExternalUrlOpener
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -105,6 +108,43 @@ fun AboutScreen(model: StudyAppModel) {
                 MarksLegend(includeTranslation = model.showsTranslationMark())
                 StudyText(FONT_NOTE)
                 StudyText(OFFLINE_NOTE)
+                StudyOutlinedButton(text.references, onClick = { model.open(Route.References) })
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ReferencesScreen(model: StudyAppModel) {
+    val text = uiText(model.settings.languageCode)
+    val openUrl = rememberExternalUrlOpener()
+    val entries = remember { References.parse(model.readText("references.json")) }
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { StudyText(text.references, style = MaterialTheme.typography.titleLarge) },
+                navigationIcon = { StudyTextButton(text.back) { model.back() } },
+            )
+        },
+    ) { padding ->
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+            Column(
+                Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()).padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                StudyText(REFERENCES_NOTE)
+                entries.forEach { entry ->
+                    WideCard {
+                        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            StudyText(entry.title, style = MaterialTheme.typography.titleMedium)
+                            StudyText(entry.publisher, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            StudyText(entry.description)
+                            StudyText(entry.licence, style = MaterialTheme.typography.bodyMedium)
+                            StudyOutlinedButton(text.openLink, modifier = Modifier.fillMaxWidth(), onClick = { openUrl(entry.url) })
+                        }
+                    }
+                }
             }
         }
     }

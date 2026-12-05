@@ -65,6 +65,24 @@ fun scriptFace(ch: Char): ScriptFace {
 }
 
 /**
+ * BCP 47 tag for one script run, so a system font draws the right regional shapes.
+ *
+ * Japanese text is `ja`, including kana quoted inside another language.
+ * Simplified Chinese Han is `zh-Hans`. Traditional Chinese (Taiwan) Han is
+ * `zh-Hant-TW`. Korean hangul and hanja are `ko`. Every other run uses
+ * [languageCode], the gloss language from the manifest (`ar`, `hi`, `ru`,
+ * `mn`, `kk`, `el`, `vi`, and the rest). Japanese master fields pass `ja`
+ * as [languageCode] as well as [HanRegion.Japanese].
+ */
+fun localeTagFor(face: ScriptFace, han: HanRegion, languageCode: String): String = when (cjkFace(face, han)) {
+    CjkFace.Japanese -> "ja"
+    CjkFace.Simplified -> "zh-Hans"
+    CjkFace.Traditional -> "zh-Hant-TW"
+    CjkFace.Korean -> "ko"
+    null -> languageCode
+}
+
+/**
  * Kana stays on the Japanese face even inside a Chinese or Korean sentence.
  * Hangul stays on the Korean face. Han follows [han], which is Japanese for
  * master fields and the language's region for explainers and translations.

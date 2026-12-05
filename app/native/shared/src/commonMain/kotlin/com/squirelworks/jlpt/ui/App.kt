@@ -41,6 +41,7 @@ sealed interface Route {
     data class Cards(val level: Level, val section: Section, val cumulative: Boolean) : Route
     data object Settings : Route
     data object About : Route
+    data object References : Route
 }
 
 class StudyAppModel(
@@ -173,6 +174,8 @@ class StudyAppModel(
 
     fun mark(key: String, known: Boolean) = update { it.withKnown(key, known) }
 
+    fun readText(path: String): String? = repository.readText(path)
+
     suspend fun resolve(key: String): StudyEntry? {
         page?.entries?.firstOrNull { it.key == key }?.let { return it }
         return repository.entry(settings.languageCode, key)
@@ -213,6 +216,7 @@ fun App(source: StudySource, settings: SettingsStore) {
         CompositionLocalProvider(
             LocalLayoutDirection provides direction,
             LocalHanRegion provides hanRegionFor(model.language.code),
+            LocalTextLanguage provides model.language.code,
         ) {
             PlatformBackHandler(enabled = model.canBack(), onBack = model::back)
             when (val route = model.route) {
@@ -225,6 +229,7 @@ fun App(source: StudySource, settings: SettingsStore) {
                 is Route.Cards -> FlashcardScreen(model, route)
                 Route.Settings -> SettingsScreen(model)
                 Route.About -> AboutScreen(model)
+                Route.References -> ReferencesScreen(model)
             }
         }
     }

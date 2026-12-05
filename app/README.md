@@ -18,7 +18,7 @@ app/native/          Gradle project (Kotlin DSL)
 
 ## Data
 
-The study files stay in [`data/`](../data/README.md). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `errata/`, and `N5`–`N1` into `shared/build/generated/jlpt-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`.
+The study files stay in [`data/`](../data/README.md). They are not copied into git. The `copyStudyData` task copies `manifest.json`, `references.json`, `errata/`, and `N5`–`N1` into `shared/build/generated/jlpt-data`, which is gitignored, and the app reads those files as classpath resources. From `app/native` that directory is `../../data`. `references.json` is the References screen: external pages named in the README and in `data/README.md`. Opening one uses the system browser. The app does not request the INTERNET permission.
 
 The app uses `data/manifest.json` for the languages (including right-to-left and which ones are complete), the native names, and the entry counts. Incomplete languages are not offered. Vocabulary and kanji keep the Tanos `no`, which restarts at 1 in each level. Cumulative mode lists the chosen level first, then the easier levels, each still in Tanos order. Grammar text comes from the selected language and falls back to Japanese, then English, when a field is blank. On-yomi and kun-yomi are shown as written, including the dots and dashes. Errata marks (`*`, `†`, `‡`) are shown in the kanji and vocabulary lists, with the same legend as the PDFs. `+` is reserved and does not appear. Traditional Chinese conversion notes do not get `‡`.
 
@@ -45,10 +45,10 @@ cd app/native
 
 The APK is `app/native/android/build/outputs/apk/release/`. That directory is gitignored.
 
-A local `assembleRelease` was checked with `apksigner verify --print-certs` and `aapt dump badging`. The signing certificate SHA-256 is `cdec9f5cd92ed1608c0c9457699a25ad2101bd1e52accd11197beaf672ddb369`, the same certificate as the LanguageStudentDesk debug keystore (the keystore file is a byte-for-byte copy). The package is `com.squirelworks.jlpt`, `versionName` is `1.0.0`, and `minSdk` is 24. The study files (`manifest.json`, `errata/`, `N5`–`N1`) and the Noto fonts are inside the APK. It has not been installed or launched on a device or an emulator.
+A local `assembleRelease` was checked with `apksigner verify --print-certs` and `aapt dump badging`. The signing certificate SHA-256 is `cdec9f5cd92ed1608c0c9457699a25ad2101bd1e52accd11197beaf672ddb369`, the same certificate as the LanguageStudentDesk debug keystore (the keystore file is a byte-for-byte copy). The package is `com.squirelworks.jlpt`, `versionName` is `1.0.0`, and `minSdk` is 24. The study files (`manifest.json`, `references.json`, `errata/`, `N5`–`N1`) are inside the APK. The Noto fonts are not: Android uses the system fonts, and the font files ship only in the desktop build. It has not been installed or launched on a device or an emulator.
 
 GitHub Actions workflow [`.github/workflows/app-apk.yml`](../.github/workflows/app-apk.yml) builds the same APK when someone starts it by hand (`workflow_dispatch` only: Actions → JLPT study test APK → Run workflow). It does not run on push, pull request, or a schedule. It runs the unit tests, then `assembleRelease`, names the file `jlpt-study-test-<short sha>.apk`, prints the SHA-256 in the job summary, and uploads the APK as an artifact kept for 7 days. It does not create a release and it uses no secrets.
 
 Settings are saved on desktop in `~/.jlpt-study/settings.json`, and on Android in the app's private preferences.
 
-Fonts and their licence are listed in [`THIRD-PARTY.md`](THIRD-PARTY.md).
+Fonts and their licence are listed in [`THIRD-PARTY.md`](THIRD-PARTY.md). They ship only in the desktop build.
